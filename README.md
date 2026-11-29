@@ -4,6 +4,8 @@
 
 *Relate by Neo4j Hackathon 2026 · Research prototype · Proprietary software*
 
+See the [project changelog](CHANGELOG.md) for the dated implementation and research milestones.
+
 ## Vision
 
 What if an organization could learn from its own experience?
