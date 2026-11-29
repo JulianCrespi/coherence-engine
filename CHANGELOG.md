@@ -26,9 +26,14 @@ summarize separate synthetic studies and their local tooling.
   approval, commits the native Jira transfer, and requires a separate
   receiver to accept it against the exact calibration record. Offline
   controls verified an exact-deadline acceptance and a late acceptance.
-- Documented the six-effect follow-up. The field grant and calibration
-  source, five additional effect adapters, and fresh live clearance remain
-  open. The field controls establish only the tested offline path.
+- Prepared the six-effect follow-up. The initial field controls qualified
+  one offline effect route.
+- Qualified failure diagnosis in the separate synthetic Aster Harbor study.
+  The evaluator identifies the first unsupported dependency, cites its
+  evidence or gap, and records the receiver's decision alongside the grade.
+  Scripted fixtures verified 24 on-time and 12 late effects, with zero model
+  calls. A read-only projection reproduced the original grades. Clock
+  interpretation and comparative benefit remain open.
 
 ## 2026-11-28
 

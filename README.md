@@ -97,6 +97,10 @@ Coherence Engine builds on Julián Crespi's independent Daydreamer research into
 
 Coherence Engine is an experimental research prototype for the 2026 Relate by Neo4j Hackathon. The fictional demonstration establishes the behavior of the implemented scenarios. Longitudinal organizational learning remains an open research question.
 
+The separate synthetic Aster Harbor study qualified an offline evaluator for
+diagnosing decision evidence and preserving original grades. The
+[project changelog](CHANGELOG.md#aster-harbor-research) records the result.
+
 ## Author
 
 **Julián Crespi**
