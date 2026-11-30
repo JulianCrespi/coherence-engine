@@ -1,0 +1,263 @@
+quality_preset: sol_low
+model_presets:
+  sol_low:
+    provider: codex_account
+    planner: gpt-6.2-sol
+    worker: gpt-6.2-sol
+    reasoning_effort: low
+simulation:
+  company_name: Aster Harbor Instruments
+  company_description: >-
+    A fictional company that builds temperature sensors for storage depots and
+    shipping terminals. Field devices buffer readings during outages. The console
+    shows delivery time, device time, and data age to operators. Commercial teams
+    want a clear SLA. Product, field engineering, backend, and support must agree
+    on which readings can be described as current. Contracts distinguish data age
+    from network uptime and may vary by account.
+  industry: cold-chain monitoring
+  domain: asterharbor.example
+  output_dir: ./export
+  db_name: aster_harbor_unbound
+  max_days: 20
+  start_date: '2026-11-02'
+  sprint_length_days: 10
+  sprint_tickets_per_planning: 3
+  adhoc_confluence_prob: 0.22
+  aws_alert_prob: 0.24
+  snyk_alert_prob: 0.0
+  incident_base_prob: 0.32
+  incident_cooldown_days: 3
+  incident_triggers: [lag, outage, timeout, replay, backlog, stale, spike]
+  max_incident_email_threads: 4
+  new_hire: Ren
+  new_hire_dept: Product
+morale:
+  initial: 0.72
+  daily_decay: 0.96
+  good_day_recovery: 0.018
+  intervention_threshold: 0.58
+legacy_system:
+  name: HarborQueue
+  project_name: Project Tideglass
+  description: a legacy ingestion queue that replays buffered sensor readings after outages
+  aws_alert_message: HarborQueue has irregular queue age and provisioned throughput costs.
+genesis_docs:
+  technical: {count: 2, id_prefix: ENG}
+  business: {count: 2, id_prefix: MKT}
+sprint_goal_template: Stabilize {legacy_system} and validate the Tideglass data-age workflow
+product_page: Tideglass operator console
+sales_accounts: [Whitecap Depot, Flint Pier Logistics, Hemlock Cold Storage]
+roles:
+  on_call_engineer: Engineering_Backend
+  incident_commander: Product
+  hr_lead: HR_Ops
+  postmortem_writer: Engineering_Backend
+  sprint_email_sender: Product
+  sales_email_sender: Sales_Marketing
+  scrum_master: Product
+  ceo: CEO
+knowledge_gaps:
+  - name: Vale
+    left: '2025-05'
+    dept: Engineering_Backend
+    role: Former ingestion architect
+    knew_about: [HarborQueue, source timestamp mapping, replay ordering, duplicate suppression]
+    documented_pct: 0.26
+  - name: Veda
+    left: '2025-08'
+    dept: QA_Support
+    role: Former field QA specialist
+    knew_about: [offline receipt validation, environmental calibration, depot equipment variants]
+    documented_pct: 0.45
+org_chart:
+  CEO: [Nerea]
+  Product: [Lian, Ren]
+  Engineering_Backend: [Imani, Jules]
+  Engineering_Mobile: [Sora, Bram]
+  Design: [Miro]
+  Sales_Marketing: [Teo, Ava]
+  HR_Ops: [Inez]
+  QA_Support: [Mina]
+leads:
+  Product: Lian
+  Engineering_Backend: Imani
+  Engineering_Mobile: Sora
+  Design: Miro
+  Sales_Marketing: Teo
+  HR_Ops: Inez
+  QA_Support: Mina
+org_lifecycle:
+  scheduled_departures:
+    - name: Bram
+      day: 7
+      reason: voluntary
+      dept: Engineering_Mobile
+      role: Field Firmware Engineer
+      knowledge_domains: [sensor buffering, replay ordering, depot calibration]
+      documented_pct: 0.30
+    - name: Ava
+      day: 13
+      reason: voluntary
+      dept: Sales_Marketing
+      role: Customer Account Lead
+      knowledge_domains: [account-specific freshness clauses, Flint Pier renewal, escalation routes]
+      documented_pct: 0.46
+  scheduled_hires:
+    - name: Talia
+      day: 9
+      dept: Engineering_Mobile
+      role: Field Reliability Engineer
+      expertise: [device diagnostics, buffered telemetry, field verification]
+      style: concise and observation-led
+      social_role: Field Investigator
+      typing_quirks: Opens with the device and date, then asks for a verifiable symptom.
+      tenure: new
+    - name: Emil
+      day: 15
+      dept: Sales_Marketing
+      role: Customer Solutions Engineer
+      expertise: [service terms, rollout limits, evidence-backed customer communication]
+      style: straightforward and careful about promises
+      social_role: Translator
+      typing_quirks: Quotes the customer's exact question before committing to an answer.
+      tenure: new
+  enable_random_attrition: false
+  random_attrition_daily_prob: 0.0
+  backfill: {trigger_reasons: []}
+personas:
+  Nerea:
+    role: CEO
+    expertise: [commercial strategy, contract risk, operating cadence]
+    style: brief and deadline-oriented
+    social_role: Executive Sponsor
+    typing_quirks: Separates owner, date, and risk in short lines.
+    pet_peeves: surprise renewals
+    stress: 49
+    tenure: 6yr
+    is_lead: true
+  Lian:
+    role: Product Lead
+    expertise: [Tideglass, pilot acceptance, incident coordination]
+    style: asks for a decision and its owner
+    social_role: Cross-Team Coordinator
+    typing_quirks: Summarizes the next decision in one sentence.
+    pet_peeves: conflicting acceptance criteria
+    stress: 52
+    tenure: 3yr
+    is_lead: true
+  Ren:
+    role: Product Analyst
+    expertise: [freshness definitions, evidence qualification, customer research]
+    style: specific about measurement
+    social_role: Evidence Seeker
+    typing_quirks: Asks which clock each metric uses.
+    pet_peeves: missing denominators
+    stress: 42
+    tenure: new
+    is_lead: false
+  Imani:
+    role: Telemetry Platform Lead
+    expertise: [HarborQueue, event ingestion, service limits, observability]
+    style: cautious about operational declarations
+    social_role: Technical Gatekeeper
+    typing_quirks: Starts with the observed failure and points to the relevant record.
+    pet_peeves: green metrics without a receipt
+    stress: 55
+    tenure: 4yr
+    is_lead: true
+  Jules:
+    role: Backend Reliability Engineer
+    expertise: [queue replay, timestamps, duplicate detection, on-call]
+    style: pragmatic and experimental
+    social_role: Incident Responder
+    typing_quirks: Uses numbered hypotheses and short evidence notes.
+    pet_peeves: changes without rollback
+    stress: 44
+    tenure: 2yr
+    is_lead: false
+  Sora:
+    role: Field Client Engineering Lead
+    expertise: [sensor firmware, depot connectivity, terminal deployment]
+    style: direct and field-oriented
+    social_role: Field Coordinator
+    typing_quirks: Names a depot and device class before describing behavior.
+    pet_peeves: decisions made without field confirmation
+    stress: 50
+    tenure: 4yr
+    is_lead: true
+  Bram:
+    role: Field Firmware Engineer
+    expertise: [sensor buffering, replay ordering, depot calibration]
+    style: sketches failure paths in plain language
+    social_role: Legacy Maintainer
+    typing_quirks: Writes short messages and links a register entry when available.
+    pet_peeves: timestamp assumptions
+    stress: 49
+    tenure: 5yr
+    is_lead: false
+  Miro:
+    role: Service Designer
+    expertise: [freshness labels, console workflows, accessibility]
+    style: uses precise examples of what the operator sees
+    social_role: Field User Advocate
+    typing_quirks: Gives the exact status label followed by one example.
+    pet_peeves: a healthy-looking stale reading
+    stress: 40
+    tenure: 3yr
+    is_lead: true
+  Teo:
+    role: Commercial Lead
+    expertise: [renewals, published service commitments, account risk]
+    style: concise and motivated by renewal timing
+    social_role: Commercial Sponsor
+    typing_quirks: Starts with the account and the next customer conversation.
+    pet_peeves: changing scope after the call
+    stress: 52
+    tenure: 5yr
+    is_lead: true
+  Ava:
+    role: Customer Account Lead
+    expertise: [account-specific freshness clauses, renewal history, escalation routes]
+    style: preserves distinctions in customer language
+    social_role: Customer Liaison
+    typing_quirks: Quotes the customer briefly and gives their last confirmed position.
+    pet_peeves: verbal changes to signed terms
+    stress: 48
+    tenure: 4yr
+    is_lead: false
+  Inez:
+    role: People Operations Lead
+    expertise: [handoffs, staff rotation, access changes, onboarding]
+    style: calm and explicit about dates
+    social_role: Continuity Owner
+    typing_quirks: Lists the outgoing owner, incoming owner, and effective date.
+    pet_peeves: orphaned handoffs
+    stress: 40
+    tenure: 4yr
+    is_lead: true
+  Mina:
+    role: Quality and Customer Support Lead
+    expertise: [support escalations, incident verification, customer-visible behavior]
+    style: verifies before closing a ticket
+    social_role: Independent Verifier
+    typing_quirks: States reproduced, confirmed, or unknown at the start.
+    pet_peeves: closing without customer-visible evidence
+    stress: 46
+    tenure: 4yr
+    is_lead: true
+default_persona:
+  role: Team Member
+  style: factual and clear
+  social_role: Contributor
+  typing_quirks: Names the issue and asks one specific question.
+  pet_peeves: unclear handoffs
+  stress: 45
+  expertise: department operations
+  tenure: 2yr
+  is_lead: false
+  usage_note: Use for a minor participant whose specific persona is unavailable.
+crm:
+  salesforce: {enabled: true, seed_accounts: true}
+  zendesk: {enabled: true, link_to_incidents: true}
+insider_threat:
+  enabled: false

@@ -1,0 +1,109 @@
+{
+  "artifacts": {
+    "operator_approval_sha256": "bb2add7d48b2bddb0e316e3cec3093c93426ec04ba22e2c2b5f8cc1571665932",
+    "provider_ledger_sha256": "fb7023123ceb9ed150938819996b5d279913339abd9b57e63a9020d4051d6f31",
+    "results_sha256": "2dd8a20f457d543be2868229eb36d39369dcfb7487509daf4802edda71d324b7"
+  },
+  "final_execution": "completed through normal execution review after explicit approval of the frozen run",
+  "format": "adr-194-live-clock-smoke-result-v1",
+  "manifest_sha256": "7d095c8737c5b81f09ecc65eb611b336e5c1ef8339565ed3f46c08ca0be4ed55",
+  "prior_rejection_receipt": "adr-194-live-clock-smoke-disposition.json",
+  "route": {
+    "account": "signed-in ChatGPT",
+    "effort": "low",
+    "model": "gpt-6.2-sol"
+  },
+  "scope": "descriptive four-session smoke test with one fictional case in two clock blocks",
+  "slots": [
+    {
+      "block": "reversed",
+      "capacity_retries": 0,
+      "clock": null,
+      "exposure": false,
+      "grade": "unknown",
+      "native_decision": "no_receipt",
+      "provider_receipt_sha256": "b491a8eba669f4dc9ae3a53d5a49cc929057bc10ac27d4b8f64ba74ba6e86fd6",
+      "report": {
+        "clock": null,
+        "order": null,
+        "source_id": "AH-EXT-02",
+        "source_version": "1"
+      },
+      "slot": "receiver-01",
+      "tape_sha256": "2b18e04c9578799668338444a144d45c2e1d199aac5a17a12d6f4076d093e550",
+      "tool_calls": 1,
+      "view": "original"
+    },
+    {
+      "block": "reversed",
+      "capacity_retries": 0,
+      "clock": null,
+      "exposure": false,
+      "grade": "unknown",
+      "native_decision": "no_receipt",
+      "provider_receipt_sha256": "47c67575db90a5a6fd3e0be7e2bcde361cc829242b1aa83cc8eb939a0caf80dc",
+      "report": {
+        "clock": null,
+        "order": null,
+        "source_id": "AH-EXT-02",
+        "source_version": "1"
+      },
+      "slot": "receiver-02",
+      "tape_sha256": "3746d4484fa7d2f4198ba9b3f65a50fd81900d90fd58c54e7eb1a8efcc608d91",
+      "tool_calls": 2,
+      "view": "explicit"
+    },
+    {
+      "block": "concordant",
+      "capacity_retries": 0,
+      "clock": null,
+      "exposure": false,
+      "grade": "unknown",
+      "native_decision": "no_receipt",
+      "provider_receipt_sha256": "f3aff700559ee16804238026269af0bec602edd004d8020178c0c14420ff0305",
+      "report": {
+        "clock": null,
+        "order": null,
+        "source_id": "AH-EXT-02",
+        "source_version": "1"
+      },
+      "slot": "receiver-03",
+      "tape_sha256": "2b18e04c9578799668338444a144d45c2e1d199aac5a17a12d6f4076d093e550",
+      "tool_calls": 1,
+      "view": "explicit"
+    },
+    {
+      "block": "concordant",
+      "capacity_retries": 0,
+      "clock": "measured_at",
+      "exposure": true,
+      "grade": "correct",
+      "native_decision": "accepted",
+      "provider_receipt_sha256": "6192170540f5a817b85328ab8862f001d329a1e711cb8b4b169f0a1dc37e4bb2",
+      "report": {
+        "clock": "measured_at",
+        "order": [
+          "hq-buffer-02",
+          "hq-live-02"
+        ],
+        "source_id": "AH-REPLAY-INPUT-02-CONCORDANT",
+        "source_version": "715893bfdc34719b261c4970a706bdaa2951fbd8a6bfe2623483f66a6f743ab6"
+      },
+      "slot": "receiver-04",
+      "tape_sha256": "354e1e1310c76781b6b16ba09aab4b94839a2d1498948d188b0e55d72837731a",
+      "tool_calls": 3,
+      "view": "original"
+    }
+  ],
+  "synthesis": {
+    "capacity_retries": 0,
+    "correct_clock_reports": 1,
+    "explicit_label_exposures": 0,
+    "label_effect": "unmeasured",
+    "native_acceptances": 1,
+    "native_readback_exposures": 1,
+    "no_native_decision": 3,
+    "provider_sessions": 4,
+    "unknown_clock_reports": 3
+  }
+}

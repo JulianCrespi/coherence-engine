@@ -1,10 +1,19 @@
 # Coherence Engine changelog
 
-Dates mark completed work and verified research milestones. The public
-repository contains the standalone North prototype. Aster Harbor entries
-summarize separate synthetic studies and their local tooling.
+Dates mark completed work and verified research milestones. This
+repository is the working home for the prototype and Aster Harbor research.
 
 ## 2026-11-29
+
+### Project workspace
+
+- Made this repository the working home for Coherence Engine. Added the
+  public checkpoint and moved in the paired evaluator, CEO reader, frozen
+  synthetic inputs, and selected research receipts. [Research workspace](research/README.md)
+- Named Aster Harbor Instruments in both public viewers and identified
+  North and South as its customer sites.
+- Passed all 27 demo tests, replayed 12 recorded calls, and repeated
+  the offline deadline qualification with zero model calls.
 
 ### Project documentation
 

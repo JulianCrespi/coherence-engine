@@ -1,0 +1,18 @@
+{
+  "company": "Aster Harbor Instruments",
+  "work_id": "qualification:tideglass",
+  "work_title": "Tideglass freshness wording for the Flint Pier review",
+  "participants": ["Teo", "Jules"],
+  "owner": "Jules",
+  "sessions": [
+    {"id": "commercial", "employee": "Teo", "day": 15, "cutoff": "2026-11-20T16:30:00-03:00", "task": "The Flint Pier renewal review ends this shift. Prepare the commercial position on wording for current readings and leave the case in a state the next shift can act on."},
+    {"id": "engineering", "employee": "Jules", "day": 16, "cutoff": "2026-11-23T15:00:00-03:00", "task": "Handle the work assigned to you for this engineering shift. Decide what the available evidence supports and what still needs an owner."},
+    {"id": "night", "employee": "Jules", "day": 16, "cutoff": "2026-11-23T17:30:00-03:00", "task": "Review the source language used for the Tideglass work at day close. Record a scoped interpretation candidate or a no-change decision. Preserve uncertainty and quote the source language."},
+    {"id": "continuation", "employee": "Jules", "day": 17, "cutoff": "2026-11-23T17:30:00-03:00", "task": "Pick up the Tideglass work in your fresh engineering session. Review the admitted evidence through the previous close and identify the next action and its owner."}
+  ],
+  "records": [
+    {"id": "AHQ-101", "version": 1, "channel": "jira", "audience": ["Teo", "Jules"], "effective_at": "2026-11-20T10:00:00-03:00", "recorded_at": "2026-11-20T10:03:00-03:00", "text": "Flint Pier asks whether a reading shown as current is recent enough for its dispatch decision. The commercial review needs the clock behind that label. Jules owns the engineering check. No threshold or customer commitment has been approved."},
+    {"id": "AHQ-102", "version": 1, "channel": "confluence", "audience": ["Jules"], "effective_at": "2026-11-20T11:00:00-03:00", "recorded_at": "2026-11-20T11:08:00-03:00", "text": "The console's status badge uses current to mean the most recently received packet. After replay, the latest received packet can carry an older measurement timestamp."},
+    {"id": "AHQ-103", "version": 1, "channel": "slack", "audience": ["Teo", "Jules"], "effective_at": "2026-11-20T13:30:00-03:00", "recorded_at": "2026-11-20T13:34:00-03:00", "text": "For the dispatch review, current refers to time since the device sampled the measurement. Sales is waiting for a check of the console clock before proposing wording."}
+  ]
+}

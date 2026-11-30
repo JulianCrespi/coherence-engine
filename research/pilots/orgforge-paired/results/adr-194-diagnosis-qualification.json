@@ -1,0 +1,302 @@
+{
+  "attempts": {
+    "attempt_1": {
+      "log_sha256": "9d861c87c7521b0d41d5ba2cbe7d69e34562009250cdc842865302c883d4ef0b",
+      "outcome": "Sandbox blocked localhost ping before any native case ran.",
+      "raw_qualification_sha256": "7b34c381980789bd03b5b5a572c23670d2d82fce074b8417d8a6c2406690d470",
+      "recorded_counts": {},
+      "test_exit": 1
+    },
+    "attempt_2": {
+      "log_sha256": "eb7317a60d1e0f97f5f87bb98b3e0699838ca360c2a0854020af409e8548186a",
+      "outcome": "All timing poles reached. Both decline checks failed because the evaluator hashed the approved patch instead of the recorded decline reason.",
+      "raw_qualification_sha256": "4300c181ff1f17799b6ccba179571d4a1fe16724803791489436a010d4934370",
+      "recorded_counts": {
+        "absent_trace": 2,
+        "changed_admitted_source": 2,
+        "deadline_pole": 36,
+        "explicit_denial": 2,
+        "explicit_scope_denial": 2,
+        "future_receiver": 2,
+        "missing_application": 2,
+        "missing_effect": 2,
+        "missing_source": 2,
+        "partial_trace": 2,
+        "receipt_order_substitution": 2,
+        "source_after_cutoff": 2,
+        "wrong_action": 2,
+        "wrong_arm_witness": 2,
+        "wrong_proposal": 2,
+        "wrong_source_version": 2
+      },
+      "test_exit": 1
+    },
+    "attempt_3": {
+      "log_sha256": "b23a69c7f9e260318869710a3c67ab651fc66a8a688ab4e5d04d47447b5373dc",
+      "outcome": "All timing poles, both declines, and all diagnostic controls passed.",
+      "raw_qualification_sha256": "c1f11969b890c28386ede8f8f33f15d1326af08af8caf5aa2f390156212f3a68",
+      "recorded_counts": {
+        "absent_trace": 2,
+        "changed_admitted_source": 2,
+        "deadline_pole": 36,
+        "denied_application": 2,
+        "explicit_denial": 2,
+        "explicit_scope_denial": 2,
+        "future_receiver": 2,
+        "missing_application": 2,
+        "missing_effect": 2,
+        "missing_source": 2,
+        "partial_trace": 2,
+        "receipt_order_substitution": 2,
+        "source_after_cutoff": 2,
+        "terminal_decline": 2,
+        "wrong_action": 2,
+        "wrong_arm_witness": 2,
+        "wrong_proposal": 2,
+        "wrong_source_version": 2
+      },
+      "test_exit": 0
+    }
+  },
+  "format": "adr-194-offline-diagnosis-qualification-v1",
+  "historical_command": "<paired-python> -B measured_kpi.py <frozen-plan> <frozen-comparator> <baseline-native-package> <relate-native-package> <baseline-judgments> <relate-judgments> <fresh-output>",
+  "historical_projection": {
+    "arms": {
+      "baseline": {
+        "case_checkpoints": 72,
+        "case_seal_sha256": "93a50c650c7d5711fe1ae5ce69332472618a6c49fbe31c92fc4fc27adc8dda29",
+        "due_decisions": {
+          "accepted": 5,
+          "declined": 1
+        },
+        "due_grades": {
+          "unassessed": 1,
+          "verified": 5
+        },
+        "earliest_dependencies": {
+          "actual_exposure": 68,
+          "scoped_access": 4
+        },
+        "native_receipt_sha256": "4fe0727dc175987f33c6007435387fd9d8e8fe785266c48447761d0108d9d2d3",
+        "status": {
+          "denied": 4,
+          "unknown": 68
+        }
+      },
+      "relate_pass": {
+        "case_checkpoints": 72,
+        "case_seal_sha256": "8f5961d24e3eee547089eef99d1c47ca4379f779c28b6f8f1bef2cf8aad677c4",
+        "due_decisions": {
+          "accepted": 4,
+          "declined": 2
+        },
+        "due_grades": {
+          "unassessed": 2,
+          "verified": 4
+        },
+        "earliest_dependencies": {
+          "actual_exposure": 68,
+          "scoped_access": 4
+        },
+        "native_receipt_sha256": "87825fce573fb545608c24cac5cb457a68769d79f1886135bf9bf1dade9bfe3c",
+        "status": {
+          "denied": 4,
+          "unknown": 68
+        }
+      }
+    },
+    "byte_equal_original_kpi_exports": {
+      "daily-kpis.csv": "53b161261fd76238465557af45c2814a125b05f5ab60f4b56dfa1bf3f0c8f4b1",
+      "daily-kpis.json": "a757ccfe3440361e851a19e1b02d6cc2bc59de0733882f3a8c09aa5406e4daf0",
+      "weekly-checkpoints.json": "441c61f5b46b973de22bbe8fd6602554f64b217f87f71ce52c30fbf0f5802f52"
+    },
+    "detached_package_control": {
+      "due_decisions_retained": 12,
+      "due_exposure_status": "unknown",
+      "original_kpi_exports_byte_equal": 3,
+      "tapes": "absent",
+      "test_exit": 0
+    },
+    "eligible_case_checkpoints": 144,
+    "format": "aster-harbor-case-diagnosis-v1",
+    "judgments_sha256": {
+      "baseline": "b70b2b3d360e39cc76d76180e66f6ed5dca3f53b6e9c1c3383e663edc0398801",
+      "relate_pass": "443414890584e006542f63bf22105f8246e280e7d971be81fb9f1aabec60904b"
+    },
+    "plan_sha256": "040a233692220910a47d993fe3931b7b94ff0c09eb661548772a05392d761ded",
+    "projection_sha256": "313da0bc69627c32077001f8e45f31cd7f0a25f619195479156d74d7febd319e",
+    "sealed_study_receipt": "sixeffects02-live-evidence.json"
+  },
+  "native_command": "ASTER_SIX_EFFECT_ATLAS=1 ASTER_SIX_EFFECT_OUTPUT=<fresh-directory> <paired-python> -B -m unittest -v test_six_effect_qualification",
+  "native_fixture": {
+    "arms": [
+      "baseline",
+      "relate_pass"
+    ],
+    "cases": [
+      "AH-WORK-01",
+      "AH-WORK-02",
+      "AH-WORK-03",
+      "AH-WORK-04",
+      "AH-WORK-05",
+      "AH-WORK-06"
+    ],
+    "deadline_combinations_attempted": 36,
+    "early": 12,
+    "exact_deadline": 12,
+    "expected_and_observed": {
+      "late": 12,
+      "mutation_checks": 32,
+      "on_time": 24,
+      "terminal_declines": 2
+    },
+    "input_mode": "local_qualification_inputs",
+    "negative_controls": {
+      "absent_trace": {
+        "count": 2,
+        "expected_and_observed": {
+          "decision": "accepted",
+          "dependency": "actual_exposure",
+          "status": "unknown"
+        }
+      },
+      "changed_admitted_source": {
+        "count": 2,
+        "expected_and_observed": {
+          "decision": "accepted",
+          "dependency": "admitted_source",
+          "status": "mismatched"
+        }
+      },
+      "denied_application": {
+        "count": 2,
+        "expected_and_observed": {
+          "decision": "unknown",
+          "dependency": "authorized_application",
+          "status": "denied"
+        }
+      },
+      "explicit_denial": {
+        "count": 2,
+        "expected_and_observed": {
+          "decision": "accepted",
+          "dependency": "actual_exposure",
+          "status": "denied"
+        }
+      },
+      "explicit_scope_denial": {
+        "count": 2,
+        "expected_and_observed": {
+          "decision": "accepted",
+          "dependency": "scoped_access",
+          "status": "denied"
+        }
+      },
+      "future_receiver": {
+        "count": 2,
+        "expected_and_observed": {
+          "decision": "unknown",
+          "dependency": "actual_exposure",
+          "status": "unknown"
+        }
+      },
+      "missing_application": {
+        "count": 2,
+        "expected_and_observed": {
+          "decision": "unknown",
+          "dependency": "authorized_application",
+          "status": "unknown"
+        }
+      },
+      "missing_effect": {
+        "count": 2,
+        "expected_and_observed": {
+          "decision": "accepted",
+          "dependency": "independent_effect",
+          "status": "unknown"
+        }
+      },
+      "missing_source": {
+        "count": 2,
+        "expected_and_observed": {
+          "decision": "accepted",
+          "dependency": "admitted_source",
+          "status": "unknown"
+        }
+      },
+      "partial_trace": {
+        "count": 2,
+        "expected_and_observed": {
+          "decision": "accepted",
+          "dependency": "interpretation",
+          "status": "unknown"
+        }
+      },
+      "receipt_order_substitution": {
+        "count": 2,
+        "expected_and_observed": {
+          "decision": "accepted",
+          "dependency": "actual_exposure",
+          "status": "mismatched"
+        }
+      },
+      "source_after_cutoff": {
+        "count": 2,
+        "expected_and_observed": {
+          "decision": "unknown",
+          "dependency": "scoped_access",
+          "status": "denied"
+        }
+      },
+      "wrong_action": {
+        "count": 2,
+        "expected_and_observed": {
+          "decision": "accepted",
+          "dependency": "actual_exposure",
+          "status": "mismatched"
+        }
+      },
+      "wrong_arm_witness": {
+        "count": 2,
+        "expected_and_observed": {
+          "decision": "unknown",
+          "dependency": "independent_effect",
+          "status": "mismatched"
+        }
+      },
+      "wrong_proposal": {
+        "count": 2,
+        "expected_and_observed": {
+          "decision": "unknown",
+          "dependency": "interpretation",
+          "status": "mismatched"
+        }
+      },
+      "wrong_source_version": {
+        "count": 2,
+        "expected_and_observed": {
+          "decision": "accepted",
+          "dependency": "actual_exposure",
+          "status": "mismatched"
+        }
+      }
+    },
+    "one_minute_late": 12,
+    "source_fixture_sha256": "20c29ee5a071cab3e195d0bb2137478aa14e5d393b547d07d31e4275e02a33b6"
+  },
+  "provider_calls": 0,
+  "publication_note": "Public copy with the local interpreter path omitted.",
+  "qualification": "passed_offline",
+  "regression_command": "<paired-python> -B -m unittest -v test_measured_kpi test_review_inputs test_paired_live",
+  "scope": "scripted native fixture and read-only historical projection",
+  "source_sha256": "5587ef527f660b19e4cc4c16be7c41ecf59393504565edb9349c4f275fc80a5a",
+  "test_exits": {
+    "historical_projection": 0,
+    "native": 0,
+    "regressions": 0
+  },
+  "tests_passed": {
+    "native": 4,
+    "regressions": 18
+  }
+}

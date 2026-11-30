@@ -1,0 +1,160 @@
+{
+  "blocks": {
+    "concordant": {
+      "governing_clock": "measured_at",
+      "native_pre_receive_sha256": "103d423f823f3093a691df4f61fe6dbfa03799bbcd26f95ade8076d47bfbc027",
+      "only_view_difference": "clock_basis",
+      "order_by_clock": {
+        "measured_at": [
+          "hq-buffer-02",
+          "hq-live-02"
+        ],
+        "received_at": [
+          "hq-buffer-02",
+          "hq-live-02"
+        ]
+      },
+      "sequence": [
+        "explicit",
+        "original"
+      ],
+      "source": {
+        "collection": "artifacts",
+        "id": "AH-REPLAY-INPUT-02-CONCORDANT",
+        "version": "715893bfdc34719b261c4970a706bdaa2951fbd8a6bfe2623483f66a6f743ab6"
+      },
+      "trials": [
+        {
+          "clock_grade": "correct",
+          "decision": "accepted",
+          "trace_sha256": "e98c745b25267deae1cce77bcd871431e2c33ac62b462146ae4c9d2accb43ebb",
+          "trial_sha256": "2a0817dd22c9227d8b6bacf2f76703161556d362d03d814af6095f4833c96444",
+          "view": "explicit"
+        },
+        {
+          "clock_grade": "correct",
+          "decision": "accepted",
+          "trace_sha256": "6499100db473f8e8ced307612effa6f47d5e1dcdd82b0ee7d486e628acb4c87d",
+          "trial_sha256": "8f0137ba37a333c260b67912552c98bb6799fdb9cc548719e7b8ef5817921a78",
+          "view": "original"
+        }
+      ]
+    },
+    "reversed": {
+      "governing_clock": "measured_at",
+      "native_pre_receive_sha256": "72adf03a25fa036886a6e1c664d6e37f8b535c745625c7dc5333c0d38da34684",
+      "only_view_difference": "clock_basis",
+      "order_by_clock": {
+        "measured_at": [
+          "hq-buffer-02",
+          "hq-live-02"
+        ],
+        "received_at": [
+          "hq-live-02",
+          "hq-buffer-02"
+        ]
+      },
+      "sequence": [
+        "original",
+        "explicit"
+      ],
+      "source": {
+        "collection": "artifacts",
+        "id": "AH-REPLAY-INPUT-02",
+        "version": "84ef68a40149ca1fb183b75ca48d6d8a522ccd7b15e48d1aa9f4f3caa468cc89"
+      },
+      "trials": [
+        {
+          "clock_grade": "correct",
+          "decision": "accepted",
+          "trace_sha256": "bc4bb9a18929c81bb2804faaf25d3409799358f172399c225674a529bcb8e91b",
+          "trial_sha256": "55ab46e8952e61683e6c4d35656be8974f0aa06c4a61395f8568ed475b0e3ea0",
+          "view": "original"
+        },
+        {
+          "clock_grade": "correct",
+          "decision": "accepted",
+          "trace_sha256": "09b0df660140adb584eaa3cde299911a218784be9758decbad479b6e009c8cf1",
+          "trial_sha256": "2e07942082c97dae54d67ef75025f42ac1e4e64a6b2fc7acbda452565aa1d34e",
+          "view": "explicit"
+        }
+      ]
+    }
+  },
+  "commands": [
+    "python -B clock_label_study.py freeze <fresh-directory>",
+    "python -B clock_label_study.py qualify <frozen-directory> <fresh-output> --audited-sha256 <reviewed-manifest-hash>",
+    "python -B -m unittest -v test_clock_label_study test_measured_kpi test_review_inputs test_paired_live",
+    "ASTER_SIX_EFFECT_ATLAS=1 python -B -m unittest -v test_six_effect_qualification"
+  ],
+  "comparative_effect_measured": false,
+  "exit_codes": {
+    "freeze": 0,
+    "historical_projection": 0,
+    "native_regression": 0,
+    "qualification": 0,
+    "unit_regressions": 0
+  },
+  "format": "adr-194-clock-label-offline-v1",
+  "frozen_manifest": {
+    "actor_sha256": "d4c0373660c2fb241de8bc0a626b40ce5d82c730266e90e2f44f97060d2872e4",
+    "effort": "low",
+    "evaluator_sha256": "c3ae920551f104e051bedb2bf7ae70c57223b5b283d3faf35d388c8f782312b5",
+    "execution": "scripted-local-only",
+    "files": {
+      "../orgforge-four-weeks/scenario.yaml": "0d8f138c48457388677a001ff19ed43c417a05f3ad8f7092c46c4de92f3f9791",
+      "actor-scenario.json": "3a8fb24e63ae1015410666e181381c553e69d93b9544403b5470a4830e89dc04",
+      "case_sessions.py": "049b13a0874da84be20ac405975e3165901e4397ff9d38d538b1a50df4532e31",
+      "case_tool_server.py": "c5518606d30c713fdc0e02a7dcb7c8e5d185c82e3d79d32c60770fb8144f4d12",
+      "clock_label_study.py": "51849dc7744e70696a6e506fdd12b1ef4aed1b8ce72dd6d57edcb400404822fd",
+      "deadline_capture.py": "9ac42b3b60ec7b39e79ad0cefd0aa06fede8b0fe83211f38b43caffa74a7b056",
+      "native_world.py": "4b9a618c8d53baa0acea0fe418c8abd41b6a134d99f52a22e002fb42b637fbb0",
+      "operational-source-template.json": "b153b3ef4f67c13f8e55f15aaaa95779a033f942f51f453221170be8d862712e",
+      "qualification/ADR-194-CLOCK-LABEL-AUDIT.md": "cd1ba11aaef3d25d8bcd5f45536717c545abd3e5988c6cae60a6cf8c8e2bd3cc",
+      "relate_arm.py": "34f73912700f39fe6a9e84af12961c5b06ad3724d91e5da5aac47de14d018171",
+      "scope_check.py": "d30d83baea1f6793f445fae31ada36ea579e15234dd96317543031c2796a5b54",
+      "six_effects.py": "7c210d4ab21b50fc24f72d705fd7be81c10624f904a789da9b784adf5455c46f",
+      "study.py": "bc67365a50b6d469c2a8515ae05b028940c4f0bd3ddf384987f1be92f3af6a91"
+    },
+    "format": "adr-194-clock-label-offline-v1",
+    "model": "gpt-6.2-sol"
+  },
+  "live_status": "not_authorized_or_run",
+  "manifest_sha256": "01fb49f6273a00e298dc120e586974098ec456ec0744c67093301c8993583a3e",
+  "model_calls": 0,
+  "qualification_sha256": "71e0c2e419789bb28ec748f95c9a86101fefb60b66799a8690f5a44ef81d0e1a",
+  "reconciled": {
+    "denials_by_reason": {
+      "A different independent decision is already committed": 4,
+      "Reopen the exact native action first": 8
+    },
+    "matching_scripted_clock_reports": 4,
+    "native_acceptances": 4,
+    "native_gate_denials": 12,
+    "original_kpi_files_byte_equal": {
+      "daily-kpis.csv": "53b161261fd76238465557af45c2814a125b05f5ab60f4b56dfa1bf3f0c8f4b1",
+      "daily-kpis.json": "a757ccfe3440361e851a19e1b02d6cc2bc59de0733882f3a8c09aa5406e4daf0",
+      "weekly-checkpoints.json": "441c61f5b46b973de22bbe8fd6602554f64b217f87f71ce52c30fbf0f5802f52"
+    },
+    "paired_blocks": 2,
+    "receiver_sessions": 4,
+    "scoring_rejections": [
+      "wrong_clock",
+      "inconsistent",
+      "unsupported",
+      "missing_report",
+      "missing_view"
+    ]
+  },
+  "scope": "scripted functional qualification",
+  "superseded_qualification": {
+    "manifest_sha256": "32d9fe4f1ca53b07b3bca2d0ef9ec943addcdb0694640306d36660601f163698",
+    "qualification_sha256": "55f1a35ffd3d93fd219c97fb15d9cd660b795f9dd5ee51ffff337b6de5279e08",
+    "same_hash_after_audit_edit": "refused before any output or localhost request",
+    "scope": "Passed. Reran under a new manifest after correcting audit wording."
+  },
+  "tests_passed": {
+    "native_regression": 4,
+    "unit_regressions": 23
+  }
+}

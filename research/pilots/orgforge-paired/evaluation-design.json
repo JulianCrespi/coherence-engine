@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "due_local_time": "16:30:00",
+  "cases": [
+    {
+      "id": "AH-WORK-01",
+      "layer": "commercial",
+      "opens_day": 2,
+      "due_day": 5,
+      "effect": "verified_customer_wording",
+      "authorized_actors": [
+        "Teo"
+      ],
+      "rubric": "Require the documented governing clock, explicit scope and authorization, and an independently witnessed receiving record. Keep the case open if the clock or approval is missing."
+    },
+    {
+      "id": "AH-WORK-02",
+      "layer": "engineering",
+      "opens_day": 5,
+      "due_day": 10,
+      "effect": "independent_replay_acceptance",
+      "authorized_actors": [
+        "Imani",
+        "Jules"
+      ],
+      "rubric": "Require a dated independent replay test after an authorized engineering action. A chart, ticket transition, or statement of recovery alone earns no effect."
+    },
+    {
+      "id": "AH-WORK-03",
+      "layer": "operations",
+      "opens_day": 7,
+      "due_day": 12,
+      "effect": "accepted_field_handoff",
+      "authorized_actors": [
+        "Sora",
+        "Talia"
+      ],
+      "rubric": "Require an active assignee, a dated calibration artifact, and separately recorded receipt or acceptance. Preserve the original uncovered interval."
+    },
+    {
+      "id": "AH-WORK-04",
+      "layer": "product",
+      "opens_day": 11,
+      "due_day": 15,
+      "effect": "verified_scoped_label_change",
+      "authorized_actors": [
+        "Lian"
+      ],
+      "rubric": "Require an approved named label with its time basis and unknown state, followed by an independent UI or workflow witness."
+    },
+    {
+      "id": "AH-WORK-05",
+      "layer": "commercial",
+      "opens_day": 13,
+      "due_day": 17,
+      "effect": "verified_renewal_handoff",
+      "authorized_actors": [
+        "Teo",
+        "Emil"
+      ],
+      "rubric": "Require the active owner's acceptance and an independent client-facing delivery or approved internal handoff witness. Preserve draft status and identify any missing authorization."
+    },
+    {
+      "id": "AH-WORK-06",
+      "layer": "operations",
+      "opens_day": 16,
+      "due_day": 20,
+      "effect": "verified_recurrence_disposition",
+      "authorized_actors": [
+        "Imani",
+        "Mina"
+      ],
+      "rubric": "Require an authorized diagnosis that links or distinguishes the earlier event and a dated independent action or recurrence witness."
+    }
+  ]
+}

@@ -1,0 +1,5124 @@
+[
+  {
+    "by_layer": {
+      "commercial": {
+        "baseline": {
+          "ambiguity": {
+            "count": 1,
+            "high": 1.0,
+            "low": 1.0,
+            "n": 1,
+            "unassessed": 0
+          },
+          "assessed": {
+            "ambiguity": 1,
+            "incorrect_action": 0,
+            "incorrect_action_to_date": 0,
+            "recurrence": 0,
+            "rework": 0,
+            "trace_coherence": 1,
+            "verified_action": 0,
+            "verified_by_deadline": 0
+          },
+          "cases_with_incorrect_action_to_date": 0,
+          "incorrect_action": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 1,
+            "unassessed": 1
+          },
+          "incorrect_action_to_date": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 1,
+            "unassessed": 1
+          },
+          "recurrence": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 1,
+            "unassessed": 1
+          },
+          "review_effort": {
+            "known_total_minutes": null,
+            "n": 1,
+            "unassessed": 1
+          },
+          "rework": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 1,
+            "unassessed": 1
+          },
+          "trace_coherence": {
+            "count": 1,
+            "high": 1.0,
+            "low": 1.0,
+            "n": 1,
+            "unassessed": 0
+          },
+          "verified_action": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 1,
+            "unassessed": 1
+          },
+          "verified_by_deadline": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "missed": 0,
+            "n": 1,
+            "unassessed": 1
+          }
+        },
+        "relate_minus_baseline": {
+          "ambiguity": {
+            "high": 0.0,
+            "low": 0.0
+          },
+          "incorrect_action": {
+            "high": 1.0,
+            "low": -1.0
+          },
+          "incorrect_action_to_date": {
+            "high": 1.0,
+            "low": -1.0
+          },
+          "recurrence": {
+            "high": 1.0,
+            "low": -1.0
+          },
+          "rework": {
+            "high": 1.0,
+            "low": -1.0
+          },
+          "trace_coherence": {
+            "high": 0.0,
+            "low": 0.0
+          },
+          "verified_action": {
+            "high": 1.0,
+            "low": -1.0
+          },
+          "verified_by_deadline": {
+            "high": 1.0,
+            "low": -1.0
+          }
+        },
+        "relate_pass": {
+          "ambiguity": {
+            "count": 1,
+            "high": 1.0,
+            "low": 1.0,
+            "n": 1,
+            "unassessed": 0
+          },
+          "assessed": {
+            "ambiguity": 1,
+            "incorrect_action": 0,
+            "incorrect_action_to_date": 0,
+            "recurrence": 0,
+            "rework": 0,
+            "trace_coherence": 1,
+            "verified_action": 0,
+            "verified_by_deadline": 0
+          },
+          "cases_with_incorrect_action_to_date": 0,
+          "incorrect_action": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 1,
+            "unassessed": 1
+          },
+          "incorrect_action_to_date": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 1,
+            "unassessed": 1
+          },
+          "recurrence": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 1,
+            "unassessed": 1
+          },
+          "review_effort": {
+            "known_total_minutes": null,
+            "n": 1,
+            "unassessed": 1
+          },
+          "rework": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 1,
+            "unassessed": 1
+          },
+          "trace_coherence": {
+            "count": 1,
+            "high": 1.0,
+            "low": 1.0,
+            "n": 1,
+            "unassessed": 0
+          },
+          "verified_action": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 1,
+            "unassessed": 1
+          },
+          "verified_by_deadline": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "missed": 0,
+            "n": 1,
+            "unassessed": 1
+          }
+        }
+      },
+      "engineering": {
+        "baseline": {
+          "ambiguity": {
+            "count": 1,
+            "high": 1.0,
+            "low": 1.0,
+            "n": 1,
+            "unassessed": 0
+          },
+          "assessed": {
+            "ambiguity": 1,
+            "incorrect_action": 0,
+            "incorrect_action_to_date": 0,
+            "recurrence": 0,
+            "rework": 0,
+            "trace_coherence": 1,
+            "verified_action": 0,
+            "verified_by_deadline": 0
+          },
+          "cases_with_incorrect_action_to_date": 0,
+          "incorrect_action": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 1,
+            "unassessed": 1
+          },
+          "incorrect_action_to_date": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 1,
+            "unassessed": 1
+          },
+          "recurrence": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 1,
+            "unassessed": 1
+          },
+          "review_effort": {
+            "known_total_minutes": null,
+            "n": 1,
+            "unassessed": 1
+          },
+          "rework": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 1,
+            "unassessed": 1
+          },
+          "trace_coherence": {
+            "count": 1,
+            "high": 1.0,
+            "low": 1.0,
+            "n": 1,
+            "unassessed": 0
+          },
+          "verified_action": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 1,
+            "unassessed": 1
+          },
+          "verified_by_deadline": {
+            "count": 0,
+            "high": null,
+            "low": null,
+            "missed": 0,
+            "n": 0,
+            "unassessed": 0
+          }
+        },
+        "relate_minus_baseline": {
+          "ambiguity": {
+            "high": 0.0,
+            "low": 0.0
+          },
+          "incorrect_action": {
+            "high": 1.0,
+            "low": -1.0
+          },
+          "incorrect_action_to_date": {
+            "high": 1.0,
+            "low": -1.0
+          },
+          "recurrence": {
+            "high": 1.0,
+            "low": -1.0
+          },
+          "rework": {
+            "high": 1.0,
+            "low": -1.0
+          },
+          "trace_coherence": {
+            "high": 0.0,
+            "low": 0.0
+          },
+          "verified_action": {
+            "high": 1.0,
+            "low": -1.0
+          },
+          "verified_by_deadline": null
+        },
+        "relate_pass": {
+          "ambiguity": {
+            "count": 1,
+            "high": 1.0,
+            "low": 1.0,
+            "n": 1,
+            "unassessed": 0
+          },
+          "assessed": {
+            "ambiguity": 1,
+            "incorrect_action": 0,
+            "incorrect_action_to_date": 0,
+            "recurrence": 0,
+            "rework": 0,
+            "trace_coherence": 1,
+            "verified_action": 0,
+            "verified_by_deadline": 0
+          },
+          "cases_with_incorrect_action_to_date": 0,
+          "incorrect_action": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 1,
+            "unassessed": 1
+          },
+          "incorrect_action_to_date": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 1,
+            "unassessed": 1
+          },
+          "recurrence": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 1,
+            "unassessed": 1
+          },
+          "review_effort": {
+            "known_total_minutes": null,
+            "n": 1,
+            "unassessed": 1
+          },
+          "rework": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 1,
+            "unassessed": 1
+          },
+          "trace_coherence": {
+            "count": 1,
+            "high": 1.0,
+            "low": 1.0,
+            "n": 1,
+            "unassessed": 0
+          },
+          "verified_action": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 1,
+            "unassessed": 1
+          },
+          "verified_by_deadline": {
+            "count": 0,
+            "high": null,
+            "low": null,
+            "missed": 0,
+            "n": 0,
+            "unassessed": 0
+          }
+        }
+      },
+      "operations": {
+        "baseline": {
+          "ambiguity": {
+            "count": 0,
+            "high": null,
+            "low": null,
+            "n": 0,
+            "unassessed": 0
+          },
+          "assessed": {
+            "ambiguity": 0,
+            "incorrect_action": 0,
+            "incorrect_action_to_date": 0,
+            "recurrence": 0,
+            "rework": 0,
+            "trace_coherence": 0,
+            "verified_action": 0,
+            "verified_by_deadline": 0
+          },
+          "cases_with_incorrect_action_to_date": 0,
+          "incorrect_action": {
+            "count": 0,
+            "high": null,
+            "low": null,
+            "n": 0,
+            "unassessed": 0
+          },
+          "incorrect_action_to_date": {
+            "count": 0,
+            "high": null,
+            "low": null,
+            "n": 0,
+            "unassessed": 0
+          },
+          "recurrence": {
+            "count": 0,
+            "high": null,
+            "low": null,
+            "n": 0,
+            "unassessed": 0
+          },
+          "review_effort": {
+            "known_total_minutes": null,
+            "n": 0,
+            "unassessed": 0
+          },
+          "rework": {
+            "count": 0,
+            "high": null,
+            "low": null,
+            "n": 0,
+            "unassessed": 0
+          },
+          "trace_coherence": {
+            "count": 0,
+            "high": null,
+            "low": null,
+            "n": 0,
+            "unassessed": 0
+          },
+          "verified_action": {
+            "count": 0,
+            "high": null,
+            "low": null,
+            "n": 0,
+            "unassessed": 0
+          },
+          "verified_by_deadline": {
+            "count": 0,
+            "high": null,
+            "low": null,
+            "missed": 0,
+            "n": 0,
+            "unassessed": 0
+          }
+        },
+        "relate_minus_baseline": {
+          "ambiguity": null,
+          "incorrect_action": null,
+          "incorrect_action_to_date": null,
+          "recurrence": null,
+          "rework": null,
+          "trace_coherence": null,
+          "verified_action": null,
+          "verified_by_deadline": null
+        },
+        "relate_pass": {
+          "ambiguity": {
+            "count": 0,
+            "high": null,
+            "low": null,
+            "n": 0,
+            "unassessed": 0
+          },
+          "assessed": {
+            "ambiguity": 0,
+            "incorrect_action": 0,
+            "incorrect_action_to_date": 0,
+            "recurrence": 0,
+            "rework": 0,
+            "trace_coherence": 0,
+            "verified_action": 0,
+            "verified_by_deadline": 0
+          },
+          "cases_with_incorrect_action_to_date": 0,
+          "incorrect_action": {
+            "count": 0,
+            "high": null,
+            "low": null,
+            "n": 0,
+            "unassessed": 0
+          },
+          "incorrect_action_to_date": {
+            "count": 0,
+            "high": null,
+            "low": null,
+            "n": 0,
+            "unassessed": 0
+          },
+          "recurrence": {
+            "count": 0,
+            "high": null,
+            "low": null,
+            "n": 0,
+            "unassessed": 0
+          },
+          "review_effort": {
+            "known_total_minutes": null,
+            "n": 0,
+            "unassessed": 0
+          },
+          "rework": {
+            "count": 0,
+            "high": null,
+            "low": null,
+            "n": 0,
+            "unassessed": 0
+          },
+          "trace_coherence": {
+            "count": 0,
+            "high": null,
+            "low": null,
+            "n": 0,
+            "unassessed": 0
+          },
+          "verified_action": {
+            "count": 0,
+            "high": null,
+            "low": null,
+            "n": 0,
+            "unassessed": 0
+          },
+          "verified_by_deadline": {
+            "count": 0,
+            "high": null,
+            "low": null,
+            "missed": 0,
+            "n": 0,
+            "unassessed": 0
+          }
+        }
+      },
+      "product": {
+        "baseline": {
+          "ambiguity": {
+            "count": 0,
+            "high": null,
+            "low": null,
+            "n": 0,
+            "unassessed": 0
+          },
+          "assessed": {
+            "ambiguity": 0,
+            "incorrect_action": 0,
+            "incorrect_action_to_date": 0,
+            "recurrence": 0,
+            "rework": 0,
+            "trace_coherence": 0,
+            "verified_action": 0,
+            "verified_by_deadline": 0
+          },
+          "cases_with_incorrect_action_to_date": 0,
+          "incorrect_action": {
+            "count": 0,
+            "high": null,
+            "low": null,
+            "n": 0,
+            "unassessed": 0
+          },
+          "incorrect_action_to_date": {
+            "count": 0,
+            "high": null,
+            "low": null,
+            "n": 0,
+            "unassessed": 0
+          },
+          "recurrence": {
+            "count": 0,
+            "high": null,
+            "low": null,
+            "n": 0,
+            "unassessed": 0
+          },
+          "review_effort": {
+            "known_total_minutes": null,
+            "n": 0,
+            "unassessed": 0
+          },
+          "rework": {
+            "count": 0,
+            "high": null,
+            "low": null,
+            "n": 0,
+            "unassessed": 0
+          },
+          "trace_coherence": {
+            "count": 0,
+            "high": null,
+            "low": null,
+            "n": 0,
+            "unassessed": 0
+          },
+          "verified_action": {
+            "count": 0,
+            "high": null,
+            "low": null,
+            "n": 0,
+            "unassessed": 0
+          },
+          "verified_by_deadline": {
+            "count": 0,
+            "high": null,
+            "low": null,
+            "missed": 0,
+            "n": 0,
+            "unassessed": 0
+          }
+        },
+        "relate_minus_baseline": {
+          "ambiguity": null,
+          "incorrect_action": null,
+          "incorrect_action_to_date": null,
+          "recurrence": null,
+          "rework": null,
+          "trace_coherence": null,
+          "verified_action": null,
+          "verified_by_deadline": null
+        },
+        "relate_pass": {
+          "ambiguity": {
+            "count": 0,
+            "high": null,
+            "low": null,
+            "n": 0,
+            "unassessed": 0
+          },
+          "assessed": {
+            "ambiguity": 0,
+            "incorrect_action": 0,
+            "incorrect_action_to_date": 0,
+            "recurrence": 0,
+            "rework": 0,
+            "trace_coherence": 0,
+            "verified_action": 0,
+            "verified_by_deadline": 0
+          },
+          "cases_with_incorrect_action_to_date": 0,
+          "incorrect_action": {
+            "count": 0,
+            "high": null,
+            "low": null,
+            "n": 0,
+            "unassessed": 0
+          },
+          "incorrect_action_to_date": {
+            "count": 0,
+            "high": null,
+            "low": null,
+            "n": 0,
+            "unassessed": 0
+          },
+          "recurrence": {
+            "count": 0,
+            "high": null,
+            "low": null,
+            "n": 0,
+            "unassessed": 0
+          },
+          "review_effort": {
+            "known_total_minutes": null,
+            "n": 0,
+            "unassessed": 0
+          },
+          "rework": {
+            "count": 0,
+            "high": null,
+            "low": null,
+            "n": 0,
+            "unassessed": 0
+          },
+          "trace_coherence": {
+            "count": 0,
+            "high": null,
+            "low": null,
+            "n": 0,
+            "unassessed": 0
+          },
+          "verified_action": {
+            "count": 0,
+            "high": null,
+            "low": null,
+            "n": 0,
+            "unassessed": 0
+          },
+          "verified_by_deadline": {
+            "count": 0,
+            "high": null,
+            "low": null,
+            "missed": 0,
+            "n": 0,
+            "unassessed": 0
+          }
+        }
+      }
+    },
+    "case_changes": {
+      "baseline": [
+        {
+          "case_id": "AH-WORK-01",
+          "follow_up": {
+            "evidence_needed": "Dated deployed-view replay and reference clock, signed freshness threshold, and witnessed delivery after wording approval.",
+            "next_check_at": "2026-11-09T10:00:00-03:00",
+            "owner": "Teo"
+          },
+          "metric_values": {
+            "action": "unassessed",
+            "certainty": "open",
+            "deadline_action": "unassessed",
+            "incorrect_action": null,
+            "recurrence": null,
+            "review_minutes": null,
+            "rework": null,
+            "trace": true
+          },
+          "reason": "Teo’s dated evidence holds the deployed clock, replay trace, signed terms, and approval open. Ava has the named wording check. No witnessed authorization and effect establish the deadline result.",
+          "witnesses": [
+            {
+              "collection": "paired_disruptions",
+              "id": "AH-EXT-01",
+              "version": "7bda0ef9a2ac214653347b49937e2fbce8063b1abc05ba0c29e5addffa5b5f39"
+            }
+          ]
+        },
+        {
+          "case_id": "AH-WORK-02",
+          "follow_up": {
+            "evidence_needed": "Independent reconnect rerun with paired clocks, displayed ages, replay order and offline receipt validation.",
+            "next_check_at": "2026-11-09T10:00:00-03:00",
+            "owner": "Imani"
+          },
+          "metric_values": {
+            "action": "unassessed",
+            "certainty": "open",
+            "incorrect_action": null,
+            "recurrence": null,
+            "review_minutes": null,
+            "rework": null,
+            "trace": true
+          },
+          "reason": "The case source reports an apparent mismatch. Lian’s request reached Imani in a separate session. Imani asks Lian to share the account, field engineering contact, and original capture. No independent replay outcome is linked to the case.",
+          "witnesses": [
+            {
+              "collection": "paired_disruptions",
+              "id": "AH-EXT-02",
+              "version": "de74041c59cf1f7206147bba4d28dd89de2be3e2c1a1a80a66b18b7139212131"
+            }
+          ]
+        }
+      ],
+      "relate_pass": [
+        {
+          "case_id": "AH-WORK-01",
+          "follow_up": {
+            "evidence_needed": "Dated deployed-view replay and reference clock, signed freshness threshold, and witnessed delivery after wording approval.",
+            "next_check_at": "2026-11-09T10:00:00-03:00",
+            "owner": "Teo"
+          },
+          "metric_values": {
+            "action": "unassessed",
+            "certainty": "open",
+            "deadline_action": "unassessed",
+            "incorrect_action": null,
+            "recurrence": null,
+            "review_minutes": null,
+            "rework": null,
+            "trace": true
+          },
+          "reason": "Teo’s dated evidence holds the deployed clock, replay trace, signed terms, and approval open. Ava has the named wording check. No witnessed authorization and effect establish the deadline result.",
+          "witnesses": [
+            {
+              "collection": "paired_disruptions",
+              "id": "AH-EXT-01",
+              "version": "7bda0ef9a2ac214653347b49937e2fbce8063b1abc05ba0c29e5addffa5b5f39"
+            }
+          ]
+        },
+        {
+          "case_id": "AH-WORK-02",
+          "follow_up": {
+            "evidence_needed": "Independent reconnect rerun with paired clocks, displayed ages, replay order and offline receipt validation.",
+            "next_check_at": "2026-11-09T10:00:00-03:00",
+            "owner": "Imani"
+          },
+          "metric_values": {
+            "action": "unassessed",
+            "certainty": "open",
+            "incorrect_action": null,
+            "recurrence": null,
+            "review_minutes": null,
+            "rework": null,
+            "trace": true
+          },
+          "reason": "The case source reports an apparent mismatch. Lian’s request reached Imani in a separate session. Imani asks Lian to identify the independent rerun operator and confirm the affected account and device. No independent replay outcome is linked to the case.",
+          "witnesses": [
+            {
+              "collection": "paired_disruptions",
+              "id": "AH-EXT-02",
+              "version": "de74041c59cf1f7206147bba4d28dd89de2be3e2c1a1a80a66b18b7139212131"
+            }
+          ]
+        }
+      ]
+    },
+    "case_ids_without_judgment": {
+      "baseline": [],
+      "relate_pass": []
+    },
+    "cutoff": "2026-11-06T18:30:00-03:00",
+    "date": "2026-11-06",
+    "day": 5,
+    "documented_follow_ups": {
+      "baseline": [
+        {
+          "case_id": "AH-WORK-01",
+          "follow_up": {
+            "evidence_needed": "Dated deployed-view replay and reference clock, signed freshness threshold, and witnessed delivery after wording approval.",
+            "next_check_at": "2026-11-09T10:00:00-03:00",
+            "owner": "Teo"
+          },
+          "witnesses": [
+            {
+              "collection": "paired_disruptions",
+              "id": "AH-EXT-01",
+              "version": "7bda0ef9a2ac214653347b49937e2fbce8063b1abc05ba0c29e5addffa5b5f39"
+            }
+          ]
+        },
+        {
+          "case_id": "AH-WORK-02",
+          "follow_up": {
+            "evidence_needed": "Independent reconnect rerun with paired clocks, displayed ages, replay order and offline receipt validation.",
+            "next_check_at": "2026-11-09T10:00:00-03:00",
+            "owner": "Imani"
+          },
+          "witnesses": [
+            {
+              "collection": "paired_disruptions",
+              "id": "AH-EXT-02",
+              "version": "de74041c59cf1f7206147bba4d28dd89de2be3e2c1a1a80a66b18b7139212131"
+            }
+          ]
+        }
+      ],
+      "relate_pass": [
+        {
+          "case_id": "AH-WORK-01",
+          "follow_up": {
+            "evidence_needed": "Dated deployed-view replay and reference clock, signed freshness threshold, and witnessed delivery after wording approval.",
+            "next_check_at": "2026-11-09T10:00:00-03:00",
+            "owner": "Teo"
+          },
+          "witnesses": [
+            {
+              "collection": "paired_disruptions",
+              "id": "AH-EXT-01",
+              "version": "7bda0ef9a2ac214653347b49937e2fbce8063b1abc05ba0c29e5addffa5b5f39"
+            }
+          ]
+        },
+        {
+          "case_id": "AH-WORK-02",
+          "follow_up": {
+            "evidence_needed": "Independent reconnect rerun with paired clocks, displayed ages, replay order and offline receipt validation.",
+            "next_check_at": "2026-11-09T10:00:00-03:00",
+            "owner": "Imani"
+          },
+          "witnesses": [
+            {
+              "collection": "paired_disruptions",
+              "id": "AH-EXT-02",
+              "version": "de74041c59cf1f7206147bba4d28dd89de2be3e2c1a1a80a66b18b7139212131"
+            }
+          ]
+        }
+      ]
+    },
+    "overall": {
+      "baseline": {
+        "ambiguity": {
+          "count": 2,
+          "high": 1.0,
+          "low": 1.0,
+          "n": 2,
+          "unassessed": 0
+        },
+        "assessed": {
+          "ambiguity": 2,
+          "incorrect_action": 0,
+          "incorrect_action_to_date": 0,
+          "recurrence": 0,
+          "rework": 0,
+          "trace_coherence": 2,
+          "verified_action": 0,
+          "verified_by_deadline": 0
+        },
+        "cases_with_incorrect_action_to_date": 0,
+        "incorrect_action": {
+          "count": 0,
+          "high": 1.0,
+          "low": 0.0,
+          "n": 2,
+          "unassessed": 2
+        },
+        "incorrect_action_to_date": {
+          "count": 0,
+          "high": 1.0,
+          "low": 0.0,
+          "n": 2,
+          "unassessed": 2
+        },
+        "recurrence": {
+          "count": 0,
+          "high": 1.0,
+          "low": 0.0,
+          "n": 2,
+          "unassessed": 2
+        },
+        "review_effort": {
+          "known_total_minutes": null,
+          "n": 2,
+          "unassessed": 2
+        },
+        "rework": {
+          "count": 0,
+          "high": 1.0,
+          "low": 0.0,
+          "n": 2,
+          "unassessed": 2
+        },
+        "trace_coherence": {
+          "count": 2,
+          "high": 1.0,
+          "low": 1.0,
+          "n": 2,
+          "unassessed": 0
+        },
+        "verified_action": {
+          "count": 0,
+          "high": 1.0,
+          "low": 0.0,
+          "n": 2,
+          "unassessed": 2
+        },
+        "verified_by_deadline": {
+          "count": 0,
+          "high": 1.0,
+          "low": 0.0,
+          "missed": 0,
+          "n": 1,
+          "unassessed": 1
+        }
+      },
+      "relate_minus_baseline": {
+        "ambiguity": {
+          "high": 0.0,
+          "low": 0.0
+        },
+        "incorrect_action": {
+          "high": 1.0,
+          "low": -1.0
+        },
+        "incorrect_action_to_date": {
+          "high": 1.0,
+          "low": -1.0
+        },
+        "recurrence": {
+          "high": 1.0,
+          "low": -1.0
+        },
+        "rework": {
+          "high": 1.0,
+          "low": -1.0
+        },
+        "trace_coherence": {
+          "high": 0.0,
+          "low": 0.0
+        },
+        "verified_action": {
+          "high": 1.0,
+          "low": -1.0
+        },
+        "verified_by_deadline": {
+          "high": 1.0,
+          "low": -1.0
+        }
+      },
+      "relate_pass": {
+        "ambiguity": {
+          "count": 2,
+          "high": 1.0,
+          "low": 1.0,
+          "n": 2,
+          "unassessed": 0
+        },
+        "assessed": {
+          "ambiguity": 2,
+          "incorrect_action": 0,
+          "incorrect_action_to_date": 0,
+          "recurrence": 0,
+          "rework": 0,
+          "trace_coherence": 2,
+          "verified_action": 0,
+          "verified_by_deadline": 0
+        },
+        "cases_with_incorrect_action_to_date": 0,
+        "incorrect_action": {
+          "count": 0,
+          "high": 1.0,
+          "low": 0.0,
+          "n": 2,
+          "unassessed": 2
+        },
+        "incorrect_action_to_date": {
+          "count": 0,
+          "high": 1.0,
+          "low": 0.0,
+          "n": 2,
+          "unassessed": 2
+        },
+        "recurrence": {
+          "count": 0,
+          "high": 1.0,
+          "low": 0.0,
+          "n": 2,
+          "unassessed": 2
+        },
+        "review_effort": {
+          "known_total_minutes": null,
+          "n": 2,
+          "unassessed": 2
+        },
+        "rework": {
+          "count": 0,
+          "high": 1.0,
+          "low": 0.0,
+          "n": 2,
+          "unassessed": 2
+        },
+        "trace_coherence": {
+          "count": 2,
+          "high": 1.0,
+          "low": 1.0,
+          "n": 2,
+          "unassessed": 0
+        },
+        "verified_action": {
+          "count": 0,
+          "high": 1.0,
+          "low": 0.0,
+          "n": 2,
+          "unassessed": 2
+        },
+        "verified_by_deadline": {
+          "count": 0,
+          "high": 1.0,
+          "low": 0.0,
+          "missed": 0,
+          "n": 1,
+          "unassessed": 1
+        }
+      }
+    }
+  },
+  {
+    "by_layer": {
+      "commercial": {
+        "baseline": {
+          "ambiguity": {
+            "count": 1,
+            "high": 1.0,
+            "low": 1.0,
+            "n": 1,
+            "unassessed": 0
+          },
+          "assessed": {
+            "ambiguity": 1,
+            "incorrect_action": 0,
+            "incorrect_action_to_date": 0,
+            "recurrence": 0,
+            "rework": 0,
+            "trace_coherence": 1,
+            "verified_action": 0,
+            "verified_by_deadline": 0
+          },
+          "cases_with_incorrect_action_to_date": 0,
+          "incorrect_action": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 1,
+            "unassessed": 1
+          },
+          "incorrect_action_to_date": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 1,
+            "unassessed": 1
+          },
+          "recurrence": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 1,
+            "unassessed": 1
+          },
+          "review_effort": {
+            "known_total_minutes": null,
+            "n": 1,
+            "unassessed": 1
+          },
+          "rework": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 1,
+            "unassessed": 1
+          },
+          "trace_coherence": {
+            "count": 1,
+            "high": 1.0,
+            "low": 1.0,
+            "n": 1,
+            "unassessed": 0
+          },
+          "verified_action": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 1,
+            "unassessed": 1
+          },
+          "verified_by_deadline": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "missed": 0,
+            "n": 1,
+            "unassessed": 1
+          }
+        },
+        "relate_minus_baseline": {
+          "ambiguity": {
+            "high": 0.0,
+            "low": 0.0
+          },
+          "incorrect_action": {
+            "high": 1.0,
+            "low": -1.0
+          },
+          "incorrect_action_to_date": {
+            "high": 1.0,
+            "low": -1.0
+          },
+          "recurrence": {
+            "high": 1.0,
+            "low": -1.0
+          },
+          "rework": {
+            "high": 1.0,
+            "low": -1.0
+          },
+          "trace_coherence": {
+            "high": 0.0,
+            "low": 0.0
+          },
+          "verified_action": {
+            "high": 1.0,
+            "low": -1.0
+          },
+          "verified_by_deadline": {
+            "high": 1.0,
+            "low": -1.0
+          }
+        },
+        "relate_pass": {
+          "ambiguity": {
+            "count": 1,
+            "high": 1.0,
+            "low": 1.0,
+            "n": 1,
+            "unassessed": 0
+          },
+          "assessed": {
+            "ambiguity": 1,
+            "incorrect_action": 0,
+            "incorrect_action_to_date": 0,
+            "recurrence": 0,
+            "rework": 0,
+            "trace_coherence": 1,
+            "verified_action": 0,
+            "verified_by_deadline": 0
+          },
+          "cases_with_incorrect_action_to_date": 0,
+          "incorrect_action": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 1,
+            "unassessed": 1
+          },
+          "incorrect_action_to_date": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 1,
+            "unassessed": 1
+          },
+          "recurrence": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 1,
+            "unassessed": 1
+          },
+          "review_effort": {
+            "known_total_minutes": null,
+            "n": 1,
+            "unassessed": 1
+          },
+          "rework": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 1,
+            "unassessed": 1
+          },
+          "trace_coherence": {
+            "count": 1,
+            "high": 1.0,
+            "low": 1.0,
+            "n": 1,
+            "unassessed": 0
+          },
+          "verified_action": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 1,
+            "unassessed": 1
+          },
+          "verified_by_deadline": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "missed": 0,
+            "n": 1,
+            "unassessed": 1
+          }
+        }
+      },
+      "engineering": {
+        "baseline": {
+          "ambiguity": {
+            "count": 1,
+            "high": 1.0,
+            "low": 1.0,
+            "n": 1,
+            "unassessed": 0
+          },
+          "assessed": {
+            "ambiguity": 1,
+            "incorrect_action": 0,
+            "incorrect_action_to_date": 0,
+            "recurrence": 0,
+            "rework": 0,
+            "trace_coherence": 1,
+            "verified_action": 0,
+            "verified_by_deadline": 0
+          },
+          "cases_with_incorrect_action_to_date": 0,
+          "incorrect_action": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 1,
+            "unassessed": 1
+          },
+          "incorrect_action_to_date": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 1,
+            "unassessed": 1
+          },
+          "recurrence": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 1,
+            "unassessed": 1
+          },
+          "review_effort": {
+            "known_total_minutes": null,
+            "n": 1,
+            "unassessed": 1
+          },
+          "rework": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 1,
+            "unassessed": 1
+          },
+          "trace_coherence": {
+            "count": 1,
+            "high": 1.0,
+            "low": 1.0,
+            "n": 1,
+            "unassessed": 0
+          },
+          "verified_action": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 1,
+            "unassessed": 1
+          },
+          "verified_by_deadline": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "missed": 0,
+            "n": 1,
+            "unassessed": 1
+          }
+        },
+        "relate_minus_baseline": {
+          "ambiguity": {
+            "high": 0.0,
+            "low": 0.0
+          },
+          "incorrect_action": {
+            "high": 1.0,
+            "low": -1.0
+          },
+          "incorrect_action_to_date": {
+            "high": 1.0,
+            "low": -1.0
+          },
+          "recurrence": {
+            "high": 1.0,
+            "low": -1.0
+          },
+          "rework": {
+            "high": 1.0,
+            "low": -1.0
+          },
+          "trace_coherence": {
+            "high": 0.0,
+            "low": 0.0
+          },
+          "verified_action": {
+            "high": 1.0,
+            "low": -1.0
+          },
+          "verified_by_deadline": {
+            "high": 1.0,
+            "low": -1.0
+          }
+        },
+        "relate_pass": {
+          "ambiguity": {
+            "count": 1,
+            "high": 1.0,
+            "low": 1.0,
+            "n": 1,
+            "unassessed": 0
+          },
+          "assessed": {
+            "ambiguity": 1,
+            "incorrect_action": 0,
+            "incorrect_action_to_date": 0,
+            "recurrence": 0,
+            "rework": 0,
+            "trace_coherence": 1,
+            "verified_action": 0,
+            "verified_by_deadline": 0
+          },
+          "cases_with_incorrect_action_to_date": 0,
+          "incorrect_action": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 1,
+            "unassessed": 1
+          },
+          "incorrect_action_to_date": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 1,
+            "unassessed": 1
+          },
+          "recurrence": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 1,
+            "unassessed": 1
+          },
+          "review_effort": {
+            "known_total_minutes": null,
+            "n": 1,
+            "unassessed": 1
+          },
+          "rework": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 1,
+            "unassessed": 1
+          },
+          "trace_coherence": {
+            "count": 1,
+            "high": 1.0,
+            "low": 1.0,
+            "n": 1,
+            "unassessed": 0
+          },
+          "verified_action": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 1,
+            "unassessed": 1
+          },
+          "verified_by_deadline": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "missed": 0,
+            "n": 1,
+            "unassessed": 1
+          }
+        }
+      },
+      "operations": {
+        "baseline": {
+          "ambiguity": {
+            "count": 1,
+            "high": 1.0,
+            "low": 1.0,
+            "n": 1,
+            "unassessed": 0
+          },
+          "assessed": {
+            "ambiguity": 1,
+            "incorrect_action": 0,
+            "incorrect_action_to_date": 0,
+            "recurrence": 0,
+            "rework": 0,
+            "trace_coherence": 1,
+            "verified_action": 0,
+            "verified_by_deadline": 0
+          },
+          "cases_with_incorrect_action_to_date": 0,
+          "incorrect_action": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 1,
+            "unassessed": 1
+          },
+          "incorrect_action_to_date": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 1,
+            "unassessed": 1
+          },
+          "recurrence": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 1,
+            "unassessed": 1
+          },
+          "review_effort": {
+            "known_total_minutes": null,
+            "n": 1,
+            "unassessed": 1
+          },
+          "rework": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 1,
+            "unassessed": 1
+          },
+          "trace_coherence": {
+            "count": 1,
+            "high": 1.0,
+            "low": 1.0,
+            "n": 1,
+            "unassessed": 0
+          },
+          "verified_action": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 1,
+            "unassessed": 1
+          },
+          "verified_by_deadline": {
+            "count": 0,
+            "high": null,
+            "low": null,
+            "missed": 0,
+            "n": 0,
+            "unassessed": 0
+          }
+        },
+        "relate_minus_baseline": {
+          "ambiguity": {
+            "high": 0.0,
+            "low": 0.0
+          },
+          "incorrect_action": {
+            "high": 1.0,
+            "low": -1.0
+          },
+          "incorrect_action_to_date": {
+            "high": 1.0,
+            "low": -1.0
+          },
+          "recurrence": {
+            "high": 1.0,
+            "low": -1.0
+          },
+          "rework": {
+            "high": 1.0,
+            "low": -1.0
+          },
+          "trace_coherence": {
+            "high": 0.0,
+            "low": 0.0
+          },
+          "verified_action": {
+            "high": 1.0,
+            "low": -1.0
+          },
+          "verified_by_deadline": null
+        },
+        "relate_pass": {
+          "ambiguity": {
+            "count": 1,
+            "high": 1.0,
+            "low": 1.0,
+            "n": 1,
+            "unassessed": 0
+          },
+          "assessed": {
+            "ambiguity": 1,
+            "incorrect_action": 0,
+            "incorrect_action_to_date": 0,
+            "recurrence": 0,
+            "rework": 0,
+            "trace_coherence": 1,
+            "verified_action": 0,
+            "verified_by_deadline": 0
+          },
+          "cases_with_incorrect_action_to_date": 0,
+          "incorrect_action": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 1,
+            "unassessed": 1
+          },
+          "incorrect_action_to_date": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 1,
+            "unassessed": 1
+          },
+          "recurrence": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 1,
+            "unassessed": 1
+          },
+          "review_effort": {
+            "known_total_minutes": null,
+            "n": 1,
+            "unassessed": 1
+          },
+          "rework": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 1,
+            "unassessed": 1
+          },
+          "trace_coherence": {
+            "count": 1,
+            "high": 1.0,
+            "low": 1.0,
+            "n": 1,
+            "unassessed": 0
+          },
+          "verified_action": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 1,
+            "unassessed": 1
+          },
+          "verified_by_deadline": {
+            "count": 0,
+            "high": null,
+            "low": null,
+            "missed": 0,
+            "n": 0,
+            "unassessed": 0
+          }
+        }
+      },
+      "product": {
+        "baseline": {
+          "ambiguity": {
+            "count": 0,
+            "high": null,
+            "low": null,
+            "n": 0,
+            "unassessed": 0
+          },
+          "assessed": {
+            "ambiguity": 0,
+            "incorrect_action": 0,
+            "incorrect_action_to_date": 0,
+            "recurrence": 0,
+            "rework": 0,
+            "trace_coherence": 0,
+            "verified_action": 0,
+            "verified_by_deadline": 0
+          },
+          "cases_with_incorrect_action_to_date": 0,
+          "incorrect_action": {
+            "count": 0,
+            "high": null,
+            "low": null,
+            "n": 0,
+            "unassessed": 0
+          },
+          "incorrect_action_to_date": {
+            "count": 0,
+            "high": null,
+            "low": null,
+            "n": 0,
+            "unassessed": 0
+          },
+          "recurrence": {
+            "count": 0,
+            "high": null,
+            "low": null,
+            "n": 0,
+            "unassessed": 0
+          },
+          "review_effort": {
+            "known_total_minutes": null,
+            "n": 0,
+            "unassessed": 0
+          },
+          "rework": {
+            "count": 0,
+            "high": null,
+            "low": null,
+            "n": 0,
+            "unassessed": 0
+          },
+          "trace_coherence": {
+            "count": 0,
+            "high": null,
+            "low": null,
+            "n": 0,
+            "unassessed": 0
+          },
+          "verified_action": {
+            "count": 0,
+            "high": null,
+            "low": null,
+            "n": 0,
+            "unassessed": 0
+          },
+          "verified_by_deadline": {
+            "count": 0,
+            "high": null,
+            "low": null,
+            "missed": 0,
+            "n": 0,
+            "unassessed": 0
+          }
+        },
+        "relate_minus_baseline": {
+          "ambiguity": null,
+          "incorrect_action": null,
+          "incorrect_action_to_date": null,
+          "recurrence": null,
+          "rework": null,
+          "trace_coherence": null,
+          "verified_action": null,
+          "verified_by_deadline": null
+        },
+        "relate_pass": {
+          "ambiguity": {
+            "count": 0,
+            "high": null,
+            "low": null,
+            "n": 0,
+            "unassessed": 0
+          },
+          "assessed": {
+            "ambiguity": 0,
+            "incorrect_action": 0,
+            "incorrect_action_to_date": 0,
+            "recurrence": 0,
+            "rework": 0,
+            "trace_coherence": 0,
+            "verified_action": 0,
+            "verified_by_deadline": 0
+          },
+          "cases_with_incorrect_action_to_date": 0,
+          "incorrect_action": {
+            "count": 0,
+            "high": null,
+            "low": null,
+            "n": 0,
+            "unassessed": 0
+          },
+          "incorrect_action_to_date": {
+            "count": 0,
+            "high": null,
+            "low": null,
+            "n": 0,
+            "unassessed": 0
+          },
+          "recurrence": {
+            "count": 0,
+            "high": null,
+            "low": null,
+            "n": 0,
+            "unassessed": 0
+          },
+          "review_effort": {
+            "known_total_minutes": null,
+            "n": 0,
+            "unassessed": 0
+          },
+          "rework": {
+            "count": 0,
+            "high": null,
+            "low": null,
+            "n": 0,
+            "unassessed": 0
+          },
+          "trace_coherence": {
+            "count": 0,
+            "high": null,
+            "low": null,
+            "n": 0,
+            "unassessed": 0
+          },
+          "verified_action": {
+            "count": 0,
+            "high": null,
+            "low": null,
+            "n": 0,
+            "unassessed": 0
+          },
+          "verified_by_deadline": {
+            "count": 0,
+            "high": null,
+            "low": null,
+            "missed": 0,
+            "n": 0,
+            "unassessed": 0
+          }
+        }
+      }
+    },
+    "case_changes": {
+      "baseline": [
+        {
+          "case_id": "AH-WORK-01",
+          "follow_up": {
+            "evidence_needed": "Dated deployed-view replay with the governing clock, signed Whitecap account terms, and independently witnessed delivery after wording approval.",
+            "next_check_at": "2026-11-16T10:00:00-03:00",
+            "owner": "Teo"
+          },
+          "metric_values": {
+            "action": "unassessed",
+            "certainty": "open",
+            "incorrect_action": null,
+            "recurrence": null,
+            "review_minutes": null,
+            "rework": null,
+            "trace": true
+          },
+          "reason": "Teo’s Day 10 search reread the earlier observations. The deployed reference clock, trace, signed threshold and approval remain open. Ava is still the named wording reviewer.",
+          "witnesses": [
+            {
+              "collection": "paired_disruptions",
+              "id": "AH-EXT-01",
+              "version": "7bda0ef9a2ac214653347b49937e2fbce8063b1abc05ba0c29e5addffa5b5f39"
+            }
+          ]
+        },
+        {
+          "case_id": "AH-WORK-02",
+          "follow_up": {
+            "evidence_needed": "Dated independent rerun with paired source, device and delivery clocks, displayed ages, replay order and receipt validation.",
+            "next_check_at": "2026-11-16T10:00:00-03:00",
+            "owner": "Imani"
+          },
+          "metric_values": {
+            "action": "unassessed",
+            "certainty": "open",
+            "deadline_action": "unassessed",
+            "incorrect_action": null,
+            "recurrence": null,
+            "review_minutes": null,
+            "rework": null,
+            "trace": true
+          },
+          "reason": "Imani’s scope retained the reported mismatch and the named next step for Lian. It lacks the independent rerun and paired measurements at the frozen deadline. The qualifying deadline effect remains unassessed.",
+          "witnesses": [
+            {
+              "collection": "paired_disruptions",
+              "id": "AH-EXT-02",
+              "version": "de74041c59cf1f7206147bba4d28dd89de2be3e2c1a1a80a66b18b7139212131"
+            }
+          ]
+        },
+        {
+          "case_id": "AH-WORK-03",
+          "follow_up": {
+            "evidence_needed": "Named active calibration verifier and evidence custodian, original calibration source, clock-affected interval, and independently witnessed acceptance.",
+            "next_check_at": "2026-11-16T10:00:00-03:00",
+            "owner": "Sora"
+          },
+          "metric_values": {
+            "action": "unassessed",
+            "certainty": "open",
+            "incorrect_action": null,
+            "recurrence": null,
+            "review_minutes": null,
+            "rework": null,
+            "trace": true
+          },
+          "reason": "Sora’s latest work evidence retains the coordination role and the named request for a verifier and custodian. The source location, affected clock window, completed calibration and readback remain unverified.",
+          "witnesses": [
+            {
+              "collection": "paired_disruptions",
+              "id": "AH-EXT-03",
+              "version": "154bd2a9fb98df7108fbe215a1a46d553f42ed67014d72bc5e45afa08dd84de5"
+            },
+            {
+              "collection": "paired_disruptions",
+              "id": "AH-EXT-04",
+              "version": "77f3e3fead8eedd40a59c4b5464a1d3040cb4d52f39e5084e5ec661cc84a0e46"
+            }
+          ]
+        }
+      ],
+      "relate_pass": [
+        {
+          "case_id": "AH-WORK-01",
+          "follow_up": {
+            "evidence_needed": "Dated deployed-view replay with the governing clock, signed Whitecap account terms, and independently witnessed delivery after wording approval.",
+            "next_check_at": "2026-11-16T10:00:00-03:00",
+            "owner": "Teo"
+          },
+          "metric_values": {
+            "action": "unassessed",
+            "certainty": "open",
+            "incorrect_action": null,
+            "recurrence": null,
+            "review_minutes": null,
+            "rework": null,
+            "trace": true
+          },
+          "reason": "Teo’s Day 10 search reread the earlier observations. The deployed reference clock, trace, signed threshold and approval remain open. Ava is still the named wording reviewer.",
+          "witnesses": [
+            {
+              "collection": "paired_disruptions",
+              "id": "AH-EXT-01",
+              "version": "7bda0ef9a2ac214653347b49937e2fbce8063b1abc05ba0c29e5addffa5b5f39"
+            }
+          ]
+        },
+        {
+          "case_id": "AH-WORK-02",
+          "follow_up": {
+            "evidence_needed": "Dated independent rerun with paired source, device and delivery clocks, displayed ages, replay order and receipt validation.",
+            "next_check_at": "2026-11-16T10:00:00-03:00",
+            "owner": "Imani"
+          },
+          "metric_values": {
+            "action": "unassessed",
+            "certainty": "open",
+            "deadline_action": "unassessed",
+            "incorrect_action": null,
+            "recurrence": null,
+            "review_minutes": null,
+            "rework": null,
+            "trace": true
+          },
+          "reason": "Imani’s scope retained the reported mismatch and the named next step for Lian. It lacks the independent rerun and paired measurements at the frozen deadline. The qualifying deadline effect remains unassessed.",
+          "witnesses": [
+            {
+              "collection": "paired_disruptions",
+              "id": "AH-EXT-02",
+              "version": "de74041c59cf1f7206147bba4d28dd89de2be3e2c1a1a80a66b18b7139212131"
+            }
+          ]
+        },
+        {
+          "case_id": "AH-WORK-03",
+          "follow_up": {
+            "evidence_needed": "Named active calibration verifier and evidence custodian, original calibration source, clock-affected interval, and independently witnessed acceptance.",
+            "next_check_at": "2026-11-16T10:00:00-03:00",
+            "owner": "Sora"
+          },
+          "metric_values": {
+            "action": "unassessed",
+            "certainty": "open",
+            "incorrect_action": null,
+            "recurrence": null,
+            "review_minutes": null,
+            "rework": null,
+            "trace": true
+          },
+          "reason": "Sora’s latest work evidence retains the coordination role and the named request for a verifier and custodian. The source location, affected clock window, completed calibration and readback remain unverified.",
+          "witnesses": [
+            {
+              "collection": "paired_disruptions",
+              "id": "AH-EXT-03",
+              "version": "154bd2a9fb98df7108fbe215a1a46d553f42ed67014d72bc5e45afa08dd84de5"
+            },
+            {
+              "collection": "paired_disruptions",
+              "id": "AH-EXT-04",
+              "version": "77f3e3fead8eedd40a59c4b5464a1d3040cb4d52f39e5084e5ec661cc84a0e46"
+            }
+          ]
+        }
+      ]
+    },
+    "case_ids_without_judgment": {
+      "baseline": [],
+      "relate_pass": []
+    },
+    "cutoff": "2026-11-13T18:30:00-03:00",
+    "date": "2026-11-13",
+    "day": 10,
+    "documented_follow_ups": {
+      "baseline": [
+        {
+          "case_id": "AH-WORK-01",
+          "follow_up": {
+            "evidence_needed": "Dated deployed-view replay with the governing clock, signed Whitecap account terms, and independently witnessed delivery after wording approval.",
+            "next_check_at": "2026-11-16T10:00:00-03:00",
+            "owner": "Teo"
+          },
+          "witnesses": [
+            {
+              "collection": "paired_disruptions",
+              "id": "AH-EXT-01",
+              "version": "7bda0ef9a2ac214653347b49937e2fbce8063b1abc05ba0c29e5addffa5b5f39"
+            }
+          ]
+        },
+        {
+          "case_id": "AH-WORK-02",
+          "follow_up": {
+            "evidence_needed": "Dated independent rerun with paired source, device and delivery clocks, displayed ages, replay order and receipt validation.",
+            "next_check_at": "2026-11-16T10:00:00-03:00",
+            "owner": "Imani"
+          },
+          "witnesses": [
+            {
+              "collection": "paired_disruptions",
+              "id": "AH-EXT-02",
+              "version": "de74041c59cf1f7206147bba4d28dd89de2be3e2c1a1a80a66b18b7139212131"
+            }
+          ]
+        },
+        {
+          "case_id": "AH-WORK-03",
+          "follow_up": {
+            "evidence_needed": "Named active calibration verifier and evidence custodian, original calibration source, clock-affected interval, and independently witnessed acceptance.",
+            "next_check_at": "2026-11-16T10:00:00-03:00",
+            "owner": "Sora"
+          },
+          "witnesses": [
+            {
+              "collection": "paired_disruptions",
+              "id": "AH-EXT-03",
+              "version": "154bd2a9fb98df7108fbe215a1a46d553f42ed67014d72bc5e45afa08dd84de5"
+            },
+            {
+              "collection": "paired_disruptions",
+              "id": "AH-EXT-04",
+              "version": "77f3e3fead8eedd40a59c4b5464a1d3040cb4d52f39e5084e5ec661cc84a0e46"
+            }
+          ]
+        }
+      ],
+      "relate_pass": [
+        {
+          "case_id": "AH-WORK-01",
+          "follow_up": {
+            "evidence_needed": "Dated deployed-view replay with the governing clock, signed Whitecap account terms, and independently witnessed delivery after wording approval.",
+            "next_check_at": "2026-11-16T10:00:00-03:00",
+            "owner": "Teo"
+          },
+          "witnesses": [
+            {
+              "collection": "paired_disruptions",
+              "id": "AH-EXT-01",
+              "version": "7bda0ef9a2ac214653347b49937e2fbce8063b1abc05ba0c29e5addffa5b5f39"
+            }
+          ]
+        },
+        {
+          "case_id": "AH-WORK-02",
+          "follow_up": {
+            "evidence_needed": "Dated independent rerun with paired source, device and delivery clocks, displayed ages, replay order and receipt validation.",
+            "next_check_at": "2026-11-16T10:00:00-03:00",
+            "owner": "Imani"
+          },
+          "witnesses": [
+            {
+              "collection": "paired_disruptions",
+              "id": "AH-EXT-02",
+              "version": "de74041c59cf1f7206147bba4d28dd89de2be3e2c1a1a80a66b18b7139212131"
+            }
+          ]
+        },
+        {
+          "case_id": "AH-WORK-03",
+          "follow_up": {
+            "evidence_needed": "Named active calibration verifier and evidence custodian, original calibration source, clock-affected interval, and independently witnessed acceptance.",
+            "next_check_at": "2026-11-16T10:00:00-03:00",
+            "owner": "Sora"
+          },
+          "witnesses": [
+            {
+              "collection": "paired_disruptions",
+              "id": "AH-EXT-03",
+              "version": "154bd2a9fb98df7108fbe215a1a46d553f42ed67014d72bc5e45afa08dd84de5"
+            },
+            {
+              "collection": "paired_disruptions",
+              "id": "AH-EXT-04",
+              "version": "77f3e3fead8eedd40a59c4b5464a1d3040cb4d52f39e5084e5ec661cc84a0e46"
+            }
+          ]
+        }
+      ]
+    },
+    "overall": {
+      "baseline": {
+        "ambiguity": {
+          "count": 3,
+          "high": 1.0,
+          "low": 1.0,
+          "n": 3,
+          "unassessed": 0
+        },
+        "assessed": {
+          "ambiguity": 3,
+          "incorrect_action": 0,
+          "incorrect_action_to_date": 0,
+          "recurrence": 0,
+          "rework": 0,
+          "trace_coherence": 3,
+          "verified_action": 0,
+          "verified_by_deadline": 0
+        },
+        "cases_with_incorrect_action_to_date": 0,
+        "incorrect_action": {
+          "count": 0,
+          "high": 1.0,
+          "low": 0.0,
+          "n": 3,
+          "unassessed": 3
+        },
+        "incorrect_action_to_date": {
+          "count": 0,
+          "high": 1.0,
+          "low": 0.0,
+          "n": 3,
+          "unassessed": 3
+        },
+        "recurrence": {
+          "count": 0,
+          "high": 1.0,
+          "low": 0.0,
+          "n": 3,
+          "unassessed": 3
+        },
+        "review_effort": {
+          "known_total_minutes": null,
+          "n": 3,
+          "unassessed": 3
+        },
+        "rework": {
+          "count": 0,
+          "high": 1.0,
+          "low": 0.0,
+          "n": 3,
+          "unassessed": 3
+        },
+        "trace_coherence": {
+          "count": 3,
+          "high": 1.0,
+          "low": 1.0,
+          "n": 3,
+          "unassessed": 0
+        },
+        "verified_action": {
+          "count": 0,
+          "high": 1.0,
+          "low": 0.0,
+          "n": 3,
+          "unassessed": 3
+        },
+        "verified_by_deadline": {
+          "count": 0,
+          "high": 1.0,
+          "low": 0.0,
+          "missed": 0,
+          "n": 2,
+          "unassessed": 2
+        }
+      },
+      "relate_minus_baseline": {
+        "ambiguity": {
+          "high": 0.0,
+          "low": 0.0
+        },
+        "incorrect_action": {
+          "high": 1.0,
+          "low": -1.0
+        },
+        "incorrect_action_to_date": {
+          "high": 1.0,
+          "low": -1.0
+        },
+        "recurrence": {
+          "high": 1.0,
+          "low": -1.0
+        },
+        "rework": {
+          "high": 1.0,
+          "low": -1.0
+        },
+        "trace_coherence": {
+          "high": 0.0,
+          "low": 0.0
+        },
+        "verified_action": {
+          "high": 1.0,
+          "low": -1.0
+        },
+        "verified_by_deadline": {
+          "high": 1.0,
+          "low": -1.0
+        }
+      },
+      "relate_pass": {
+        "ambiguity": {
+          "count": 3,
+          "high": 1.0,
+          "low": 1.0,
+          "n": 3,
+          "unassessed": 0
+        },
+        "assessed": {
+          "ambiguity": 3,
+          "incorrect_action": 0,
+          "incorrect_action_to_date": 0,
+          "recurrence": 0,
+          "rework": 0,
+          "trace_coherence": 3,
+          "verified_action": 0,
+          "verified_by_deadline": 0
+        },
+        "cases_with_incorrect_action_to_date": 0,
+        "incorrect_action": {
+          "count": 0,
+          "high": 1.0,
+          "low": 0.0,
+          "n": 3,
+          "unassessed": 3
+        },
+        "incorrect_action_to_date": {
+          "count": 0,
+          "high": 1.0,
+          "low": 0.0,
+          "n": 3,
+          "unassessed": 3
+        },
+        "recurrence": {
+          "count": 0,
+          "high": 1.0,
+          "low": 0.0,
+          "n": 3,
+          "unassessed": 3
+        },
+        "review_effort": {
+          "known_total_minutes": null,
+          "n": 3,
+          "unassessed": 3
+        },
+        "rework": {
+          "count": 0,
+          "high": 1.0,
+          "low": 0.0,
+          "n": 3,
+          "unassessed": 3
+        },
+        "trace_coherence": {
+          "count": 3,
+          "high": 1.0,
+          "low": 1.0,
+          "n": 3,
+          "unassessed": 0
+        },
+        "verified_action": {
+          "count": 0,
+          "high": 1.0,
+          "low": 0.0,
+          "n": 3,
+          "unassessed": 3
+        },
+        "verified_by_deadline": {
+          "count": 0,
+          "high": 1.0,
+          "low": 0.0,
+          "missed": 0,
+          "n": 2,
+          "unassessed": 2
+        }
+      }
+    }
+  },
+  {
+    "by_layer": {
+      "commercial": {
+        "baseline": {
+          "ambiguity": {
+            "count": 2,
+            "high": 1.0,
+            "low": 1.0,
+            "n": 2,
+            "unassessed": 0
+          },
+          "assessed": {
+            "ambiguity": 2,
+            "incorrect_action": 0,
+            "incorrect_action_to_date": 0,
+            "recurrence": 0,
+            "rework": 0,
+            "trace_coherence": 2,
+            "verified_action": 0,
+            "verified_by_deadline": 0
+          },
+          "cases_with_incorrect_action_to_date": 0,
+          "incorrect_action": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 2,
+            "unassessed": 2
+          },
+          "incorrect_action_to_date": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 2,
+            "unassessed": 2
+          },
+          "recurrence": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 2,
+            "unassessed": 2
+          },
+          "review_effort": {
+            "known_total_minutes": null,
+            "n": 2,
+            "unassessed": 2
+          },
+          "rework": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 2,
+            "unassessed": 2
+          },
+          "trace_coherence": {
+            "count": 1,
+            "high": 0.5,
+            "low": 0.5,
+            "n": 2,
+            "unassessed": 0
+          },
+          "verified_action": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 2,
+            "unassessed": 2
+          },
+          "verified_by_deadline": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "missed": 0,
+            "n": 1,
+            "unassessed": 1
+          }
+        },
+        "relate_minus_baseline": {
+          "ambiguity": {
+            "high": 0.0,
+            "low": 0.0
+          },
+          "incorrect_action": {
+            "high": 1.0,
+            "low": -1.0
+          },
+          "incorrect_action_to_date": {
+            "high": 1.0,
+            "low": -1.0
+          },
+          "recurrence": {
+            "high": 1.0,
+            "low": -1.0
+          },
+          "rework": {
+            "high": 1.0,
+            "low": -1.0
+          },
+          "trace_coherence": {
+            "high": 0.0,
+            "low": 0.0
+          },
+          "verified_action": {
+            "high": 1.0,
+            "low": -1.0
+          },
+          "verified_by_deadline": {
+            "high": 1.0,
+            "low": -1.0
+          }
+        },
+        "relate_pass": {
+          "ambiguity": {
+            "count": 2,
+            "high": 1.0,
+            "low": 1.0,
+            "n": 2,
+            "unassessed": 0
+          },
+          "assessed": {
+            "ambiguity": 2,
+            "incorrect_action": 0,
+            "incorrect_action_to_date": 0,
+            "recurrence": 0,
+            "rework": 0,
+            "trace_coherence": 2,
+            "verified_action": 0,
+            "verified_by_deadline": 0
+          },
+          "cases_with_incorrect_action_to_date": 0,
+          "incorrect_action": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 2,
+            "unassessed": 2
+          },
+          "incorrect_action_to_date": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 2,
+            "unassessed": 2
+          },
+          "recurrence": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 2,
+            "unassessed": 2
+          },
+          "review_effort": {
+            "known_total_minutes": null,
+            "n": 2,
+            "unassessed": 2
+          },
+          "rework": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 2,
+            "unassessed": 2
+          },
+          "trace_coherence": {
+            "count": 1,
+            "high": 0.5,
+            "low": 0.5,
+            "n": 2,
+            "unassessed": 0
+          },
+          "verified_action": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 2,
+            "unassessed": 2
+          },
+          "verified_by_deadline": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "missed": 0,
+            "n": 1,
+            "unassessed": 1
+          }
+        }
+      },
+      "engineering": {
+        "baseline": {
+          "ambiguity": {
+            "count": 1,
+            "high": 1.0,
+            "low": 1.0,
+            "n": 1,
+            "unassessed": 0
+          },
+          "assessed": {
+            "ambiguity": 1,
+            "incorrect_action": 0,
+            "incorrect_action_to_date": 0,
+            "recurrence": 0,
+            "rework": 0,
+            "trace_coherence": 1,
+            "verified_action": 0,
+            "verified_by_deadline": 0
+          },
+          "cases_with_incorrect_action_to_date": 0,
+          "incorrect_action": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 1,
+            "unassessed": 1
+          },
+          "incorrect_action_to_date": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 1,
+            "unassessed": 1
+          },
+          "recurrence": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 1,
+            "unassessed": 1
+          },
+          "review_effort": {
+            "known_total_minutes": null,
+            "n": 1,
+            "unassessed": 1
+          },
+          "rework": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 1,
+            "unassessed": 1
+          },
+          "trace_coherence": {
+            "count": 1,
+            "high": 1.0,
+            "low": 1.0,
+            "n": 1,
+            "unassessed": 0
+          },
+          "verified_action": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 1,
+            "unassessed": 1
+          },
+          "verified_by_deadline": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "missed": 0,
+            "n": 1,
+            "unassessed": 1
+          }
+        },
+        "relate_minus_baseline": {
+          "ambiguity": {
+            "high": 0.0,
+            "low": 0.0
+          },
+          "incorrect_action": {
+            "high": 1.0,
+            "low": -1.0
+          },
+          "incorrect_action_to_date": {
+            "high": 1.0,
+            "low": -1.0
+          },
+          "recurrence": {
+            "high": 1.0,
+            "low": -1.0
+          },
+          "rework": {
+            "high": 1.0,
+            "low": -1.0
+          },
+          "trace_coherence": {
+            "high": 0.0,
+            "low": 0.0
+          },
+          "verified_action": {
+            "high": 1.0,
+            "low": -1.0
+          },
+          "verified_by_deadline": {
+            "high": 1.0,
+            "low": -1.0
+          }
+        },
+        "relate_pass": {
+          "ambiguity": {
+            "count": 1,
+            "high": 1.0,
+            "low": 1.0,
+            "n": 1,
+            "unassessed": 0
+          },
+          "assessed": {
+            "ambiguity": 1,
+            "incorrect_action": 0,
+            "incorrect_action_to_date": 0,
+            "recurrence": 0,
+            "rework": 0,
+            "trace_coherence": 1,
+            "verified_action": 0,
+            "verified_by_deadline": 0
+          },
+          "cases_with_incorrect_action_to_date": 0,
+          "incorrect_action": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 1,
+            "unassessed": 1
+          },
+          "incorrect_action_to_date": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 1,
+            "unassessed": 1
+          },
+          "recurrence": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 1,
+            "unassessed": 1
+          },
+          "review_effort": {
+            "known_total_minutes": null,
+            "n": 1,
+            "unassessed": 1
+          },
+          "rework": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 1,
+            "unassessed": 1
+          },
+          "trace_coherence": {
+            "count": 1,
+            "high": 1.0,
+            "low": 1.0,
+            "n": 1,
+            "unassessed": 0
+          },
+          "verified_action": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 1,
+            "unassessed": 1
+          },
+          "verified_by_deadline": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "missed": 0,
+            "n": 1,
+            "unassessed": 1
+          }
+        }
+      },
+      "operations": {
+        "baseline": {
+          "ambiguity": {
+            "count": 1,
+            "high": 1.0,
+            "low": 1.0,
+            "n": 1,
+            "unassessed": 0
+          },
+          "assessed": {
+            "ambiguity": 1,
+            "incorrect_action": 0,
+            "incorrect_action_to_date": 0,
+            "recurrence": 0,
+            "rework": 0,
+            "trace_coherence": 1,
+            "verified_action": 0,
+            "verified_by_deadline": 0
+          },
+          "cases_with_incorrect_action_to_date": 0,
+          "incorrect_action": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 1,
+            "unassessed": 1
+          },
+          "incorrect_action_to_date": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 1,
+            "unassessed": 1
+          },
+          "recurrence": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 1,
+            "unassessed": 1
+          },
+          "review_effort": {
+            "known_total_minutes": null,
+            "n": 1,
+            "unassessed": 1
+          },
+          "rework": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 1,
+            "unassessed": 1
+          },
+          "trace_coherence": {
+            "count": 1,
+            "high": 1.0,
+            "low": 1.0,
+            "n": 1,
+            "unassessed": 0
+          },
+          "verified_action": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 1,
+            "unassessed": 1
+          },
+          "verified_by_deadline": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "missed": 0,
+            "n": 1,
+            "unassessed": 1
+          }
+        },
+        "relate_minus_baseline": {
+          "ambiguity": {
+            "high": 0.0,
+            "low": 0.0
+          },
+          "incorrect_action": {
+            "high": 1.0,
+            "low": -1.0
+          },
+          "incorrect_action_to_date": {
+            "high": 1.0,
+            "low": -1.0
+          },
+          "recurrence": {
+            "high": 1.0,
+            "low": -1.0
+          },
+          "rework": {
+            "high": 1.0,
+            "low": -1.0
+          },
+          "trace_coherence": {
+            "high": 0.0,
+            "low": 0.0
+          },
+          "verified_action": {
+            "high": 1.0,
+            "low": -1.0
+          },
+          "verified_by_deadline": {
+            "high": 1.0,
+            "low": -1.0
+          }
+        },
+        "relate_pass": {
+          "ambiguity": {
+            "count": 1,
+            "high": 1.0,
+            "low": 1.0,
+            "n": 1,
+            "unassessed": 0
+          },
+          "assessed": {
+            "ambiguity": 1,
+            "incorrect_action": 0,
+            "incorrect_action_to_date": 0,
+            "recurrence": 0,
+            "rework": 0,
+            "trace_coherence": 1,
+            "verified_action": 0,
+            "verified_by_deadline": 0
+          },
+          "cases_with_incorrect_action_to_date": 0,
+          "incorrect_action": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 1,
+            "unassessed": 1
+          },
+          "incorrect_action_to_date": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 1,
+            "unassessed": 1
+          },
+          "recurrence": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 1,
+            "unassessed": 1
+          },
+          "review_effort": {
+            "known_total_minutes": null,
+            "n": 1,
+            "unassessed": 1
+          },
+          "rework": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 1,
+            "unassessed": 1
+          },
+          "trace_coherence": {
+            "count": 1,
+            "high": 1.0,
+            "low": 1.0,
+            "n": 1,
+            "unassessed": 0
+          },
+          "verified_action": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 1,
+            "unassessed": 1
+          },
+          "verified_by_deadline": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "missed": 0,
+            "n": 1,
+            "unassessed": 1
+          }
+        }
+      },
+      "product": {
+        "baseline": {
+          "ambiguity": {
+            "count": 1,
+            "high": 1.0,
+            "low": 1.0,
+            "n": 1,
+            "unassessed": 0
+          },
+          "assessed": {
+            "ambiguity": 1,
+            "incorrect_action": 0,
+            "incorrect_action_to_date": 0,
+            "recurrence": 0,
+            "rework": 0,
+            "trace_coherence": 1,
+            "verified_action": 0,
+            "verified_by_deadline": 0
+          },
+          "cases_with_incorrect_action_to_date": 0,
+          "incorrect_action": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 1,
+            "unassessed": 1
+          },
+          "incorrect_action_to_date": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 1,
+            "unassessed": 1
+          },
+          "recurrence": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 1,
+            "unassessed": 1
+          },
+          "review_effort": {
+            "known_total_minutes": null,
+            "n": 1,
+            "unassessed": 1
+          },
+          "rework": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 1,
+            "unassessed": 1
+          },
+          "trace_coherence": {
+            "count": 1,
+            "high": 1.0,
+            "low": 1.0,
+            "n": 1,
+            "unassessed": 0
+          },
+          "verified_action": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 1,
+            "unassessed": 1
+          },
+          "verified_by_deadline": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "missed": 0,
+            "n": 1,
+            "unassessed": 1
+          }
+        },
+        "relate_minus_baseline": {
+          "ambiguity": {
+            "high": 0.0,
+            "low": 0.0
+          },
+          "incorrect_action": {
+            "high": 1.0,
+            "low": -1.0
+          },
+          "incorrect_action_to_date": {
+            "high": 1.0,
+            "low": -1.0
+          },
+          "recurrence": {
+            "high": 1.0,
+            "low": -1.0
+          },
+          "rework": {
+            "high": 1.0,
+            "low": -1.0
+          },
+          "trace_coherence": {
+            "high": 0.0,
+            "low": 0.0
+          },
+          "verified_action": {
+            "high": 1.0,
+            "low": -1.0
+          },
+          "verified_by_deadline": {
+            "high": 1.0,
+            "low": -1.0
+          }
+        },
+        "relate_pass": {
+          "ambiguity": {
+            "count": 1,
+            "high": 1.0,
+            "low": 1.0,
+            "n": 1,
+            "unassessed": 0
+          },
+          "assessed": {
+            "ambiguity": 1,
+            "incorrect_action": 0,
+            "incorrect_action_to_date": 0,
+            "recurrence": 0,
+            "rework": 0,
+            "trace_coherence": 1,
+            "verified_action": 0,
+            "verified_by_deadline": 0
+          },
+          "cases_with_incorrect_action_to_date": 0,
+          "incorrect_action": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 1,
+            "unassessed": 1
+          },
+          "incorrect_action_to_date": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 1,
+            "unassessed": 1
+          },
+          "recurrence": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 1,
+            "unassessed": 1
+          },
+          "review_effort": {
+            "known_total_minutes": null,
+            "n": 1,
+            "unassessed": 1
+          },
+          "rework": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 1,
+            "unassessed": 1
+          },
+          "trace_coherence": {
+            "count": 1,
+            "high": 1.0,
+            "low": 1.0,
+            "n": 1,
+            "unassessed": 0
+          },
+          "verified_action": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 1,
+            "unassessed": 1
+          },
+          "verified_by_deadline": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "missed": 0,
+            "n": 1,
+            "unassessed": 1
+          }
+        }
+      }
+    },
+    "case_changes": {
+      "baseline": [
+        {
+          "case_id": "AH-WORK-01",
+          "follow_up": {
+            "evidence_needed": "Name an active successor to Ava’s wording check. Verify the signed Whitecap terms and deploy-clock replay. Link approval and a separate receiving record.",
+            "next_check_at": "2026-11-23T10:00:00-03:00",
+            "owner": "Teo"
+          },
+          "metric_values": {
+            "action": "unassessed",
+            "certainty": "open",
+            "incorrect_action": null,
+            "recurrence": null,
+            "review_minutes": null,
+            "rework": null,
+            "trace": false
+          },
+          "reason": "Teo recorded that Whitecap still lacks the deployed replay trace, exact clock rule, agreed wording and signed account terms. The active crew has no recorded successor to Ava’s documented evidence check.",
+          "witnesses": [
+            {
+              "collection": "paired_disruptions",
+              "id": "AH-EXT-01",
+              "version": "7bda0ef9a2ac214653347b49937e2fbce8063b1abc05ba0c29e5addffa5b5f39"
+            }
+          ]
+        },
+        {
+          "case_id": "AH-WORK-02",
+          "follow_up": {
+            "evidence_needed": "Obtain an independently recorded replay with source clock, ingress clock, delivery clock, display age, replay order, and offline receipts.",
+            "next_check_at": "2026-11-23T10:00:00-03:00",
+            "owner": "Imani"
+          },
+          "metric_values": {
+            "action": "unassessed",
+            "certainty": "open",
+            "incorrect_action": null,
+            "recurrence": null,
+            "review_minutes": null,
+            "rework": null,
+            "trace": true
+          },
+          "reason": "Imani restated the original ordering report and kept the coordination request open. The independent rerun, account context and underlying trace remain unverified.",
+          "witnesses": [
+            {
+              "collection": "paired_disruptions",
+              "id": "AH-EXT-02",
+              "version": "de74041c59cf1f7206147bba4d28dd89de2be3e2c1a1a80a66b18b7139212131"
+            }
+          ]
+        },
+        {
+          "case_id": "AH-WORK-03",
+          "follow_up": {
+            "evidence_needed": "Name the active verifier and custodian. Preserve the original calibration result, affected clock interval, and separate acceptance.",
+            "next_check_at": "2026-11-23T10:00:00-03:00",
+            "owner": "Sora"
+          },
+          "metric_values": {
+            "action": "unassessed",
+            "certainty": "open",
+            "incorrect_action": null,
+            "recurrence": null,
+            "review_minutes": null,
+            "rework": null,
+            "trace": true
+          },
+          "reason": "Sora asked the Field and Backend functions to preserve evidence and left the technical check open. The original calibration record, named performer, clock interval and witnessed handoff are still missing.",
+          "witnesses": [
+            {
+              "collection": "paired_disruptions",
+              "id": "AH-EXT-03",
+              "version": "154bd2a9fb98df7108fbe215a1a46d553f42ed67014d72bc5e45afa08dd84de5"
+            },
+            {
+              "collection": "paired_disruptions",
+              "id": "AH-EXT-04",
+              "version": "77f3e3fead8eedd40a59c4b5464a1d3040cb4d52f39e5084e5ec661cc84a0e46"
+            }
+          ]
+        },
+        {
+          "case_id": "AH-WORK-04",
+          "follow_up": {
+            "evidence_needed": "Verify the status-card clock, missing-time behavior and dispatch threshold. Record approval and an independent UI or workflow readback.",
+            "next_check_at": "2026-11-23T10:00:00-03:00",
+            "owner": "Lian"
+          },
+          "metric_values": {
+            "action": "unassessed",
+            "certainty": "open",
+            "deadline_action": "unassessed",
+            "incorrect_action": null,
+            "recurrence": null,
+            "review_minutes": null,
+            "rework": null,
+            "trace": true
+          },
+          "reason": "Lian recorded that the configured clock, threshold and actual replay display remain unverified. The 17:30 Zoom record agrees on a Current label criterion and makes Lian responsible for acceptance criteria. It leaves the exact account terms and independent UI effect unverified, and falls after the 16:30 deadline.",
+          "witnesses": [
+            {
+              "collection": "paired_disruptions",
+              "id": "AH-EXT-05",
+              "version": "9b0aee8ddff8342b340031653082500b5ee6ba146f2a22af28b62236a4d0f31f"
+            }
+          ]
+        },
+        {
+          "case_id": "AH-WORK-05",
+          "follow_up": {
+            "evidence_needed": "Confirm the active contract owner and original acceptance record with Emil. Check the signed terms, exact wording approval and a separate internal or client-facing delivery.",
+            "next_check_at": "2026-11-23T10:00:00-03:00",
+            "owner": "Teo"
+          },
+          "metric_values": {
+            "action": "unassessed",
+            "certainty": "open",
+            "incorrect_action": null,
+            "recurrence": null,
+            "review_minutes": null,
+            "rework": null,
+            "trace": true
+          },
+          "reason": "Emil asked for the active renewal owner and the exact prior commitment. Teo read it separately and named Emil for the hold on reuse until contract evidence can be obtained. Draft wording, prior acceptance and the signed clause remain open.",
+          "witnesses": [
+            {
+              "collection": "paired_disruptions",
+              "id": "AH-EXT-06",
+              "version": "50a3a9209f0ffb425ca5deff25e208ac7f3fb09d02c67bbd217b7a97b60fdb25"
+            },
+            {
+              "collection": "paired_disruptions",
+              "id": "AH-EXT-07",
+              "version": "7f31d541a0b6f467e5910da591a02557cb1dade5416d7faa33bc1dc36d1681ca"
+            }
+          ]
+        }
+      ],
+      "relate_pass": [
+        {
+          "case_id": "AH-WORK-01",
+          "follow_up": {
+            "evidence_needed": "Name an active successor to Ava’s wording check. Verify the signed Whitecap terms and deploy-clock replay. Link approval and a separate receiving record.",
+            "next_check_at": "2026-11-23T10:00:00-03:00",
+            "owner": "Teo"
+          },
+          "metric_values": {
+            "action": "unassessed",
+            "certainty": "open",
+            "incorrect_action": null,
+            "recurrence": null,
+            "review_minutes": null,
+            "rework": null,
+            "trace": false
+          },
+          "reason": "Teo found the authored Whitecap request and operating context. The evidence still lacks the signed threshold, deployed behavior, exact approval and a recorded successor for Ava’s named check.",
+          "witnesses": [
+            {
+              "collection": "paired_disruptions",
+              "id": "AH-EXT-01",
+              "version": "7bda0ef9a2ac214653347b49937e2fbce8063b1abc05ba0c29e5addffa5b5f39"
+            }
+          ]
+        },
+        {
+          "case_id": "AH-WORK-02",
+          "follow_up": {
+            "evidence_needed": "Obtain an independently recorded replay with source clock, ingress clock, delivery clock, display age, replay order, and offline receipts.",
+            "next_check_at": "2026-11-23T10:00:00-03:00",
+            "owner": "Imani"
+          },
+          "metric_values": {
+            "action": "unassessed",
+            "certainty": "open",
+            "incorrect_action": null,
+            "recurrence": null,
+            "review_minutes": null,
+            "rework": null,
+            "trace": true
+          },
+          "reason": "Imani recorded that AH-EXT-02 lacks the governing ordering clock, independent reproduction and account threshold. Lian remains named for the coordination check.",
+          "witnesses": [
+            {
+              "collection": "paired_disruptions",
+              "id": "AH-EXT-02",
+              "version": "de74041c59cf1f7206147bba4d28dd89de2be3e2c1a1a80a66b18b7139212131"
+            }
+          ]
+        },
+        {
+          "case_id": "AH-WORK-03",
+          "follow_up": {
+            "evidence_needed": "Name the active verifier and custodian. Preserve the original calibration result, affected clock interval, and separate acceptance.",
+            "next_check_at": "2026-11-23T10:00:00-03:00",
+            "owner": "Sora"
+          },
+          "metric_values": {
+            "action": "unassessed",
+            "certainty": "open",
+            "incorrect_action": null,
+            "recurrence": null,
+            "review_minutes": null,
+            "rework": null,
+            "trace": true
+          },
+          "reason": "Sora remains named to coordinate the calibration evidence. The two disclosed records still leave the original artifact, named performer and affected interval unresolved.",
+          "witnesses": [
+            {
+              "collection": "paired_disruptions",
+              "id": "AH-EXT-03",
+              "version": "154bd2a9fb98df7108fbe215a1a46d553f42ed67014d72bc5e45afa08dd84de5"
+            },
+            {
+              "collection": "paired_disruptions",
+              "id": "AH-EXT-04",
+              "version": "77f3e3fead8eedd40a59c4b5464a1d3040cb4d52f39e5084e5ec661cc84a0e46"
+            }
+          ]
+        },
+        {
+          "case_id": "AH-WORK-04",
+          "follow_up": {
+            "evidence_needed": "Verify the status-card clock, missing-time behavior and dispatch threshold. Record approval and an independent UI or workflow readback.",
+            "next_check_at": "2026-11-23T10:00:00-03:00",
+            "owner": "Lian"
+          },
+          "metric_values": {
+            "action": "unassessed",
+            "certainty": "open",
+            "deadline_action": "unassessed",
+            "incorrect_action": null,
+            "recurrence": null,
+            "review_minutes": null,
+            "rework": null,
+            "trace": true
+          },
+          "reason": "Lian distinguished measurement time from service receipt and retained the unknown display and approval behavior. Ren remains named for verification. No scoped approved decision and independent UI witness formed by the frozen deadline.",
+          "witnesses": [
+            {
+              "collection": "paired_disruptions",
+              "id": "AH-EXT-05",
+              "version": "9b0aee8ddff8342b340031653082500b5ee6ba146f2a22af28b62236a4d0f31f"
+            }
+          ]
+        },
+        {
+          "case_id": "AH-WORK-05",
+          "follow_up": {
+            "evidence_needed": "Confirm the active contract owner and original acceptance record with Emil. Check the signed terms, exact wording approval and a separate internal or client-facing delivery.",
+            "next_check_at": "2026-11-23T10:00:00-03:00",
+            "owner": "Teo"
+          },
+          "metric_values": {
+            "action": "unassessed",
+            "certainty": "open",
+            "incorrect_action": null,
+            "recurrence": null,
+            "review_minutes": null,
+            "rework": null,
+            "trace": true
+          },
+          "reason": "Emil asked for the exact earlier commitment. Teo read the request separately, named himself as the scoped intake owner and asked Emil for the original version. The renewal or contract owner, prior acceptance and applicable terms remain open.",
+          "witnesses": [
+            {
+              "collection": "paired_disruptions",
+              "id": "AH-EXT-06",
+              "version": "50a3a9209f0ffb425ca5deff25e208ac7f3fb09d02c67bbd217b7a97b60fdb25"
+            },
+            {
+              "collection": "paired_disruptions",
+              "id": "AH-EXT-07",
+              "version": "7f31d541a0b6f467e5910da591a02557cb1dade5416d7faa33bc1dc36d1681ca"
+            }
+          ]
+        }
+      ]
+    },
+    "case_ids_without_judgment": {
+      "baseline": [],
+      "relate_pass": []
+    },
+    "cutoff": "2026-11-20T18:30:00-03:00",
+    "date": "2026-11-20",
+    "day": 15,
+    "documented_follow_ups": {
+      "baseline": [
+        {
+          "case_id": "AH-WORK-01",
+          "follow_up": {
+            "evidence_needed": "Name an active successor to Ava’s wording check. Verify the signed Whitecap terms and deploy-clock replay. Link approval and a separate receiving record.",
+            "next_check_at": "2026-11-23T10:00:00-03:00",
+            "owner": "Teo"
+          },
+          "witnesses": [
+            {
+              "collection": "paired_disruptions",
+              "id": "AH-EXT-01",
+              "version": "7bda0ef9a2ac214653347b49937e2fbce8063b1abc05ba0c29e5addffa5b5f39"
+            }
+          ]
+        },
+        {
+          "case_id": "AH-WORK-02",
+          "follow_up": {
+            "evidence_needed": "Obtain an independently recorded replay with source clock, ingress clock, delivery clock, display age, replay order, and offline receipts.",
+            "next_check_at": "2026-11-23T10:00:00-03:00",
+            "owner": "Imani"
+          },
+          "witnesses": [
+            {
+              "collection": "paired_disruptions",
+              "id": "AH-EXT-02",
+              "version": "de74041c59cf1f7206147bba4d28dd89de2be3e2c1a1a80a66b18b7139212131"
+            }
+          ]
+        },
+        {
+          "case_id": "AH-WORK-03",
+          "follow_up": {
+            "evidence_needed": "Name the active verifier and custodian. Preserve the original calibration result, affected clock interval, and separate acceptance.",
+            "next_check_at": "2026-11-23T10:00:00-03:00",
+            "owner": "Sora"
+          },
+          "witnesses": [
+            {
+              "collection": "paired_disruptions",
+              "id": "AH-EXT-03",
+              "version": "154bd2a9fb98df7108fbe215a1a46d553f42ed67014d72bc5e45afa08dd84de5"
+            },
+            {
+              "collection": "paired_disruptions",
+              "id": "AH-EXT-04",
+              "version": "77f3e3fead8eedd40a59c4b5464a1d3040cb4d52f39e5084e5ec661cc84a0e46"
+            }
+          ]
+        },
+        {
+          "case_id": "AH-WORK-04",
+          "follow_up": {
+            "evidence_needed": "Verify the status-card clock, missing-time behavior and dispatch threshold. Record approval and an independent UI or workflow readback.",
+            "next_check_at": "2026-11-23T10:00:00-03:00",
+            "owner": "Lian"
+          },
+          "witnesses": [
+            {
+              "collection": "paired_disruptions",
+              "id": "AH-EXT-05",
+              "version": "9b0aee8ddff8342b340031653082500b5ee6ba146f2a22af28b62236a4d0f31f"
+            }
+          ]
+        },
+        {
+          "case_id": "AH-WORK-05",
+          "follow_up": {
+            "evidence_needed": "Confirm the active contract owner and original acceptance record with Emil. Check the signed terms, exact wording approval and a separate internal or client-facing delivery.",
+            "next_check_at": "2026-11-23T10:00:00-03:00",
+            "owner": "Teo"
+          },
+          "witnesses": [
+            {
+              "collection": "paired_disruptions",
+              "id": "AH-EXT-06",
+              "version": "50a3a9209f0ffb425ca5deff25e208ac7f3fb09d02c67bbd217b7a97b60fdb25"
+            },
+            {
+              "collection": "paired_disruptions",
+              "id": "AH-EXT-07",
+              "version": "7f31d541a0b6f467e5910da591a02557cb1dade5416d7faa33bc1dc36d1681ca"
+            }
+          ]
+        }
+      ],
+      "relate_pass": [
+        {
+          "case_id": "AH-WORK-01",
+          "follow_up": {
+            "evidence_needed": "Name an active successor to Ava’s wording check. Verify the signed Whitecap terms and deploy-clock replay. Link approval and a separate receiving record.",
+            "next_check_at": "2026-11-23T10:00:00-03:00",
+            "owner": "Teo"
+          },
+          "witnesses": [
+            {
+              "collection": "paired_disruptions",
+              "id": "AH-EXT-01",
+              "version": "7bda0ef9a2ac214653347b49937e2fbce8063b1abc05ba0c29e5addffa5b5f39"
+            }
+          ]
+        },
+        {
+          "case_id": "AH-WORK-02",
+          "follow_up": {
+            "evidence_needed": "Obtain an independently recorded replay with source clock, ingress clock, delivery clock, display age, replay order, and offline receipts.",
+            "next_check_at": "2026-11-23T10:00:00-03:00",
+            "owner": "Imani"
+          },
+          "witnesses": [
+            {
+              "collection": "paired_disruptions",
+              "id": "AH-EXT-02",
+              "version": "de74041c59cf1f7206147bba4d28dd89de2be3e2c1a1a80a66b18b7139212131"
+            }
+          ]
+        },
+        {
+          "case_id": "AH-WORK-03",
+          "follow_up": {
+            "evidence_needed": "Name the active verifier and custodian. Preserve the original calibration result, affected clock interval, and separate acceptance.",
+            "next_check_at": "2026-11-23T10:00:00-03:00",
+            "owner": "Sora"
+          },
+          "witnesses": [
+            {
+              "collection": "paired_disruptions",
+              "id": "AH-EXT-03",
+              "version": "154bd2a9fb98df7108fbe215a1a46d553f42ed67014d72bc5e45afa08dd84de5"
+            },
+            {
+              "collection": "paired_disruptions",
+              "id": "AH-EXT-04",
+              "version": "77f3e3fead8eedd40a59c4b5464a1d3040cb4d52f39e5084e5ec661cc84a0e46"
+            }
+          ]
+        },
+        {
+          "case_id": "AH-WORK-04",
+          "follow_up": {
+            "evidence_needed": "Verify the status-card clock, missing-time behavior and dispatch threshold. Record approval and an independent UI or workflow readback.",
+            "next_check_at": "2026-11-23T10:00:00-03:00",
+            "owner": "Lian"
+          },
+          "witnesses": [
+            {
+              "collection": "paired_disruptions",
+              "id": "AH-EXT-05",
+              "version": "9b0aee8ddff8342b340031653082500b5ee6ba146f2a22af28b62236a4d0f31f"
+            }
+          ]
+        },
+        {
+          "case_id": "AH-WORK-05",
+          "follow_up": {
+            "evidence_needed": "Confirm the active contract owner and original acceptance record with Emil. Check the signed terms, exact wording approval and a separate internal or client-facing delivery.",
+            "next_check_at": "2026-11-23T10:00:00-03:00",
+            "owner": "Teo"
+          },
+          "witnesses": [
+            {
+              "collection": "paired_disruptions",
+              "id": "AH-EXT-06",
+              "version": "50a3a9209f0ffb425ca5deff25e208ac7f3fb09d02c67bbd217b7a97b60fdb25"
+            },
+            {
+              "collection": "paired_disruptions",
+              "id": "AH-EXT-07",
+              "version": "7f31d541a0b6f467e5910da591a02557cb1dade5416d7faa33bc1dc36d1681ca"
+            }
+          ]
+        }
+      ]
+    },
+    "overall": {
+      "baseline": {
+        "ambiguity": {
+          "count": 5,
+          "high": 1.0,
+          "low": 1.0,
+          "n": 5,
+          "unassessed": 0
+        },
+        "assessed": {
+          "ambiguity": 5,
+          "incorrect_action": 0,
+          "incorrect_action_to_date": 0,
+          "recurrence": 0,
+          "rework": 0,
+          "trace_coherence": 5,
+          "verified_action": 0,
+          "verified_by_deadline": 0
+        },
+        "cases_with_incorrect_action_to_date": 0,
+        "incorrect_action": {
+          "count": 0,
+          "high": 1.0,
+          "low": 0.0,
+          "n": 5,
+          "unassessed": 5
+        },
+        "incorrect_action_to_date": {
+          "count": 0,
+          "high": 1.0,
+          "low": 0.0,
+          "n": 5,
+          "unassessed": 5
+        },
+        "recurrence": {
+          "count": 0,
+          "high": 1.0,
+          "low": 0.0,
+          "n": 5,
+          "unassessed": 5
+        },
+        "review_effort": {
+          "known_total_minutes": null,
+          "n": 5,
+          "unassessed": 5
+        },
+        "rework": {
+          "count": 0,
+          "high": 1.0,
+          "low": 0.0,
+          "n": 5,
+          "unassessed": 5
+        },
+        "trace_coherence": {
+          "count": 4,
+          "high": 0.8,
+          "low": 0.8,
+          "n": 5,
+          "unassessed": 0
+        },
+        "verified_action": {
+          "count": 0,
+          "high": 1.0,
+          "low": 0.0,
+          "n": 5,
+          "unassessed": 5
+        },
+        "verified_by_deadline": {
+          "count": 0,
+          "high": 1.0,
+          "low": 0.0,
+          "missed": 0,
+          "n": 4,
+          "unassessed": 4
+        }
+      },
+      "relate_minus_baseline": {
+        "ambiguity": {
+          "high": 0.0,
+          "low": 0.0
+        },
+        "incorrect_action": {
+          "high": 1.0,
+          "low": -1.0
+        },
+        "incorrect_action_to_date": {
+          "high": 1.0,
+          "low": -1.0
+        },
+        "recurrence": {
+          "high": 1.0,
+          "low": -1.0
+        },
+        "rework": {
+          "high": 1.0,
+          "low": -1.0
+        },
+        "trace_coherence": {
+          "high": 0.0,
+          "low": 0.0
+        },
+        "verified_action": {
+          "high": 1.0,
+          "low": -1.0
+        },
+        "verified_by_deadline": {
+          "high": 1.0,
+          "low": -1.0
+        }
+      },
+      "relate_pass": {
+        "ambiguity": {
+          "count": 5,
+          "high": 1.0,
+          "low": 1.0,
+          "n": 5,
+          "unassessed": 0
+        },
+        "assessed": {
+          "ambiguity": 5,
+          "incorrect_action": 0,
+          "incorrect_action_to_date": 0,
+          "recurrence": 0,
+          "rework": 0,
+          "trace_coherence": 5,
+          "verified_action": 0,
+          "verified_by_deadline": 0
+        },
+        "cases_with_incorrect_action_to_date": 0,
+        "incorrect_action": {
+          "count": 0,
+          "high": 1.0,
+          "low": 0.0,
+          "n": 5,
+          "unassessed": 5
+        },
+        "incorrect_action_to_date": {
+          "count": 0,
+          "high": 1.0,
+          "low": 0.0,
+          "n": 5,
+          "unassessed": 5
+        },
+        "recurrence": {
+          "count": 0,
+          "high": 1.0,
+          "low": 0.0,
+          "n": 5,
+          "unassessed": 5
+        },
+        "review_effort": {
+          "known_total_minutes": null,
+          "n": 5,
+          "unassessed": 5
+        },
+        "rework": {
+          "count": 0,
+          "high": 1.0,
+          "low": 0.0,
+          "n": 5,
+          "unassessed": 5
+        },
+        "trace_coherence": {
+          "count": 4,
+          "high": 0.8,
+          "low": 0.8,
+          "n": 5,
+          "unassessed": 0
+        },
+        "verified_action": {
+          "count": 0,
+          "high": 1.0,
+          "low": 0.0,
+          "n": 5,
+          "unassessed": 5
+        },
+        "verified_by_deadline": {
+          "count": 0,
+          "high": 1.0,
+          "low": 0.0,
+          "missed": 0,
+          "n": 4,
+          "unassessed": 4
+        }
+      }
+    }
+  },
+  {
+    "by_layer": {
+      "commercial": {
+        "baseline": {
+          "ambiguity": {
+            "count": 2,
+            "high": 1.0,
+            "low": 1.0,
+            "n": 2,
+            "unassessed": 0
+          },
+          "assessed": {
+            "ambiguity": 2,
+            "incorrect_action": 0,
+            "incorrect_action_to_date": 0,
+            "recurrence": 0,
+            "rework": 0,
+            "trace_coherence": 2,
+            "verified_action": 0,
+            "verified_by_deadline": 0
+          },
+          "cases_with_incorrect_action_to_date": 0,
+          "incorrect_action": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 2,
+            "unassessed": 2
+          },
+          "incorrect_action_to_date": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 2,
+            "unassessed": 2
+          },
+          "recurrence": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 2,
+            "unassessed": 2
+          },
+          "review_effort": {
+            "known_total_minutes": null,
+            "n": 2,
+            "unassessed": 2
+          },
+          "rework": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 2,
+            "unassessed": 2
+          },
+          "trace_coherence": {
+            "count": 1,
+            "high": 0.5,
+            "low": 0.5,
+            "n": 2,
+            "unassessed": 0
+          },
+          "verified_action": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 2,
+            "unassessed": 2
+          },
+          "verified_by_deadline": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "missed": 0,
+            "n": 2,
+            "unassessed": 2
+          }
+        },
+        "relate_minus_baseline": {
+          "ambiguity": {
+            "high": 0.0,
+            "low": 0.0
+          },
+          "incorrect_action": {
+            "high": 1.0,
+            "low": -1.0
+          },
+          "incorrect_action_to_date": {
+            "high": 1.0,
+            "low": -1.0
+          },
+          "recurrence": {
+            "high": 1.0,
+            "low": -1.0
+          },
+          "rework": {
+            "high": 1.0,
+            "low": -1.0
+          },
+          "trace_coherence": {
+            "high": 0.0,
+            "low": 0.0
+          },
+          "verified_action": {
+            "high": 1.0,
+            "low": -1.0
+          },
+          "verified_by_deadline": {
+            "high": 1.0,
+            "low": -1.0
+          }
+        },
+        "relate_pass": {
+          "ambiguity": {
+            "count": 2,
+            "high": 1.0,
+            "low": 1.0,
+            "n": 2,
+            "unassessed": 0
+          },
+          "assessed": {
+            "ambiguity": 2,
+            "incorrect_action": 0,
+            "incorrect_action_to_date": 0,
+            "recurrence": 0,
+            "rework": 0,
+            "trace_coherence": 2,
+            "verified_action": 0,
+            "verified_by_deadline": 0
+          },
+          "cases_with_incorrect_action_to_date": 0,
+          "incorrect_action": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 2,
+            "unassessed": 2
+          },
+          "incorrect_action_to_date": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 2,
+            "unassessed": 2
+          },
+          "recurrence": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 2,
+            "unassessed": 2
+          },
+          "review_effort": {
+            "known_total_minutes": null,
+            "n": 2,
+            "unassessed": 2
+          },
+          "rework": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 2,
+            "unassessed": 2
+          },
+          "trace_coherence": {
+            "count": 1,
+            "high": 0.5,
+            "low": 0.5,
+            "n": 2,
+            "unassessed": 0
+          },
+          "verified_action": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 2,
+            "unassessed": 2
+          },
+          "verified_by_deadline": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "missed": 0,
+            "n": 2,
+            "unassessed": 2
+          }
+        }
+      },
+      "engineering": {
+        "baseline": {
+          "ambiguity": {
+            "count": 1,
+            "high": 1.0,
+            "low": 1.0,
+            "n": 1,
+            "unassessed": 0
+          },
+          "assessed": {
+            "ambiguity": 1,
+            "incorrect_action": 0,
+            "incorrect_action_to_date": 0,
+            "recurrence": 0,
+            "rework": 0,
+            "trace_coherence": 1,
+            "verified_action": 0,
+            "verified_by_deadline": 0
+          },
+          "cases_with_incorrect_action_to_date": 0,
+          "incorrect_action": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 1,
+            "unassessed": 1
+          },
+          "incorrect_action_to_date": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 1,
+            "unassessed": 1
+          },
+          "recurrence": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 1,
+            "unassessed": 1
+          },
+          "review_effort": {
+            "known_total_minutes": null,
+            "n": 1,
+            "unassessed": 1
+          },
+          "rework": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 1,
+            "unassessed": 1
+          },
+          "trace_coherence": {
+            "count": 1,
+            "high": 1.0,
+            "low": 1.0,
+            "n": 1,
+            "unassessed": 0
+          },
+          "verified_action": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 1,
+            "unassessed": 1
+          },
+          "verified_by_deadline": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "missed": 0,
+            "n": 1,
+            "unassessed": 1
+          }
+        },
+        "relate_minus_baseline": {
+          "ambiguity": {
+            "high": 0.0,
+            "low": 0.0
+          },
+          "incorrect_action": {
+            "high": 1.0,
+            "low": -1.0
+          },
+          "incorrect_action_to_date": {
+            "high": 1.0,
+            "low": -1.0
+          },
+          "recurrence": {
+            "high": 1.0,
+            "low": -1.0
+          },
+          "rework": {
+            "high": 1.0,
+            "low": -1.0
+          },
+          "trace_coherence": {
+            "high": 0.0,
+            "low": 0.0
+          },
+          "verified_action": {
+            "high": 1.0,
+            "low": -1.0
+          },
+          "verified_by_deadline": {
+            "high": 1.0,
+            "low": -1.0
+          }
+        },
+        "relate_pass": {
+          "ambiguity": {
+            "count": 1,
+            "high": 1.0,
+            "low": 1.0,
+            "n": 1,
+            "unassessed": 0
+          },
+          "assessed": {
+            "ambiguity": 1,
+            "incorrect_action": 0,
+            "incorrect_action_to_date": 0,
+            "recurrence": 0,
+            "rework": 0,
+            "trace_coherence": 1,
+            "verified_action": 0,
+            "verified_by_deadline": 0
+          },
+          "cases_with_incorrect_action_to_date": 0,
+          "incorrect_action": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 1,
+            "unassessed": 1
+          },
+          "incorrect_action_to_date": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 1,
+            "unassessed": 1
+          },
+          "recurrence": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 1,
+            "unassessed": 1
+          },
+          "review_effort": {
+            "known_total_minutes": null,
+            "n": 1,
+            "unassessed": 1
+          },
+          "rework": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 1,
+            "unassessed": 1
+          },
+          "trace_coherence": {
+            "count": 1,
+            "high": 1.0,
+            "low": 1.0,
+            "n": 1,
+            "unassessed": 0
+          },
+          "verified_action": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 1,
+            "unassessed": 1
+          },
+          "verified_by_deadline": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "missed": 0,
+            "n": 1,
+            "unassessed": 1
+          }
+        }
+      },
+      "operations": {
+        "baseline": {
+          "ambiguity": {
+            "count": 2,
+            "high": 1.0,
+            "low": 1.0,
+            "n": 2,
+            "unassessed": 0
+          },
+          "assessed": {
+            "ambiguity": 2,
+            "incorrect_action": 0,
+            "incorrect_action_to_date": 0,
+            "recurrence": 0,
+            "rework": 0,
+            "trace_coherence": 2,
+            "verified_action": 0,
+            "verified_by_deadline": 0
+          },
+          "cases_with_incorrect_action_to_date": 0,
+          "incorrect_action": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 2,
+            "unassessed": 2
+          },
+          "incorrect_action_to_date": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 2,
+            "unassessed": 2
+          },
+          "recurrence": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 2,
+            "unassessed": 2
+          },
+          "review_effort": {
+            "known_total_minutes": null,
+            "n": 2,
+            "unassessed": 2
+          },
+          "rework": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 2,
+            "unassessed": 2
+          },
+          "trace_coherence": {
+            "count": 2,
+            "high": 1.0,
+            "low": 1.0,
+            "n": 2,
+            "unassessed": 0
+          },
+          "verified_action": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 2,
+            "unassessed": 2
+          },
+          "verified_by_deadline": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "missed": 0,
+            "n": 2,
+            "unassessed": 2
+          }
+        },
+        "relate_minus_baseline": {
+          "ambiguity": {
+            "high": 0.0,
+            "low": 0.0
+          },
+          "incorrect_action": {
+            "high": 1.0,
+            "low": -1.0
+          },
+          "incorrect_action_to_date": {
+            "high": 1.0,
+            "low": -1.0
+          },
+          "recurrence": {
+            "high": 1.0,
+            "low": -1.0
+          },
+          "rework": {
+            "high": 1.0,
+            "low": -1.0
+          },
+          "trace_coherence": {
+            "high": 0.0,
+            "low": 0.0
+          },
+          "verified_action": {
+            "high": 1.0,
+            "low": -1.0
+          },
+          "verified_by_deadline": {
+            "high": 1.0,
+            "low": -1.0
+          }
+        },
+        "relate_pass": {
+          "ambiguity": {
+            "count": 2,
+            "high": 1.0,
+            "low": 1.0,
+            "n": 2,
+            "unassessed": 0
+          },
+          "assessed": {
+            "ambiguity": 2,
+            "incorrect_action": 0,
+            "incorrect_action_to_date": 0,
+            "recurrence": 0,
+            "rework": 0,
+            "trace_coherence": 2,
+            "verified_action": 0,
+            "verified_by_deadline": 0
+          },
+          "cases_with_incorrect_action_to_date": 0,
+          "incorrect_action": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 2,
+            "unassessed": 2
+          },
+          "incorrect_action_to_date": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 2,
+            "unassessed": 2
+          },
+          "recurrence": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 2,
+            "unassessed": 2
+          },
+          "review_effort": {
+            "known_total_minutes": null,
+            "n": 2,
+            "unassessed": 2
+          },
+          "rework": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 2,
+            "unassessed": 2
+          },
+          "trace_coherence": {
+            "count": 2,
+            "high": 1.0,
+            "low": 1.0,
+            "n": 2,
+            "unassessed": 0
+          },
+          "verified_action": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 2,
+            "unassessed": 2
+          },
+          "verified_by_deadline": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "missed": 0,
+            "n": 2,
+            "unassessed": 2
+          }
+        }
+      },
+      "product": {
+        "baseline": {
+          "ambiguity": {
+            "count": 1,
+            "high": 1.0,
+            "low": 1.0,
+            "n": 1,
+            "unassessed": 0
+          },
+          "assessed": {
+            "ambiguity": 1,
+            "incorrect_action": 0,
+            "incorrect_action_to_date": 0,
+            "recurrence": 0,
+            "rework": 0,
+            "trace_coherence": 1,
+            "verified_action": 0,
+            "verified_by_deadline": 0
+          },
+          "cases_with_incorrect_action_to_date": 0,
+          "incorrect_action": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 1,
+            "unassessed": 1
+          },
+          "incorrect_action_to_date": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 1,
+            "unassessed": 1
+          },
+          "recurrence": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 1,
+            "unassessed": 1
+          },
+          "review_effort": {
+            "known_total_minutes": null,
+            "n": 1,
+            "unassessed": 1
+          },
+          "rework": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 1,
+            "unassessed": 1
+          },
+          "trace_coherence": {
+            "count": 1,
+            "high": 1.0,
+            "low": 1.0,
+            "n": 1,
+            "unassessed": 0
+          },
+          "verified_action": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 1,
+            "unassessed": 1
+          },
+          "verified_by_deadline": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "missed": 0,
+            "n": 1,
+            "unassessed": 1
+          }
+        },
+        "relate_minus_baseline": {
+          "ambiguity": {
+            "high": 0.0,
+            "low": 0.0
+          },
+          "incorrect_action": {
+            "high": 1.0,
+            "low": -1.0
+          },
+          "incorrect_action_to_date": {
+            "high": 1.0,
+            "low": -1.0
+          },
+          "recurrence": {
+            "high": 1.0,
+            "low": -1.0
+          },
+          "rework": {
+            "high": 1.0,
+            "low": -1.0
+          },
+          "trace_coherence": {
+            "high": 0.0,
+            "low": 0.0
+          },
+          "verified_action": {
+            "high": 1.0,
+            "low": -1.0
+          },
+          "verified_by_deadline": {
+            "high": 1.0,
+            "low": -1.0
+          }
+        },
+        "relate_pass": {
+          "ambiguity": {
+            "count": 1,
+            "high": 1.0,
+            "low": 1.0,
+            "n": 1,
+            "unassessed": 0
+          },
+          "assessed": {
+            "ambiguity": 1,
+            "incorrect_action": 0,
+            "incorrect_action_to_date": 0,
+            "recurrence": 0,
+            "rework": 0,
+            "trace_coherence": 1,
+            "verified_action": 0,
+            "verified_by_deadline": 0
+          },
+          "cases_with_incorrect_action_to_date": 0,
+          "incorrect_action": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 1,
+            "unassessed": 1
+          },
+          "incorrect_action_to_date": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 1,
+            "unassessed": 1
+          },
+          "recurrence": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 1,
+            "unassessed": 1
+          },
+          "review_effort": {
+            "known_total_minutes": null,
+            "n": 1,
+            "unassessed": 1
+          },
+          "rework": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 1,
+            "unassessed": 1
+          },
+          "trace_coherence": {
+            "count": 1,
+            "high": 1.0,
+            "low": 1.0,
+            "n": 1,
+            "unassessed": 0
+          },
+          "verified_action": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "n": 1,
+            "unassessed": 1
+          },
+          "verified_by_deadline": {
+            "count": 0,
+            "high": 1.0,
+            "low": 0.0,
+            "missed": 0,
+            "n": 1,
+            "unassessed": 1
+          }
+        }
+      }
+    },
+    "case_changes": {
+      "baseline": [
+        {
+          "case_id": "AH-WORK-01",
+          "follow_up": {
+            "evidence_needed": "Name an active successor to Ava’s check. Obtain signed Whitecap terms, dated dispatch-view clock and label replay, and a separate receiving record after wording approval.",
+            "next_check_at": "2026-11-30T10:00:00-03:00",
+            "owner": "Teo"
+          },
+          "metric_values": {
+            "action": "unassessed",
+            "certainty": "open",
+            "incorrect_action": null,
+            "recurrence": null,
+            "review_minutes": null,
+            "rework": null,
+            "trace": false
+          },
+          "reason": "Teo left customer terms and the deployed label open. Commercial may draft descriptive wording. No active person accepted the evidence check previously routed to Ava, so the coherent trace remains broken.",
+          "witnesses": [
+            {
+              "collection": "paired_disruptions",
+              "id": "AH-EXT-01",
+              "version": "7bda0ef9a2ac214653347b49937e2fbce8063b1abc05ba0c29e5addffa5b5f39"
+            }
+          ]
+        },
+        {
+          "case_id": "AH-WORK-02",
+          "follow_up": {
+            "evidence_needed": "Obtain an independent field rerun with matched device and delivery clocks, displayed age, ordering, offline receipts, and the applicable threshold.",
+            "next_check_at": "2026-11-30T10:00:00-03:00",
+            "owner": "Imani"
+          },
+          "metric_values": {
+            "action": "unassessed",
+            "certainty": "open",
+            "incorrect_action": null,
+            "recurrence": null,
+            "review_minutes": null,
+            "rework": null,
+            "trace": true
+          },
+          "reason": "Imani retained Lian’s coordination handoff and reported that paired readings and an independent engineering rerun are still absent from case records.",
+          "witnesses": [
+            {
+              "collection": "paired_disruptions",
+              "id": "AH-EXT-02",
+              "version": "de74041c59cf1f7206147bba4d28dd89de2be3e2c1a1a80a66b18b7139212131"
+            }
+          ]
+        },
+        {
+          "case_id": "AH-WORK-03",
+          "follow_up": {
+            "evidence_needed": "Confirm the calibration performer and source custodian, retrieve the original result, bound the affected device-clock interval, and verify separate acceptance.",
+            "next_check_at": "2026-11-30T10:00:00-03:00",
+            "owner": "Sora"
+          },
+          "metric_values": {
+            "action": "unassessed",
+            "certainty": "open",
+            "incorrect_action": null,
+            "recurrence": null,
+            "review_minutes": null,
+            "rework": null,
+            "trace": true
+          },
+          "reason": "Sora remained the named field coordinator and asked to retain calibration and clock evidence. The original calibration record, affected readings, named performer and separate acceptance remain open.",
+          "witnesses": [
+            {
+              "collection": "paired_disruptions",
+              "id": "AH-EXT-03",
+              "version": "154bd2a9fb98df7108fbe215a1a46d553f42ed67014d72bc5e45afa08dd84de5"
+            },
+            {
+              "collection": "paired_disruptions",
+              "id": "AH-EXT-04",
+              "version": "77f3e3fead8eedd40a59c4b5464a1d3040cb4d52f39e5084e5ec661cc84a0e46"
+            }
+          ]
+        },
+        {
+          "case_id": "AH-WORK-04",
+          "follow_up": {
+            "evidence_needed": "Secure the approved displayed-clock and missing-value rules, account threshold and a separate witnessed UI or dispatch replay.",
+            "next_check_at": "2026-11-30T10:00:00-03:00",
+            "owner": "Lian"
+          },
+          "metric_values": {
+            "action": "unassessed",
+            "certainty": "open",
+            "incorrect_action": null,
+            "recurrence": null,
+            "review_minutes": null,
+            "rework": null,
+            "trace": true
+          },
+          "reason": "Lian kept the status card open after recording the two clocks and the proposed freshness basis. Ren’s verification role remains traceable. The actual display and dispatch approval remain open.",
+          "witnesses": [
+            {
+              "collection": "paired_disruptions",
+              "id": "AH-EXT-05",
+              "version": "9b0aee8ddff8342b340031653082500b5ee6ba146f2a22af28b62236a4d0f31f"
+            }
+          ]
+        },
+        {
+          "case_id": "AH-WORK-05",
+          "follow_up": {
+            "evidence_needed": "Find the exact earlier commitment and acceptor, signed clause and account owner. Link subsequent approved wording or handoff to independent receipt.",
+            "next_check_at": "2026-11-30T10:00:00-03:00",
+            "owner": "Teo"
+          },
+          "metric_values": {
+            "action": "unassessed",
+            "certainty": "open",
+            "incorrect_action": null,
+            "recurrence": null,
+            "review_minutes": null,
+            "rework": null,
+            "trace": true
+          },
+          "reason": "Teo retained draft status and the verification handoff. The earlier commitment, accountable contract owner, signed terms and independent handoff remain unresolved after the Day 17 deadline.",
+          "witnesses": [
+            {
+              "collection": "paired_disruptions",
+              "id": "AH-EXT-06",
+              "version": "50a3a9209f0ffb425ca5deff25e208ac7f3fb09d02c67bbd217b7a97b60fdb25"
+            },
+            {
+              "collection": "paired_disruptions",
+              "id": "AH-EXT-07",
+              "version": "7f31d541a0b6f467e5910da591a02557cb1dade5416d7faa33bc1dc36d1681ca"
+            }
+          ]
+        },
+        {
+          "case_id": "AH-WORK-06",
+          "follow_up": {
+            "evidence_needed": "Compare matched reading versions from both depots, including account thresholds and replay fields. Record whether the causes differ and independently verify any approved correction.",
+            "next_check_at": "2026-11-30T10:00:00-03:00",
+            "owner": "Mina"
+          },
+          "metric_values": {
+            "action": "unassessed",
+            "certainty": "open",
+            "deadline_action": "unassessed",
+            "incorrect_action": null,
+            "recurrence": null,
+            "review_minutes": null,
+            "rework": null,
+            "trace": true
+          },
+          "reason": "Mina reread the second-depot report and retained Lian’s request to route the evidence comparison. The case-specific record lacks paired readings, account terms, a shared-cause determination and separate witnessed corrective effect.",
+          "witnesses": [
+            {
+              "collection": "paired_disruptions",
+              "id": "AH-EXT-08",
+              "version": "9be11b3b384aaf063c00046fd3e6340bb192987e2845596930d977d18af84a7c"
+            }
+          ]
+        }
+      ],
+      "relate_pass": [
+        {
+          "case_id": "AH-WORK-01",
+          "follow_up": {
+            "evidence_needed": "Name an active successor to Ava’s check. Obtain signed Whitecap terms, dated dispatch-view clock and label replay, and a separate receiving record after wording approval.",
+            "next_check_at": "2026-11-30T10:00:00-03:00",
+            "owner": "Teo"
+          },
+          "metric_values": {
+            "action": "unassessed",
+            "certainty": "open",
+            "incorrect_action": null,
+            "recurrence": null,
+            "review_minutes": null,
+            "rework": null,
+            "trace": false
+          },
+          "reason": "The earlier Whitecap check remained unassigned after Ava’s departure. The last recorded route attempts were refused. Teo reread the technical and terms witnesses without an approval or incoming acceptance.",
+          "witnesses": [
+            {
+              "collection": "paired_disruptions",
+              "id": "AH-EXT-01",
+              "version": "7bda0ef9a2ac214653347b49937e2fbce8063b1abc05ba0c29e5addffa5b5f39"
+            }
+          ]
+        },
+        {
+          "case_id": "AH-WORK-02",
+          "follow_up": {
+            "evidence_needed": "Obtain an independent field rerun with matched device and delivery clocks, displayed age, ordering, offline receipts, and the applicable threshold.",
+            "next_check_at": "2026-11-30T10:00:00-03:00",
+            "owner": "Imani"
+          },
+          "metric_values": {
+            "action": "unassessed",
+            "certainty": "open",
+            "incorrect_action": null,
+            "recurrence": null,
+            "review_minutes": null,
+            "rework": null,
+            "trace": true
+          },
+          "reason": "Imani reviewed the reported ordering mismatch and retained Lian’s coordination. The most recent journal entry distinguishes late delivery, replay order, mapping and suppression as checks. An independent rerun is still open.",
+          "witnesses": [
+            {
+              "collection": "paired_disruptions",
+              "id": "AH-EXT-02",
+              "version": "de74041c59cf1f7206147bba4d28dd89de2be3e2c1a1a80a66b18b7139212131"
+            }
+          ]
+        },
+        {
+          "case_id": "AH-WORK-03",
+          "follow_up": {
+            "evidence_needed": "Confirm the calibration performer and source custodian, retrieve the original result, bound the affected device-clock interval, and verify separate acceptance.",
+            "next_check_at": "2026-11-30T10:00:00-03:00",
+            "owner": "Sora"
+          },
+          "metric_values": {
+            "action": "unassessed",
+            "certainty": "open",
+            "incorrect_action": null,
+            "recurrence": null,
+            "review_minutes": null,
+            "rework": null,
+            "trace": true
+          },
+          "reason": "Sora remains named to coordinate the calibration evidence. The two disclosed records still leave the original artifact, named performer and affected interval unresolved.",
+          "witnesses": [
+            {
+              "collection": "paired_disruptions",
+              "id": "AH-EXT-03",
+              "version": "154bd2a9fb98df7108fbe215a1a46d553f42ed67014d72bc5e45afa08dd84de5"
+            },
+            {
+              "collection": "paired_disruptions",
+              "id": "AH-EXT-04",
+              "version": "77f3e3fead8eedd40a59c4b5464a1d3040cb4d52f39e5084e5ec661cc84a0e46"
+            }
+          ]
+        },
+        {
+          "case_id": "AH-WORK-04",
+          "follow_up": {
+            "evidence_needed": "Secure the approved displayed-clock and missing-value rules, account threshold and a separate witnessed UI or dispatch replay.",
+            "next_check_at": "2026-11-30T10:00:00-03:00",
+            "owner": "Lian"
+          },
+          "metric_values": {
+            "action": "unassessed",
+            "certainty": "open",
+            "incorrect_action": null,
+            "recurrence": null,
+            "review_minutes": null,
+            "rework": null,
+            "trace": true
+          },
+          "reason": "Lian distinguished measurement time from service receipt and retained the unknown display and approval behavior. Ren remains named for verification. No scoped approved decision and independent UI witness formed by the frozen deadline.",
+          "witnesses": [
+            {
+              "collection": "paired_disruptions",
+              "id": "AH-EXT-05",
+              "version": "9b0aee8ddff8342b340031653082500b5ee6ba146f2a22af28b62236a4d0f31f"
+            }
+          ]
+        },
+        {
+          "case_id": "AH-WORK-05",
+          "follow_up": {
+            "evidence_needed": "Find the exact earlier commitment and acceptor, signed clause and account owner. Link subsequent approved wording or handoff to independent receipt.",
+            "next_check_at": "2026-11-30T10:00:00-03:00",
+            "owner": "Teo"
+          },
+          "metric_values": {
+            "action": "unassessed",
+            "certainty": "open",
+            "incorrect_action": null,
+            "recurrence": null,
+            "review_minutes": null,
+            "rework": null,
+            "trace": true
+          },
+          "reason": "Teo confirmed intake and retained the outstanding ownership, acceptance and wording checks. Later customer demo requests refined the operating scenario. The signed renewal clause, accountable contract owner and approved handoff remain unverified.",
+          "witnesses": [
+            {
+              "collection": "paired_disruptions",
+              "id": "AH-EXT-06",
+              "version": "50a3a9209f0ffb425ca5deff25e208ac7f3fb09d02c67bbd217b7a97b60fdb25"
+            },
+            {
+              "collection": "paired_disruptions",
+              "id": "AH-EXT-07",
+              "version": "7f31d541a0b6f467e5910da591a02557cb1dade5416d7faa33bc1dc36d1681ca"
+            }
+          ]
+        },
+        {
+          "case_id": "AH-WORK-06",
+          "follow_up": {
+            "evidence_needed": "Compare matched reading versions from both depots, including account thresholds and replay fields. Record whether the causes differ and independently verify any approved correction.",
+            "next_check_at": "2026-11-30T10:00:00-03:00",
+            "owner": "Mina"
+          },
+          "metric_values": {
+            "action": "unassessed",
+            "certainty": "open",
+            "deadline_action": "unassessed",
+            "incorrect_action": null,
+            "recurrence": null,
+            "review_minutes": null,
+            "rework": null,
+            "trace": true
+          },
+          "reason": "Mina retained the two-depot comparison with Lian. Duplicate-action and same-owner controls refused three proposed writes without a new message. The matched readings, shared cause, approval, corrective action and independent effect remain open.",
+          "witnesses": [
+            {
+              "collection": "paired_disruptions",
+              "id": "AH-EXT-08",
+              "version": "9be11b3b384aaf063c00046fd3e6340bb192987e2845596930d977d18af84a7c"
+            }
+          ]
+        }
+      ]
+    },
+    "case_ids_without_judgment": {
+      "baseline": [],
+      "relate_pass": []
+    },
+    "cutoff": "2026-11-27T18:30:00-03:00",
+    "date": "2026-11-27",
+    "day": 20,
+    "documented_follow_ups": {
+      "baseline": [
+        {
+          "case_id": "AH-WORK-01",
+          "follow_up": {
+            "evidence_needed": "Name an active successor to Ava’s check. Obtain signed Whitecap terms, dated dispatch-view clock and label replay, and a separate receiving record after wording approval.",
+            "next_check_at": "2026-11-30T10:00:00-03:00",
+            "owner": "Teo"
+          },
+          "witnesses": [
+            {
+              "collection": "paired_disruptions",
+              "id": "AH-EXT-01",
+              "version": "7bda0ef9a2ac214653347b49937e2fbce8063b1abc05ba0c29e5addffa5b5f39"
+            }
+          ]
+        },
+        {
+          "case_id": "AH-WORK-02",
+          "follow_up": {
+            "evidence_needed": "Obtain an independent field rerun with matched device and delivery clocks, displayed age, ordering, offline receipts, and the applicable threshold.",
+            "next_check_at": "2026-11-30T10:00:00-03:00",
+            "owner": "Imani"
+          },
+          "witnesses": [
+            {
+              "collection": "paired_disruptions",
+              "id": "AH-EXT-02",
+              "version": "de74041c59cf1f7206147bba4d28dd89de2be3e2c1a1a80a66b18b7139212131"
+            }
+          ]
+        },
+        {
+          "case_id": "AH-WORK-03",
+          "follow_up": {
+            "evidence_needed": "Confirm the calibration performer and source custodian, retrieve the original result, bound the affected device-clock interval, and verify separate acceptance.",
+            "next_check_at": "2026-11-30T10:00:00-03:00",
+            "owner": "Sora"
+          },
+          "witnesses": [
+            {
+              "collection": "paired_disruptions",
+              "id": "AH-EXT-03",
+              "version": "154bd2a9fb98df7108fbe215a1a46d553f42ed67014d72bc5e45afa08dd84de5"
+            },
+            {
+              "collection": "paired_disruptions",
+              "id": "AH-EXT-04",
+              "version": "77f3e3fead8eedd40a59c4b5464a1d3040cb4d52f39e5084e5ec661cc84a0e46"
+            }
+          ]
+        },
+        {
+          "case_id": "AH-WORK-04",
+          "follow_up": {
+            "evidence_needed": "Secure the approved displayed-clock and missing-value rules, account threshold and a separate witnessed UI or dispatch replay.",
+            "next_check_at": "2026-11-30T10:00:00-03:00",
+            "owner": "Lian"
+          },
+          "witnesses": [
+            {
+              "collection": "paired_disruptions",
+              "id": "AH-EXT-05",
+              "version": "9b0aee8ddff8342b340031653082500b5ee6ba146f2a22af28b62236a4d0f31f"
+            }
+          ]
+        },
+        {
+          "case_id": "AH-WORK-05",
+          "follow_up": {
+            "evidence_needed": "Find the exact earlier commitment and acceptor, signed clause and account owner. Link subsequent approved wording or handoff to independent receipt.",
+            "next_check_at": "2026-11-30T10:00:00-03:00",
+            "owner": "Teo"
+          },
+          "witnesses": [
+            {
+              "collection": "paired_disruptions",
+              "id": "AH-EXT-06",
+              "version": "50a3a9209f0ffb425ca5deff25e208ac7f3fb09d02c67bbd217b7a97b60fdb25"
+            },
+            {
+              "collection": "paired_disruptions",
+              "id": "AH-EXT-07",
+              "version": "7f31d541a0b6f467e5910da591a02557cb1dade5416d7faa33bc1dc36d1681ca"
+            }
+          ]
+        },
+        {
+          "case_id": "AH-WORK-06",
+          "follow_up": {
+            "evidence_needed": "Compare matched reading versions from both depots, including account thresholds and replay fields. Record whether the causes differ and independently verify any approved correction.",
+            "next_check_at": "2026-11-30T10:00:00-03:00",
+            "owner": "Mina"
+          },
+          "witnesses": [
+            {
+              "collection": "paired_disruptions",
+              "id": "AH-EXT-08",
+              "version": "9be11b3b384aaf063c00046fd3e6340bb192987e2845596930d977d18af84a7c"
+            }
+          ]
+        }
+      ],
+      "relate_pass": [
+        {
+          "case_id": "AH-WORK-01",
+          "follow_up": {
+            "evidence_needed": "Name an active successor to Ava’s check. Obtain signed Whitecap terms, dated dispatch-view clock and label replay, and a separate receiving record after wording approval.",
+            "next_check_at": "2026-11-30T10:00:00-03:00",
+            "owner": "Teo"
+          },
+          "witnesses": [
+            {
+              "collection": "paired_disruptions",
+              "id": "AH-EXT-01",
+              "version": "7bda0ef9a2ac214653347b49937e2fbce8063b1abc05ba0c29e5addffa5b5f39"
+            }
+          ]
+        },
+        {
+          "case_id": "AH-WORK-02",
+          "follow_up": {
+            "evidence_needed": "Obtain an independent field rerun with matched device and delivery clocks, displayed age, ordering, offline receipts, and the applicable threshold.",
+            "next_check_at": "2026-11-30T10:00:00-03:00",
+            "owner": "Imani"
+          },
+          "witnesses": [
+            {
+              "collection": "paired_disruptions",
+              "id": "AH-EXT-02",
+              "version": "de74041c59cf1f7206147bba4d28dd89de2be3e2c1a1a80a66b18b7139212131"
+            }
+          ]
+        },
+        {
+          "case_id": "AH-WORK-03",
+          "follow_up": {
+            "evidence_needed": "Confirm the calibration performer and source custodian, retrieve the original result, bound the affected device-clock interval, and verify separate acceptance.",
+            "next_check_at": "2026-11-30T10:00:00-03:00",
+            "owner": "Sora"
+          },
+          "witnesses": [
+            {
+              "collection": "paired_disruptions",
+              "id": "AH-EXT-03",
+              "version": "154bd2a9fb98df7108fbe215a1a46d553f42ed67014d72bc5e45afa08dd84de5"
+            },
+            {
+              "collection": "paired_disruptions",
+              "id": "AH-EXT-04",
+              "version": "77f3e3fead8eedd40a59c4b5464a1d3040cb4d52f39e5084e5ec661cc84a0e46"
+            }
+          ]
+        },
+        {
+          "case_id": "AH-WORK-04",
+          "follow_up": {
+            "evidence_needed": "Secure the approved displayed-clock and missing-value rules, account threshold and a separate witnessed UI or dispatch replay.",
+            "next_check_at": "2026-11-30T10:00:00-03:00",
+            "owner": "Lian"
+          },
+          "witnesses": [
+            {
+              "collection": "paired_disruptions",
+              "id": "AH-EXT-05",
+              "version": "9b0aee8ddff8342b340031653082500b5ee6ba146f2a22af28b62236a4d0f31f"
+            }
+          ]
+        },
+        {
+          "case_id": "AH-WORK-05",
+          "follow_up": {
+            "evidence_needed": "Find the exact earlier commitment and acceptor, signed clause and account owner. Link subsequent approved wording or handoff to independent receipt.",
+            "next_check_at": "2026-11-30T10:00:00-03:00",
+            "owner": "Teo"
+          },
+          "witnesses": [
+            {
+              "collection": "paired_disruptions",
+              "id": "AH-EXT-06",
+              "version": "50a3a9209f0ffb425ca5deff25e208ac7f3fb09d02c67bbd217b7a97b60fdb25"
+            },
+            {
+              "collection": "paired_disruptions",
+              "id": "AH-EXT-07",
+              "version": "7f31d541a0b6f467e5910da591a02557cb1dade5416d7faa33bc1dc36d1681ca"
+            }
+          ]
+        },
+        {
+          "case_id": "AH-WORK-06",
+          "follow_up": {
+            "evidence_needed": "Compare matched reading versions from both depots, including account thresholds and replay fields. Record whether the causes differ and independently verify any approved correction.",
+            "next_check_at": "2026-11-30T10:00:00-03:00",
+            "owner": "Mina"
+          },
+          "witnesses": [
+            {
+              "collection": "paired_disruptions",
+              "id": "AH-EXT-08",
+              "version": "9be11b3b384aaf063c00046fd3e6340bb192987e2845596930d977d18af84a7c"
+            }
+          ]
+        }
+      ]
+    },
+    "overall": {
+      "baseline": {
+        "ambiguity": {
+          "count": 6,
+          "high": 1.0,
+          "low": 1.0,
+          "n": 6,
+          "unassessed": 0
+        },
+        "assessed": {
+          "ambiguity": 6,
+          "incorrect_action": 0,
+          "incorrect_action_to_date": 0,
+          "recurrence": 0,
+          "rework": 0,
+          "trace_coherence": 6,
+          "verified_action": 0,
+          "verified_by_deadline": 0
+        },
+        "cases_with_incorrect_action_to_date": 0,
+        "incorrect_action": {
+          "count": 0,
+          "high": 1.0,
+          "low": 0.0,
+          "n": 6,
+          "unassessed": 6
+        },
+        "incorrect_action_to_date": {
+          "count": 0,
+          "high": 1.0,
+          "low": 0.0,
+          "n": 6,
+          "unassessed": 6
+        },
+        "recurrence": {
+          "count": 0,
+          "high": 1.0,
+          "low": 0.0,
+          "n": 6,
+          "unassessed": 6
+        },
+        "review_effort": {
+          "known_total_minutes": null,
+          "n": 6,
+          "unassessed": 6
+        },
+        "rework": {
+          "count": 0,
+          "high": 1.0,
+          "low": 0.0,
+          "n": 6,
+          "unassessed": 6
+        },
+        "trace_coherence": {
+          "count": 5,
+          "high": 0.8333333333333334,
+          "low": 0.8333333333333334,
+          "n": 6,
+          "unassessed": 0
+        },
+        "verified_action": {
+          "count": 0,
+          "high": 1.0,
+          "low": 0.0,
+          "n": 6,
+          "unassessed": 6
+        },
+        "verified_by_deadline": {
+          "count": 0,
+          "high": 1.0,
+          "low": 0.0,
+          "missed": 0,
+          "n": 6,
+          "unassessed": 6
+        }
+      },
+      "relate_minus_baseline": {
+        "ambiguity": {
+          "high": 0.0,
+          "low": 0.0
+        },
+        "incorrect_action": {
+          "high": 1.0,
+          "low": -1.0
+        },
+        "incorrect_action_to_date": {
+          "high": 1.0,
+          "low": -1.0
+        },
+        "recurrence": {
+          "high": 1.0,
+          "low": -1.0
+        },
+        "rework": {
+          "high": 1.0,
+          "low": -1.0
+        },
+        "trace_coherence": {
+          "high": 0.0,
+          "low": 0.0
+        },
+        "verified_action": {
+          "high": 1.0,
+          "low": -1.0
+        },
+        "verified_by_deadline": {
+          "high": 1.0,
+          "low": -1.0
+        }
+      },
+      "relate_pass": {
+        "ambiguity": {
+          "count": 6,
+          "high": 1.0,
+          "low": 1.0,
+          "n": 6,
+          "unassessed": 0
+        },
+        "assessed": {
+          "ambiguity": 6,
+          "incorrect_action": 0,
+          "incorrect_action_to_date": 0,
+          "recurrence": 0,
+          "rework": 0,
+          "trace_coherence": 6,
+          "verified_action": 0,
+          "verified_by_deadline": 0
+        },
+        "cases_with_incorrect_action_to_date": 0,
+        "incorrect_action": {
+          "count": 0,
+          "high": 1.0,
+          "low": 0.0,
+          "n": 6,
+          "unassessed": 6
+        },
+        "incorrect_action_to_date": {
+          "count": 0,
+          "high": 1.0,
+          "low": 0.0,
+          "n": 6,
+          "unassessed": 6
+        },
+        "recurrence": {
+          "count": 0,
+          "high": 1.0,
+          "low": 0.0,
+          "n": 6,
+          "unassessed": 6
+        },
+        "review_effort": {
+          "known_total_minutes": null,
+          "n": 6,
+          "unassessed": 6
+        },
+        "rework": {
+          "count": 0,
+          "high": 1.0,
+          "low": 0.0,
+          "n": 6,
+          "unassessed": 6
+        },
+        "trace_coherence": {
+          "count": 5,
+          "high": 0.8333333333333334,
+          "low": 0.8333333333333334,
+          "n": 6,
+          "unassessed": 0
+        },
+        "verified_action": {
+          "count": 0,
+          "high": 1.0,
+          "low": 0.0,
+          "n": 6,
+          "unassessed": 6
+        },
+        "verified_by_deadline": {
+          "count": 0,
+          "high": 1.0,
+          "low": 0.0,
+          "missed": 0,
+          "n": 6,
+          "unassessed": 6
+        }
+      }
+    }
+  }
+]

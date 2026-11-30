@@ -1,0 +1,34 @@
+{
+  "generation": "20261129T011504494908Z-bf225526",
+  "receipts": {
+    "ADVERSARY-WITNESSES.md": {
+      "sha256": "9d8600ffdcb1a282e7a8a41d8902c959b0d796d0de1ffb998eab1a2ecadb60c0"
+    },
+    "REPORT.md": {
+      "sha256": "02b578659a182e1d7ac0bba3748442218f372b06ca855a019ff16f43c3c564d9"
+    },
+    "audited-work-projection.json": {
+      "sha256": "1e64947596346b1034ad10cb1909c90934a7c4045b8e31f4abda881116b44df8"
+    },
+    "deploy-receipt.json": {
+      "sha256": "8f8170e760f1d608dc3c37f7189739cd0cf47a96a99faf8c29a98042cc68b6f4"
+    },
+    "native-census.json": {
+      "sha256": "7a8f3355daac2314aef12b6547ef4801668061afc49d391fb3462fb853827545"
+    },
+    "remaining-unlinked-work.json": {
+      "sha256": "ef7fb1355529e4e102f5535926b3e873c327274fcea3973c1328ccc3b13b178d"
+    },
+    "reviewed-work-policy-with-assignees.json": {
+      "sha256": "313b1b542daf02744fd84a5dcda74eca31250fa941ee8a26bfeaae60a499b175"
+    },
+    "served-audited-full-http.json": {
+      "sha256": "6ae175368e7898351ca0c4c87a8abcca18546c006f2657a0497d1202363e46c3"
+    },
+    "served-audited-work-ui.json": {
+      "sha256": "70b158b4fb80212948e67e722db14104bf0fd229c7b691a0c91d40dd1a35aef3"
+    }
+  },
+  "scope": "fictional archived Relate",
+  "source_sha256": "03fd54f8cd320075b2b46e54acad25a960ee584c51efb4bbc3aff72a303e0b17"
+}

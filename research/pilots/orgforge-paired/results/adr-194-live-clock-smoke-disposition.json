@@ -1,0 +1,22 @@
+{
+  "execution_review": {
+    "reason": "The signed-in cloud route would transmit prompts and usage data without verified non-retention and non-training guarantees.",
+    "source": "automatic platform review",
+    "status": "rejected"
+  },
+  "format": "adr-194-live-clock-smoke-disposition-v1",
+  "launch_started": false,
+  "local_preflight": {
+    "matched_case_blocks": 2,
+    "provider_sessions": 0,
+    "scripted_receiver_sessions": 4
+  },
+  "manifest_sha256": "7d095c8737c5b81f09ecc65eb611b336e5c1ef8339565ed3f46c08ca0be4ed55",
+  "operator_authority": "standing user direction for Coherence Engine runs",
+  "provider_sessions": 0,
+  "requested_route": {
+    "effort": "low",
+    "model": "gpt-6.2-sol",
+    "route": "signed-in ChatGPT"
+  }
+}

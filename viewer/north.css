@@ -21,6 +21,7 @@
 }
 
 .north-header p, .north-context p, .north-watch p, .ask-controls p { margin: 0; }
+.north-header .brand-detail { color: #c9e8e1; }
 .north-model { color: #c9e8e1; font-weight: 650; font-size: .875rem; }
 .north-main { padding: clamp(1rem, 5vw, 4rem); padding-top: clamp(1.6rem, 4vw, 3rem); }
 .north-main h1 { margin: 0 0 1rem; font: 500 clamp(2.6rem, 6vw, 4.2rem)/1.05 Georgia, serif; }

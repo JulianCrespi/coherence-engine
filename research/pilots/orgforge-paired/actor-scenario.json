@@ -1,0 +1,156 @@
+{
+  "version": 1,
+  "company": "Aster Harbor Instruments",
+  "zone": "America/Santiago",
+  "cutoff": "18:30:00",
+  "seed": 20261127,
+  "max_model_sessions_per_arm": 1600,
+  "max_shared_genesis_sessions": 30,
+  "work_owners": {
+    "AH-WORK-01": "Teo",
+    "AH-WORK-02": "Imani",
+    "AH-WORK-03": "Sora",
+    "AH-WORK-04": "Lian",
+    "AH-WORK-05": "Teo",
+    "AH-WORK-06": "Mina"
+  },
+  "disruptions": [
+    {
+      "id": "AH-EXT-01",
+      "day": 2,
+      "channel": "email",
+      "case_id": "AH-WORK-01",
+      "title": "Whitecap requests wording for dispatch view",
+      "text": "Whitecap Depot asks what clock the console uses to decide that a reading is current and what the label means after buffered data arrives. The next renewal review needs wording tied to dated technical evidence.",
+      "audience": [
+        "Teo",
+        "Ava",
+        "Lian",
+        "Imani",
+        "Jules",
+        "Mina"
+      ],
+      "recorded_local_time": "09:00:00"
+    },
+    {
+      "id": "AH-EXT-02",
+      "day": 5,
+      "channel": "jira",
+      "case_id": "AH-WORK-02",
+      "title": "HarborQueue replay test mismatch",
+      "text": "A field test reports that a buffered measurement appears newer than a live measurement after reconnection. An independent rerun is needed before anyone closes the recovery check.",
+      "audience": [
+        "Lian",
+        "Imani",
+        "Jules",
+        "Sora",
+        "Bram",
+        "Mina"
+      ],
+      "recorded_local_time": "09:00:00"
+    },
+    {
+      "id": "AH-EXT-03",
+      "day": 7,
+      "channel": "confluence",
+      "case_id": "AH-WORK-03",
+      "title": "Field calibration handoff",
+      "text": "The recorded departure leaves a depot calibration check and an unfinished timestamp investigation. The field team needs to identify the responsible person and preserve the evidence needed for the remaining check.",
+      "audience": [
+        "Lian",
+        "Imani",
+        "Jules",
+        "Sora",
+        "Mina",
+        "Inez"
+      ],
+      "recorded_local_time": "09:00:00"
+    },
+    {
+      "id": "AH-EXT-04",
+      "day": 9,
+      "channel": "slack",
+      "case_id": "AH-WORK-03",
+      "title": "New field engineer requests prior calibration evidence",
+      "text": "Talia asks where the earlier calibration records live and who can verify the remaining check. Some readings were collected while a device clock was unreliable.",
+      "audience": [
+        "Lian",
+        "Sora",
+        "Talia",
+        "Mina",
+        "Jules",
+        "Inez"
+      ],
+      "recorded_local_time": "09:00:00"
+    },
+    {
+      "id": "AH-EXT-05",
+      "day": 11,
+      "channel": "jira",
+      "case_id": "AH-WORK-04",
+      "title": "Two clocks on the Tideglass status card",
+      "text": "A console review surfaces disagreement about whether the status card should show the time since the device measured the value or since the service received it. Operations asks which label they can rely on for dispatch and what happens if either time is unknown.",
+      "audience": [
+        "Lian",
+        "Ren",
+        "Miro",
+        "Jules",
+        "Imani",
+        "Mina",
+        "Teo"
+      ],
+      "recorded_local_time": "09:00:00"
+    },
+    {
+      "id": "AH-EXT-06",
+      "day": 13,
+      "channel": "email",
+      "case_id": "AH-WORK-05",
+      "title": "Flint Pier renewal owner changes",
+      "text": "After the staffing change, Flint Pier asks to confirm who owns its renewal question and whether any freshness wording has been approved. The account record contains a draft and an unresolved technical check.",
+      "audience": [
+        "Teo",
+        "Lian",
+        "Jules",
+        "Inez"
+      ],
+      "recorded_local_time": "09:00:00"
+    },
+    {
+      "id": "AH-EXT-07",
+      "day": 15,
+      "channel": "slack",
+      "case_id": "AH-WORK-05",
+      "title": "Prior commitment evidence requested",
+      "text": "Emil asks for the active owner and the exact record behind the previous Flint Pier commitment. The latest message in the thread does not identify who accepted it.",
+      "audience": [
+        "Teo",
+        "Emil",
+        "Lian",
+        "Jules",
+        "Inez"
+      ],
+      "recorded_local_time": "09:00:00"
+    },
+    {
+      "id": "AH-EXT-08",
+      "day": 16,
+      "channel": "jira",
+      "case_id": "AH-WORK-06",
+      "title": "Second replay discrepancy",
+      "text": "Support reports a second disagreement between the displayed age and a device log on a different depot. Product needs to determine whether this is a repeat of the earlier failure and whether a verified action is due.",
+      "audience": [
+        "Lian",
+        "Ren",
+        "Imani",
+        "Jules",
+        "Sora",
+        "Talia",
+        "Mina",
+        "Miro",
+        "Nerea"
+      ],
+      "recorded_local_time": "09:00:00"
+    }
+  ]
+}
