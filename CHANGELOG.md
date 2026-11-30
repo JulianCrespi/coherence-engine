@@ -3,6 +3,15 @@
 Dates mark completed work and verified research milestones. This
 repository is the working home for the prototype and Aster Harbor research.
 
+## 2026-11-30
+
+- Published the [independent review](docs/hackathon-review/README.md),
+  [12-entry field comparison](docs/hackathon-review/FIELD.md), and reproducible
+  test of the North decision with a missing relationship or withheld approval.
+- Prioritized the judge-facing North workflow, first-time user testing, and
+  recipient-side verification. The review estimates and future study targets
+  remain distinct from measured outcomes.
+
 ## 2026-11-29
 
 ### Project update and next studies

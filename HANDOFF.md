@@ -37,11 +37,16 @@ Tideglass. Discovery breadth remains an open question.
 
 ## Next work
 
-1. **Rehearse the demo with a first-time viewer.** Run the three scenes
-   from the public README. Ask the viewer to recall the changed term,
-   the one approved repair, how delivery was verified, and the open
-   Product trial. Revise any missed beat and verify a fresh replay.
-   [Storyboard](docs/DEMO.md)
+1. **Implement the North judge path.** Start with the
+   [judge review, build order, and film plan](docs/hackathon-review/README.md).
+   Run the [three-case check](docs/hackathon-review/verify_north_decision.py)
+   from the repository root. Surface the missing rename relationship and
+   withheld approval in the viewer. Pin both source passages. Lead the
+   judge to the separate North inbox and South's unchanged schedule.
+   Then test an unfamiliar job name with first-time users, simplify the
+   quickstart, and record the shorter film. Product remains supporting
+   material. The original [three-scene storyboard](docs/DEMO.md) records
+   the earlier cut. Licensing is on hold by the owner's direction.
 2. **Test exact evidence delivery through the existing handoff.** Only one
    of four receivers opened the exact record in the clock smoke test.
    Neither labeled view was opened. Check the normal receiver path, then

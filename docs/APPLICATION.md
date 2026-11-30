@@ -10,6 +10,10 @@ separate simulated inbox. [Public walkthrough](../README.md#run-the-judge-walkth
 
 ## Devpost project record
 
+The [judge review](hackathon-review/README.md) records the November 29
+eligibility and access checks, the proposed entry scope, and submission
+checklist. Licensing is on hold as of November 30.
+
 Julián supplied the project intro. Use these values for the entry's additional information. Final submission remains a separate decision.
 
 | Field | Value |

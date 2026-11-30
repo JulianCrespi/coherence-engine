@@ -9,6 +9,10 @@ Aster Harbor Instruments is the fictional company featured in the public demo an
 
 ## Project status
 
+The [judge review and implementation plan](docs/hackathon-review/README.md)
+records the November 29 clean run, the three North decision checks, and a
+comparison with [12 other entries](docs/hackathon-review/FIELD.md).
+
 The recorded walkthrough is ready to run locally. It shows a new Delivery
 lead recovering a handoff, Operations approving a scheduler repair, and a
 simulated inbox independently verifying delivery. The public research
@@ -20,7 +24,8 @@ search and 4 of 6 with Relate plus the Coherence Pass. Three outcomes
 remain unassessed. The study leaves comparative benefit open.
 [Study results](research/RESULTS.md)
 
-The demo track's next priority is a first-time viewer rehearsal. For
+The demo track's next priority is to expose the missing-relationship and
+withheld-approval cases, then rehearse the North decision with first-time users. For
 research, first test whether receivers reach the exact source record,
 then test clock labels and cross-team discovery with matched inputs.
 [Priorities and next actions](HANDOFF.md#next-work)
