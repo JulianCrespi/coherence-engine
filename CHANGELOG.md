@@ -11,6 +11,7 @@ repository is the working home for the prototype and Aster Harbor research.
 - Packaged the Aster Harbor Instruments archive, viewer, and documented study
   records. Added the archive data needed for the CEO reader.
 - Standardized the demo company and customer-site names across the public docs.
+- Updated the evaluator dependency to PyMongo 4.18.3.
 
 ### Project workspace
 
