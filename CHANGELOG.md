@@ -7,6 +7,9 @@ repository is the working home for the prototype and Aster Harbor research.
 
 ### Project update and next studies
 
+- Queued the matched offline receiver-delivery check. Start by inspecting
+  the normal handoff and use native receipts to verify any removed lookup.
+
 - Added the current project status to the README and prioritized first-time
   demo rehearsal, receiver evidence delivery, and executive discovery.
 - Added ready-to-paste hackathon copy and synchronized the session guide

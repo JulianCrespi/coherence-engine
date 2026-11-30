@@ -8,7 +8,13 @@ diagnosis or running a receiver replay.
 
 ## Receiver evidence delivery
 
-Start with a matched offline test of one delivery change. Keep the case,
+Inspect the normal receiver path first. If the handoff already supplies
+the exact authorized readback, record the duplicate proposal and stop.
+Otherwise compare the separate lookup with the same readback delivered in
+the existing handoff. Count actual required actions by role and check for
+extra preparation or verification work.
+
+Use a matched offline test of this delivery change. Keep the case,
 native record and version, actor permissions, response budget, cutoff,
 clock labels, and decision gate fixed. Score exposure only when a
 successful tool response returns the exact readback at the admitted

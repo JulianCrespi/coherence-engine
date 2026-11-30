@@ -42,11 +42,11 @@ Tideglass. Discovery breadth remains an open question.
    the one approved repair, how delivery was verified, and the open
    Product trial. Revise any missed beat and verify a fresh replay.
    [Storyboard](docs/DEMO.md)
-2. **Test whether receivers reach the evidence.** Only one of four
-   receivers opened the exact record in the clock smoke test. Neither
-   labeled view was opened. Qualify a matched delivery change before
-   testing interpretation. Hold the case, source, permissions, clock
-   labels, budget, and cutoff fixed during the delivery comparison.
+2. **Test exact evidence delivery through the existing handoff.** Only one
+   of four receivers opened the exact record in the clock smoke test.
+   Neither labeled view was opened. Check the normal receiver path, then
+   test whether the existing handoff can supply the same authorized
+   record and remove a separate lookup. The offline comparison is queued.
    [Receiver protocol](research/VALIDATION_ROADMAP.md#receiver-evidence-delivery)
 3. **Test executive discovery breadth.** Freeze distinct admitted
    opportunities across Commercial, Engineering, and Product. Include
