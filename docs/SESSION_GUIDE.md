@@ -8,6 +8,14 @@ The public repository is the working home for Aster Harbor Instruments and Coher
 2. Make demo and research changes in that repository. Use its [research workspace](https://github.com/JulianCrespi/coherence-engine/tree/main/research) for new studies and its changelog for shipped work. Aster Harbor Instruments is the fictional company. North and South are its customer sites in the demo.
 3. Use the [public decisions](decisions/ADR-192-coherence-engine-session-governance.md) and [evidence index](../research/evidence/README.md) for authority and observations.
 
+## Keep project sources current
+
+Amend project decisions under [decisions](decisions/ADR-192-coherence-engine-session-governance.md).
+Update the README and checkpoint when project status or priorities change.
+When propagating changes into Daydreamer, keep the existing memory and ADR
+identities and record the public evidence URL. Verify the public destination
+and the local redirect before closing the session.
+
 ## Choose the work and its proof
 
 - **Demo or implementation.** Preserve the distinction among the proposed repair, Stan's approval, and the simulated inbox receipt. Verify the affected role, cutoff, and evidence. For scene work, read the [storyboard](DEMO.md) and keep the timed cut and earlier rehearsal receipts.

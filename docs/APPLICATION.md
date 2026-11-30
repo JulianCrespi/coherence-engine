@@ -22,6 +22,23 @@ Julián supplied the project intro. Use these values for the entry's additional 
 
 The [proprietary evaluation license](https://github.com/JulianCrespi/coherence-engine/blob/main/LICENSE) gives organizers and judges permission to run the code for the competition. A written eligibility ruling from Neo4j remains open. [Current handoff](../HANDOFF.md) · [Official rules](https://relate.devpost.com/rules)
 
+## Hackathon project update
+
+Coherence Engine now has a runnable demo set at Aster Harbor Instruments,
+a fictional company with two customer sites. When a signed amendment cuts
+North's notification deadline from 48 to 24 hours, a new Delivery lead's
+agent uses Relate to recover the handoff and trace the change to a renamed
+scheduler job. Operations approves the repair, and a separate simulated
+inbox verifies delivery. A fresh Product session also surfaces a trial
+proposal from evidence across teams.
+
+The public repository includes the recorded walkthrough, a runnable
+four-week simulation archive, and the evaluator we use to check where
+decision evidence breaks down. The walkthrough runs without a model
+account. Next, we’re rehearsing with first-time viewers and testing
+whether changing how evidence reaches a receiver improves readback.
+[Public repository](https://github.com/JulianCrespi/coherence-engine)
+
 ## Original proposal and rehearsal plan
 
 This dated material records the November 23 proposal under its working

@@ -6,6 +6,23 @@ actor inputs. Preserve the original decision and grade when adding a
 diagnosis or running a receiver replay.
 [Observed results](README.md#observed-results)
 
+## Receiver evidence delivery
+
+Start with a matched offline test of one delivery change. Keep the case,
+native record and version, actor permissions, response budget, cutoff,
+clock labels, and decision gate fixed. Score exposure only when a
+successful tool response returns the exact readback at the admitted
+cutoff. Retain denied or missing reads. Record the decision and any
+independently verified effect as separate outcomes.
+
+If both conditions deliver the evidence, use a fresh matched comparison
+to test clock interpretation. Include cases where measurement and
+receipt order agree and where they differ. Score the reported clock as
+well as the resulting order.
+[Clock smoke result](pilots/orgforge-paired/results/adr-194-live-clock-smoke-result.json)
+
+## Remaining comparisons
+
 | Question | Next comparison |
 | --- | --- |
 | Does explicit clock labeling help a receiver interpret evidence? | Measure evidence delivery first. Hold values, row order, source, tools, budget, and cutoff fixed. Compare original and explicit labels in independent reversed and concordant clock blocks. Score the clock the receiver actually applies. |

@@ -20,20 +20,44 @@ qualification verified 24 on-time and 12 late effects, two terminal
 declines, and 32 negative controls without model calls.
 [Research and verification](research/README.md)
 
+## What the studies establish
+
+Record search verified 5 of 6 effects on time in the sealed 20-day pair.
+Relate plus the Coherence Pass verified 4 of 6. Three effects remain
+unassessed. The receiver replay and the four-session clock-label smoke
+test have separate records. Comparative benefit remains open.
+[Paired study and receiver readout](research/RESULTS.md)
+
+The packaged archive viewer verified all 20 daily checkpoints and opened
+the audited business graph and stored vectors. The CEO reader passed its
+read-only cutoff checks. Both historical executive briefs centered on
+Tideglass. Discovery breadth remains an open question.
+[Archive and viewer](research/archive/README.md) ·
+[CEO readout](research/pilots/aster-harbor-ceo/README.md)
+
 ## Next work
 
-- Investigate receiver evidence delivery. In the four-session clock
-  smoke test, only one receiver opened the exact record. Both labeled
-  views went unopened. Keep access and interpretation as separate
-  outcomes in the next test.
-- Freeze distinct executive discovery opportunities across Commercial,
-  Engineering, and Product. The two archive briefs both focused on
-  Tideglass. Include matched leads with different downstream capacity.
-  Track discovery, readiness, approval, and verified effect separately.
-- Run separate comparisons for graph retrieval and the Coherence Pass.
-  Hold the other mechanism fixed in each comparison.
+1. **Rehearse the demo with a first-time viewer.** Run the three scenes
+   from the public README. Ask the viewer to recall the changed term,
+   the one approved repair, how delivery was verified, and the open
+   Product trial. Revise any missed beat and verify a fresh replay.
+   [Storyboard](docs/DEMO.md)
+2. **Test whether receivers reach the evidence.** Only one of four
+   receivers opened the exact record in the clock smoke test. Neither
+   labeled view was opened. Qualify a matched delivery change before
+   testing interpretation. Hold the case, source, permissions, clock
+   labels, budget, and cutoff fixed during the delivery comparison.
+   [Receiver protocol](research/VALIDATION_ROADMAP.md#receiver-evidence-delivery)
+3. **Test executive discovery breadth.** Freeze distinct admitted
+   opportunities across Commercial, Engineering, and Product. Include
+   duplicate, inaccessible, and unresolved controls. Score unique
+   discoveries, readiness, approvals, verified effects, and person-time
+   separately. [Discovery protocol](research/VALIDATION_ROADMAP.md)
 
-The public repository also contains the graph archive, viewer, design
-records, and documented run evidence. The CEO reader opens the bundled
-archive at the recorded cutoffs. [Documentation index](docs/README.md) ·
-[Archive and viewer](research/archive/README.md) · [Evidence index](research/evidence/README.md)
+Then compare graph retrieval and the Coherence Pass in separate trials.
+Hold the other mechanism fixed. Preserve the sealed scores and keep the
+expected answer outside actor inputs. [Evaluation decision](docs/decisions/ADR-194-coherence-engine-evidence-evaluation.md)
+
+The [documentation index](docs/README.md) leads to design and submission
+materials. The [evidence index](research/evidence/README.md) links to the
+source receipts and exact-copy or public-projection hashes.

@@ -7,6 +7,24 @@
 Aster Harbor Instruments is the fictional company featured in the public demo and research. North and South are its two customer sites in the demo. See the
 [project checkpoint](HANDOFF.md) for ongoing work. The [documentation index](docs/README.md) covers the design, decisions, and research evidence.
 
+## Project status
+
+The recorded walkthrough is ready to run locally. It shows a new Delivery
+lead recovering a handoff, Operations approving a scheduler repair, and a
+simulated inbox independently verifying delivery. The public research
+workspace includes the paired evaluator, its receipts, and a runnable
+four-week archive.
+
+The 20-day synthetic pair verified 5 of 6 on-time effects with record
+search and 4 of 6 with Relate plus the Coherence Pass. Three outcomes
+remain unassessed. The study leaves comparative benefit open.
+[Study results](research/RESULTS.md)
+
+The demo track's next priority is a first-time viewer rehearsal. For
+research, first test whether receivers reach the exact source record,
+then test clock labels and cross-team discovery with matched inputs.
+[Priorities and next actions](HANDOFF.md#next-work)
+
 ## Vision
 
 What if an organization could learn from its own experience?

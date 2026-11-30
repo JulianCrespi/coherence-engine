@@ -5,6 +5,13 @@ repository is the working home for the prototype and Aster Harbor research.
 
 ## 2026-11-29
 
+### Project update and next studies
+
+- Added the current project status to the README and prioritized first-time
+  demo rehearsal, receiver evidence delivery, and executive discovery.
+- Added ready-to-paste hackathon copy and synchronized the session guide
+  and decision routing.
+
 ### Public project documentation and evidence
 
 - Published the storyboard, specification, build record, and project decisions.

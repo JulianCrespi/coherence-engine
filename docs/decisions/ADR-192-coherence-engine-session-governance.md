@@ -21,7 +21,8 @@ Use one project skill, `coherence-engine`, to open and update the [public projec
 | Surface | Owns |
 | --- | --- |
 | [Public checkout](https://github.com/JulianCrespi/coherence-engine) | Executable app, synthetic fixtures, paired evaluator, research reports, checkpoint, contributor instructions, and license. Its [AGENTS.md](https://github.com/JulianCrespi/coherence-engine/blob/main/AGENTS.md) serves public contributors. |
-| [Daydreamer archive](../history/HANDOFF.md) | Historical receipts, build records, and branch references. |
+| [Historical archive](../history/HANDOFF.md) | Dated handoffs, build records, and branch references. |
+| Daydreamer ADR index | Local redirects to published decisions. The public project owns the editable ADRs. |
 | Daydreamer project record | Attributed facts and decisions with evidence pointers. Use the existing `Coherence Machine` record for the entry named Coherence Engine. |
 | Project skill | Reusable resume and wrap-up procedure. The Codex installation points to the canonical repo copy under ADR-168. |
 
@@ -69,7 +70,7 @@ public repository retains its evaluation license.
 | --- | --- |
 | [Agent Skills specification](https://agentskills.io/specification) | Name and description support discovery. Instructions load on activation. Discovery alone leaves an activation gap. |
 | [Anthropic's long-running harness experiments](https://www.anthropic.com/research/effective-harnesses-for-long-running-agents) | A progress file and Git history helped recover work in the tested harness. Apply that pattern to a scoped handoff and verify executable state. |
-| [Private build evidence](../BUILD.md#standalone-hackathon-package) | The public baseline passed 27 tests and reproduced 12 recorded calls. Live Ask Both and the rehearsal have separate receipts. |
+| [Build evidence](../BUILD.md#standalone-hackathon-package) | The public baseline passed 27 tests and reproduced 12 recorded calls. Live Ask Both and the rehearsal have separate receipts. |
 
 The public checkpoint and contributor instructions support returning sessions and new readers. Dated Daydreamer records preserve the earlier evidence.
 
@@ -88,3 +89,11 @@ branch owns the research readouts. The published CEO branch owns the reader.
 The receiver replay used separate one-run authorization for three fictional
 sessions. Requested follow-ups use the standing authority in this decision.
 [Project checkpoint](../history/HANDOFF.md)
+
+### Closure and source routing
+
+The project README, checkpoint, session guide, decisions, and evidence
+index live in the public repository. The installed skill routes to those
+files. Daydreamer keeps the same project and ADR identities. Its decision
+index files link to the public sources and its memory observations cite
+the public evidence and publication commit.
