@@ -1,0 +1,191 @@
+[
+  {
+    "user": "Imani",
+    "text": "We need a freshness escalation record that answers three questions on call. How old is the latest usable data, how sure are we, and who acts next? I\u2019d like a stream and scope, the last usable event time, when we checked it, and the freshness limit that applies. What would you need before calling it stale?",
+    "ts": "2026-11-23T12:03:00",
+    "date": "2026-11-23",
+    "thread_id": "slack_digital-hq_2026-11-23T12:03:00"
+  },
+  {
+    "user": "Jules",
+    "text": "I\u2019d record the last usable event time and the last ingest time separately. A replay can make ingest look active while the data stays old. We can derive age from the check time and attach the policy ID and version so responders can see which limit was crossed.",
+    "ts": "2026-11-23T12:07:00",
+    "date": "2026-11-23",
+    "thread_id": "slack_digital-hq_2026-11-23T12:03:00"
+  },
+  {
+    "user": "Talia",
+    "text": "In the field, an empty window needs context. A station can be outside its reporting hours, or it can be due and silent. Give me the reporting expectation for that station and a link to the observation behind the assessment.",
+    "ts": "2026-11-23T12:09:00",
+    "date": "2026-11-23",
+    "thread_id": "slack_digital-hq_2026-11-23T12:03:00"
+  },
+  {
+    "user": "Imani",
+    "text": "Let\u2019s use four states: fresh, stale, unknown, and not expected. Stale means a trusted observation shows the applicable deadline passed. If the monitor is blind or the source timestamp is suspect, use unknown and record why. If a station is due and has never reported, the policy needs a first-report deadline so we can assess it.",
+    "ts": "2026-11-23T12:11:00",
+    "date": "2026-11-23",
+    "thread_id": "slack_digital-hq_2026-11-23T12:03:00"
+  },
+  {
+    "user": "Jules",
+    "text": "Keep the assessment separate from paging. A stream can breach its limit before it meets the routing policy\u2019s persistence requirement. I\u2019d record when we first observed the breach, which rule made it actionable, the owning queue, and when it was routed. A stable incident key per stream and scope will keep repeat checks on the same incident.",
+    "ts": "2026-11-23T12:19:00",
+    "date": "2026-11-23",
+    "thread_id": "slack_digital-hq_2026-11-23T12:03:00"
+  },
+  {
+    "user": "Talia",
+    "text": "For the handoff, I want the next check and who owns it. If someone verifies a maintenance window or finds a clock problem, keep that observation with its timestamp and evidence link. The next shift can then see what changed and why.",
+    "ts": "2026-11-23T12:22:00",
+    "date": "2026-11-23",
+    "thread_id": "slack_digital-hq_2026-11-23T12:03:00"
+  },
+  {
+    "user": "Imani",
+    "text": "Use stream and scope, assessment state and reason, check time, last usable event and ingest times when known, reporting expectation, applicable deadline, policy version, and evidence link. On escalation, add the first observed breach time when applicable, routing rule, incident key, owning queue, routed time, and next check. Keep observation history. Close a stale incident after a check confirms usable data is within the applicable limit, and record the recovery time and evidence.",
+    "ts": "2026-11-23T12:25:00",
+    "date": "2026-11-23",
+    "thread_id": "slack_digital-hq_2026-11-23T12:03:00"
+  },
+  {
+    "user": "Jules",
+    "text": "I\u2019ll validate the fields against a late replay, a station outside reporting hours, a due station with no first report, a blind monitor, and a recovered feed. I\u2019ll also run repeated checks through the routing path to confirm they update one incident and that recovery captures the observation that justified closure.",
+    "ts": "2026-11-23T12:28:00",
+    "date": "2026-11-23",
+    "thread_id": "slack_digital-hq_2026-11-23T12:03:00"
+  },
+  {
+    "user": "Talia",
+    "text": "The field question is what we can tell an operator about a receipt while the device is offline. We can check that the receipt matches the local submission. What evidence would let us say more, and what has to wait for sync?",
+    "ts": "2026-11-23T14:52:00",
+    "date": "2026-11-23",
+    "thread_id": "slack_digital-hq_2026-11-23T14:52:00"
+  },
+  {
+    "user": "Talia",
+    "text": "I\u2019d start with a restart case. The operator submits offline, closes the app, and comes back to the receipt. If the submission and receipt both survived and still match, the screen should say \u201cSaved on this device \u00b7 awaiting sync.\u201d If we can only see the receipt, we need a different state.",
+    "ts": "2026-11-23T15:00:00",
+    "date": "2026-11-23",
+    "thread_id": "slack_digital-hq_2026-11-23T14:52:00"
+  },
+  {
+    "user": "Imani",
+    "text": "Agreed. Show \u201cSaved on this device\u201d only after the submission and its receipt are durably committed together. Reserve \u201cAccepted\u201d for a server acknowledgment tied to that submission. A successful upload can still leave the acceptance decision pending.",
+    "ts": "2026-11-23T15:03:00",
+    "date": "2026-11-23",
+    "thread_id": "slack_digital-hq_2026-11-23T14:52:00"
+  },
+  {
+    "user": "Sora",
+    "text": "Give the operator the reference number on that pending screen so they can find the same receipt after a restart. If the local check fails, keep the draft accessible and give them a recovery action. A prompt to submit again could leave them with two records.",
+    "ts": "2026-11-23T15:08:00",
+    "date": "2026-11-23",
+    "thread_id": "slack_digital-hq_2026-11-23T14:52:00"
+  },
+  {
+    "user": "Talia",
+    "text": "That leaves two cases we need to distinguish in the review. A receipt with a matching saved submission can wait for sync. A receipt the app can\u2019t match should show that it couldn\u2019t verify the local save, with the reference still visible for follow-up.",
+    "ts": "2026-11-23T15:13:00",
+    "date": "2026-11-23",
+    "thread_id": "slack_digital-hq_2026-11-23T14:52:00"
+  },
+  {
+    "user": "Imani",
+    "text": "For the matching case, persist the submission ID across retries and have the server deduplicate on it. Test the lost-acknowledgment case explicitly. If the server accepted the first upload, retrying should return that outcome for the same ID. Show a rejection only when the server reports one.",
+    "ts": "2026-11-23T15:16:00",
+    "date": "2026-11-23",
+    "thread_id": "slack_digital-hq_2026-11-23T14:52:00"
+  },
+  {
+    "user": "Sora",
+    "text": "I\u2019d run that on a field device and cut the connection immediately after upload, then force-close and reopen the app. The operator should find one receipt with the same reference and see it move from pending to accepted when the acknowledgment comes through.",
+    "ts": "2026-11-23T15:18:00",
+    "date": "2026-11-23",
+    "thread_id": "slack_digital-hq_2026-11-23T14:52:00"
+  },
+  {
+    "user": "Talia",
+    "text": "Let\u2019s use three cases for the review. An offline save survives a restart as pending. A missing or mismatched local submission shows a recovery state with its reference. A lost acknowledgment resolves against the original receipt after reconnect, with one submission on the server.",
+    "ts": "2026-11-23T15:23:00",
+    "date": "2026-11-23",
+    "thread_id": "slack_digital-hq_2026-11-23T14:52:00"
+  },
+  {
+    "user": "Ren",
+    "text": "Can we confirm which account freshness clauses apply? I need the event that starts the clock, the timestamp that stops it, and the permitted delay for each covered account group. We have no clause text in this record, so I can define the measurement questions, but I can\u2019t verify a threshold.",
+    "ts": "2026-11-23T17:30:00",
+    "date": "2026-11-23",
+    "thread_id": "slack_digital-hq_2026-11-23T17:30:00"
+  },
+  {
+    "user": "Lian",
+    "text": "Who owns the applicability decision? I\u2019ll coordinate the Product review. I propose that whoever owns the governing terms confirm the covered accounts and any exceptions, then Telemetry confirm whether we can measure what the clauses require.",
+    "ts": "2026-11-23T17:38:00",
+    "date": "2026-11-23",
+    "thread_id": "slack_digital-hq_2026-11-23T17:30:00"
+  },
+  {
+    "user": "Imani",
+    "text": "Before I sign off on measurement, I need to know whether freshness is measured from the source event, receipt by our platform, or availability to the customer. Those can be different times for the same update. We also need the clause\u2019s treatment of missing timestamps and late arrivals before we can classify an account.",
+    "ts": "2026-11-23T17:44:00",
+    "date": "2026-11-23",
+    "thread_id": "slack_digital-hq_2026-11-23T17:30:00"
+  },
+  {
+    "user": "Ren",
+    "text": "For each confirmed clause, I\u2019ll record the source and version, account scope, start and end timestamps, threshold, and exception handling. I\u2019ll include one example at the threshold and one with a missing timestamp so reviewers can check that the calculation matches the wording.",
+    "ts": "2026-11-23T17:52:00",
+    "date": "2026-11-23",
+    "thread_id": "slack_digital-hq_2026-11-23T17:30:00"
+  },
+  {
+    "user": "Lian",
+    "text": "I\u2019ll own getting the decision recorded. Let\u2019s keep applicability pending until the owner of the governing terms confirms the source and scope. Can Telemetry own the separate call on whether the required timestamps are available?",
+    "ts": "2026-11-23T17:53:00",
+    "date": "2026-11-23",
+    "thread_id": "slack_digital-hq_2026-11-23T17:30:00"
+  },
+  {
+    "user": "Imani",
+    "text": "Yes, I\u2019ll own that call. Once we have the clause wording, I\u2019ll check which timestamps are captured for the covered accounts and whether their definitions match. If a required timestamp is missing, I\u2019ll document the gap so the review can distinguish an unknown result from a measured miss.",
+    "ts": "2026-11-23T17:55:00",
+    "date": "2026-11-23",
+    "thread_id": "slack_digital-hq_2026-11-23T17:30:00"
+  },
+  {
+    "user": "Ren",
+    "text": "I\u2019ll record applicability as pending, with Lian coordinating confirmation of the governing terms and Imani owning measurement feasibility. Once we have the confirmed wording and scope, I\u2019ll map each clause to its calculation and bring back any ambiguous cases for review.",
+    "ts": "2026-11-23T18:02:00",
+    "date": "2026-11-23",
+    "thread_id": "slack_digital-hq_2026-11-23T17:30:00"
+  },
+  {
+    "user": "Inez",
+    "text": "Who should receive a freshness escalation today, November 23, and who covers if that person is unavailable? I don\u2019t have a confirmed primary or backup. Sora, can you confirm how Field would raise it? Imani, can you confirm who can take it on the Telemetry side?",
+    "ts": "2026-11-23T17:30:00",
+    "date": "2026-11-23",
+    "thread_id": "slack_digital-hq_2026-11-23T17:30:00"
+  },
+  {
+    "user": "Sora",
+    "text": "Field needs one place to send the alert and a fallback if nobody acknowledges it. I can relay the route to the field team once we have it. Imani, which Telemetry channel should we use, and who should we contact if it goes unanswered?",
+    "ts": "2026-11-23T17:31:00",
+    "date": "2026-11-23",
+    "thread_id": "slack_digital-hq_2026-11-23T17:30:00"
+  },
+  {
+    "user": "Imani",
+    "text": "I can check the Telemetry roster. Coverage is still unconfirmed until we have a primary and backup who can acknowledge the escalation. I\u2019ll aim to confirm both and the contact route by noon on November 24. If anything is still open then, I\u2019ll say which part.",
+    "ts": "2026-11-23T17:35:00",
+    "date": "2026-11-23",
+    "thread_id": "slack_digital-hq_2026-11-23T17:30:00"
+  },
+  {
+    "user": "Inez",
+    "text": "I\u2019ll follow up at noon on November 24. Until we have confirmation, the primary, backup, and contact route are all open. If a freshness issue comes in before then, flag it in this thread so we can identify who\u2019s available to take it.",
+    "ts": "2026-11-23T17:37:00",
+    "date": "2026-11-23",
+    "thread_id": "slack_digital-hq_2026-11-23T17:30:00"
+  }
+]

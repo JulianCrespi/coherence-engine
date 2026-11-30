@@ -1,0 +1,17 @@
+{
+  "error": null,
+  "model": "gpt-6.2-sol",
+  "output_text": "[\n  {\n    \"title\": \"Document the Tideglass reconnect handoff\",\n    \"story_points\": 3,\n    \"description\": \"For Sprint 1, publish a handoff checklist that prompts Support to record the account, device time, delivery time, and displayed data age when reviewing a reading after reconnect. Name Product as the lead for agreeing when a reading is current under the applicable account terms, and document separate escalation routes for freshness and connectivity.\"\n  },\n  {\n    \"title\": \"Confirm Sprint 1 coverage for Tideglass recovery escalations\",\n    \"story_points\": 2,\n    \"description\": \"Confirm a primary and backup contact with Product, Field Engineering, Backend, and Support for Sprint 1 and publish their coverage for shift handovers. Record who takes over when replay evidence is unclear, with Field Engineering checking buffering and offline receipts and Backend checking source timestamp mapping and duplicate suppression.\"\n  },\n  {\n    \"title\": \"Add a Tideglass replay exercise to Support onboarding\",\n    \"story_points\": 3,\n    \"description\": \"Create a Sprint 1 onboarding exercise in which a buffered reading and a newly measured reading both arrive after connectivity returns, and have trainees distinguish them using device time, delivery time, and displayed data age. Have trainees check the applicable account freshness terms before calling a reading current and identify any network uptime question separately.\"\n  }\n]",
+  "reasoning_effort": "low",
+  "response_id": "01a223fb-6d6d-79a2-8c82-045bfdda4e6d",
+  "seconds": 9.358,
+  "session_id": "arm-relate-03:day-1:call-17",
+  "status": "completed",
+  "usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 9856,
+    "input_tokens": 15405,
+    "output_tokens": 283,
+    "reasoning_output_tokens": 0
+  }
+}

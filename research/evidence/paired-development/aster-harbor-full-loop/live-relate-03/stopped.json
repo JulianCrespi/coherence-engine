@@ -1,0 +1,7 @@
+{
+  "arm": "relate_pass",
+  "error_type": "RunAborted",
+  "manifest_sha256": "0150ecec0754a67798fd8f7efa75b1f7ae02adeeea2d0c9644a9847fb979137e",
+  "reason": "normal_day.py:3425: Synthetic conversation changed participants or required turn order",
+  "status": "invalid"
+}

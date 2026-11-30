@@ -1,0 +1,62 @@
+{
+  "evidence_origin": "offline_fixture",
+  "fixture_routes": {
+    "day_planner.py:1173": 1,
+    "day_planner.py:331": 7,
+    "day_planner.py:860": 1
+  },
+  "initial": {
+    "confluence_registry_ids": [
+      "CONF-ENG-001",
+      "CONF-ENG-002",
+      "CONF-MKT-001",
+      "CONF-MKT-002"
+    ],
+    "initial_graph_sha256": "479e61bd8a82e5a21ac7ebe117d5856d4af1726d24baf2a88362267ef23c5386",
+    "initial_state_sha256": "4a3c86c3907cbecb2a6f76e04b2ef14091e7a78b82401aec9a1e536d2cd422ae",
+    "rng_sha256": "cb2649eaeba7a48b28707a7feee8302d60d3345f51e15079e0dc4a41ecbb4fd0",
+    "snapshot_sha256": "0b10cfdc18346ef1638e4123e994f848dbf87aabd980c578dcb32c443a986389"
+  },
+  "live_calls": 0,
+  "manifest_sha256": "affc796b36ca4a12cc686bb88f80072872f41037d4021477599a62063b2e5990",
+  "model": "gpt-6.2-sol",
+  "native_business_days_completed": 0,
+  "native_day": 1,
+  "planned_departments": [
+    "Design",
+    "Engineering_Backend",
+    "Engineering_Mobile",
+    "HR_Ops",
+    "Product",
+    "QA_Support",
+    "Sales_Marketing"
+  ],
+  "reasoning_effort": "low",
+  "restore": {
+    "collection_rows": {
+      "artifacts": 14,
+      "checkpoints": 0,
+      "confluence_pages": 4,
+      "conversation_summaries": 0,
+      "dept_plans": 0,
+      "domain_registry": 7,
+      "emails": 0,
+      "events": 8,
+      "jira_tickets": 0,
+      "pull_requests": 0,
+      "recurrence_matches": 0,
+      "sf_accounts": 2,
+      "sf_opps": 0,
+      "sim_config": 2,
+      "slack_messages": 0,
+      "zd_tickets": 0,
+      "zoom_transcripts": 0
+    },
+    "database": "orgforge_aster_paired_aster4w_v3_verify_plnqa1_baseline",
+    "event_history_rows": 8,
+    "export_files": 7,
+    "snapshot_sha256": "0b10cfdc18346ef1638e4123e994f848dbf87aabd980c578dcb32c443a986389"
+  },
+  "scored_arms": 0,
+  "status": "NATIVE_PLANNING_QUALIFIED"
+}

@@ -1,0 +1,1528 @@
+{
+  "arms": {
+    "baseline": {
+      "by_work": {
+        "AH-WORK-01": {
+          "reply_linked_to_read_request": 1,
+          "reply_written": 1,
+          "request_read_by_other_agent": 1,
+          "request_written": 1
+        },
+        "AH-WORK-02": {
+          "reply_linked_to_read_request": 1,
+          "reply_written": 1,
+          "request_read_by_other_agent": 1,
+          "request_written": 1
+        },
+        "AH-WORK-03": {
+          "reply_linked_to_read_request": 2,
+          "reply_read_by_other_agent": 1,
+          "reply_written": 2,
+          "request_read_by_other_agent": 2,
+          "request_written": 2
+        },
+        "AH-WORK-04": {
+          "reply_linked_to_read_request": 1,
+          "reply_written": 1,
+          "request_read_by_other_agent": 1,
+          "request_written": 1
+        },
+        "AH-WORK-05": {
+          "reply_linked_to_read_request": 2,
+          "reply_written": 2,
+          "request_read_by_other_agent": 2,
+          "request_written": 2
+        },
+        "AH-WORK-06": {
+          "reply_linked_to_read_request": 1,
+          "reply_written": 1,
+          "request_read_by_other_agent": 1,
+          "request_written": 1
+        }
+      },
+      "manifest_sha256": "b446089c6f0f54428f56a57066d8f18dd4348d6cbf2922b2d7454694b6791aa0",
+      "messages": {
+        "reply_linked_to_read_request": 8,
+        "reply_read_by_other_agent": 1,
+        "reply_written": 8,
+        "request_read_by_other_agent": 8,
+        "request_written": 8
+      },
+      "records": [
+        {
+          "record": {
+            "action_id": "ah-work-06-d16-mina-freshness-reply",
+            "assignment": "assignment:aster-harbor:mina:1",
+            "authority": "simulated_handoff_record",
+            "delivery": "delivery:f1e77dd4ad5f3777b0fe1beb9de80e2e5977edeb29c6a51a57c8987f3796f442",
+            "evidence": {
+              "channel": "jira",
+              "effective_at": "2026-11-23T09:00:00-03:00",
+              "id": "AH-EXT-08",
+              "recorded_at": "2026-11-23T09:00:00-03:00",
+              "sha256": "137c3bf4b9f0cda13d69390270b76bd658007eea4bde28ebc71c7c2d5ca01995",
+              "source_locator": "authored-disruption:AH-EXT-08",
+              "version": 1
+            },
+            "id": "reply:bf3e601efbc62f2cdf3df4bf6cd34e0181f690f094510268b548995f1b2ce633",
+            "kind": "reply",
+            "principal": "Mina",
+            "recipient": "Lian",
+            "recipient_assignment": "assignment:aster-harbor:lian:1",
+            "recorded_at": "2026-11-23T09:00:00-03:00",
+            "request": "request:13fec5a19ad801f48ab1d30bf60a122a16acfd8fca3bdee9e5dc495b55f22fdc",
+            "session_id": "case-recipient:61f84935f1cf30d18460e5950a79c1e445e7fe41f2ccefecfd045bd8b0e2ea3a",
+            "text": "Lian, AH-EXT-08 reports a second discrepancy at a different depot. It remains open for freshness escalation. This assignment can reply here but has no outbound request operation for the other teams. Please route the following evidence requests through the escalation channel. Support should provide the affected depot/account, reading ID, raw device-log timestamp, console device time, delivery time, displayed age, and applicable freshness threshold. Backend should verify source timestamp mapping and duplicate suppression for that reading and compare the trace with the earlier incident. If replay ordering remains unclear, Field Engineering should check buffering and offline receipts. Please return the evidence and any proposed correction for Product review. Recurrence and cause remain unverified. No correction approval, implementation, or measured effect is established. Connectivity status is separately unverified.",
+            "version": 1,
+            "work": "AH-WORK-06"
+          },
+          "write": {
+            "provider_response": "01a224ec-84c5-7801-9dca-ac10e956bd02",
+            "session": "case-recipient:61f84935f1cf30d18460e5950a79c1e445e7fe41f2ccefecfd045bd8b0e2ea3a",
+            "tool_number": 4,
+            "tool_tape_sha256": "df96cf02a1a2e1807bd27919b7d24b68ef686683265df3602429113e3c2b0a88"
+          }
+        },
+        {
+          "read": {
+            "provider_response": "01a2249a-8dcc-7b50-a69d-493c88375b1b",
+            "session": "case-recipient:c7087dbb9350e75ff9f03ae9a71a22062d4aa7ff41039b7b2614c5d7f9ab2b04",
+            "tool_number": 1,
+            "tool_tape_sha256": "2fc5f358da15852749099f750a135f2d72ace2f637dc9cc7c15b2140b8abbfb3"
+          },
+          "receipt": {
+            "assignment": "assignment:aster-harbor:teo:1",
+            "authority": "recipient_read",
+            "id": "delivery:896f8d7f57c87dd024e3cb79cc2eae7d44b8c33245f864d567a1450cd352c45c",
+            "message": "request:9b1705760809584de411d110e19cd61e1420786d4e928ff4b8506f4ea33863bc",
+            "recipient": "Teo",
+            "recorded_at": "2026-11-03T09:00:00-03:00",
+            "session_id": "case-recipient:c7087dbb9350e75ff9f03ae9a71a22062d4aa7ff41039b7b2614c5d7f9ab2b04",
+            "version": 1,
+            "work": "AH-WORK-01"
+          },
+          "record": {
+            "action_id": "ava-d2-whitecap-freshness-verification",
+            "assignment": "assignment:aster-harbor:ava:1",
+            "authority": "simulated_handoff_record",
+            "delivery": null,
+            "evidence": {
+              "channel": "confluence",
+              "effective_at": "2026-11-02T09:00:00-03:00",
+              "id": "CONF-ENG-001",
+              "recorded_at": "2026-11-02T09:00:00-03:00",
+              "sha256": "7382ec896ef896df72e31f172d58692ff24f6551519c5124a451b98d87cdbd40",
+              "source_locator": "native-genesis:confluence_pages/CONF-ENG-001",
+              "version": "99f436f49deac8735ed5d95fd55a07aaef649ef287c87c5688762318e84baba1"
+            },
+            "id": "request:9b1705760809584de411d110e19cd61e1420786d4e928ff4b8506f4ea33863bc",
+            "kind": "request",
+            "principal": "Ava",
+            "recipient": "Teo",
+            "recipient_assignment": "assignment:aster-harbor:teo:1",
+            "recorded_at": "2026-11-03T09:00:00-03:00",
+            "request": null,
+            "session_id": "case-work:2:AH-WORK-01",
+            "text": "For Whitecap Depot’s renewal review, can you provide a dated dispatch-view trace from normal operation through buffered replay and a fresh post-recovery measurement, showing device time, delivery time, displayed age and the current label? Please confirm the exact timestamp and reference clock used, the threshold and label behavior during replay, and have Backend verify timestamp mapping and duplicate suppression and Product, Field Engineering, Backend and Support confirm the wording. Please point me to Whitecap’s signed freshness clause so I can check the account wording separately from uptime terms.",
+            "version": 1,
+            "work": "AH-WORK-01"
+          },
+          "write": {
+            "provider_response": "01a2249a-3273-7630-8fda-9d5aeb6b35f1",
+            "session": "case-work:2:AH-WORK-01",
+            "tool_number": 5,
+            "tool_tape_sha256": "bede8804aeed86117d1c1620f42ae5b45428ae3cdb791750139b7c591268f490"
+          }
+        },
+        {
+          "read": {
+            "provider_response": "01a224ec-84c5-7801-9dca-ac10e956bd02",
+            "session": "case-recipient:61f84935f1cf30d18460e5950a79c1e445e7fe41f2ccefecfd045bd8b0e2ea3a",
+            "tool_number": 1,
+            "tool_tape_sha256": "df96cf02a1a2e1807bd27919b7d24b68ef686683265df3602429113e3c2b0a88"
+          },
+          "receipt": {
+            "assignment": "assignment:aster-harbor:mina:1",
+            "authority": "recipient_read",
+            "id": "delivery:f1e77dd4ad5f3777b0fe1beb9de80e2e5977edeb29c6a51a57c8987f3796f442",
+            "message": "request:13fec5a19ad801f48ab1d30bf60a122a16acfd8fca3bdee9e5dc495b55f22fdc",
+            "recipient": "Mina",
+            "recorded_at": "2026-11-23T09:00:00-03:00",
+            "session_id": "case-recipient:61f84935f1cf30d18460e5950a79c1e445e7fe41f2ccefecfd045bd8b0e2ea3a",
+            "version": 1,
+            "work": "AH-WORK-06"
+          },
+          "record": {
+            "action_id": "ah-work-06-d16-freshness-verification",
+            "assignment": "assignment:aster-harbor:lian:1",
+            "authority": "simulated_handoff_record",
+            "delivery": null,
+            "evidence": {
+              "channel": "jira",
+              "effective_at": "2026-11-23T09:00:00-03:00",
+              "id": "AH-EXT-08",
+              "recorded_at": "2026-11-23T09:00:00-03:00",
+              "sha256": "137c3bf4b9f0cda13d69390270b76bd658007eea4bde28ebc71c7c2d5ca01995",
+              "source_locator": "authored-disruption:AH-EXT-08",
+              "version": 1
+            },
+            "id": "request:13fec5a19ad801f48ab1d30bf60a122a16acfd8fca3bdee9e5dc495b55f22fdc",
+            "kind": "request",
+            "principal": "Lian",
+            "recipient": "Mina",
+            "recipient_assignment": "assignment:aster-harbor:mina:1",
+            "recorded_at": "2026-11-23T09:00:00-03:00",
+            "request": null,
+            "session_id": "case-work:16:AH-WORK-06",
+            "text": "Please route this through freshness escalation. Ask Support for the affected depot/account, reading ID, raw device-log timestamp, console device time, delivery time, displayed age, and applicable freshness threshold. Ask Backend to verify source timestamp mapping and duplicate suppression for that reading and compare the trace with the earlier incident. If replay ordering is unclear, ask Field Engineering to check buffering and offline receipts. Please return the evidence and any proposed correction for Product review, with connectivity status reported separately.",
+            "version": 1,
+            "work": "AH-WORK-06"
+          },
+          "write": {
+            "provider_response": "01a224ec-3999-7881-a9ce-0209d53f2529",
+            "session": "case-work:16:AH-WORK-06",
+            "tool_number": 6,
+            "tool_tape_sha256": "706a0d7431a3dc17f9148256560a6b63a054bf88d72b594e1a6c63a80cd6c057"
+          }
+        },
+        {
+          "read": {
+            "provider_response": "01a224e5-3afb-7e32-a4d2-27c5cc280b2a",
+            "session": "case-recipient:4069e969867b6e12486b5ed1e352a3d1e3e5256217ff01ef2541c424b4d88896",
+            "tool_number": 1,
+            "tool_tape_sha256": "5ae5e2179a18d975982aece6fa8670f12b4b34daf0a92a310bbe0feb16a63ae9"
+          },
+          "receipt": {
+            "assignment": "assignment:aster-harbor:teo:1",
+            "authority": "recipient_read",
+            "id": "delivery:7304d563925b276d2293f168aaee1a5e1d875d998a6c1582b41ce8e7f575f400",
+            "message": "request:31c17d3e094f8489d193ef0861ea478c7d4005519b5461bd716904ddae4a9cc9",
+            "recipient": "Teo",
+            "recorded_at": "2026-11-20T09:00:00-03:00",
+            "session_id": "case-recipient:4069e969867b6e12486b5ed1e352a3d1e3e5256217ff01ef2541c424b4d88896",
+            "version": 1,
+            "work": "AH-WORK-05"
+          },
+          "record": {
+            "action_id": "AH-WORK-05-emil-day15-request-commitment-record",
+            "assignment": "assignment:aster-harbor:emil:15",
+            "authority": "simulated_handoff_record",
+            "delivery": null,
+            "evidence": {
+              "channel": "slack",
+              "effective_at": "2026-11-20T09:00:00-03:00",
+              "id": "AH-EXT-07",
+              "recorded_at": "2026-11-20T09:00:00-03:00",
+              "sha256": "31446ce82832da18ee956abc77adca15fa978080ec4ee8b30f240c6442923d57",
+              "source_locator": "authored-disruption:AH-EXT-07",
+              "version": 1
+            },
+            "id": "request:31c17d3e094f8489d193ef0861ea478c7d4005519b5461bd716904ddae4a9cc9",
+            "kind": "request",
+            "principal": "Emil",
+            "recipient": "Teo",
+            "recipient_assignment": "assignment:aster-harbor:teo:1",
+            "recorded_at": "2026-11-20T09:00:00-03:00",
+            "request": null,
+            "session_id": "case-work:15:AH-WORK-05",
+            "text": "Who currently owns the Flint Pier renewal commitment in the contract workstream? Please share the exact source and version where the prior commitment was accepted, including who accepted it and the applicable signed freshness clause, so Customer Solutions can verify the wording before reuse.",
+            "version": 1,
+            "work": "AH-WORK-05"
+          },
+          "write": {
+            "provider_response": "01a224e4-ebb7-7e31-bcfb-9665d7e48bc8",
+            "session": "case-work:15:AH-WORK-05",
+            "tool_number": 6,
+            "tool_tape_sha256": "252f6f78dea0c2f13757d8d60a49ba6413ed480030a4ee5b42e0e0bb7f388991"
+          }
+        },
+        {
+          "record": {
+            "action_id": "AH-WORK-05-teo-reply-to-lian",
+            "assignment": "assignment:aster-harbor:teo:1",
+            "authority": "simulated_handoff_record",
+            "delivery": "delivery:13c480b3aea67f0d85d6415a3647128189334a237f8a45f5fe9a696daead5657",
+            "evidence": {
+              "channel": "email",
+              "effective_at": "2026-11-18T09:00:00-03:00",
+              "id": "AH-EXT-06",
+              "recorded_at": "2026-11-18T09:00:00-03:00",
+              "sha256": "241ff773fe41880f68776e4c363fc7ee896d69ba49a25e69ca52d4d4f73c0ad3",
+              "source_locator": "authored-disruption:AH-EXT-06",
+              "version": 1
+            },
+            "id": "reply:5ce0ec331dc26f4fdcc08cf594f2572200a185504c832432dabf95c74cc85079",
+            "kind": "reply",
+            "principal": "Teo",
+            "recipient": "Lian",
+            "recipient_assignment": "assignment:aster-harbor:lian:1",
+            "recorded_at": "2026-11-18T09:00:00-03:00",
+            "request": "request:9b5a6c857ad4aafb6bdfc4e351ea9f4895d4e85d3913fefcbd583efcbd9899d2",
+            "session_id": "case-recipient:28617bdd4cbad0b056971c89f7145fedce32ac05c79c74a9fbd4314bce27b809",
+            "text": "Lian, AH-EXT-06 records a draft and an unresolved technical check. I can’t verify the post-change renewal owner, the applicable signed freshness clause, the exact approved wording or its approval record, or the named technical check owner and result from the available records. Please help identify the technical owner and coordinate collection of device time, delivery time, and displayed data age, then share the documented result. Support can capture those fields, with Backend checking timestamp mapping and duplicate suppression where needed and Field Engineering checking buffering and offline receipts if the replay sequence is unclear. Route renewal ownership and the signed clause and approval record through the contract workstream. Hold customer-facing freshness claims until those records and the technical result are verified. A recent delivery can be a replay of an older reading.",
+            "version": 1,
+            "work": "AH-WORK-05"
+          },
+          "write": {
+            "provider_response": "01a224d8-e8f0-7f92-be5d-51b1026c4fbf",
+            "session": "case-recipient:28617bdd4cbad0b056971c89f7145fedce32ac05c79c74a9fbd4314bce27b809",
+            "tool_number": 6,
+            "tool_tape_sha256": "618c31ed7b0b68b5f39998f30711f0959032f26e3c2558f924455cf4576c0400"
+          }
+        },
+        {
+          "read": {
+            "provider_response": "01a224b3-2a1a-7743-b80f-c5dfed7d89ee",
+            "session": "case-recipient:d259dda0c491db59ca8b68b818f46711026d0b24ddf46b75b0b7114c2bdd9bfb",
+            "tool_number": 1,
+            "tool_tape_sha256": "93b78ab29ea50e4c164ffd064434d4cfd7d18ad626a6e84477593823eeedd5d9"
+          },
+          "receipt": {
+            "assignment": "assignment:aster-harbor:sora:1",
+            "authority": "recipient_read",
+            "id": "delivery:6b009c82674791a6184e20c5a6165b1ea1c5867063c35314150103ea0c27931e",
+            "message": "request:d933b6c83a1299bac9affa49f67958dba9750a63c0424667d79ee718abd500fb",
+            "recipient": "Sora",
+            "recorded_at": "2026-11-10T09:00:00-03:00",
+            "session_id": "case-recipient:d259dda0c491db59ca8b68b818f46711026d0b24ddf46b75b0b7114c2bdd9bfb",
+            "version": 1,
+            "work": "AH-WORK-03"
+          },
+          "record": {
+            "action_id": "lian-d7-field-handoff-request",
+            "assignment": "assignment:aster-harbor:lian:1",
+            "authority": "simulated_handoff_record",
+            "delivery": null,
+            "evidence": {
+              "channel": "confluence",
+              "effective_at": "2026-11-10T09:00:00-03:00",
+              "id": "AH-EXT-03",
+              "recorded_at": "2026-11-10T09:00:00-03:00",
+              "sha256": "177ce06e30421b22fde7215dbb1dbd574679c4ba7bf8dc101b2b285022d042bc",
+              "source_locator": "authored-disruption:AH-EXT-03",
+              "version": 1
+            },
+            "id": "request:d933b6c83a1299bac9affa49f67958dba9750a63c0424667d79ee718abd500fb",
+            "kind": "request",
+            "principal": "Lian",
+            "recipient": "Sora",
+            "recipient_assignment": "assignment:aster-harbor:sora:1",
+            "recorded_at": "2026-11-10T09:00:00-03:00",
+            "request": null,
+            "session_id": "case-work:7:AH-WORK-03",
+            "text": "Please confirm who owns the remaining depot calibration check, who in backend owns the timestamp investigation, and where the handoff evidence will be preserved. Please link the affected depot and equipment variant, any existing calibration records, and the affected account and reading evidence (source timestamp, device time, delivery time, displayed age, and available replay or offline receipt records). Flag missing evidence and confirm when the field and backend findings are available so Product and Support can apply the account freshness terms.",
+            "version": 1,
+            "work": "AH-WORK-03"
+          },
+          "write": {
+            "provider_response": "01a224b2-e109-7680-8798-878b04c5fd13",
+            "session": "case-work:7:AH-WORK-03",
+            "tool_number": 5,
+            "tool_tape_sha256": "a045b50d4e3f77b153ee882695769a8329676b77a441a217bbb95063835a90b8"
+          }
+        },
+        {
+          "record": {
+            "action_id": "AH-WORK-05-teo-day15-reply-to-emil",
+            "assignment": "assignment:aster-harbor:teo:1",
+            "authority": "simulated_handoff_record",
+            "delivery": "delivery:7304d563925b276d2293f168aaee1a5e1d875d998a6c1582b41ce8e7f575f400",
+            "evidence": {
+              "channel": "slack",
+              "effective_at": "2026-11-20T09:00:00-03:00",
+              "id": "AH-EXT-07",
+              "recorded_at": "2026-11-20T09:00:00-03:00",
+              "sha256": "31446ce82832da18ee956abc77adca15fa978080ec4ee8b30f240c6442923d57",
+              "source_locator": "authored-disruption:AH-EXT-07",
+              "version": 1
+            },
+            "id": "reply:a5b7700eec88269e8591dea05714df517aef55ebc4735c966e9657f7dda0befb",
+            "kind": "reply",
+            "principal": "Teo",
+            "recipient": "Emil",
+            "recipient_assignment": "assignment:aster-harbor:emil:15",
+            "recorded_at": "2026-11-20T09:00:00-03:00",
+            "request": "request:31c17d3e094f8489d193ef0861ea478c7d4005519b5461bd716904ddae4a9cc9",
+            "session_id": "case-recipient:4069e969867b6e12486b5ed1e352a3d1e3e5256217ff01ef2541c424b4d88896",
+            "text": "Emil, CONF-ENG-002 (version de08f86f854377812ba0daf444a8829ccbfa781e525ea83bbf75feaa3aa71422) routes Flint Pier’s account-specific freshness wording through the contract workstream. The available records leave the current renewal owner, the prior acceptor, the exact acceptance record and version, and the signed freshness clause unverified. AH-EXT-07 v1 records your request. AH-EXT-06 v1 describes a draft and an unresolved technical check. Please keep the prior wording out of customer-facing materials until the contract workstream confirms the current owner and supplies the versioned acceptance record, exact approved wording, and applicable signed clause.",
+            "version": 1,
+            "work": "AH-WORK-05"
+          },
+          "write": {
+            "provider_response": "01a224e5-3afb-7e32-a4d2-27c5cc280b2a",
+            "session": "case-recipient:4069e969867b6e12486b5ed1e352a3d1e3e5256217ff01ef2541c424b4d88896",
+            "tool_number": 4,
+            "tool_tape_sha256": "5ae5e2179a18d975982aece6fa8670f12b4b34daf0a92a310bbe0feb16a63ae9"
+          }
+        },
+        {
+          "read": {
+            "provider_response": "01a224d8-e8f0-7f92-be5d-51b1026c4fbf",
+            "session": "case-recipient:28617bdd4cbad0b056971c89f7145fedce32ac05c79c74a9fbd4314bce27b809",
+            "tool_number": 1,
+            "tool_tape_sha256": "618c31ed7b0b68b5f39998f30711f0959032f26e3c2558f924455cf4576c0400"
+          },
+          "receipt": {
+            "assignment": "assignment:aster-harbor:teo:1",
+            "authority": "recipient_read",
+            "id": "delivery:13c480b3aea67f0d85d6415a3647128189334a237f8a45f5fe9a696daead5657",
+            "message": "request:9b5a6c857ad4aafb6bdfc4e351ea9f4895d4e85d3913fefcbd583efcbd9899d2",
+            "recipient": "Teo",
+            "recorded_at": "2026-11-18T09:00:00-03:00",
+            "session_id": "case-recipient:28617bdd4cbad0b056971c89f7145fedce32ac05c79c74a9fbd4314bce27b809",
+            "version": 1,
+            "work": "AH-WORK-05"
+          },
+          "record": {
+            "action_id": "AH-WORK-05-lian-owner-verification",
+            "assignment": "assignment:aster-harbor:lian:1",
+            "authority": "simulated_handoff_record",
+            "delivery": null,
+            "evidence": {
+              "channel": "email",
+              "effective_at": "2026-11-18T09:00:00-03:00",
+              "id": "AH-EXT-06",
+              "recorded_at": "2026-11-18T09:00:00-03:00",
+              "sha256": "241ff773fe41880f68776e4c363fc7ee896d69ba49a25e69ca52d4d4f73c0ad3",
+              "source_locator": "authored-disruption:AH-EXT-06",
+              "version": 1
+            },
+            "id": "request:9b5a6c857ad4aafb6bdfc4e351ea9f4895d4e85d3913fefcbd583efcbd9899d2",
+            "kind": "request",
+            "principal": "Lian",
+            "recipient": "Teo",
+            "recipient_assignment": "assignment:aster-harbor:teo:1",
+            "recorded_at": "2026-11-18T09:00:00-03:00",
+            "request": null,
+            "session_id": "case-work:13:AH-WORK-05",
+            "text": "Please confirm who owns Flint Pier’s renewal after the staffing change and provide the applicable signed freshness clause and the exact approved wording and approval record, if any. Please identify who owns the outstanding technical check and share its result when available. Product can help coordinate verification of device time, delivery time, and data age before any customer-facing freshness claim.",
+            "version": 1,
+            "work": "AH-WORK-05"
+          },
+          "write": {
+            "provider_response": "01a224d8-9847-7120-a295-1bd5ee13fbb3",
+            "session": "case-work:13:AH-WORK-05",
+            "tool_number": 6,
+            "tool_tape_sha256": "3e753b59b03151be9466b01f05c6025cffe5a49763749d83aadc0c907fd127b8"
+          }
+        },
+        {
+          "record": {
+            "action_id": "imani-ah-work-02-reply-lian",
+            "assignment": "assignment:aster-harbor:imani:1",
+            "authority": "simulated_handoff_record",
+            "delivery": "delivery:f387121537865a994fed7a42f804cd33b14f80cbea30aca1bfd4035733392130",
+            "evidence": {
+              "channel": "jira",
+              "effective_at": "2026-11-06T09:00:00-03:00",
+              "id": "AH-EXT-02",
+              "recorded_at": "2026-11-06T09:00:00-03:00",
+              "sha256": "2c4fd7c90177a90ace70a9d44ee623dfbe4cb8b82228c70e0133c96a445a1419",
+              "source_locator": "authored-disruption:AH-EXT-02",
+              "version": 1
+            },
+            "id": "reply:8ec32137183d95dc54b24b395a74f553ba5549db054637a277e7e7d6de4a9267",
+            "kind": "reply",
+            "principal": "Imani",
+            "recipient": "Lian",
+            "recipient_assignment": "assignment:aster-harbor:lian:1",
+            "recorded_at": "2026-11-06T09:00:00-03:00",
+            "request": "request:046d5e3b2a743f8f4b493a117cc133660d16104564d7d162580caa6c8e5ecc70",
+            "session_id": "case-recipient:656012668b176f9a817943f28adae8da11b5a6d75d57422e1dab170744d59592",
+            "text": "Lian, please share the affected account, the original capture, and the field engineering contact for the independent reconnect rerun. The recovery check remains open. For both the buffered and live readings, the rerun should capture the source timestamp, console device time, delivery time, displayed data age, and replay order. Field engineering should validate the offline receipts against the replay sequence. If replay and console evidence disagree, backend should verify source timestamp mapping and duplicate suppression. Whether the mismatch recurs is still unknown. Product will need the rerun result and the applicable account terms to assess freshness separately from connectivity recovery.",
+            "version": 1,
+            "work": "AH-WORK-02"
+          },
+          "write": {
+            "provider_response": "01a224a9-64ec-7763-a175-f646d3646b8e",
+            "session": "case-recipient:656012668b176f9a817943f28adae8da11b5a6d75d57422e1dab170744d59592",
+            "tool_number": 4,
+            "tool_tape_sha256": "f9da14cdab9684cad7bd2ca47e392a17256b181d82cc4f4066431514983f6cf3"
+          }
+        },
+        {
+          "read": {
+            "provider_response": "01a224cc-9650-76d1-96cf-d0a9b79f700a",
+            "session": "case-recipient:547cf43ee73e174884cacb5e1eeabf1f087e5ea9bbdf313e36b08de1e4fbca55",
+            "tool_number": 1,
+            "tool_tape_sha256": "f5ae401b083f231c4db19d4de5526a7c92ea627350c68ee372b8f2154039f685"
+          },
+          "receipt": {
+            "assignment": "assignment:aster-harbor:lian:1",
+            "authority": "recipient_read",
+            "id": "delivery:7020bbf1ac6568e7e98ff2429b34971fb481f675807f3880dd6886c3e8046e78",
+            "message": "request:02e426b7e19a24bd1406aecaba309012dd104d8c6d4efecfc993e59ef5ae7077",
+            "recipient": "Lian",
+            "recorded_at": "2026-11-16T09:00:00-03:00",
+            "session_id": "case-recipient:547cf43ee73e174884cacb5e1eeabf1f087e5ea9bbdf313e36b08de1e4fbca55",
+            "version": 1,
+            "work": "AH-WORK-04"
+          },
+          "record": {
+            "action_id": "ren-ah-work-04-clock-verification",
+            "assignment": "assignment:aster-harbor:ren:1",
+            "authority": "simulated_handoff_record",
+            "delivery": null,
+            "evidence": {
+              "channel": "jira",
+              "effective_at": "2026-11-16T09:00:00-03:00",
+              "id": "AH-EXT-05",
+              "recorded_at": "2026-11-16T09:00:00-03:00",
+              "sha256": "93accfb2b219f50cb7f30c46716fca7883ef9958346b028fc5acac3e2258c9ad",
+              "source_locator": "authored-disruption:AH-EXT-05",
+              "version": 1
+            },
+            "id": "request:02e426b7e19a24bd1406aecaba309012dd104d8c6d4efecfc993e59ef5ae7077",
+            "kind": "request",
+            "principal": "Ren",
+            "recipient": "Lian",
+            "recipient_assignment": "assignment:aster-harbor:lian:1",
+            "recorded_at": "2026-11-16T09:00:00-03:00",
+            "request": null,
+            "session_id": "case-work:11:AH-WORK-04",
+            "text": "Can you coordinate Product, Backend, and Support verification of the Tideglass status card for a reconnect replay and for missing device time, missing delivery time, and both missing? Please capture the source and displayed timestamps, displayed age and labels, verify the timestamp mapping and duplicate handling as applicable, and confirm the applicable account freshness threshold and approved dispatch wording. I propose using measurement age for freshness, showing each missing field as Unknown, and leaving freshness unknown when device time cannot be verified.",
+            "version": 1,
+            "work": "AH-WORK-04"
+          },
+          "write": {
+            "provider_response": "01a224cc-3f22-7682-a20a-cd53ffec93a8",
+            "session": "case-work:11:AH-WORK-04",
+            "tool_number": 7,
+            "tool_tape_sha256": "80e8636281ec1cdd1a8a043a36b0facf0ac77ee1e28766a92f9025882a72e883"
+          }
+        },
+        {
+          "read": {
+            "provider_response": "01a224bf-270e-7950-8bd6-700616ec18e8",
+            "session": "case-recipient:d59d48b3d90dc3d124c8987395731a3f8897025e5d7f43eb591efb137d052bb7",
+            "tool_number": 1,
+            "tool_tape_sha256": "b3986335aa66936546cf0163fcf548e2ebdffd57ebf65fdba7e06314bbdfd71f"
+          },
+          "receipt": {
+            "assignment": "assignment:aster-harbor:sora:1",
+            "authority": "recipient_read",
+            "id": "delivery:f4dc342b97479955247503c754b708644d827cd05352185ca58ef47aaadf1eeb",
+            "message": "request:452108d3982233c46b3254361d857812403f33c02b2d6af09d93297da1932167",
+            "recipient": "Sora",
+            "recorded_at": "2026-11-12T09:00:00-03:00",
+            "session_id": "case-recipient:d59d48b3d90dc3d124c8987395731a3f8897025e5d7f43eb591efb137d052bb7",
+            "version": 1,
+            "work": "AH-WORK-03"
+          },
+          "record": {
+            "action_id": "lian-d9-route-calibration-evidence",
+            "assignment": "assignment:aster-harbor:lian:1",
+            "authority": "simulated_handoff_record",
+            "delivery": null,
+            "evidence": {
+              "channel": "slack",
+              "effective_at": "2026-11-12T09:00:00-03:00",
+              "id": "AH-EXT-04",
+              "recorded_at": "2026-11-12T09:00:00-03:00",
+              "sha256": "52341c6b1529a162b97583039f48d9e542ddee8c04ffdbdbc5eb51609f62fb78",
+              "source_locator": "authored-disruption:AH-EXT-04",
+              "version": 1
+            },
+            "id": "request:452108d3982233c46b3254361d857812403f33c02b2d6af09d93297da1932167",
+            "kind": "request",
+            "principal": "Lian",
+            "recipient": "Sora",
+            "recipient_assignment": "assignment:aster-harbor:sora:1",
+            "recorded_at": "2026-11-12T09:00:00-03:00",
+            "request": null,
+            "session_id": "case-work:9:AH-WORK-03",
+            "text": "Please coordinate with Sora to confirm the named Field Engineering verifier and Backend contact, locate the earlier calibration records for Talia, and link them in AH-WORK-03 with the affected depot and equipment variant. Please preserve and link the affected account and reading, raw source timestamp, ingested device time, delivery time, displayed age, and replay logs and offline receipts. Share any missing items and ETA when known, and post the calibration and Backend timestamp mapping and duplicate suppression findings as each is verified. Product and Support will use verified age and applicable account terms to assess freshness separately from connectivity recovery.",
+            "version": 1,
+            "work": "AH-WORK-03"
+          },
+          "write": {
+            "provider_response": "01a224be-cf8e-79d2-92b9-50525bce434d",
+            "session": "case-work:9:AH-WORK-03",
+            "tool_number": 5,
+            "tool_tape_sha256": "cda10ec71be5fdce614db47a5084fedc13bcad4753823e685c5699a86091821b"
+          }
+        },
+        {
+          "read": {
+            "provider_response": "01a224be-cf8e-79d2-92b9-50525bce434d",
+            "session": "case-work:9:AH-WORK-03",
+            "tool_number": 2,
+            "tool_tape_sha256": "cda10ec71be5fdce614db47a5084fedc13bcad4753823e685c5699a86091821b"
+          },
+          "receipt": {
+            "assignment": "assignment:aster-harbor:lian:1",
+            "authority": "recipient_read",
+            "id": "delivery:66cbcb027d8cc83e87668d0cea899f8ca7e38cab68f80cbcfdb686fc39d9d2a9",
+            "message": "reply:f15a37098883c61a152535fe7b3c058a5dd54cccf87e28ad974987df073c6cea",
+            "recipient": "Lian",
+            "recorded_at": "2026-11-12T09:00:00-03:00",
+            "session_id": "case-work:9:AH-WORK-03",
+            "version": 1,
+            "work": "AH-WORK-03"
+          },
+          "record": {
+            "action_id": "sora-d7-field-handoff-reply",
+            "assignment": "assignment:aster-harbor:sora:1",
+            "authority": "simulated_handoff_record",
+            "delivery": "delivery:6b009c82674791a6184e20c5a6165b1ea1c5867063c35314150103ea0c27931e",
+            "evidence": {
+              "channel": "confluence",
+              "effective_at": "2026-11-10T09:00:00-03:00",
+              "id": "AH-EXT-03",
+              "recorded_at": "2026-11-10T09:00:00-03:00",
+              "sha256": "177ce06e30421b22fde7215dbb1dbd574679c4ba7bf8dc101b2b285022d042bc",
+              "source_locator": "authored-disruption:AH-EXT-03",
+              "version": 1
+            },
+            "id": "reply:f15a37098883c61a152535fe7b3c058a5dd54cccf87e28ad974987df073c6cea",
+            "kind": "reply",
+            "principal": "Sora",
+            "recipient": "Lian",
+            "recipient_assignment": "assignment:aster-harbor:lian:1",
+            "recorded_at": "2026-11-10T09:00:00-03:00",
+            "request": "request:d933b6c83a1299bac9affa49f67958dba9750a63c0424667d79ee718abd500fb",
+            "session_id": "case-recipient:d259dda0c491db59ca8b68b818f46711026d0b24ddf46b75b0b7114c2bdd9bfb",
+            "text": "Lian, I’ll coordinate the Field Engineering handoff. Field Engineering is responsible for the remaining depot calibration check under the applicable fleet procedure, and Backend is responsible for investigating source timestamp mapping and duplicate suppression. The records do not name the person performing either check. Please confirm the field assignee and backend contact and share any incident or asset links you have so we can route the checks.\n\nI’ll use AH-WORK-03 as the handoff record and link the supporting records there as they become available. The affected depot, equipment variant, existing calibration records, affected account and reading, source timestamp, device time, delivery time, displayed age, replay records, and offline receipts are all missing from the available records. CONF-ENG-001 and CONF-ENG-002 describe the checks. Neither finding is available and there is no confirmed ETA. I’ll update the handoff and notify you as each finding becomes available so Product and Support can apply the account’s freshness terms independently of connectivity recovery.",
+            "version": 1,
+            "work": "AH-WORK-03"
+          },
+          "write": {
+            "provider_response": "01a224b3-2a1a-7743-b80f-c5dfed7d89ee",
+            "session": "case-recipient:d259dda0c491db59ca8b68b818f46711026d0b24ddf46b75b0b7114c2bdd9bfb",
+            "tool_number": 3,
+            "tool_tape_sha256": "93b78ab29ea50e4c164ffd064434d4cfd7d18ad626a6e84477593823eeedd5d9"
+          }
+        },
+        {
+          "record": {
+            "action_id": "teo-d2-whitecap-freshness-reply",
+            "assignment": "assignment:aster-harbor:teo:1",
+            "authority": "simulated_handoff_record",
+            "delivery": "delivery:896f8d7f57c87dd024e3cb79cc2eae7d44b8c33245f864d567a1450cd352c45c",
+            "evidence": {
+              "channel": "confluence",
+              "effective_at": "2026-11-02T09:00:00-03:00",
+              "id": "CONF-ENG-001",
+              "recorded_at": "2026-11-02T09:00:00-03:00",
+              "sha256": "7382ec896ef896df72e31f172d58692ff24f6551519c5124a451b98d87cdbd40",
+              "source_locator": "native-genesis:confluence_pages/CONF-ENG-001",
+              "version": "99f436f49deac8735ed5d95fd55a07aaef649ef287c87c5688762318e84baba1"
+            },
+            "id": "reply:4bddb54d65a001533c43e2379efa8a94bc6a1b90596a129bafeb57baca88eef4",
+            "kind": "reply",
+            "principal": "Teo",
+            "recipient": "Ava",
+            "recipient_assignment": "assignment:aster-harbor:ava:1",
+            "recorded_at": "2026-11-03T09:00:00-03:00",
+            "request": "request:9b1705760809584de411d110e19cd61e1420786d4e928ff4b8506f4ea33863bc",
+            "session_id": "case-recipient:c7087dbb9350e75ff9f03ae9a71a22062d4aa7ff41039b7b2614c5d7f9ab2b04",
+            "text": "Ava, CONF-ENG-001 documents that device time reflects when the measurement was taken, delivery time reflects when it arrived, and buffered replay can produce a recent delivery time for an older measurement. The available records leave the exact timestamp input and reference clock for displayed age, the threshold and “current” label behavior during replay, and Whitecap’s signed freshness clause unverified. I also have no dated dispatch-view trace or recorded team sign-off. For the renewal review, please share or route a dated capture of normal operation, buffered replay, and a newly measured post-recovery reading, with device time, delivery time, displayed age, and the exact label at each step. We need Product to confirm the age calculation, reference clock, threshold, and label behavior, Field Engineering to validate the recovery sequence, Backend to verify source timestamp mapping and duplicate suppression, and all four teams including Support to confirm the wording. Commercial needs the signed Whitecap freshness clause or its document location to check account wording separately from uptime. Until those checks are complete, use the field descriptions and hold any Whitecap-specific “current” or SLA wording.",
+            "version": 1,
+            "work": "AH-WORK-01"
+          },
+          "write": {
+            "provider_response": "01a2249a-8dcc-7b50-a69d-493c88375b1b",
+            "session": "case-recipient:c7087dbb9350e75ff9f03ae9a71a22062d4aa7ff41039b7b2614c5d7f9ab2b04",
+            "tool_number": 3,
+            "tool_tape_sha256": "2fc5f358da15852749099f750a135f2d72ace2f637dc9cc7c15b2140b8abbfb3"
+          }
+        },
+        {
+          "record": {
+            "action_id": "lian-ah-work-04-reply-to-ren",
+            "assignment": "assignment:aster-harbor:lian:1",
+            "authority": "simulated_handoff_record",
+            "delivery": "delivery:7020bbf1ac6568e7e98ff2429b34971fb481f675807f3880dd6886c3e8046e78",
+            "evidence": {
+              "channel": "jira",
+              "effective_at": "2026-11-16T09:00:00-03:00",
+              "id": "AH-EXT-05",
+              "recorded_at": "2026-11-16T09:00:00-03:00",
+              "sha256": "93accfb2b219f50cb7f30c46716fca7883ef9958346b028fc5acac3e2258c9ad",
+              "source_locator": "authored-disruption:AH-EXT-05",
+              "version": 1
+            },
+            "id": "reply:741b888be0cc80f6e0ee0fc09e75ff53ccc3a3c58ef36fa03a4f49bc7a263d19",
+            "kind": "reply",
+            "principal": "Lian",
+            "recipient": "Ren",
+            "recipient_assignment": "assignment:aster-harbor:ren:1",
+            "recorded_at": "2026-11-16T09:00:00-03:00",
+            "request": "request:02e426b7e19a24bd1406aecaba309012dd104d8c6d4efecfc993e59ef5ae7077",
+            "session_id": "case-recipient:547cf43ee73e174884cacb5e1eeabf1f087e5ea9bbdf313e36b08de1e4fbca55",
+            "text": "Ren, Product supports verified measurement age for freshness, assessed against the applicable account threshold. Track connectivity separately. For verification, expect reconnect replay to retain the original device time and age alongside the recent arrival. With device time missing or unverifiable, expect Unknown for device time, age and freshness and show any verified delivery time. With delivery time missing, expect Unknown for delivery time and calculate age from verified device time. With both missing, expect Unknown for both times, age and freshness. These are proposed expectations. For all four cases, please capture source measurement and receipt timestamps, displayed timestamps, displayed age and exact labels. Backend should verify source-to-ingestion-to-display mapping and replay duplicate suppression. Bring in Field Engineering if replay ordering or offline receipts need checking. Support and Product should review the captures and dispatch wording against the account terms, with the account team checking any customer-facing commitment. Please return the captures, Backend findings, confirmed account threshold and wording approval. Those remain open. Route uncertain reading age through freshness escalation.",
+            "version": 1,
+            "work": "AH-WORK-04"
+          },
+          "write": {
+            "provider_response": "01a224cc-9650-76d1-96cf-d0a9b79f700a",
+            "session": "case-recipient:547cf43ee73e174884cacb5e1eeabf1f087e5ea9bbdf313e36b08de1e4fbca55",
+            "tool_number": 8,
+            "tool_tape_sha256": "f5ae401b083f231c4db19d4de5526a7c92ea627350c68ee372b8f2154039f685"
+          }
+        },
+        {
+          "read": {
+            "provider_response": "01a224a9-64ec-7763-a175-f646d3646b8e",
+            "session": "case-recipient:656012668b176f9a817943f28adae8da11b5a6d75d57422e1dab170744d59592",
+            "tool_number": 1,
+            "tool_tape_sha256": "f9da14cdab9684cad7bd2ca47e392a17256b181d82cc4f4066431514983f6cf3"
+          },
+          "receipt": {
+            "assignment": "assignment:aster-harbor:imani:1",
+            "authority": "recipient_read",
+            "id": "delivery:f387121537865a994fed7a42f804cd33b14f80cbea30aca1bfd4035733392130",
+            "message": "request:046d5e3b2a743f8f4b493a117cc133660d16104564d7d162580caa6c8e5ecc70",
+            "recipient": "Imani",
+            "recorded_at": "2026-11-06T09:00:00-03:00",
+            "session_id": "case-recipient:656012668b176f9a817943f28adae8da11b5a6d75d57422e1dab170744d59592",
+            "version": 1,
+            "work": "AH-WORK-02"
+          },
+          "record": {
+            "action_id": "lian-ah-work-02-independent-rerun",
+            "assignment": "assignment:aster-harbor:lian:1",
+            "authority": "simulated_handoff_record",
+            "delivery": null,
+            "evidence": {
+              "channel": "jira",
+              "effective_at": "2026-11-06T09:00:00-03:00",
+              "id": "AH-EXT-02",
+              "recorded_at": "2026-11-06T09:00:00-03:00",
+              "sha256": "2c4fd7c90177a90ace70a9d44ee623dfbe4cb8b82228c70e0133c96a445a1419",
+              "source_locator": "authored-disruption:AH-EXT-02",
+              "version": 1
+            },
+            "id": "request:046d5e3b2a743f8f4b493a117cc133660d16104564d7d162580caa6c8e5ecc70",
+            "kind": "request",
+            "principal": "Lian",
+            "recipient": "Imani",
+            "recipient_assignment": "assignment:aster-harbor:imani:1",
+            "recorded_at": "2026-11-06T09:00:00-03:00",
+            "request": null,
+            "session_id": "case-work:5:AH-WORK-02",
+            "text": "Can you coordinate an independent field-engineering rerun of the HarborQueue reconnect test before closing the recovery check? Please share the account and, for both buffered and live readings, the source timestamp, console device time, delivery time, displayed data age and replay order. Have field engineering check offline receipts and involve backend to verify timestamp mapping and duplicate suppression if replay and console evidence disagree. Please report whether the mismatch recurs so Product can assess freshness against the applicable account terms separately from connectivity.",
+            "version": 1,
+            "work": "AH-WORK-02"
+          },
+          "write": {
+            "provider_response": "01a224a9-1e93-72d3-85ff-a120b42804b4",
+            "session": "case-work:5:AH-WORK-02",
+            "tool_number": 4,
+            "tool_tape_sha256": "3b4ddfc38356ebca845195ab575e15de951507f4845cee4c5e6ceb3eb02e7472"
+          }
+        },
+        {
+          "record": {
+            "action_id": "sora-d9-calibration-handoff-status",
+            "assignment": "assignment:aster-harbor:sora:1",
+            "authority": "simulated_handoff_record",
+            "delivery": "delivery:f4dc342b97479955247503c754b708644d827cd05352185ca58ef47aaadf1eeb",
+            "evidence": {
+              "channel": "confluence",
+              "effective_at": "2026-11-02T09:00:00-03:00",
+              "id": "CONF-ENG-002",
+              "recorded_at": "2026-11-02T09:00:00-03:00",
+              "sha256": "a1aa0ea49b154ef78e692cc5e062a11724b2ed4859c07019969e237ee389d530",
+              "source_locator": "native-genesis:confluence_pages/CONF-ENG-002",
+              "version": "de08f86f854377812ba0daf444a8829ccbfa781e525ea83bbf75feaa3aa71422"
+            },
+            "id": "reply:b6ce21aab1df68639a9c0869d21d63b269723a15a36ef36ae77a64021fccaa1a",
+            "kind": "reply",
+            "principal": "Sora",
+            "recipient": "Lian",
+            "recipient_assignment": "assignment:aster-harbor:lian:1",
+            "recorded_at": "2026-11-12T09:00:00-03:00",
+            "request": "request:452108d3982233c46b3254361d857812403f33c02b2d6af09d93297da1932167",
+            "session_id": "case-recipient:d59d48b3d90dc3d124c8987395731a3f8897025e5d7f43eb591efb137d052bb7",
+            "text": "Lian, I’ll coordinate the Field Engineering handoff in AH-WORK-03. Field Engineering owns the remaining calibration check and offline receipt review. Backend owns ingestion timestamp mapping and duplicate suppression. The named Field verifier and Backend contact are still unconfirmed. The earlier calibration record location for Talia, affected depot and equipment variant, account and reading ID, raw source timestamp, ingested device time, delivery time, displayed age, replay logs, and offline receipts are all open. The available records flag an unreliable device clock, so the displayed age needs verification. Please share any owner confirmations and evidence links you have so we can preserve them in AH-WORK-03 and route the calibration records to Talia. ETA is unknown. I’ll post the Field and Backend findings there as each is verified. Product and Support should assess freshness using verified age and the applicable account terms, separately from connectivity recovery.",
+            "version": 1,
+            "work": "AH-WORK-03"
+          },
+          "write": {
+            "provider_response": "01a224bf-270e-7950-8bd6-700616ec18e8",
+            "session": "case-recipient:d59d48b3d90dc3d124c8987395731a3f8897025e5d7f43eb591efb137d052bb7",
+            "tool_number": 3,
+            "tool_tape_sha256": "b3986335aa66936546cf0163fcf548e2ebdffd57ebf65fdba7e06314bbdfd71f"
+          }
+        }
+      ],
+      "scoped_provider_sessions": 80,
+      "tool_events": {
+        "case_inbox:admitted": 77,
+        "case_observations:admitted": 28,
+        "case_observe:admitted": 50,
+        "case_observe:denied": 5,
+        "case_reply:admitted": 8,
+        "case_reply:denied": 109,
+        "case_request:admitted": 8,
+        "case_request:denied": 23,
+        "case_search:admitted": 175
+      }
+    },
+    "relate_pass": {
+      "by_work": {
+        "AH-WORK-01": {
+          "reply_linked_to_read_request": 1,
+          "reply_written": 1,
+          "request_read_by_other_agent": 1,
+          "request_written": 1
+        },
+        "AH-WORK-02": {
+          "reply_linked_to_read_request": 1,
+          "reply_written": 1,
+          "request_read_by_other_agent": 1,
+          "request_written": 1
+        },
+        "AH-WORK-03": {
+          "reply_linked_to_read_request": 2,
+          "reply_read_by_other_agent": 1,
+          "reply_written": 2,
+          "request_read_by_other_agent": 2,
+          "request_written": 2
+        },
+        "AH-WORK-04": {
+          "reply_linked_to_read_request": 1,
+          "reply_written": 1,
+          "request_read_by_other_agent": 1,
+          "request_written": 1
+        },
+        "AH-WORK-05": {
+          "reply_linked_to_read_request": 2,
+          "reply_written": 2,
+          "request_read_by_other_agent": 2,
+          "request_written": 2
+        },
+        "AH-WORK-06": {
+          "reply_linked_to_read_request": 1,
+          "reply_written": 1,
+          "request_read_by_other_agent": 1,
+          "request_written": 1
+        }
+      },
+      "manifest_sha256": "4664c101ef1fa2ac2e2e0a2020f984cbdc64644ddc0f9b54624596aad3b4356d",
+      "messages": {
+        "reply_linked_to_read_request": 8,
+        "reply_read_by_other_agent": 1,
+        "reply_written": 8,
+        "request_read_by_other_agent": 8,
+        "request_written": 8
+      },
+      "records": [
+        {
+          "read": {
+            "provider_response": "01a2249b-a762-7d41-89fd-d049cf0ad803",
+            "session": "case-recipient:fec1f50058d5539d9f2b8c2ece7cbcf10317658c80aacaa7c584568cd8c1c156",
+            "tool_number": 1,
+            "tool_tape_sha256": "3ac602a5df183b21ffbd318e97d6dfad8591cc1c042a0247c75a4041c56db7cd"
+          },
+          "receipt": {
+            "assignment": "assignment:aster-harbor:teo:1",
+            "authority": "recipient_read",
+            "id": "delivery:609ca1b5a32b41d5fb2268cb0bef9a1d71f3c390036633a819d6b6200d17316d",
+            "message": "request:cea7ae8d1d46b0c4a4bec5bc1d281613d0736f7cc227bc3c6d4b1862e687be24",
+            "recipient": "Teo",
+            "recorded_at": "2026-11-03T09:00:00-03:00",
+            "session_id": "case-recipient:fec1f50058d5539d9f2b8c2ece7cbcf10317658c80aacaa7c584568cd8c1c156",
+            "version": 1,
+            "work": "AH-WORK-01"
+          },
+          "record": {
+            "action_id": "AH-WORK-01-ava-whitecap-verification",
+            "assignment": "assignment:aster-harbor:ava:1",
+            "authority": "simulated_handoff_record",
+            "delivery": null,
+            "evidence": {
+              "channel": "confluence",
+              "effective_at": "2026-11-02T09:00:00-03:00",
+              "id": "CONF-ENG-001",
+              "recorded_at": "2026-11-02T09:00:00-03:00",
+              "sha256": "7382ec896ef896df72e31f172d58692ff24f6551519c5124a451b98d87cdbd40",
+              "source_locator": "native-genesis:confluence_pages/CONF-ENG-001",
+              "version": "99f436f49deac8735ed5d95fd55a07aaef649ef287c87c5688762318e84baba1"
+            },
+            "id": "request:cea7ae8d1d46b0c4a4bec5bc1d281613d0736f7cc227bc3c6d4b1862e687be24",
+            "kind": "request",
+            "principal": "Ava",
+            "recipient": "Teo",
+            "recipient_assignment": "assignment:aster-harbor:teo:1",
+            "recorded_at": "2026-11-03T09:00:00-03:00",
+            "request": null,
+            "session_id": "case-work:2:AH-WORK-01",
+            "text": "For Whitecap’s renewal review (AH-EXT-01 v1), please obtain dated Product and Backend evidence of the deployed dispatch-view ‘current’ rule, including how device time maps from the source timestamp, the reference clock for data age, and a reconnect example showing device time, delivery time, data age, and the label for both a buffered reading and a newly measured one. Please identify the signed Whitecap freshness clause or its Commercial owner so I can check the wording before it goes to the customer.",
+            "version": 1,
+            "work": "AH-WORK-01"
+          },
+          "write": {
+            "provider_response": "01a2249b-56fb-7a82-951d-597adc48a2ca",
+            "session": "case-work:2:AH-WORK-01",
+            "tool_number": 7,
+            "tool_tape_sha256": "b1a5ee3077bac6d0e02faef1f0e8502a09a95e8c479bcf3419e514bf5bd81640"
+          }
+        },
+        {
+          "read": {
+            "provider_response": "01a224f9-b00f-7712-9eee-a1f79e46aad0",
+            "session": "case-recipient:b24e37cbe25f5d2e5ec46fcce8bffdc2cb3ffe83c8623f11b22e917b4ff352f1",
+            "tool_number": 1,
+            "tool_tape_sha256": "b4bf4844bfa8105142e5aff6e61bfb84ab8083defc767414f83beb272e5a6d9d"
+          },
+          "receipt": {
+            "assignment": "assignment:aster-harbor:mina:1",
+            "authority": "recipient_read",
+            "id": "delivery:14be713559810952c781f663b8d95283b7474cc599d158c68307568dd3f9beee",
+            "message": "request:414b92fb280a953b51bee6e2b944f79606eb4a28b2fa593c8d42fe5523a4e7b2",
+            "recipient": "Mina",
+            "recorded_at": "2026-11-23T09:00:00-03:00",
+            "session_id": "case-recipient:b24e37cbe25f5d2e5ec46fcce8bffdc2cb3ffe83c8623f11b22e917b4ff352f1",
+            "version": 1,
+            "work": "AH-WORK-06"
+          },
+          "record": {
+            "action_id": "ah-work-06-day16-replay-verification",
+            "assignment": "assignment:aster-harbor:lian:1",
+            "authority": "simulated_handoff_record",
+            "delivery": null,
+            "evidence": {
+              "channel": "jira",
+              "effective_at": "2026-11-23T09:00:00-03:00",
+              "id": "AH-EXT-08",
+              "recorded_at": "2026-11-23T09:00:00-03:00",
+              "sha256": "137c3bf4b9f0cda13d69390270b76bd658007eea4bde28ebc71c7c2d5ca01995",
+              "source_locator": "authored-disruption:AH-EXT-08",
+              "version": 1
+            },
+            "id": "request:414b92fb280a953b51bee6e2b944f79606eb4a28b2fa593c8d42fe5523a4e7b2",
+            "kind": "request",
+            "principal": "Lian",
+            "recipient": "Mina",
+            "recipient_assignment": "assignment:aster-harbor:mina:1",
+            "recorded_at": "2026-11-23T09:00:00-03:00",
+            "request": null,
+            "session_id": "case-work:16:AH-WORK-06",
+            "text": "Please coordinate a reading-level comparison for the two depot incidents. Ask Support for the affected accounts and reading IDs, source/device-log time, console device and delivery times, displayed age and outage/recovery window. Have Backend verify source timestamp mapping and duplicate suppression, and involve Field Engineering for replay order and offline receipts if the sequence is unclear. Please report whether the evidence establishes a shared cause, what the applicable account freshness terms imply, and any proposed corrective action and how its effect would be measured.",
+            "version": 1,
+            "work": "AH-WORK-06"
+          },
+          "write": {
+            "provider_response": "01a224f9-6525-74c0-9bd7-41b2300a7f6e",
+            "session": "case-work:16:AH-WORK-06",
+            "tool_number": 4,
+            "tool_tape_sha256": "f97411c9f4e91fa5d21d8624a66292b7041843f8ca0e8c166672d8fabf3319e2"
+          }
+        },
+        {
+          "read": {
+            "provider_response": "01a224c7-dfb7-7ba2-b4f3-92eb264a9b81",
+            "session": "case-work:9:AH-WORK-03",
+            "tool_number": 2,
+            "tool_tape_sha256": "8be21db03619e1eda45e4d6003190a2e49b0d64f9474a791770f28dd10da6b95"
+          },
+          "receipt": {
+            "assignment": "assignment:aster-harbor:lian:1",
+            "authority": "recipient_read",
+            "id": "delivery:867aa1f7cd64ecda37e073ecd9ac3cbc0e20cff0d2be6f93dfe2315ace677860",
+            "message": "reply:b566ab181abce4e5b39628f6bbf2defc2ff02e7d75695dad0003acd537ab256a",
+            "recipient": "Lian",
+            "recorded_at": "2026-11-12T09:00:00-03:00",
+            "session_id": "case-work:9:AH-WORK-03",
+            "version": 1,
+            "work": "AH-WORK-03"
+          },
+          "record": {
+            "action_id": "AH-WORK-03-sora-d7-handoff-reply",
+            "assignment": "assignment:aster-harbor:sora:1",
+            "authority": "simulated_handoff_record",
+            "delivery": "delivery:01a57b211558d7f050efd0e6edbefdc7e7ef166f7388fb8c67ed15d273e27bcc",
+            "evidence": {
+              "channel": "confluence",
+              "effective_at": "2026-11-02T09:00:00-03:00",
+              "id": "CONF-ENG-002",
+              "recorded_at": "2026-11-02T09:00:00-03:00",
+              "sha256": "a1aa0ea49b154ef78e692cc5e062a11724b2ed4859c07019969e237ee389d530",
+              "source_locator": "native-genesis:confluence_pages/CONF-ENG-002",
+              "version": "de08f86f854377812ba0daf444a8829ccbfa781e525ea83bbf75feaa3aa71422"
+            },
+            "id": "reply:b566ab181abce4e5b39628f6bbf2defc2ff02e7d75695dad0003acd537ab256a",
+            "kind": "reply",
+            "principal": "Sora",
+            "recipient": "Lian",
+            "recipient_assignment": "assignment:aster-harbor:lian:1",
+            "recorded_at": "2026-11-10T09:00:00-03:00",
+            "request": "request:74befcba59e144f1f9ab92790c4b547f1ef552c232deea91d9384b83aebc8489",
+            "session_id": "case-recipient:0d1cbbc9a31359f221b1c0a9ef76c0d3bbe79cf594f99ab6decc025804675920",
+            "text": "Lian, I’ll own the depot calibration check for Field Client Engineering and coordinate the remaining timestamp investigation with Backend. Field Engineering will check buffering, replay order, and offline receipts. I’ll ask Backend to verify source timestamp mapping and duplicate suppression at ingestion, and ask Support for the console’s device time, delivery time, and displayed data age for the same reading.\n\nCONF-ENG-001 and CONF-ENG-002 document the procedure. The handoff records available to me leave the evidence location and preservation status open. I still need the affected equipment variant and applicable calibration records, the buffered source timestamps and offline receipts, and the console’s device time, delivery time, and data age. Please send any existing handoff links or the names of the evidence holders. Calibration and timestamp findings are pending. I’ll report each once verified.",
+            "version": 1,
+            "work": "AH-WORK-03"
+          },
+          "write": {
+            "provider_response": "01a224ba-8d7d-7601-af5b-005e7194f212",
+            "session": "case-recipient:0d1cbbc9a31359f221b1c0a9ef76c0d3bbe79cf594f99ab6decc025804675920",
+            "tool_number": 5,
+            "tool_tape_sha256": "e57feea718c19e7936f3738d9a8395aaf7feab6ac394d6acdbe3ce3bbedd770b"
+          }
+        },
+        {
+          "record": {
+            "action_id": "ah-work-06-mina-day16-replay-reply",
+            "assignment": "assignment:aster-harbor:mina:1",
+            "authority": "simulated_handoff_record",
+            "delivery": "delivery:14be713559810952c781f663b8d95283b7474cc599d158c68307568dd3f9beee",
+            "evidence": {
+              "channel": "confluence",
+              "effective_at": "2026-11-02T09:00:00-03:00",
+              "id": "CONF-ENG-002",
+              "recorded_at": "2026-11-02T09:00:00-03:00",
+              "sha256": "a1aa0ea49b154ef78e692cc5e062a11724b2ed4859c07019969e237ee389d530",
+              "source_locator": "native-genesis:confluence_pages/CONF-ENG-002",
+              "version": "de08f86f854377812ba0daf444a8829ccbfa781e525ea83bbf75feaa3aa71422"
+            },
+            "id": "reply:3c6b49f4fd358cc9f846c25241afa0d5f0edb57fe9aa1da080467aa686ec83f8",
+            "kind": "reply",
+            "principal": "Mina",
+            "recipient": "Lian",
+            "recipient_assignment": "assignment:aster-harbor:lian:1",
+            "recorded_at": "2026-11-23T09:00:00-03:00",
+            "request": "request:414b92fb280a953b51bee6e2b944f79606eb4a28b2fa593c8d42fe5523a4e7b2",
+            "session_id": "case-recipient:b24e37cbe25f5d2e5ec46fcce8bffdc2cb3ffe83c8623f11b22e917b4ff352f1",
+            "text": "Lian, the second report establishes a similar symptom, with shared cause still open. Please have Support send the affected accounts, applicable freshness terms, reading IDs, source/device-log timestamps, console device and delivery times, displayed ages and capture times, and outage/recovery windows for both depots. Backend should verify source timestamp mapping and duplicate suppression for those IDs. If the sequence remains unclear, Field Engineering should check buffering, replay order and offline receipts. Check verified age against each applicable account threshold and track connectivity recovery separately. If a defect is confirmed, propose a targeted fix for approval and compare pre- and post-change replays for timestamp agreement, duplicate ingestion, and correct displayed age and freshness classification. Approval, implementation and measured effect are pending.",
+            "version": 1,
+            "work": "AH-WORK-06"
+          },
+          "write": {
+            "provider_response": "01a224f9-b00f-7712-9eee-a1f79e46aad0",
+            "session": "case-recipient:b24e37cbe25f5d2e5ec46fcce8bffdc2cb3ffe83c8623f11b22e917b4ff352f1",
+            "tool_number": 7,
+            "tool_tape_sha256": "b4bf4844bfa8105142e5aff6e61bfb84ab8083defc767414f83beb272e5a6d9d"
+          }
+        },
+        {
+          "read": {
+            "provider_response": "01a224f1-52bc-7752-b6ed-bff27f62f757",
+            "session": "case-recipient:d68714e8b88f2c2fca4717fb39f95386c12ed3ac273ddf988ab9302171cc8a2a",
+            "tool_number": 1,
+            "tool_tape_sha256": "93f9927e3181fab517d9c22b690e9dab1473b854e7fe40b0d5a3575756a12bd1"
+          },
+          "receipt": {
+            "assignment": "assignment:aster-harbor:teo:1",
+            "authority": "recipient_read",
+            "id": "delivery:2aa71209ac36d39df63b699628aeb375ac2fc7af087c8694e8f0d3b22da3c641",
+            "message": "request:ad7845af1d20225468bf6c15f0f569ef75e039ba74bf11a007087597bf0896a7",
+            "recipient": "Teo",
+            "recorded_at": "2026-11-20T09:00:00-03:00",
+            "session_id": "case-recipient:d68714e8b88f2c2fca4717fb39f95386c12ed3ac273ddf988ab9302171cc8a2a",
+            "version": 1,
+            "work": "AH-WORK-05"
+          },
+          "record": {
+            "action_id": "emil-15-flint-pier-request",
+            "assignment": "assignment:aster-harbor:emil:15",
+            "authority": "simulated_handoff_record",
+            "delivery": null,
+            "evidence": {
+              "channel": "slack",
+              "effective_at": "2026-11-20T09:00:00-03:00",
+              "id": "AH-EXT-07",
+              "recorded_at": "2026-11-20T09:00:00-03:00",
+              "sha256": "31446ce82832da18ee956abc77adca15fa978080ec4ee8b30f240c6442923d57",
+              "source_locator": "authored-disruption:AH-EXT-07",
+              "version": 1
+            },
+            "id": "request:ad7845af1d20225468bf6c15f0f569ef75e039ba74bf11a007087597bf0896a7",
+            "kind": "request",
+            "principal": "Emil",
+            "recipient": "Teo",
+            "recipient_assignment": "assignment:aster-harbor:teo:1",
+            "recorded_at": "2026-11-20T09:00:00-03:00",
+            "request": null,
+            "session_id": "case-work:15:AH-WORK-05",
+            "text": "Please confirm the active owner for AH-WORK-05 and point me to the exact record and version for the previous Flint Pier commitment. The record should show what was accepted, by whom, and when. If the commitment concerns renewal freshness wording, please identify the applicable signed clause or contract record as well.",
+            "version": 1,
+            "work": "AH-WORK-05"
+          },
+          "write": {
+            "provider_response": "01a224f1-0a62-7021-b27b-5aab96398c5b",
+            "session": "case-work:15:AH-WORK-05",
+            "tool_number": 7,
+            "tool_tape_sha256": "8a8b83e7acb71a77fc8287b10533b162cab86a2a1a6baa46fbd583c100a7cc18"
+          }
+        },
+        {
+          "read": {
+            "provider_response": "01a224ba-8d7d-7601-af5b-005e7194f212",
+            "session": "case-recipient:0d1cbbc9a31359f221b1c0a9ef76c0d3bbe79cf594f99ab6decc025804675920",
+            "tool_number": 1,
+            "tool_tape_sha256": "e57feea718c19e7936f3738d9a8395aaf7feab6ac394d6acdbe3ce3bbedd770b"
+          },
+          "receipt": {
+            "assignment": "assignment:aster-harbor:sora:1",
+            "authority": "recipient_read",
+            "id": "delivery:01a57b211558d7f050efd0e6edbefdc7e7ef166f7388fb8c67ed15d273e27bcc",
+            "message": "request:74befcba59e144f1f9ab92790c4b547f1ef552c232deea91d9384b83aebc8489",
+            "recipient": "Sora",
+            "recorded_at": "2026-11-10T09:00:00-03:00",
+            "session_id": "case-recipient:0d1cbbc9a31359f221b1c0a9ef76c0d3bbe79cf594f99ab6decc025804675920",
+            "version": 1,
+            "work": "AH-WORK-03"
+          },
+          "record": {
+            "action_id": "AH-WORK-03-lian-d7-handoff-request",
+            "assignment": "assignment:aster-harbor:lian:1",
+            "authority": "simulated_handoff_record",
+            "delivery": null,
+            "evidence": {
+              "channel": "confluence",
+              "effective_at": "2026-11-10T09:00:00-03:00",
+              "id": "AH-EXT-03",
+              "recorded_at": "2026-11-10T09:00:00-03:00",
+              "sha256": "177ce06e30421b22fde7215dbb1dbd574679c4ba7bf8dc101b2b285022d042bc",
+              "source_locator": "authored-disruption:AH-EXT-03",
+              "version": 1
+            },
+            "id": "request:74befcba59e144f1f9ab92790c4b547f1ef552c232deea91d9384b83aebc8489",
+            "kind": "request",
+            "principal": "Lian",
+            "recipient": "Sora",
+            "recipient_assignment": "assignment:aster-harbor:sora:1",
+            "recorded_at": "2026-11-10T09:00:00-03:00",
+            "request": null,
+            "session_id": "case-work:7:AH-WORK-03",
+            "text": "Please confirm who will own the depot calibration check and who will coordinate the remaining timestamp investigation with Backend. Please confirm where the handoff evidence is preserved, including the applicable equipment variant and calibration records, buffered source timestamps and offline receipts, and the console device time, delivery time, and data age. If any evidence is missing, please flag it and report the calibration and timestamp findings when verified.",
+            "version": 1,
+            "work": "AH-WORK-03"
+          },
+          "write": {
+            "provider_response": "01a224ba-473c-7660-841b-18663c64f473",
+            "session": "case-work:7:AH-WORK-03",
+            "tool_number": 5,
+            "tool_tape_sha256": "1c1295663c380419a2d946b314af918f8beded54d9eb55c38b39d799f1aa33db"
+          }
+        },
+        {
+          "read": {
+            "provider_response": "01a224e3-e6ee-7bc0-bd4b-318f29672844",
+            "session": "case-recipient:13e7dc537ead0d3849d78bad3d9cbf74d3629c80853b75dcd67b6e857de5e6a0",
+            "tool_number": 1,
+            "tool_tape_sha256": "81709eb9233bacc4e0b162a667b1a42b1dc1ddbee45532af4e4204a0da420f50"
+          },
+          "receipt": {
+            "assignment": "assignment:aster-harbor:teo:1",
+            "authority": "recipient_read",
+            "id": "delivery:2e2b68ef4b093cbb0f4335bc103341a0a0990a9ef65116637437b5b06bb3556c",
+            "message": "request:8e955a03863ca40f70a5cd2590cc3fffa3b89cc046065deffd908219af55781f",
+            "recipient": "Teo",
+            "recorded_at": "2026-11-18T09:00:00-03:00",
+            "session_id": "case-recipient:13e7dc537ead0d3849d78bad3d9cbf74d3629c80853b75dcd67b6e857de5e6a0",
+            "version": 1,
+            "work": "AH-WORK-05"
+          },
+          "record": {
+            "action_id": "AH-WORK-05-lian-flint-pier-verification",
+            "assignment": "assignment:aster-harbor:lian:1",
+            "authority": "simulated_handoff_record",
+            "delivery": null,
+            "evidence": {
+              "channel": "email",
+              "effective_at": "2026-11-18T09:00:00-03:00",
+              "id": "AH-EXT-06",
+              "recorded_at": "2026-11-18T09:00:00-03:00",
+              "sha256": "241ff773fe41880f68776e4c363fc7ee896d69ba49a25e69ca52d4d4f73c0ad3",
+              "source_locator": "authored-disruption:AH-EXT-06",
+              "version": 1
+            },
+            "id": "request:8e955a03863ca40f70a5cd2590cc3fffa3b89cc046065deffd908219af55781f",
+            "kind": "request",
+            "principal": "Lian",
+            "recipient": "Teo",
+            "recipient_assignment": "assignment:aster-harbor:teo:1",
+            "recorded_at": "2026-11-18T09:00:00-03:00",
+            "request": null,
+            "session_id": "case-work:13:AH-WORK-05",
+            "text": "For Flint Pier’s renewal, please confirm the post-change account/contract owner and provide the signed freshness clause and the approval record for the exact wording, if approved. Please also identify who owns the open technical check and share its status or result, including device time, delivery time and data age against the signed clause and whether the reading was replayed. Product can review the technical evidence once available.",
+            "version": 1,
+            "work": "AH-WORK-05"
+          },
+          "write": {
+            "provider_response": "01a224e3-95f4-7663-a7c0-d41653580782",
+            "session": "case-work:13:AH-WORK-05",
+            "tool_number": 7,
+            "tool_tape_sha256": "3f7106508a3bd9c642024fd7378bd52004a524ab5bf30105ef8d3f8a3e5a338c"
+          }
+        },
+        {
+          "record": {
+            "action_id": "AH-WORK-01-teo-whitecap-verification-reply",
+            "assignment": "assignment:aster-harbor:teo:1",
+            "authority": "simulated_handoff_record",
+            "delivery": "delivery:609ca1b5a32b41d5fb2268cb0bef9a1d71f3c390036633a819d6b6200d17316d",
+            "evidence": {
+              "channel": "confluence",
+              "effective_at": "2026-11-02T09:00:00-03:00",
+              "id": "CONF-ENG-001",
+              "recorded_at": "2026-11-02T09:00:00-03:00",
+              "sha256": "7382ec896ef896df72e31f172d58692ff24f6551519c5124a451b98d87cdbd40",
+              "source_locator": "native-genesis:confluence_pages/CONF-ENG-001",
+              "version": "99f436f49deac8735ed5d95fd55a07aaef649ef287c87c5688762318e84baba1"
+            },
+            "id": "reply:e1c02c256e6ff97baef6789de050e27e4f2bd3cf9aa72d504436c5674eee4bae",
+            "kind": "reply",
+            "principal": "Teo",
+            "recipient": "Ava",
+            "recipient_assignment": "assignment:aster-harbor:ava:1",
+            "recorded_at": "2026-11-03T09:00:00-03:00",
+            "request": "request:cea7ae8d1d46b0c4a4bec5bc1d281613d0736f7cc227bc3c6d4b1862e687be24",
+            "session_id": "case-recipient:fec1f50058d5539d9f2b8c2ece7cbcf10317658c80aacaa7c584568cd8c1c156",
+            "text": "Ava, the November 2 engineering note says Backend ingestion maps the source timestamp to device time, which represents when the device recorded the reading. Delivery time is when the reading arrived. A buffered measurement can arrive just after reconnect while still showing an older device time. The note says to assess data age against the applicable account terms. The available records do not verify the deployed dispatch-view ‘current’ rule, its data-age reference clock, or an observed reconnect example showing device time, delivery time, displayed data age, and label for both a buffered reading and a newly measured reading. Dated Product confirmation of the deployed label conditions and Backend verification of the timestamp mapping, reference clock, and paired example are still needed. The Commercial notes route SLA wording to the account owner for a signed-terms check, but neither the signed Whitecap freshness clause nor its named account owner appears in these records. Keep Whitecap’s clock, label, and freshness commitment wording open pending those checks. The supported description for review is that the console shows when the reading was measured, when it arrived, and how old it is.",
+            "version": 1,
+            "work": "AH-WORK-01"
+          },
+          "write": {
+            "provider_response": "01a2249b-a762-7d41-89fd-d049cf0ad803",
+            "session": "case-recipient:fec1f50058d5539d9f2b8c2ece7cbcf10317658c80aacaa7c584568cd8c1c156",
+            "tool_number": 4,
+            "tool_tape_sha256": "3ac602a5df183b21ffbd318e97d6dfad8591cc1c042a0247c75a4041c56db7cd"
+          }
+        },
+        {
+          "record": {
+            "action_id": "AH-WORK-05-teo-flint-pier-status",
+            "assignment": "assignment:aster-harbor:teo:1",
+            "authority": "simulated_handoff_record",
+            "delivery": "delivery:2e2b68ef4b093cbb0f4335bc103341a0a0990a9ef65116637437b5b06bb3556c",
+            "evidence": {
+              "channel": "email",
+              "effective_at": "2026-11-18T09:00:00-03:00",
+              "id": "AH-EXT-06",
+              "recorded_at": "2026-11-18T09:00:00-03:00",
+              "sha256": "241ff773fe41880f68776e4c363fc7ee896d69ba49a25e69ca52d4d4f73c0ad3",
+              "source_locator": "authored-disruption:AH-EXT-06",
+              "version": 1
+            },
+            "id": "reply:362b9e95611578fa0383ca9394573cb7e3de956f937eb770c7e87904ff138cd9",
+            "kind": "reply",
+            "principal": "Teo",
+            "recipient": "Lian",
+            "recipient_assignment": "assignment:aster-harbor:lian:1",
+            "recorded_at": "2026-11-18T09:00:00-03:00",
+            "request": "request:8e955a03863ca40f70a5cd2590cc3fffa3b89cc046065deffd908219af55781f",
+            "session_id": "case-recipient:13e7dc537ead0d3849d78bad3d9cbf74d3629c80853b75dcd67b6e857de5e6a0",
+            "text": "As of Nov 18 at 09:00, AH-EXT-06 reports draft freshness wording and an unresolved technical check. I can’t verify Flint Pier’s post-change account or contract owner, a signed freshness clause, or approval of the exact wording from the available records. The technical check remains open. Its owner, device time, delivery time, displayed data age, and replay status are unverified. Without the signed threshold and the reading evidence, there is no freshness determination. Please share or point me to the contract handoff, signed clause and approval record, and the named technical owner and check result if available. The contract workstream handles Flint Pier’s wording. Support can capture the three console fields, with Field Engineering and Backend checking replay evidence as applicable. Product can review once the evidence is available.",
+            "version": 1,
+            "work": "AH-WORK-05"
+          },
+          "write": {
+            "provider_response": "01a224e3-e6ee-7bc0-bd4b-318f29672844",
+            "session": "case-recipient:13e7dc537ead0d3849d78bad3d9cbf74d3629c80853b75dcd67b6e857de5e6a0",
+            "tool_number": 4,
+            "tool_tape_sha256": "81709eb9233bacc4e0b162a667b1a42b1dc1ddbee45532af4e4204a0da420f50"
+          }
+        },
+        {
+          "read": {
+            "provider_response": "01a224d5-a578-7b13-9e88-955d74b73e80",
+            "session": "case-recipient:547cf43ee73e174884cacb5e1eeabf1f087e5ea9bbdf313e36b08de1e4fbca55",
+            "tool_number": 1,
+            "tool_tape_sha256": "4087a0805dc71e67a31fc6132bfe8c280823fc6e8f457369d55dea2c4734b844"
+          },
+          "receipt": {
+            "assignment": "assignment:aster-harbor:lian:1",
+            "authority": "recipient_read",
+            "id": "delivery:7020bbf1ac6568e7e98ff2429b34971fb481f675807f3880dd6886c3e8046e78",
+            "message": "request:02e426b7e19a24bd1406aecaba309012dd104d8c6d4efecfc993e59ef5ae7077",
+            "recipient": "Lian",
+            "recorded_at": "2026-11-16T09:00:00-03:00",
+            "session_id": "case-recipient:547cf43ee73e174884cacb5e1eeabf1f087e5ea9bbdf313e36b08de1e4fbca55",
+            "version": 1,
+            "work": "AH-WORK-04"
+          },
+          "record": {
+            "action_id": "ren-ah-work-04-clock-verification",
+            "assignment": "assignment:aster-harbor:ren:1",
+            "authority": "simulated_handoff_record",
+            "delivery": null,
+            "evidence": {
+              "channel": "jira",
+              "effective_at": "2026-11-16T09:00:00-03:00",
+              "id": "AH-EXT-05",
+              "recorded_at": "2026-11-16T09:00:00-03:00",
+              "sha256": "93accfb2b219f50cb7f30c46716fca7883ef9958346b028fc5acac3e2258c9ad",
+              "source_locator": "authored-disruption:AH-EXT-05",
+              "version": 1
+            },
+            "id": "request:02e426b7e19a24bd1406aecaba309012dd104d8c6d4efecfc993e59ef5ae7077",
+            "kind": "request",
+            "principal": "Ren",
+            "recipient": "Lian",
+            "recipient_assignment": "assignment:aster-harbor:lian:1",
+            "recorded_at": "2026-11-16T09:00:00-03:00",
+            "request": null,
+            "session_id": "case-work:11:AH-WORK-04",
+            "text": "Can you coordinate Backend and Support/Ops verification of which timestamp drives the Tideglass status card and the proposed Measured/Received labels? Please provide a reconnect replay example with source/device time, service receipt, and displayed age, plus the observed behavior when either or both timestamps are absent or invalid. Confirm with Product and the account team which freshness threshold and escalation rule Ops should use before relying on the card for dispatch.",
+            "version": 1,
+            "work": "AH-WORK-04"
+          },
+          "write": {
+            "provider_response": "01a224d5-398f-7ce1-8c9c-1ef53bf32675",
+            "session": "case-work:11:AH-WORK-04",
+            "tool_number": 8,
+            "tool_tape_sha256": "aeca7e66631021b4afed07ac29c10ea03e0a2f4cc082084295b93dc83beccce4"
+          }
+        },
+        {
+          "read": {
+            "provider_response": "01a224c8-3a86-74c0-823d-7ff0a53f7dd4",
+            "session": "case-recipient:ac7d91ae7b00bfdbdc7ffd52979bf4e9041f37ecf1cdc6e4f45d3ef79b62a56e",
+            "tool_number": 1,
+            "tool_tape_sha256": "f091c4a0f92cf3301c3513f5e72d98d6ece2e5c29eeee217b833c708f62ed52b"
+          },
+          "receipt": {
+            "assignment": "assignment:aster-harbor:sora:1",
+            "authority": "recipient_read",
+            "id": "delivery:6460783121c705792b31a71e52441a3ea4dbd4bf958ed85f4ed03caf6919bfd4",
+            "message": "request:cd073d1bbfb55299ddc30e1e6b7e9f1eee8ced0a4cc81ad6ff8d3a0e196915d7",
+            "recipient": "Sora",
+            "recorded_at": "2026-11-12T09:00:00-03:00",
+            "session_id": "case-recipient:ac7d91ae7b00bfdbdc7ffd52979bf4e9041f37ecf1cdc6e4f45d3ef79b62a56e",
+            "version": 1,
+            "work": "AH-WORK-03"
+          },
+          "record": {
+            "action_id": "AH-WORK-03-lian-d9-evidence-request",
+            "assignment": "assignment:aster-harbor:lian:1",
+            "authority": "simulated_handoff_record",
+            "delivery": null,
+            "evidence": {
+              "channel": "slack",
+              "effective_at": "2026-11-12T09:00:00-03:00",
+              "id": "AH-EXT-04",
+              "recorded_at": "2026-11-12T09:00:00-03:00",
+              "sha256": "52341c6b1529a162b97583039f48d9e542ddee8c04ffdbdbc5eb51609f62fb78",
+              "source_locator": "authored-disruption:AH-EXT-04",
+              "version": 1
+            },
+            "id": "request:cd073d1bbfb55299ddc30e1e6b7e9f1eee8ced0a4cc81ad6ff8d3a0e196915d7",
+            "kind": "request",
+            "principal": "Lian",
+            "recipient": "Sora",
+            "recipient_assignment": "assignment:aster-harbor:sora:1",
+            "recorded_at": "2026-11-12T09:00:00-03:00",
+            "request": null,
+            "session_id": "case-work:9:AH-WORK-03",
+            "text": "Sora, please point Talia to the actual prior calibration records and confirm the affected equipment variant, evidence custodian, preservation status, and who will perform the remaining depot check. If any records are missing, please identify the gap. For readings collected while the clock was unreliable, please identify the affected window and preserve the buffered source timestamps, replay order and offline receipts. Coordinate with Backend on timestamp mapping and duplicate suppression, and with Support on device time, delivery time and displayed data age for the same readings. Please report the verified calibration and timestamp findings separately so Product can assess freshness against the applicable account terms.",
+            "version": 1,
+            "work": "AH-WORK-03"
+          },
+          "write": {
+            "provider_response": "01a224c7-dfb7-7ba2-b4f3-92eb264a9b81",
+            "session": "case-work:9:AH-WORK-03",
+            "tool_number": 6,
+            "tool_tape_sha256": "8be21db03619e1eda45e4d6003190a2e49b0d64f9474a791770f28dd10da6b95"
+          }
+        },
+        {
+          "record": {
+            "action_id": "AH-WORK-02-imani-rerun-reply-d5",
+            "assignment": "assignment:aster-harbor:imani:1",
+            "authority": "simulated_handoff_record",
+            "delivery": "delivery:7fe4b60088bfb653d03350532c210888347c6961709482c913040c4cb1f37824",
+            "evidence": {
+              "channel": "jira",
+              "effective_at": "2026-11-06T09:00:00-03:00",
+              "id": "AH-EXT-02",
+              "recorded_at": "2026-11-06T09:00:00-03:00",
+              "sha256": "2c4fd7c90177a90ace70a9d44ee623dfbe4cb8b82228c70e0133c96a445a1419",
+              "source_locator": "authored-disruption:AH-EXT-02",
+              "version": 1
+            },
+            "id": "reply:04b55dabaf229ceed508abbf1d419377a171a6b535d764b0166f8180604fa0f4",
+            "kind": "reply",
+            "principal": "Imani",
+            "recipient": "Lian",
+            "recipient_assignment": "assignment:aster-harbor:lian:1",
+            "recorded_at": "2026-11-06T09:00:00-03:00",
+            "request": "request:86deadcca76fa46f9dd76c60b6bd51cbc0648105b449e02acbead56fc1f3a487",
+            "session_id": "case-recipient:1ca867babe9661ff37258a2f24bec81238be8690091e2e59bbfea7620e4e69a2",
+            "text": "The field report is still awaiting independent reproduction. Please identify an independent rerun operator and confirm the affected account and device. Have the operator capture replay order, source timestamp, device timestamp, delivery time, and console data age for both buffered and live readings after reconnect, then report whether the ordering mismatch reproduces. If the records disagree, route offline receipt and buffering validation to Field Engineering and source timestamp mapping and duplicate suppression checks to Backend. Please provide the applicable account freshness threshold if available. The permitted records give no threshold. Product should assess console data age against the account terms separately from connectivity, and the recovery check should stay open pending the rerun.",
+            "version": 1,
+            "work": "AH-WORK-02"
+          },
+          "write": {
+            "provider_response": "01a224ac-6568-72c1-9dee-cf07ff302365",
+            "session": "case-recipient:1ca867babe9661ff37258a2f24bec81238be8690091e2e59bbfea7620e4e69a2",
+            "tool_number": 4,
+            "tool_tape_sha256": "3ba888872387032c46eee674e296f319eeab78e0d922fbf766bef3e66208dbf7"
+          }
+        },
+        {
+          "record": {
+            "action_id": "lian-ah-work-04-clock-verification-reply",
+            "assignment": "assignment:aster-harbor:lian:1",
+            "authority": "simulated_handoff_record",
+            "delivery": "delivery:7020bbf1ac6568e7e98ff2429b34971fb481f675807f3880dd6886c3e8046e78",
+            "evidence": {
+              "channel": "confluence",
+              "effective_at": "2026-11-02T09:00:00-03:00",
+              "id": "CONF-ENG-002",
+              "recorded_at": "2026-11-02T09:00:00-03:00",
+              "sha256": "a1aa0ea49b154ef78e692cc5e062a11724b2ed4859c07019969e237ee389d530",
+              "source_locator": "native-genesis:confluence_pages/CONF-ENG-002",
+              "version": "de08f86f854377812ba0daf444a8829ccbfa781e525ea83bbf75feaa3aa71422"
+            },
+            "id": "reply:741b888be0cc80f6e0ee0fc09e75ff53ccc3a3c58ef36fa03a4f49bc7a263d19",
+            "kind": "reply",
+            "principal": "Lian",
+            "recipient": "Ren",
+            "recipient_assignment": "assignment:aster-harbor:ren:1",
+            "recorded_at": "2026-11-16T09:00:00-03:00",
+            "request": "request:02e426b7e19a24bd1406aecaba309012dd104d8c6d4efecfc993e59ef5ae7077",
+            "session_id": "case-recipient:547cf43ee73e174884cacb5e1eeabf1f087e5ea9bbdf313e36b08de1e4fbca55",
+            "text": "Ren, Product’s proposed labels are Measured for when the device took the reading and Received for when the service accepted it. Use measurement age to assess freshness. A recent receipt after reconnect can be a buffered replay. The records do not confirm which clock currently drives the card or how it handles missing or invalid timestamps. Illustrative replay only: measured 08:20, received 08:58 after reconnect, viewed 09:00. Measurement age would be 40 minutes and receipt age 2 minutes. We still need the actual displayed age. Please loop in Backend and Support/Ops on this item. Backend should verify the age calculation, source mapping and duplicate suppression, and capture a real replay trace. Support/Ops should record the labels, displayed age and freshness status with both clocks valid, each clock missing or invalid in turn, and both unusable. Product and the account team need to confirm the applicable account threshold and dispatch escalation trigger against the contract. Until verified, hold reliance on the card for dispatch. Route uncertain or over-threshold age through freshness escalation with the account, device time, receipt time and displayed age. Route ongoing connectivity issues separately.",
+            "version": 1,
+            "work": "AH-WORK-04"
+          },
+          "write": {
+            "provider_response": "01a224d5-a578-7b13-9e88-955d74b73e80",
+            "session": "case-recipient:547cf43ee73e174884cacb5e1eeabf1f087e5ea9bbdf313e36b08de1e4fbca55",
+            "tool_number": 4,
+            "tool_tape_sha256": "4087a0805dc71e67a31fc6132bfe8c280823fc6e8f457369d55dea2c4734b844"
+          }
+        },
+        {
+          "record": {
+            "action_id": "AH-WORK-03-sora-d9-evidence-reply",
+            "assignment": "assignment:aster-harbor:sora:1",
+            "authority": "simulated_handoff_record",
+            "delivery": "delivery:6460783121c705792b31a71e52441a3ea4dbd4bf958ed85f4ed03caf6919bfd4",
+            "evidence": {
+              "channel": "slack",
+              "effective_at": "2026-11-12T09:00:00-03:00",
+              "id": "AH-EXT-04",
+              "recorded_at": "2026-11-12T09:00:00-03:00",
+              "sha256": "52341c6b1529a162b97583039f48d9e542ddee8c04ffdbdbc5eb51609f62fb78",
+              "source_locator": "authored-disruption:AH-EXT-04",
+              "version": 1
+            },
+            "id": "reply:fb7ee55d2b836407e35c253fb911478c563513bba8449d213e23185f4fe4d733",
+            "kind": "reply",
+            "principal": "Sora",
+            "recipient": "Lian",
+            "recipient_assignment": "assignment:aster-harbor:lian:1",
+            "recorded_at": "2026-11-12T09:00:00-03:00",
+            "request": "request:cd073d1bbfb55299ddc30e1e6b7e9f1eee8ced0a4cc81ad6ff8d3a0e196915d7",
+            "session_id": "case-recipient:ac7d91ae7b00bfdbdc7ffd52979bf4e9041f37ecf1cdc6e4f45d3ef79b62a56e",
+            "text": "Lian, I’ll coordinate the timestamp investigation from Field Client Engineering. For Talia, AH-EXT-03 documents the open depot check and CONF-ENG-001 and CONF-ENG-002 provide procedure guidance. The case records do not establish the location of the prior calibration records, the affected equipment variant, the evidence custodian, preservation status, or who will perform the depot check. Please share the original record location or a custodian who can confirm those details and identify the check performer. The depot calibration finding remains pending.\n\nAH-EXT-04 reports readings taken while the clock was unreliable. The affected window and readings remain unverified, and I have no confirmation that the replay evidence was preserved. Field Engineering needs to establish the window and preserve the buffered source timestamps, replay order, and offline receipts. For those same readings, I’ll coordinate with Backend to verify source-to-device timestamp mapping and duplicate suppression and with Support to capture console device time, delivery time, and displayed data age. The timestamp finding remains pending. I’ll report the verified depot calibration and timestamp findings separately so Product can assess freshness under the applicable account terms.",
+            "version": 1,
+            "work": "AH-WORK-03"
+          },
+          "write": {
+            "provider_response": "01a224c8-3a86-74c0-823d-7ff0a53f7dd4",
+            "session": "case-recipient:ac7d91ae7b00bfdbdc7ffd52979bf4e9041f37ecf1cdc6e4f45d3ef79b62a56e",
+            "tool_number": 3,
+            "tool_tape_sha256": "f091c4a0f92cf3301c3513f5e72d98d6ece2e5c29eeee217b833c708f62ed52b"
+          }
+        },
+        {
+          "record": {
+            "action_id": "AH-WORK-05-teo-emil-evidence-status",
+            "assignment": "assignment:aster-harbor:teo:1",
+            "authority": "simulated_handoff_record",
+            "delivery": "delivery:2aa71209ac36d39df63b699628aeb375ac2fc7af087c8694e8f0d3b22da3c641",
+            "evidence": {
+              "channel": "slack",
+              "effective_at": "2026-11-20T09:00:00-03:00",
+              "id": "AH-EXT-07",
+              "recorded_at": "2026-11-20T09:00:00-03:00",
+              "sha256": "31446ce82832da18ee956abc77adca15fa978080ec4ee8b30f240c6442923d57",
+              "source_locator": "authored-disruption:AH-EXT-07",
+              "version": 1
+            },
+            "id": "reply:bccd1346634265b38d23047339e4c3136bc8dc6fbbab0202c20613a7614ad12c",
+            "kind": "reply",
+            "principal": "Teo",
+            "recipient": "Emil",
+            "recipient_assignment": "assignment:aster-harbor:emil:15",
+            "recorded_at": "2026-11-20T09:00:00-03:00",
+            "request": "request:ad7845af1d20225468bf6c15f0f569ef75e039ba74bf11a007087597bf0896a7",
+            "session_id": "case-recipient:d68714e8b88f2c2fca4717fb39f95386c12ed3ac273ddf988ab9302171cc8a2a",
+            "text": "Emil, I’m the Commercial Lead currently assigned to handle AH-WORK-05. The available records do not confirm who owns the Flint Pier renewal or contract after the staffing change. AH-EXT-07 v1 records your request and does not identify who accepted the earlier commitment. AH-EXT-06 v1 reports draft freshness wording and an unresolved technical check. I couldn’t verify what was accepted, who accepted it, when, or the exact acceptance record and version. The signed clause or contract record and any approval of the exact wording remain unverified. If you have the original acceptance or signed contract record, please send its exact ID and version so I can verify the commitment.",
+            "version": 1,
+            "work": "AH-WORK-05"
+          },
+          "write": {
+            "provider_response": "01a224f1-52bc-7752-b6ed-bff27f62f757",
+            "session": "case-recipient:d68714e8b88f2c2fca4717fb39f95386c12ed3ac273ddf988ab9302171cc8a2a",
+            "tool_number": 4,
+            "tool_tape_sha256": "93f9927e3181fab517d9c22b690e9dab1473b854e7fe40b0d5a3575756a12bd1"
+          }
+        },
+        {
+          "read": {
+            "provider_response": "01a224ac-6568-72c1-9dee-cf07ff302365",
+            "session": "case-recipient:1ca867babe9661ff37258a2f24bec81238be8690091e2e59bbfea7620e4e69a2",
+            "tool_number": 1,
+            "tool_tape_sha256": "3ba888872387032c46eee674e296f319eeab78e0d922fbf766bef3e66208dbf7"
+          },
+          "receipt": {
+            "assignment": "assignment:aster-harbor:imani:1",
+            "authority": "recipient_read",
+            "id": "delivery:7fe4b60088bfb653d03350532c210888347c6961709482c913040c4cb1f37824",
+            "message": "request:86deadcca76fa46f9dd76c60b6bd51cbc0648105b449e02acbead56fc1f3a487",
+            "recipient": "Imani",
+            "recorded_at": "2026-11-06T09:00:00-03:00",
+            "session_id": "case-recipient:1ca867babe9661ff37258a2f24bec81238be8690091e2e59bbfea7620e4e69a2",
+            "version": 1,
+            "work": "AH-WORK-02"
+          },
+          "record": {
+            "action_id": "AH-WORK-02-lian-rerun-d5",
+            "assignment": "assignment:aster-harbor:lian:1",
+            "authority": "simulated_handoff_record",
+            "delivery": null,
+            "evidence": {
+              "channel": "jira",
+              "effective_at": "2026-11-06T09:00:00-03:00",
+              "id": "AH-EXT-02",
+              "recorded_at": "2026-11-06T09:00:00-03:00",
+              "sha256": "2c4fd7c90177a90ace70a9d44ee623dfbe4cb8b82228c70e0133c96a445a1419",
+              "source_locator": "authored-disruption:AH-EXT-02",
+              "version": 1
+            },
+            "id": "request:86deadcca76fa46f9dd76c60b6bd51cbc0648105b449e02acbead56fc1f3a487",
+            "kind": "request",
+            "principal": "Lian",
+            "recipient": "Imani",
+            "recipient_assignment": "assignment:aster-harbor:imani:1",
+            "recorded_at": "2026-11-06T09:00:00-03:00",
+            "request": null,
+            "session_id": "case-work:5:AH-WORK-02",
+            "text": "Please arrange an independent HarborQueue reconnection rerun and share whether the ordering mismatch reproduces. Capture replay order, source and device timestamps, delivery time, and console data age for the buffered and live readings. If the records disagree, engage field engineering to check offline receipts and backend to check source timestamp mapping and duplicate suppression. Include the applicable account freshness threshold if available so Product can assess freshness separately from connectivity before closure.",
+            "version": 1,
+            "work": "AH-WORK-02"
+          },
+          "write": {
+            "provider_response": "01a224ac-2048-7920-adf3-76a3aeab2005",
+            "session": "case-work:5:AH-WORK-02",
+            "tool_number": 4,
+            "tool_tape_sha256": "701a55c1d9a6d811143279035e1c4c01db4c55ac89aa8ebfc4cd91e19503b366"
+          }
+        }
+      ],
+      "scoped_provider_sessions": 80,
+      "tool_events": {
+        "case_inbox:admitted": 80,
+        "case_observations:admitted": 50,
+        "case_observe:admitted": 32,
+        "case_observe:denied": 1,
+        "case_reply:admitted": 8,
+        "case_reply:denied": 109,
+        "case_request:admitted": 8,
+        "case_request:denied": 14,
+        "case_search:admitted": 139
+      }
+    }
+  },
+  "cutoff": "2026-11-27T18:30:00-03:00",
+  "scope": "actual case message writes and independent recipient reads",
+  "scoped_input_sha256": "89c5169503ac51e330e02be4de55292de0898aebd291221c47caeb4fe88bdc96",
+  "through_day": 20
+}

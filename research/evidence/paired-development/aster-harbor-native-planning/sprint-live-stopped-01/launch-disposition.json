@@ -1,0 +1,14 @@
+{
+  "decision": "cleared_by_normal_host_review",
+  "method": "auto_review require_escalated",
+  "scope": "Day 1 native planner and sprint qualification only",
+  "manifest_sha256": "0e0ee3f4716e9e228f233e39bfd4d6a4d4e909ee5242c9511fa379edcee39788",
+  "max_model_sessions": 22,
+  "execution_exit": 1,
+  "model": "gpt-6.2-sol",
+  "reasoning_effort": "low",
+  "live_requests_before_abort": 11,
+  "runtime_status": "stopped by response validation",
+  "scored_arms": 0,
+  "execution_disposition": "Native sprint theme response failed its contract"
+}

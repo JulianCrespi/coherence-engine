@@ -1,0 +1,51 @@
+[
+  {
+    "user": "Ava",
+    "text": "I\u2019d like to confirm who takes the first handoff when a customer flags stale data. \u201cThe latest update is missing\u201d and \u201cI can\u2019t tell when this was last updated\u201d are different reports. We need someone to verify freshness while we keep the customer\u2019s wording intact.",
+    "ts": "2026-11-10T16:43:16.204710",
+    "date": "2026-11-10",
+    "thread_id": "slack_sales_marketing_2026-11-10T16:43:16.204710"
+  },
+  {
+    "user": "Ava",
+    "text": "My proposal is for the account lead to log the customer\u2019s exact wording, the affected view, and the last update they can see, then route it to the team that owns that data. The account lead stays responsible for telling the customer when they\u2019ll hear from us again.",
+    "ts": "2026-11-10T16:44:16.204710",
+    "date": "2026-11-10",
+    "thread_id": "slack_sales_marketing_2026-11-10T16:43:16.204710"
+  },
+  {
+    "user": "Teo",
+    "text": "That works if we also flag a renewal deadline that comes before the next customer update. I need enough lead time to brief the renewal team while the data owner checks what happened.",
+    "ts": "2026-11-10T16:47:16.204710",
+    "date": "2026-11-10",
+    "thread_id": "slack_sales_marketing_2026-11-10T16:43:16.204710"
+  },
+  {
+    "user": "Ava",
+    "text": "Agreed. I\u2019d include the renewal date and the next customer update time in the handoff. Until the data owner verifies a delay, I\u2019ll tell the customer we\u2019re checking when the data last refreshed.",
+    "ts": "2026-11-10T16:48:16.204710",
+    "date": "2026-11-10",
+    "thread_id": "slack_sales_marketing_2026-11-10T16:43:16.204710"
+  },
+  {
+    "user": "Teo",
+    "text": "Who picks it up if the data owner is unclear or nobody acknowledges the handoff in time?",
+    "ts": "2026-11-10T16:49:16.204710",
+    "date": "2026-11-10",
+    "thread_id": "slack_sales_marketing_2026-11-10T16:43:16.204710"
+  },
+  {
+    "user": "Ava",
+    "text": "I\u2019d send either case to the technical triage lead for assignment. The account lead tracks the promised update time and checks in with the customer then, even if the investigation is still open.",
+    "ts": "2026-11-10T16:57:16.204710",
+    "date": "2026-11-10",
+    "thread_id": "slack_sales_marketing_2026-11-10T16:43:16.204710"
+  },
+  {
+    "user": "Teo",
+    "text": "Agreed. The account lead owns the customer update, the data owner verifies freshness, and technical triage handles unclaimed reports. Loop me in if the renewal comes before the promised customer update.",
+    "ts": "2026-11-10T16:58:16.204710",
+    "date": "2026-11-10",
+    "thread_id": "slack_sales_marketing_2026-11-10T16:43:16.204710"
+  }
+]

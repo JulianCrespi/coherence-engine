@@ -1,0 +1,9 @@
+{
+  "decision": "blocked",
+  "reviewers": [
+    "critical/plan",
+    "devils-advocate"
+  ],
+  "manifest_sha256": "c79f6ce0c04d0a72ae71c499b1b88950a066cf18d0fafdcc84686cfa67f75a1c",
+  "audit_sha256": "334768e36307d22da1bd8b124527095617ab5c9489d3193d819749c98c0b1bf1"
+}

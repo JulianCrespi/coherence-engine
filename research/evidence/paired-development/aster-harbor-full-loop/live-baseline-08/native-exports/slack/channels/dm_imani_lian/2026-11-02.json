@@ -1,0 +1,23 @@
+[
+  {
+    "user": "Imani",
+    "text": "I\u2019m thinking tacos from the little place around the corner. If the line\u2019s short, we could eat outside for a bit.",
+    "ts": "2026-11-02T13:00:00",
+    "date": "2026-11-02",
+    "thread_id": "slack_dm_imani_lian_2026-11-02T13:00:00"
+  },
+  {
+    "user": "Lian",
+    "text": "Tacos sound good. Want to meet out front and walk over together?",
+    "ts": "2026-11-02T13:03:00",
+    "date": "2026-11-02",
+    "thread_id": "slack_dm_imani_lian_2026-11-02T13:00:00"
+  },
+  {
+    "user": "Imani",
+    "text": "Yep, I\u2019ll meet you out front in five.",
+    "ts": "2026-11-02T13:07:00",
+    "date": "2026-11-02",
+    "thread_id": "slack_dm_imani_lian_2026-11-02T13:00:00"
+  }
+]

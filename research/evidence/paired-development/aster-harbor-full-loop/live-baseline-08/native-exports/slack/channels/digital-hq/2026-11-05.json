@@ -1,0 +1,128 @@
+[
+  {
+    "user": "Bram",
+    "text": "A sensor sends a reading while the gateway is offline. The gateway acknowledges it, then reboots before it can sync. If the reading was still in memory, the sensor may already have dropped its copy and the server will never see it. Let's compare what the sensor's send log, the gateway's receipt, and the eventual server receipt can each prove.",
+    "ts": "2026-11-05T14:19:00",
+    "date": "2026-11-05",
+    "thread_id": "slack_digital-hq_2026-11-05T14:19:00"
+  },
+  {
+    "user": "Sora",
+    "text": "In the field, I need to tell the technician whether the reading is safe and whether they need to do anything. A send log tells me the sensor tried. A gateway receipt is useful if we issue it after the reading survives a restart. The server receipt tells us it arrived upstream, which may be hours later.",
+    "ts": "2026-11-05T14:20:00",
+    "date": "2026-11-05",
+    "thread_id": "slack_digital-hq_2026-11-05T14:19:00"
+  },
+  {
+    "user": "Lian",
+    "text": "Can we agree to show \u2018Saved on gateway\u2019 after a durable write and \u2018Synced\u2019 after server confirmation? Bram, can firmware own when the gateway issues that first receipt? Sora, can Field Client own how those states appear to a technician?",
+    "ts": "2026-11-05T14:23:00",
+    "date": "2026-11-05",
+    "thread_id": "slack_digital-hq_2026-11-05T14:19:00"
+  },
+  {
+    "user": "Bram",
+    "text": "Firmware can own that. I'd write the reading and its ID to the queue before acknowledging it. If power drops after the write but before the acknowledgment, the sensor retries with the same ID and the gateway can acknowledge the existing entry. We should test power loss on both sides of the write and check what happens when the retry arrives after reboot.",
+    "ts": "2026-11-05T14:26:00",
+    "date": "2026-11-05",
+    "thread_id": "slack_digital-hq_2026-11-05T14:19:00"
+  },
+  {
+    "user": "Sora",
+    "text": "Field Client can own the display. We'll show \u2018Saved on gateway\u2019 once we have that receipt and keep it there until the server confirms the same reading ID. If the gateway receipt is missing, we'll show \u2018Receipt pending.\u2019 Let's include a lost acknowledgment in the field test so we can check that the retry produces one reading in the client.",
+    "ts": "2026-11-05T14:27:00",
+    "date": "2026-11-05",
+    "thread_id": "slack_digital-hq_2026-11-05T14:19:00"
+  },
+  {
+    "user": "Bram",
+    "text": "I want to walk through what happens when a depot calibration check gets interrupted. A tech starts the check, the instrument goes quiet, and the tablet reconnects. If the last green result is still on screen, the tech may clear the unit for dispatch even though this run never finished. What should the client require before it shows a pass?",
+    "ts": "2026-11-05T15:30:21.785376",
+    "date": "2026-11-05",
+    "thread_id": "slack_digital-hq_2026-11-05T15:30:21.785376"
+  },
+  {
+    "user": "Sora",
+    "text": "Give the tech three outcomes they can act on. Passed means clear the unit. Failed means follow the calibration procedure. Incomplete means check the connection or fixture and run the check again. Put the instrument serial and check time beside the result so the tech can verify both at the bench.",
+    "ts": "2026-11-05T15:36:21.785376",
+    "date": "2026-11-05",
+    "thread_id": "slack_digital-hq_2026-11-05T15:30:21.785376"
+  },
+  {
+    "user": "Jules",
+    "text": "I\u2019d test two interruptions separately. Unplug the instrument before the client receives a result, then cut the network after the client receives one but before it syncs. In the first case we expect an incomplete check. In the second, can we keep the completed result on the tablet and send it when the network returns?",
+    "ts": "2026-11-05T15:44:21.785376",
+    "date": "2026-11-05",
+    "thread_id": "slack_digital-hq_2026-11-05T15:30:21.785376"
+  },
+  {
+    "user": "Bram",
+    "text": "Yes, if we save the result locally before showing green and can tie it to the current check. Older firmware is the case I\u2019d verify first. If it can only tell us the last result it remembers, reconnecting to the same serial still leaves us guessing which run produced that pass.",
+    "ts": "2026-11-05T15:48:21.785376",
+    "date": "2026-11-05",
+    "thread_id": "slack_digital-hq_2026-11-05T15:30:21.785376"
+  },
+  {
+    "user": "Sora",
+    "text": "For units where we can\u2019t verify the run after a disconnect, show \u2018Check interrupted. Run again.\u2019 If the tablet already saved a verified pass for that unit, keep \u2018Passed\u2019 visible and show \u2018Sync pending\u2019 beside it. A tech should be able to tell at a glance whether they need to touch the instrument again.",
+    "ts": "2026-11-05T15:52:21.785376",
+    "date": "2026-11-05",
+    "thread_id": "slack_digital-hq_2026-11-05T15:30:21.785376"
+  },
+  {
+    "user": "Jules",
+    "text": "Let\u2019s include a lost acknowledgment in the bench test. The server saves the result, the acknowledgment drops, and the tablet retries. If each retry uses the same check ID, we should see one completed record. I\u2019d also switch instruments before reconnecting and verify the first unit\u2019s result stays with its serial.",
+    "ts": "2026-11-05T15:53:21.785376",
+    "date": "2026-11-05",
+    "thread_id": "slack_digital-hq_2026-11-05T15:30:21.785376"
+  },
+  {
+    "user": "Bram",
+    "text": "I\u2019ll verify what the older firmware returns after a restart and whether it gives us enough to identify a fresh check. Until we have that evidence, any result that arrives after an interruption needs a verifiable link to the run before it can clear the unit.",
+    "ts": "2026-11-05T15:54:21.785376",
+    "date": "2026-11-05",
+    "thread_id": "slack_digital-hq_2026-11-05T15:30:21.785376"
+  },
+  {
+    "user": "Sora",
+    "text": "Let\u2019s use those cases for the depot review. We should be able to show an interrupted check prompting a rerun, a saved pass staying visible offline, a retried upload producing one record, and a unit swap keeping each result with the right serial. I\u2019ll check the screen wording with a tech during the walkthrough.",
+    "ts": "2026-11-05T15:56:21.785376",
+    "date": "2026-11-05",
+    "thread_id": "slack_digital-hq_2026-11-05T15:30:21.785376"
+  },
+  {
+    "user": "Ava",
+    "text": "Imani, could you take a quick look at the reconnect example for the Flint Pier renewal brief? It shows a delivery arriving right after reconnect. Can we use it to support a claim about how current the readings are?",
+    "ts": "2026-11-05T16:40:28.017939",
+    "date": "2026-11-05",
+    "thread_id": "slack_digital-hq_2026-11-05T16:40:28.017939"
+  },
+  {
+    "user": "Imani",
+    "text": "I\u2019m still verifying how the console calculates replay age. A delivery can arrive right after reconnect and carry an older reading. Hold the freshness wording until we\u2019ve verified the displayed age and checked it against Flint Pier\u2019s signed terms.",
+    "ts": "2026-11-05T16:41:28.017939",
+    "date": "2026-11-05",
+    "thread_id": "slack_digital-hq_2026-11-05T16:40:28.017939"
+  },
+  {
+    "user": "Ava",
+    "text": "Got it. I\u2019ll keep the example to what we observed: delivery resumed after reconnect. I\u2019ll leave out any claim about how current the readings were. Would uptime need a separate check if we mention it elsewhere?",
+    "ts": "2026-11-05T16:44:28.017939",
+    "date": "2026-11-05",
+    "thread_id": "slack_digital-hq_2026-11-05T16:40:28.017939"
+  },
+  {
+    "user": "Imani",
+    "text": "Yes. Any uptime claim needs its own check against the signed terms. I\u2019ll follow up when I\u2019ve verified the replay age shown in the example, then we can check it against the freshness language in the agreement.",
+    "ts": "2026-11-05T16:45:28.017939",
+    "date": "2026-11-05",
+    "thread_id": "slack_digital-hq_2026-11-05T16:40:28.017939"
+  },
+  {
+    "user": "Ava",
+    "text": "Thanks. I\u2019ll use \u2018Delivery resumed after reconnect\u2019 in the draft. Freshness stays pending the replay-age verification and signed-terms check. Uptime stays out pending its own contract check.",
+    "ts": "2026-11-05T16:49:28.017939",
+    "date": "2026-11-05",
+    "thread_id": "slack_digital-hq_2026-11-05T16:40:28.017939"
+  }
+]

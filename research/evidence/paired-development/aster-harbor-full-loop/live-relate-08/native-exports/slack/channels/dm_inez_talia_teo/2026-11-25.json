@@ -1,0 +1,30 @@
+[
+  {
+    "user": "Inez",
+    "text": "Anyone doing anything fun tonight? I\u2019m picking up dumplings and putting on a movie.",
+    "ts": "2026-11-25T17:30:00",
+    "date": "2026-11-25",
+    "thread_id": "slack_dm_inez_talia_teo_2026-11-25T17:30:00"
+  },
+  {
+    "user": "Talia",
+    "text": "There\u2019s a clear patch over the harbor. I\u2019m taking the long way home while it lasts.",
+    "ts": "2026-11-25T17:31:00",
+    "date": "2026-11-25",
+    "thread_id": "slack_dm_inez_talia_teo_2026-11-25T17:30:00"
+  },
+  {
+    "user": "Teo",
+    "text": "I\u2019ve got a 6:30 haircut. After that, tacos if the truck\u2019s still there.",
+    "ts": "2026-11-25T17:35:00",
+    "date": "2026-11-25",
+    "thread_id": "slack_dm_inez_talia_teo_2026-11-25T17:30:00"
+  },
+  {
+    "user": "Inez",
+    "text": "Okay, now I want tacos too. I\u2019ll give the dumplings until six to make their case.",
+    "ts": "2026-11-25T17:38:00",
+    "date": "2026-11-25",
+    "thread_id": "slack_dm_inez_talia_teo_2026-11-25T17:30:00"
+  }
+]

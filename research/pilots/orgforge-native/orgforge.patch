@@ -1,0 +1,222 @@
+--- a/src/confluence_writer.py
++++ b/src/confluence_writer.py
+@@ -387,6 +387,8 @@
+         is computed deterministically by the engine from those observations,
+         consistent with the physics-cognition boundary.
+         """
++        domain_fit = self._compute_domain_fit(author, topic)
++        gap_classification = self._compute_gap_classification(author, topic)
+         conf_id = self._registry.next_id("ENG")
+         write_delay_hours = random.uniform(0.5, 1.5)
+         artifact_time, _ = self._clock.advance_actor(author, hours=write_delay_hours)
+@@ -514,8 +516,6 @@
+             state=self._state,
+             timestamp=timestamp,
+             author=author,
+-            topics_outside_expertise=topics_outside,
+-            claims_approximated=claims_approximated,
+         )
+ 
+         created_ticket_ids = self._spawn_tickets(
+@@ -968,6 +968,7 @@
+                 "completion_artifact": "slack" if not is_eng else None,
+             }
+ 
++            self._mem.upsert_ticket(ticket)
+             self._save_json(f"{self._base}/jira/{tid}.json", ticket)
+ 
+             self._mem.embed_artifact(
+--- a/src/external_email_ingest.py
++++ b/src/external_email_ingest.py
+@@ -413,7 +413,7 @@
+             "created_at": jira_time.isoformat(),
+             "updated_at": jira_time.isoformat(),
+         }
+-        self._mem.upsert_ticket(ticket)
++        self._store_email_ticket(ticket)
+         self._mem.embed_artifact(
+             id=ticket_id,
+             type="jira",
+@@ -538,7 +538,7 @@
+             "created_at": jira_time.isoformat(),
+             "updated_at": jira_time.isoformat(),
+         }
+-        self._mem.upsert_ticket(ticket)
++        self._store_email_ticket(ticket)
+         self._mem.embed_artifact(
+             id=ticket_id,
+             type="jira",
+@@ -572,6 +572,15 @@
+             f"from {signal.source_name} alert"
+         )
+         return ticket_id
++
++    def _store_email_ticket(self, ticket: dict) -> None:
++        self._mem.upsert_ticket(ticket)
++        jira_dir = self._export_dir / "jira"
++        jira_dir.mkdir(parents=True, exist_ok=True)
++        path = jira_dir / f"{ticket['id']}.json"
++        pending = path.with_suffix(".json.tmp")
++        pending.write_text(json.dumps(ticket, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
++        pending.replace(path)
+ 
+     def _send_hr_outbound(self, hire, hr_lead, days_until, state, date_str) -> None:
+         name = hire["name"]
+--- a/src/genesis.py
++++ b/src/genesis.py
+@@ -61,7 +61,7 @@
+     customers = _generate_customer_sources(mem, planner_llm, tech_stack)
+ 
+     sources = vendors + customers
+-    if len(sources) < 10:
++    if len(sources) < 4:
+         raise SystemExit("[genesis] ❌ Too few sources generated. Aborting.")
+ 
+     mem.save_inbound_email_sources(sources)
+@@ -87,11 +87,11 @@
+             f"and its technology vendors."
+         ),
+         llm=planner_llm,
+-        max_execution_time=60,
++        max_execution_time=90,
+     )
+     task = Task(
+         description=(
+-            f"Generate exactly 7 vendor email sources for {COMPANY_NAME}, "
++            f"Generate exactly 2 vendor email sources for {COMPANY_NAME}, "
+             f"a {INDUSTRY} company that {COMPANY_DESCRIPTION}.\n\n"
+             f"TECH STACK (use ONLY vendors that appear here):\n{tech_stack}\n\n"
+             f"DEPARTMENTS: {dept_str}\n\n"
+@@ -120,7 +120,7 @@
+             f"  - history_summary: 1 short sentence\n\n"
+             f"Raw JSON array only — no preamble, no markdown fences."
+         ),
+-        expected_output="Raw JSON array of 7 vendor objects.",
++        expected_output="Raw JSON array of 2 vendor objects.",
+         agent=agent,
+     )
+ 
+@@ -129,7 +129,7 @@
+             raw = str(Crew(agents=[agent], tasks=[task]).kickoff()).strip()
+             sources = _parse_sources(raw)
+             vendors = [s for s in sources if s.get("category") == "vendor"]
+-            if len(vendors) >= 5:
++            if len(vendors) == 2:
+                 return vendors
+             raise ValueError(f"Only {len(vendors)} vendors parsed")
+         except Exception as e:
+@@ -153,7 +153,7 @@
+     )
+     task = Task(
+         description=(
+-            f"Generate exactly 8 customer email sources for {COMPANY_NAME}, "
++            f"Generate exactly 2 customer email sources for {COMPANY_NAME}, "
+             f"a {INDUSTRY} company that {COMPANY_DESCRIPTION}.\n\n"
+             f"TECH STACK (for depends_on_components only — customers never see this):\n{tech_stack}\n\n"
+             f"INTERNAL_LIAISON: For ALL customers, set to 'Sales_Marketing'. No exceptions.\n\n"
+@@ -190,10 +190,10 @@
+             f"how an outage would affect THEM. Reflects their industry, persona_archetype, and tone. "
+             f"NEVER mention internal system names.\n\n"
+             f"Ensure diversity: mix tiers, regions, industries, and sentiment levels. "
+-            f"At least 2 should have sentiment_baseline < 0.6.\n\n"
++            f"At least 1 should have sentiment_baseline < 0.6.\n\n"
+             f"Raw JSON array only — no preamble, no markdown fences."
+         ),
+-        expected_output="Raw JSON array of 8 customer objects.",
++        expected_output="Raw JSON array of 2 customer objects.",
+         agent=agent,
+     )
+ 
+@@ -202,7 +202,7 @@
+             raw = str(Crew(agents=[agent], tasks=[task]).kickoff()).strip()
+             sources = _parse_sources(raw)
+             customers = [s for s in sources if s.get("category") == "customer"]
+-            if len(customers) >= 6:
++            if len(customers) == 2:
+                 return customers
+             raise ValueError(f"Only {len(customers)} customers parsed")
+         except Exception as e:
+--- a/src/memory.py
++++ b/src/memory.py
+@@ -16,6 +16,7 @@
+ import re
+ from typing import List, Dict, Optional, Any, Tuple, Union
+ import shutil
++from threading import Lock
+ from pathlib import Path
+ 
+ from pymongo import MongoClient
+@@ -44,6 +45,7 @@
+ }
+ 
+ _EVENT_LOG_MAX_DAYS = 7
++_SLACK_EXPORT_LOCK = Lock()
+ 
+ 
+ @dataclass
+@@ -2111,22 +2113,16 @@
+         channel_dir.mkdir(parents=True, exist_ok=True)
+         file_path = channel_dir / f"{date_str}.json"
+ 
+-        history = []
+-        if file_path.exists():
+-            with open(file_path, "r") as f:
+-                try:
+-                    history = json.load(f)
+-                except json.JSONDecodeError:
+-                    pass
+-
+-        history.extend(messages)
+-        with open(file_path, "w") as f:
+-            json.dump(history, f, indent=2)
+-
+         db_docs = [
+             {**m, "channel": channel, "file_path": str(file_path)} for m in messages
+         ]
+-        self._slack.insert_many(db_docs)
++        with _SLACK_EXPORT_LOCK:
++            history = json.loads(file_path.read_text(encoding="utf-8")) if file_path.exists() else []
++            history.extend(messages)
++            pending = file_path.with_suffix(".json.tmp")
++            pending.write_text(json.dumps(history, indent=2), encoding="utf-8")
++            self._slack.insert_many(db_docs)
++            pending.replace(file_path)
+         return (str(file_path), thread_id)
+ 
+     def get_slack_history(self, channel: str, limit: int = 10) -> List[Dict]:
+--- a/src/post_sim_artifacts.py
++++ b/src/post_sim_artifacts.py
+@@ -620,12 +620,12 @@
+         # Check if we're inside an active incident window
+         for inc in self._idx.incidents.values():
+             open_day = inc.get("open_day", 0)
+-            resolve_day = inc.get("resolve_day") or (open_day + 4)
+-
+-            if not (open_day <= day <= resolve_day):
++            resolve_day = inc.get("resolve_day")
++
++            if day < open_day or (resolve_day is not None and day > resolve_day):
+                 continue
+ 
+-            duration_days = max(1, resolve_day - open_day)
++            duration_days = max(1, (resolve_day - open_day) if resolve_day is not None else 4)
+             minutes_into_incident = (day - open_day) * 24 * 60 + minute_offset
+             total_incident_minutes = duration_days * 24 * 60
+ 
+@@ -636,7 +636,7 @@
+                 # Rapid degradation in the first 15% of the window
+                 drop_factor = progress / 0.15
+                 floor = base - (base - self._HEALTH_FLOOR) * drop_factor
+-            elif progress < 0.85:
++            elif progress < 0.85 or resolve_day is None:
+                 # Hold at nadir
+                 floor = self._HEALTH_FLOOR + random.uniform(-3, 3)
+             else:
+@@ -716,6 +716,7 @@
+                             "value": value,
+                             "timestamp": ts_unix,
+                             "timestamp_iso": ts_dt.isoformat(),
++                            "provenance": "orgforge_post_run_interpolation",
+                             "tags": tags,
+                             "host": f"prod-web-{(i % 3) + 1:02d}",
+                         },

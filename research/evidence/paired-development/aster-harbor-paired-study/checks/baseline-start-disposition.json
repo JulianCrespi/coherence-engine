@@ -1,0 +1,10 @@
+{
+  "status": "FAILED_BEFORE_RESTORE",
+  "native_output": [
+    "simulation.log"
+  ],
+  "blocker": "Paired export destination contains prior data",
+  "root_cause": "Importing native Flow writes simulation.log to its configured export path.",
+  "model_calls": 0,
+  "scores": 0
+}

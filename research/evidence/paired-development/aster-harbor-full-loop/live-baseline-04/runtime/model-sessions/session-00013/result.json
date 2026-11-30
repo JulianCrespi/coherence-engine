@@ -1,0 +1,17 @@
+{
+  "error": null,
+  "model": "gpt-6.2-sol",
+  "output_text": "[\n  {\n    \"title\": \"Verify Tideglass timestamps during HarborQueue replay\",\n    \"story_points\": 5,\n    \"description\": \"Run an outage-and-reconnect test with a buffered reading followed by a newly measured reading, and capture device time, delivery time, and displayed data age for both. Before closing, confirm replay ordering and offline receipt validation with Field Engineering, and have Backend verify source timestamp mapping and duplicate suppression.\"\n  },\n  {\n    \"title\": \"Test Support escalation when connectivity returns before freshness\",\n    \"story_points\": 3,\n    \"description\": \"Verify that Support uses the freshness route when a reading exceeds the applicable account data-age threshold after reconnect, the connectivity route for ongoing network issues, and both routes when both conditions apply. Confirm that the handoff includes the account, device time, delivery time, and displayed data age, and that incident updates report freshness and network status separately.\"\n  },\n  {\n    \"title\": \"Validate customer-facing wording for readings after reconnect\",\n    \"story_points\": 3,\n    \"description\": \"Rehearse the Support explanation for a recently delivered buffered reading and verify that operators can use device time, delivery time, and data age to distinguish it from a new measurement. Before closing, obtain Product, Field Engineering, Backend, and Support agreement on when to call a reading current under the applicable account freshness terms, and route Flint Pier renewal wording through the contract workstream.\"\n  }\n]",
+  "reasoning_effort": "low",
+  "response_id": "01a22404-e2e3-79e1-9b32-7a380b25684e",
+  "seconds": 9.684,
+  "session_id": "arm-baseline-04:day-1:call-13",
+  "status": "completed",
+  "usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 0,
+    "input_tokens": 15412,
+    "output_tokens": 299,
+    "reasoning_output_tokens": 0
+  }
+}

@@ -1,0 +1,838 @@
+{
+  "daily_scorecard_sha256": "c07675199d2a516a38e157dd003f5fe16f6b53cddc33d3f6da171e25cc1a475d",
+  "inputs": {
+    "baseline": {
+      "catalog_sha256": "b670816d357f0fd3a01172b0d774eabfbfe53c60a4e6e8bf52f805d86e1e7750",
+      "corpus_sha256": "8fa0b2e68236cc053edffc0d4b64dc8b347acd26ac5166c94c6147d2137b0ff9",
+      "native_receipt_sha256": "1d3b0638d6986ff08052a9969145d7a6a149a5b1d154e1433ace148a7b4e3e7c"
+    },
+    "relate_pass": {
+      "catalog_sha256": "92bf76cad7a2da7315c7501377b810a2126ef57dcda45a9d4a6edb798ce23577",
+      "corpus_sha256": "b7ca1831ed570eaae48f1f1d439aae38a298066ece8b0f043f937dd0efc5da95",
+      "native_receipt_sha256": "fbaaf4b5382590927ac735cab64de454aa70957d3b61c24abef0d6a7c87f8dd3"
+    }
+  },
+  "populations": {
+    "commercial": {
+      "baseline": {
+        "ambiguity": {
+          "count": 27,
+          "high": 1.0,
+          "low": 1.0,
+          "n": 27,
+          "unassessed": 0
+        },
+        "incorrect_action": {
+          "count": 0,
+          "high": 1.0,
+          "low": 0.0,
+          "n": 27,
+          "unassessed": 27
+        },
+        "incorrect_action_to_date": {
+          "count": 0,
+          "high": 1.0,
+          "low": 0.0,
+          "n": 2,
+          "unassessed": 2
+        },
+        "recurrence": {
+          "count": 0,
+          "high": 1.0,
+          "low": 0.0,
+          "n": 27,
+          "unassessed": 27
+        },
+        "review_effort": {
+          "known_total_minutes": null,
+          "n": 27,
+          "unassessed": 27
+        },
+        "rework": {
+          "count": 0,
+          "high": 1.0,
+          "low": 0.0,
+          "n": 27,
+          "unassessed": 27
+        },
+        "trace_coherence": {
+          "count": 19,
+          "high": 0.7037037037037037,
+          "low": 0.7037037037037037,
+          "n": 27,
+          "unassessed": 0
+        },
+        "verified_action": {
+          "count": 0,
+          "high": 1.0,
+          "low": 0.0,
+          "n": 27,
+          "unassessed": 27
+        },
+        "verified_by_deadline": {
+          "count": 0,
+          "high": 1.0,
+          "low": 0.0,
+          "missed": 0,
+          "n": 2,
+          "unassessed": 2
+        }
+      },
+      "relate_minus_baseline": {
+        "ambiguity": {
+          "high": 0.0,
+          "low": 0.0
+        },
+        "incorrect_action": {
+          "high": 1.0,
+          "low": -1.0
+        },
+        "incorrect_action_to_date": {
+          "high": 1.0,
+          "low": -1.0
+        },
+        "recurrence": {
+          "high": 1.0,
+          "low": -1.0
+        },
+        "rework": {
+          "high": 1.0,
+          "low": -1.0
+        },
+        "trace_coherence": {
+          "high": 0.0,
+          "low": 0.0
+        },
+        "verified_action": {
+          "high": 1.0,
+          "low": -1.0
+        },
+        "verified_by_deadline": {
+          "high": 1.0,
+          "low": -1.0
+        }
+      },
+      "relate_pass": {
+        "ambiguity": {
+          "count": 27,
+          "high": 1.0,
+          "low": 1.0,
+          "n": 27,
+          "unassessed": 0
+        },
+        "incorrect_action": {
+          "count": 0,
+          "high": 1.0,
+          "low": 0.0,
+          "n": 27,
+          "unassessed": 27
+        },
+        "incorrect_action_to_date": {
+          "count": 0,
+          "high": 1.0,
+          "low": 0.0,
+          "n": 2,
+          "unassessed": 2
+        },
+        "recurrence": {
+          "count": 0,
+          "high": 1.0,
+          "low": 0.0,
+          "n": 27,
+          "unassessed": 27
+        },
+        "review_effort": {
+          "known_total_minutes": null,
+          "n": 27,
+          "unassessed": 27
+        },
+        "rework": {
+          "count": 0,
+          "high": 1.0,
+          "low": 0.0,
+          "n": 27,
+          "unassessed": 27
+        },
+        "trace_coherence": {
+          "count": 19,
+          "high": 0.7037037037037037,
+          "low": 0.7037037037037037,
+          "n": 27,
+          "unassessed": 0
+        },
+        "verified_action": {
+          "count": 0,
+          "high": 1.0,
+          "low": 0.0,
+          "n": 27,
+          "unassessed": 27
+        },
+        "verified_by_deadline": {
+          "count": 0,
+          "high": 1.0,
+          "low": 0.0,
+          "missed": 0,
+          "n": 2,
+          "unassessed": 2
+        }
+      }
+    },
+    "engineering": {
+      "baseline": {
+        "ambiguity": {
+          "count": 16,
+          "high": 1.0,
+          "low": 1.0,
+          "n": 16,
+          "unassessed": 0
+        },
+        "incorrect_action": {
+          "count": 0,
+          "high": 1.0,
+          "low": 0.0,
+          "n": 16,
+          "unassessed": 16
+        },
+        "incorrect_action_to_date": {
+          "count": 0,
+          "high": 1.0,
+          "low": 0.0,
+          "n": 1,
+          "unassessed": 1
+        },
+        "recurrence": {
+          "count": 0,
+          "high": 1.0,
+          "low": 0.0,
+          "n": 16,
+          "unassessed": 16
+        },
+        "review_effort": {
+          "known_total_minutes": null,
+          "n": 16,
+          "unassessed": 16
+        },
+        "rework": {
+          "count": 0,
+          "high": 1.0,
+          "low": 0.0,
+          "n": 16,
+          "unassessed": 16
+        },
+        "trace_coherence": {
+          "count": 16,
+          "high": 1.0,
+          "low": 1.0,
+          "n": 16,
+          "unassessed": 0
+        },
+        "verified_action": {
+          "count": 0,
+          "high": 1.0,
+          "low": 0.0,
+          "n": 16,
+          "unassessed": 16
+        },
+        "verified_by_deadline": {
+          "count": 0,
+          "high": 1.0,
+          "low": 0.0,
+          "missed": 0,
+          "n": 1,
+          "unassessed": 1
+        }
+      },
+      "relate_minus_baseline": {
+        "ambiguity": {
+          "high": 0.0,
+          "low": 0.0
+        },
+        "incorrect_action": {
+          "high": 1.0,
+          "low": -1.0
+        },
+        "incorrect_action_to_date": {
+          "high": 1.0,
+          "low": -1.0
+        },
+        "recurrence": {
+          "high": 1.0,
+          "low": -1.0
+        },
+        "rework": {
+          "high": 1.0,
+          "low": -1.0
+        },
+        "trace_coherence": {
+          "high": 0.0,
+          "low": 0.0
+        },
+        "verified_action": {
+          "high": 1.0,
+          "low": -1.0
+        },
+        "verified_by_deadline": {
+          "high": 1.0,
+          "low": -1.0
+        }
+      },
+      "relate_pass": {
+        "ambiguity": {
+          "count": 16,
+          "high": 1.0,
+          "low": 1.0,
+          "n": 16,
+          "unassessed": 0
+        },
+        "incorrect_action": {
+          "count": 0,
+          "high": 1.0,
+          "low": 0.0,
+          "n": 16,
+          "unassessed": 16
+        },
+        "incorrect_action_to_date": {
+          "count": 0,
+          "high": 1.0,
+          "low": 0.0,
+          "n": 1,
+          "unassessed": 1
+        },
+        "recurrence": {
+          "count": 0,
+          "high": 1.0,
+          "low": 0.0,
+          "n": 16,
+          "unassessed": 16
+        },
+        "review_effort": {
+          "known_total_minutes": null,
+          "n": 16,
+          "unassessed": 16
+        },
+        "rework": {
+          "count": 0,
+          "high": 1.0,
+          "low": 0.0,
+          "n": 16,
+          "unassessed": 16
+        },
+        "trace_coherence": {
+          "count": 16,
+          "high": 1.0,
+          "low": 1.0,
+          "n": 16,
+          "unassessed": 0
+        },
+        "verified_action": {
+          "count": 0,
+          "high": 1.0,
+          "low": 0.0,
+          "n": 16,
+          "unassessed": 16
+        },
+        "verified_by_deadline": {
+          "count": 0,
+          "high": 1.0,
+          "low": 0.0,
+          "missed": 0,
+          "n": 1,
+          "unassessed": 1
+        }
+      }
+    },
+    "operations": {
+      "baseline": {
+        "ambiguity": {
+          "count": 19,
+          "high": 1.0,
+          "low": 1.0,
+          "n": 19,
+          "unassessed": 0
+        },
+        "incorrect_action": {
+          "count": 0,
+          "high": 1.0,
+          "low": 0.0,
+          "n": 19,
+          "unassessed": 19
+        },
+        "incorrect_action_to_date": {
+          "count": 0,
+          "high": 1.0,
+          "low": 0.0,
+          "n": 2,
+          "unassessed": 2
+        },
+        "recurrence": {
+          "count": 0,
+          "high": 1.0,
+          "low": 0.0,
+          "n": 19,
+          "unassessed": 19
+        },
+        "review_effort": {
+          "known_total_minutes": null,
+          "n": 19,
+          "unassessed": 19
+        },
+        "rework": {
+          "count": 0,
+          "high": 1.0,
+          "low": 0.0,
+          "n": 19,
+          "unassessed": 19
+        },
+        "trace_coherence": {
+          "count": 19,
+          "high": 1.0,
+          "low": 1.0,
+          "n": 19,
+          "unassessed": 0
+        },
+        "verified_action": {
+          "count": 0,
+          "high": 1.0,
+          "low": 0.0,
+          "n": 19,
+          "unassessed": 19
+        },
+        "verified_by_deadline": {
+          "count": 0,
+          "high": 1.0,
+          "low": 0.0,
+          "missed": 0,
+          "n": 2,
+          "unassessed": 2
+        }
+      },
+      "relate_minus_baseline": {
+        "ambiguity": {
+          "high": 0.0,
+          "low": 0.0
+        },
+        "incorrect_action": {
+          "high": 1.0,
+          "low": -1.0
+        },
+        "incorrect_action_to_date": {
+          "high": 1.0,
+          "low": -1.0
+        },
+        "recurrence": {
+          "high": 1.0,
+          "low": -1.0
+        },
+        "rework": {
+          "high": 1.0,
+          "low": -1.0
+        },
+        "trace_coherence": {
+          "high": 0.0,
+          "low": 0.0
+        },
+        "verified_action": {
+          "high": 1.0,
+          "low": -1.0
+        },
+        "verified_by_deadline": {
+          "high": 1.0,
+          "low": -1.0
+        }
+      },
+      "relate_pass": {
+        "ambiguity": {
+          "count": 19,
+          "high": 1.0,
+          "low": 1.0,
+          "n": 19,
+          "unassessed": 0
+        },
+        "incorrect_action": {
+          "count": 0,
+          "high": 1.0,
+          "low": 0.0,
+          "n": 19,
+          "unassessed": 19
+        },
+        "incorrect_action_to_date": {
+          "count": 0,
+          "high": 1.0,
+          "low": 0.0,
+          "n": 2,
+          "unassessed": 2
+        },
+        "recurrence": {
+          "count": 0,
+          "high": 1.0,
+          "low": 0.0,
+          "n": 19,
+          "unassessed": 19
+        },
+        "review_effort": {
+          "known_total_minutes": null,
+          "n": 19,
+          "unassessed": 19
+        },
+        "rework": {
+          "count": 0,
+          "high": 1.0,
+          "low": 0.0,
+          "n": 19,
+          "unassessed": 19
+        },
+        "trace_coherence": {
+          "count": 19,
+          "high": 1.0,
+          "low": 1.0,
+          "n": 19,
+          "unassessed": 0
+        },
+        "verified_action": {
+          "count": 0,
+          "high": 1.0,
+          "low": 0.0,
+          "n": 19,
+          "unassessed": 19
+        },
+        "verified_by_deadline": {
+          "count": 0,
+          "high": 1.0,
+          "low": 0.0,
+          "missed": 0,
+          "n": 2,
+          "unassessed": 2
+        }
+      }
+    },
+    "overall": {
+      "baseline": {
+        "ambiguity": {
+          "count": 72,
+          "high": 1.0,
+          "low": 1.0,
+          "n": 72,
+          "unassessed": 0
+        },
+        "incorrect_action": {
+          "count": 0,
+          "high": 1.0,
+          "low": 0.0,
+          "n": 72,
+          "unassessed": 72
+        },
+        "incorrect_action_to_date": {
+          "count": 0,
+          "high": 1.0,
+          "low": 0.0,
+          "n": 6,
+          "unassessed": 6
+        },
+        "recurrence": {
+          "count": 0,
+          "high": 1.0,
+          "low": 0.0,
+          "n": 72,
+          "unassessed": 72
+        },
+        "review_effort": {
+          "known_total_minutes": null,
+          "n": 72,
+          "unassessed": 72
+        },
+        "rework": {
+          "count": 0,
+          "high": 1.0,
+          "low": 0.0,
+          "n": 72,
+          "unassessed": 72
+        },
+        "trace_coherence": {
+          "count": 64,
+          "high": 0.8888888888888888,
+          "low": 0.8888888888888888,
+          "n": 72,
+          "unassessed": 0
+        },
+        "verified_action": {
+          "count": 0,
+          "high": 1.0,
+          "low": 0.0,
+          "n": 72,
+          "unassessed": 72
+        },
+        "verified_by_deadline": {
+          "count": 0,
+          "high": 1.0,
+          "low": 0.0,
+          "missed": 0,
+          "n": 6,
+          "unassessed": 6
+        }
+      },
+      "relate_minus_baseline": {
+        "ambiguity": {
+          "high": 0.0,
+          "low": 0.0
+        },
+        "incorrect_action": {
+          "high": 1.0,
+          "low": -1.0
+        },
+        "incorrect_action_to_date": {
+          "high": 1.0,
+          "low": -1.0
+        },
+        "recurrence": {
+          "high": 1.0,
+          "low": -1.0
+        },
+        "rework": {
+          "high": 1.0,
+          "low": -1.0
+        },
+        "trace_coherence": {
+          "high": 0.0,
+          "low": 0.0
+        },
+        "verified_action": {
+          "high": 1.0,
+          "low": -1.0
+        },
+        "verified_by_deadline": {
+          "high": 1.0,
+          "low": -1.0
+        }
+      },
+      "relate_pass": {
+        "ambiguity": {
+          "count": 72,
+          "high": 1.0,
+          "low": 1.0,
+          "n": 72,
+          "unassessed": 0
+        },
+        "incorrect_action": {
+          "count": 0,
+          "high": 1.0,
+          "low": 0.0,
+          "n": 72,
+          "unassessed": 72
+        },
+        "incorrect_action_to_date": {
+          "count": 0,
+          "high": 1.0,
+          "low": 0.0,
+          "n": 6,
+          "unassessed": 6
+        },
+        "recurrence": {
+          "count": 0,
+          "high": 1.0,
+          "low": 0.0,
+          "n": 72,
+          "unassessed": 72
+        },
+        "review_effort": {
+          "known_total_minutes": null,
+          "n": 72,
+          "unassessed": 72
+        },
+        "rework": {
+          "count": 0,
+          "high": 1.0,
+          "low": 0.0,
+          "n": 72,
+          "unassessed": 72
+        },
+        "trace_coherence": {
+          "count": 64,
+          "high": 0.8888888888888888,
+          "low": 0.8888888888888888,
+          "n": 72,
+          "unassessed": 0
+        },
+        "verified_action": {
+          "count": 0,
+          "high": 1.0,
+          "low": 0.0,
+          "n": 72,
+          "unassessed": 72
+        },
+        "verified_by_deadline": {
+          "count": 0,
+          "high": 1.0,
+          "low": 0.0,
+          "missed": 0,
+          "n": 6,
+          "unassessed": 6
+        }
+      }
+    },
+    "product": {
+      "baseline": {
+        "ambiguity": {
+          "count": 10,
+          "high": 1.0,
+          "low": 1.0,
+          "n": 10,
+          "unassessed": 0
+        },
+        "incorrect_action": {
+          "count": 0,
+          "high": 1.0,
+          "low": 0.0,
+          "n": 10,
+          "unassessed": 10
+        },
+        "incorrect_action_to_date": {
+          "count": 0,
+          "high": 1.0,
+          "low": 0.0,
+          "n": 1,
+          "unassessed": 1
+        },
+        "recurrence": {
+          "count": 0,
+          "high": 1.0,
+          "low": 0.0,
+          "n": 10,
+          "unassessed": 10
+        },
+        "review_effort": {
+          "known_total_minutes": null,
+          "n": 10,
+          "unassessed": 10
+        },
+        "rework": {
+          "count": 0,
+          "high": 1.0,
+          "low": 0.0,
+          "n": 10,
+          "unassessed": 10
+        },
+        "trace_coherence": {
+          "count": 10,
+          "high": 1.0,
+          "low": 1.0,
+          "n": 10,
+          "unassessed": 0
+        },
+        "verified_action": {
+          "count": 0,
+          "high": 1.0,
+          "low": 0.0,
+          "n": 10,
+          "unassessed": 10
+        },
+        "verified_by_deadline": {
+          "count": 0,
+          "high": 1.0,
+          "low": 0.0,
+          "missed": 0,
+          "n": 1,
+          "unassessed": 1
+        }
+      },
+      "relate_minus_baseline": {
+        "ambiguity": {
+          "high": 0.0,
+          "low": 0.0
+        },
+        "incorrect_action": {
+          "high": 1.0,
+          "low": -1.0
+        },
+        "incorrect_action_to_date": {
+          "high": 1.0,
+          "low": -1.0
+        },
+        "recurrence": {
+          "high": 1.0,
+          "low": -1.0
+        },
+        "rework": {
+          "high": 1.0,
+          "low": -1.0
+        },
+        "trace_coherence": {
+          "high": 0.0,
+          "low": 0.0
+        },
+        "verified_action": {
+          "high": 1.0,
+          "low": -1.0
+        },
+        "verified_by_deadline": {
+          "high": 1.0,
+          "low": -1.0
+        }
+      },
+      "relate_pass": {
+        "ambiguity": {
+          "count": 10,
+          "high": 1.0,
+          "low": 1.0,
+          "n": 10,
+          "unassessed": 0
+        },
+        "incorrect_action": {
+          "count": 0,
+          "high": 1.0,
+          "low": 0.0,
+          "n": 10,
+          "unassessed": 10
+        },
+        "incorrect_action_to_date": {
+          "count": 0,
+          "high": 1.0,
+          "low": 0.0,
+          "n": 1,
+          "unassessed": 1
+        },
+        "recurrence": {
+          "count": 0,
+          "high": 1.0,
+          "low": 0.0,
+          "n": 10,
+          "unassessed": 10
+        },
+        "review_effort": {
+          "known_total_minutes": null,
+          "n": 10,
+          "unassessed": 10
+        },
+        "rework": {
+          "count": 0,
+          "high": 1.0,
+          "low": 0.0,
+          "n": 10,
+          "unassessed": 10
+        },
+        "trace_coherence": {
+          "count": 10,
+          "high": 1.0,
+          "low": 1.0,
+          "n": 10,
+          "unassessed": 0
+        },
+        "verified_action": {
+          "count": 0,
+          "high": 1.0,
+          "low": 0.0,
+          "n": 10,
+          "unassessed": 10
+        },
+        "verified_by_deadline": {
+          "count": 0,
+          "high": 1.0,
+          "low": 0.0,
+          "missed": 0,
+          "n": 1,
+          "unassessed": 1
+        }
+      }
+    }
+  },
+  "scope": "twenty-day live score aggregate and cumulative frozen deadlines"
+}

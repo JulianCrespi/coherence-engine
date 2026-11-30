@@ -1,0 +1,17 @@
+{
+  "error": null,
+  "model": "gpt-6.2-sol",
+  "output_text": "[\n  {\n    \"title\": \"Verify HarborQueue replay order and offline receipts after reconnect\",\n    \"story_points\": 3,\n    \"description\": \"Run a controlled outage and reconnect with buffered readings, then verify HarborQueue replay order and offline receipt validation against the source events. Check that the Tideglass console shows the original device time, the time the replay arrived, and the data age calculated from when the reading was taken.\"\n  },\n  {\n    \"title\": \"Verify source timestamp mapping and duplicate suppression during replay\",\n    \"story_points\": 5,\n    \"description\": \"Replay a buffered reading that Backend has already ingested, alongside a newly measured reading, and trace the source timestamp through ingestion to the displayed device time. Verify that the replay does not create a second measurement or reset its data age and that the newly measured reading appears with its own device time.\"\n  },\n  {\n    \"title\": \"Validate the account freshness decision and Support handoff after reconnect\",\n    \"story_points\": 3,\n    \"description\": \"With Product leading Field Engineering, Backend, and Support, use a buffered replay and a newly measured reading to agree when the displayed data age meets the applicable account freshness terms. Verify that Support can capture the account, device time, delivery time, and displayed data age for a freshness escalation and track network uptime separately.\"\n  }\n]",
+  "reasoning_effort": "low",
+  "response_id": "01a223fb-6d5d-7420-be69-6dcf7ef560e7",
+  "seconds": 9.179,
+  "session_id": "arm-relate-03:day-1:call-16",
+  "status": "completed",
+  "usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 9856,
+    "input_tokens": 15422,
+    "output_tokens": 280,
+    "reasoning_output_tokens": 0
+  }
+}

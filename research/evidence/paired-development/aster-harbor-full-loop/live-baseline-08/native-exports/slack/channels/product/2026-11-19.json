@@ -1,0 +1,23 @@
+[
+  {
+    "user": "Ren",
+    "text": "I need the signed data-age clauses before I can measure compliance. Can someone share the signed version and point me to the wording that defines when the clock starts, where age is measured, and the maximum age allowed? If any of that is spelled out in a referenced appendix, please include it.",
+    "ts": "2026-11-19T14:26:00",
+    "date": "2026-11-19",
+    "thread_id": "slack_product_2026-11-19T14:26:00"
+  },
+  {
+    "user": "Lian",
+    "text": "Who owns the decision on which signed version we should use, and when can they confirm it? If signature is still pending, can we name the person responsible for getting it and check back on November 20?",
+    "ts": "2026-11-19T14:30:00",
+    "date": "2026-11-19",
+    "thread_id": "slack_product_2026-11-19T14:26:00"
+  },
+  {
+    "user": "Imani",
+    "text": "Can we confirm which timestamps correspond to the start and measurement point in the signed wording? Once we have the clauses, I can check whether telemetry captures both and flag any gaps before we make a compliance call.",
+    "ts": "2026-11-19T14:32:00",
+    "date": "2026-11-19",
+    "thread_id": "slack_product_2026-11-19T14:26:00"
+  }
+]

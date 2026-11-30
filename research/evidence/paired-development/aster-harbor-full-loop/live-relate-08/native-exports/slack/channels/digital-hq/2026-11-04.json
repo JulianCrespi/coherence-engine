@@ -1,0 +1,93 @@
+[
+  {
+    "user": "Bram",
+    "text": "When the link drops after the receiver accepts a reading but before the unit gets the acknowledgment, the unit can send that reading again on reconnect. The ingest path and the replay check need to agree on whether that second copy counts. If they disagree, we can end up explaining a duplicate that never reached the customer or missing one that did.",
+    "ts": "2026-11-04T17:30:00",
+    "date": "2026-11-04",
+    "thread_id": "slack_digital-hq_2026-11-04T17:30:00"
+  },
+  {
+    "user": "Bram",
+    "text": "I'd start with the original reading ID wherever the firmware preserves it on retry. A replay batch ID or arrival time tells us about the delivery attempt. And two readings can have the same value and timestamp, so matching those fields alone could hide a real reading. For older units, let's check what identity actually survives a reconnect and a reboot.",
+    "ts": "2026-11-04T17:38:00",
+    "date": "2026-11-04",
+    "thread_id": "slack_digital-hq_2026-11-04T17:30:00"
+  },
+  {
+    "user": "Ava",
+    "text": "Can we keep three phrases distinct? 'Resent by the device' describes what the unit did. 'Duplicate suppressed' says the receiver matched it to an existing reading and kept one copy. 'Shown twice' should mean we verified two readings in the customer's view. Support needs to know which of those we can substantiate.",
+    "ts": "2026-11-04T17:42:00",
+    "date": "2026-11-04",
+    "thread_id": "slack_digital-hq_2026-11-04T17:30:00"
+  },
+  {
+    "user": "Imani",
+    "text": "I want the replay check to use the same identity rule and scope as ingest, including any limit on how long ingest remembers a reading. If replay lacks the original ID or the history needed for a match, I'd report the result as undetermined. Before we call the checks aligned, I'd compare their decisions and the resulting stored readings on the same cases.",
+    "ts": "2026-11-04T17:46:00",
+    "date": "2026-11-04",
+    "thread_id": "slack_digital-hq_2026-11-04T17:30:00"
+  },
+  {
+    "user": "Sora",
+    "text": "Give me two field cases to start. First, drop the link after the receiver accepts a reading, then reconnect and confirm we can see the resend and still get one stored reading. Second, take two legitimate readings with the same value and timestamp and make sure both survive. Include an older unit and a reboot so we can see what IDs the unit carries forward.",
+    "ts": "2026-11-04T17:47:00",
+    "date": "2026-11-04",
+    "thread_id": "slack_digital-hq_2026-11-04T17:30:00"
+  },
+  {
+    "user": "Bram",
+    "text": "I'll put those cases in a shared fixture and capture the reading ID at first send and on replay, along with the ingest decision and stored count. I'll add a case beyond the deduplication window so we can see how both checks handle it. If an older unit drops or reuses the ID, I'll flag that firmware path for review.",
+    "ts": "2026-11-04T17:48:00",
+    "date": "2026-11-04",
+    "thread_id": "slack_digital-hq_2026-11-04T17:30:00"
+  },
+  {
+    "user": "Ava",
+    "text": "For the customer update, I'll say we're checking how readings are handled when a device reconnects. Once we have results, I'll name the firmware and reconnect scenarios we verified. If we confirm a resend but can't establish what appeared in the customer's view, I'll say exactly that.",
+    "ts": "2026-11-04T17:50:00",
+    "date": "2026-11-04",
+    "thread_id": "slack_digital-hq_2026-11-04T17:30:00"
+  },
+  {
+    "user": "Inez",
+    "text": "Imani, who can serve as backup for Telemetry Platform escalations, and what dates and hours can they cover? I need their acknowledgment before I can mark coverage confirmed.",
+    "ts": "2026-11-04T17:30:00",
+    "date": "2026-11-04",
+    "thread_id": "slack_digital-hq_2026-11-04T17:30:00"
+  },
+  {
+    "user": "Imani",
+    "text": "Which dates and hours do you need covered? I can check availability and escalation access once I have the window. Coverage is still pending.",
+    "ts": "2026-11-04T17:32:00",
+    "date": "2026-11-04",
+    "thread_id": "slack_digital-hq_2026-11-04T17:30:00"
+  },
+  {
+    "user": "Inez",
+    "text": "The coverage window is still open. Let\u2019s check in on November 5 to pin down the dates and hours, then confirm who can cover and whether they have escalation access. I\u2019ll leave coverage pending until the backup acknowledges the handoff.",
+    "ts": "2026-11-04T17:34:00",
+    "date": "2026-11-04",
+    "thread_id": "slack_digital-hq_2026-11-04T17:30:00"
+  },
+  {
+    "user": "Teo",
+    "text": "Quick read for the Flint Pier renewal brief. Can we call the Tideglass readings current after reconnect? I\u2019m closing out the draft today and can leave that line pending if you\u2019re still tracing HarborQueue.",
+    "ts": "2026-11-04T17:30:00",
+    "date": "2026-11-04",
+    "thread_id": "slack_digital-hq_2026-11-04T17:30:00"
+  },
+  {
+    "user": "Imani",
+    "text": "Hold the word \u201ccurrent\u201d for now. I\u2019m still tracing HarborQueue recovery, and a recent delivery receipt can be for an older measurement. I\u2019ll verify when Tideglass took the reading and pass that timestamp to Product so they can check it against Flint Pier\u2019s freshness terms.",
+    "ts": "2026-11-04T17:33:00",
+    "date": "2026-11-04",
+    "thread_id": "slack_digital-hq_2026-11-04T17:30:00"
+  },
+  {
+    "user": "Teo",
+    "text": "Got it. I\u2019ll leave the freshness claim out of today\u2019s draft. Send the measurement timestamp to Product when you have it, and I\u2019ll update the brief once they\u2019ve checked it against the terms.",
+    "ts": "2026-11-04T17:34:00",
+    "date": "2026-11-04",
+    "thread_id": "slack_digital-hq_2026-11-04T17:30:00"
+  }
+]

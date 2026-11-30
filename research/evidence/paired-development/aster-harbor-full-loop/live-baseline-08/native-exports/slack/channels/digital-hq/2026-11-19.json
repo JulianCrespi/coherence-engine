@@ -1,0 +1,121 @@
+[
+  {
+    "user": "Imani",
+    "text": "We need to separate two questions on the telemetry panel. Is the service reachable, and how recent is the latest reading we can trust? A successful health check can coexist with a stalled ingest path. I\u2019d like each signal to have its own evidence and timestamp before we let either one drive an operational declaration.",
+    "ts": "2026-11-19T12:34:00",
+    "date": "2026-11-19",
+    "thread_id": "slack_digital-hq_2026-11-19T12:34:00"
+  },
+  {
+    "user": "Jules",
+    "text": "Let\u2019s use the health probe for reachability and the newest accepted sample\u2019s event time for freshness. I\u2019d test both directions: pause ingestion while the probe stays green, then fail the probe while a recent sample is still visible. A delayed batch should also leave the feed stale if all its samples are already outside the freshness window.",
+    "ts": "2026-11-19T12:41:00",
+    "date": "2026-11-19",
+    "thread_id": "slack_digital-hq_2026-11-19T12:34:00"
+  },
+  {
+    "user": "Miro",
+    "text": "If I\u2019m looking at a station at 12:34, I want to see \u201cService reachable \u00b7 checked 12:34\u201d beside \u201cReadings delayed \u00b7 latest reading 12:21.\u201d That gives me enough to decide whether to rely on the displayed value. If the service check itself is overdue, show \u201cService status unknown\u201d and keep the last reading time visible.",
+    "ts": "2026-11-19T12:46:00",
+    "date": "2026-11-19",
+    "thread_id": "slack_digital-hq_2026-11-19T12:34:00"
+  },
+  {
+    "user": "Imani",
+    "text": "Agreed. Measure freshness against the expected cadence for each feed and give reachability its own check expiry. A feed with no accepted sample should show \u201cAwaiting first reading.\u201d Use \u201cService unavailable\u201d only when the probe meets its failure rule. Each label should keep its own timestamp in the panel and in incident alerts.",
+    "ts": "2026-11-19T12:53:00",
+    "date": "2026-11-19",
+    "thread_id": "slack_digital-hq_2026-11-19T12:34:00"
+  },
+  {
+    "user": "Jules",
+    "text": "I\u2019ll put both signals side by side in a test panel and run those cases, including an expired probe and an empty feed. I\u2019ll also check recovery in both orders. When the probe recovers first, the feed should stay delayed until a fresh sample arrives. When a fresh sample arrives first, the reachability label should follow the probe\u2019s own recovery rule.",
+    "ts": "2026-11-19T12:55:00",
+    "date": "2026-11-19",
+    "thread_id": "slack_digital-hq_2026-11-19T12:34:00"
+  },
+  {
+    "user": "Talia",
+    "text": "When a field report reaches backend, I want the next investigator to know which attempt to replay and what to look for. A symptom alone leaves too much guesswork when the operator retried. Can we agree on the minimum handoff that lets someone pick up the case without a call?",
+    "ts": "2026-11-19T17:25:30.613865",
+    "date": "2026-11-19",
+    "thread_id": "slack_digital-hq_2026-11-19T17:25:30.613865"
+  },
+  {
+    "user": "Talia",
+    "text": "I\u2019d start with the affected step, the attempt ID if it\u2019s visible, the local time with its offset, and one sentence on what the operator saw. If they retried, say which attempt showed the symptom. Mark an estimated time as approximate.",
+    "ts": "2026-11-19T17:27:30.613865",
+    "date": "2026-11-19",
+    "thread_id": "slack_digital-hq_2026-11-19T17:25:30.613865"
+  },
+  {
+    "user": "Jules",
+    "text": "Use the attempt ID first when it\u2019s available. When it\u2019s missing, use the time window and affected step to look for candidates. If two traces fit, keep the match ambiguous. I\u2019d try the handoff on one case with a clear ID and one with several retries, and see whether a second investigator reaches the same conclusion.",
+    "ts": "2026-11-19T17:31:30.613865",
+    "date": "2026-11-19",
+    "thread_id": "slack_digital-hq_2026-11-19T17:25:30.613865"
+  },
+  {
+    "user": "Sora",
+    "text": "In the field, the screen may be gone by the time we write this up. Let people submit the step, rough time, and symptom while the details are fresh. If backend needs one more clue, ask for it in the same thread so the field team can answer without rebuilding the report.",
+    "ts": "2026-11-19T17:32:30.613865",
+    "date": "2026-11-19",
+    "thread_id": "slack_digital-hq_2026-11-19T17:25:30.613865"
+  },
+  {
+    "user": "Talia",
+    "text": "Let\u2019s trial that. Field sends the step, time with offset if known, and observed symptom, adding the attempt ID and retry detail when available. Backend replies with the attempt it used, whether replay showed the same symptom, and any uncertainty about the match. We\u2019ll use Jules\u2019s two cases to see where a second investigator still has to guess.",
+    "ts": "2026-11-19T17:40:30.613865",
+    "date": "2026-11-19",
+    "thread_id": "slack_digital-hq_2026-11-19T17:25:30.613865"
+  },
+  {
+    "user": "Inez",
+    "text": "Who should Field contact for a Support handoff, and who covers if that person is unavailable? Sora, can you confirm the primary contact, backup, and where Field should reach them? If coverage is still open, let\u2019s check back Friday, November 20.",
+    "ts": "2026-11-19T17:30:00",
+    "date": "2026-11-19",
+    "thread_id": "slack_digital-hq_2026-11-19T17:30:00"
+  },
+  {
+    "user": "Sora",
+    "text": "I don\u2019t have a confirmed primary or backup for Field yet. I\u2019ll check with Support on Friday, November 20, and ask who can take the handoff, what channel Field should use, and where urgent cases should go if nobody responds.",
+    "ts": "2026-11-19T17:31:00",
+    "date": "2026-11-19",
+    "thread_id": "slack_digital-hq_2026-11-19T17:30:00"
+  },
+  {
+    "user": "Teo",
+    "text": "Imani, quick check before the criteria discussion. Can I call a reading delivered just after reconnect \u201ccurrent\u201d in the Flint Pier renewal brief? I\u2019m trying to get the draft out today.",
+    "ts": "2026-11-19T17:30:00",
+    "date": "2026-11-19",
+    "thread_id": "slack_digital-hq_2026-11-19T17:30:00"
+  },
+  {
+    "user": "Imani",
+    "text": "Hold that wording for now. I\u2019m checking the age shown in the console against the ingestion record. A reading can arrive right after reconnect even if the measurement was taken earlier. I\u2019ll sign off once I\u2019ve verified its age against Flint Pier\u2019s signed terms.",
+    "ts": "2026-11-19T17:34:00",
+    "date": "2026-11-19",
+    "thread_id": "slack_digital-hq_2026-11-19T17:30:00"
+  },
+  {
+    "user": "Teo",
+    "text": "Can I say \u201cthe reading arrived after reconnect\u201d and leave out \u201ccurrent\u201d so I can keep the draft moving?",
+    "ts": "2026-11-19T17:37:00",
+    "date": "2026-11-19",
+    "thread_id": "slack_digital-hq_2026-11-19T17:30:00"
+  },
+  {
+    "user": "Imani",
+    "text": "Yes, that describes when it arrived. Leave the age claim open for the criteria discussion. I\u2019ll bring the verified age if I have it by then.",
+    "ts": "2026-11-19T17:38:00",
+    "date": "2026-11-19",
+    "thread_id": "slack_digital-hq_2026-11-19T17:30:00"
+  },
+  {
+    "user": "Teo",
+    "text": "Got it. I\u2019ll use \u201cthe reading arrived after reconnect\u201d in the draft and keep \u201ccurrent\u201d pending your sign-off.",
+    "ts": "2026-11-19T17:39:00",
+    "date": "2026-11-19",
+    "thread_id": "slack_digital-hq_2026-11-19T17:30:00"
+  }
+]

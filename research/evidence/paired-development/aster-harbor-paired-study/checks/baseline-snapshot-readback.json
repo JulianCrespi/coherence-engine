@@ -1,0 +1,59 @@
+{
+  "arm_probe": "baseline",
+  "database": "orgforge_aster_paired_aster4w_v3_verify_restore3_baseline",
+  "initial": {
+    "confluence_registry_ids": [
+      "CONF-ENG-001",
+      "CONF-ENG-002",
+      "CONF-MKT-001",
+      "CONF-MKT-002"
+    ],
+    "initial_graph_sha256": "479e61bd8a82e5a21ac7ebe117d5856d4af1726d24baf2a88362267ef23c5386",
+    "initial_state_sha256": "4a3c86c3907cbecb2a6f76e04b2ef14091e7a78b82401aec9a1e536d2cd422ae",
+    "rng_sha256": "cb2649eaeba7a48b28707a7feee8302d60d3345f51e15079e0dc4a41ecbb4fd0",
+    "snapshot_sha256": "0b10cfdc18346ef1638e4123e994f848dbf87aabd980c578dcb32c443a986389"
+  },
+  "model_calls": 0,
+  "pair_id": "aster4w_v3",
+  "restore": {
+    "collection_rows": {
+      "artifacts": 14,
+      "checkpoints": 0,
+      "confluence_pages": 4,
+      "conversation_summaries": 0,
+      "dept_plans": 0,
+      "domain_registry": 7,
+      "emails": 0,
+      "events": 8,
+      "jira_tickets": 0,
+      "pull_requests": 0,
+      "recurrence_matches": 0,
+      "sf_accounts": 2,
+      "sf_opps": 0,
+      "sim_config": 2,
+      "slack_messages": 0,
+      "zd_tickets": 0,
+      "zoom_transcripts": 0
+    },
+    "database": "orgforge_aster_paired_aster4w_v3_verify_restore3_baseline",
+    "event_history_rows": 8,
+    "export_files": 7,
+    "snapshot_sha256": "0b10cfdc18346ef1638e4123e994f848dbf87aabd980c578dcb32c443a986389"
+  },
+  "scored_arms": 0,
+  "search": {
+    "expected_rows": {
+      "confluence_pages": 4,
+      "events": 8
+    },
+    "indexed_rows": {
+      "confluence_pages": 4,
+      "events": 8
+    },
+    "status": {
+      "confluence_search": "READY",
+      "event_text_search": "READY"
+    }
+  },
+  "status": "NATIVE_SNAPSHOT_READBACK"
+}

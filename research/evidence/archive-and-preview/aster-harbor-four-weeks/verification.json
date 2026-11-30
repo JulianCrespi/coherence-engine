@@ -1,0 +1,464 @@
+{
+  "run_completed": true,
+  "model": "gpt-6.2-sol",
+  "effort": "low",
+  "model_calls": 948,
+  "model_errors": 0,
+  "unexpected_model_tool_events": 0,
+  "checkpoints": [
+    [
+      1,
+      "2026-11-02"
+    ],
+    [
+      2,
+      "2026-11-03"
+    ],
+    [
+      3,
+      "2026-11-04"
+    ],
+    [
+      4,
+      "2026-11-05"
+    ],
+    [
+      5,
+      "2026-11-06"
+    ],
+    [
+      6,
+      "2026-11-09"
+    ],
+    [
+      7,
+      "2026-11-10"
+    ],
+    [
+      8,
+      "2026-11-11"
+    ],
+    [
+      9,
+      "2026-11-12"
+    ],
+    [
+      10,
+      "2026-11-13"
+    ],
+    [
+      11,
+      "2026-11-16"
+    ],
+    [
+      12,
+      "2026-11-17"
+    ],
+    [
+      13,
+      "2026-11-18"
+    ],
+    [
+      14,
+      "2026-11-19"
+    ],
+    [
+      15,
+      "2026-11-20"
+    ],
+    [
+      16,
+      "2026-11-23"
+    ],
+    [
+      17,
+      "2026-11-24"
+    ],
+    [
+      18,
+      "2026-11-25"
+    ],
+    [
+      19,
+      "2026-11-26"
+    ],
+    [
+      20,
+      "2026-11-27"
+    ]
+  ],
+  "summaries": 20,
+  "staffing": {
+    "staffing_changes": [
+      [
+        "employee_departed",
+        "Bram",
+        7,
+        "2026-11-10",
+        "Engineering_Mobile"
+      ],
+      [
+        "employee_hired",
+        "Talia",
+        9,
+        "2026-11-12",
+        "Engineering_Mobile"
+      ],
+      [
+        "employee_departed",
+        "Ava",
+        13,
+        "2026-11-18",
+        "Sales_Marketing"
+      ],
+      [
+        "employee_hired",
+        "Emil",
+        15,
+        "2026-11-20",
+        "Sales_Marketing"
+      ]
+    ],
+    "historical_departures": [
+      [
+        "employee_departed",
+        "Vale",
+        -550,
+        "2025-05-01"
+      ],
+      [
+        "employee_departed",
+        "Veda",
+        -458,
+        "2025-08-01"
+      ]
+    ]
+  },
+  "database_events": 1182,
+  "corpus_files": 396,
+  "corpus_hashes_verified": true,
+  "native_collector": {
+    "jira_records": 92,
+    "design_events": 50,
+    "spawned_jira": 50,
+    "slack_messages": 983,
+    "derived_telemetry_rows": 9600
+  },
+  "direct_export_checks": {
+    "jira": {
+      "exported": 92,
+      "persisted": 92,
+      "matched": 92,
+      "export_only": [],
+      "database_only": [],
+      "mismatched": []
+    },
+    "git/prs": {
+      "exported": 5,
+      "persisted": 5,
+      "matched": 4,
+      "export_only": [],
+      "database_only": [],
+      "mismatched": [
+        "PR-103"
+      ]
+    },
+    "salesforce/accounts": {
+      "exported": 2,
+      "persisted": 2,
+      "matched": 0,
+      "export_only": [],
+      "database_only": [],
+      "mismatched": [
+        "ACC-FLINTPIERTERMINAL",
+        "ACC-ORCHARDSPANPRODUCE"
+      ]
+    },
+    "salesforce/opportunities": {
+      "exported": 1,
+      "persisted": 1,
+      "matched": 0,
+      "export_only": [],
+      "database_only": [],
+      "mismatched": [
+        "OPP-1001"
+      ]
+    },
+    "zendesk/tickets": {
+      "exported": 0,
+      "persisted": 0,
+      "matched": 0,
+      "export_only": [],
+      "database_only": [],
+      "mismatched": []
+    },
+    "confluence": {
+      "exported": 61,
+      "persisted": 61,
+      "matched": 61,
+      "export_only": [],
+      "database_only": [],
+      "mismatched": []
+    },
+    "zoom": {
+      "exported": 28,
+      "persisted": 28,
+      "matched": 28,
+      "export_only": [],
+      "database_only": [],
+      "mismatched": []
+    },
+    "emails": {
+      "exported": 71,
+      "persisted": 71,
+      "matched": 71,
+      "export_only": [],
+      "database_only": [],
+      "mismatched": [],
+      "persisted_versions": 78,
+      "repeated_export_paths": [
+        "emails/outbound/2026-11-05/teo.eml",
+        "emails/outbound/2026-11-09/teo.eml",
+        "emails/outbound/2026-11-11/imani.eml",
+        "emails/outbound/2026-11-12/teo.eml",
+        "emails/outbound/2026-11-13/teo.eml",
+        "emails/outbound/2026-11-19/imani.eml",
+        "emails/outbound/2026-11-27/imani.eml"
+      ]
+    },
+    "zendesk/comments": {
+      "exported": 0,
+      "persisted": 0,
+      "matched": 0,
+      "export_only": [],
+      "database_only": [],
+      "mismatched": [],
+      "exported_comments": 0,
+      "persisted_comments": 0
+    }
+  },
+  "export_field_differences": [
+    {
+      "path": "git/prs/PR-103.json",
+      "fields": [
+        "changes_requested"
+      ],
+      "file_values": {
+        "changes_requested": true
+      },
+      "database_values": {
+        "changes_requested": false
+      }
+    },
+    {
+      "path": "salesforce/accounts/ACC-FLINTPIERTERMINAL.json",
+      "fields": [
+        "_seq"
+      ],
+      "file_values": {},
+      "database_values": {
+        "_seq": 0
+      }
+    },
+    {
+      "path": "salesforce/accounts/ACC-ORCHARDSPANPRODUCE.json",
+      "fields": [
+        "_seq"
+      ],
+      "file_values": {},
+      "database_values": {
+        "_seq": 0
+      }
+    },
+    {
+      "path": "salesforce/opportunities/OPP-1001.json",
+      "fields": [
+        "_seq"
+      ],
+      "file_values": {},
+      "database_values": {
+        "_seq": 1001
+      }
+    }
+  ],
+  "native_collector_flags": {
+    "staffing": "Four scheduled events match. The native collector also counted two historical genesis departures.",
+    "zendesk": "The simulator database contains no tickets or comments. This run emitted no Zendesk files."
+  },
+  "email_archive": {
+    "files": 71,
+    "database_rows": 78,
+    "reused_paths": [
+      "emails/outbound/2026-11-05/teo.eml",
+      "emails/outbound/2026-11-09/teo.eml",
+      "emails/outbound/2026-11-11/imani.eml",
+      "emails/outbound/2026-11-12/teo.eml",
+      "emails/outbound/2026-11-13/teo.eml",
+      "emails/outbound/2026-11-19/imani.eml",
+      "emails/outbound/2026-11-27/imani.eml"
+    ],
+    "database_rows_preserved_in": "evaluator/native-export-supplement.json"
+  },
+  "derived_exports": {
+    "datadog_alerts_matched_to_incident_ledger": 3,
+    "datadog_metric_rows_with_interpolation_provenance": 9600,
+    "invoices_matched_to_accounts": 2,
+    "nps_response_count": 0
+  },
+  "incidents": {
+    "opened_on": {
+      "ENG-110": 6,
+      "ENG-117": 11,
+      "ENG-124": 17
+    },
+    "resolved_on": {
+      "ENG-110": 10,
+      "ENG-117": 16
+    },
+    "open_at_end": [
+      "ENG-124"
+    ]
+  },
+  "graph": [
+    {
+      "day": 1,
+      "participants": 16,
+      "ties": 70,
+      "cross_team_ties": 62,
+      "mean_cross_team_weight": 3.5
+    },
+    {
+      "day": 2,
+      "participants": 16,
+      "ties": 70,
+      "cross_team_ties": 62,
+      "mean_cross_team_weight": 4.559
+    },
+    {
+      "day": 3,
+      "participants": 16,
+      "ties": 70,
+      "cross_team_ties": 62,
+      "mean_cross_team_weight": 5.7071
+    },
+    {
+      "day": 4,
+      "participants": 16,
+      "ties": 70,
+      "cross_team_ties": 62,
+      "mean_cross_team_weight": 7.0386
+    },
+    {
+      "day": 5,
+      "participants": 16,
+      "ties": 70,
+      "cross_team_ties": 62,
+      "mean_cross_team_weight": 8.3542
+    },
+    {
+      "day": 6,
+      "participants": 16,
+      "ties": 70,
+      "cross_team_ties": 62,
+      "mean_cross_team_weight": 9.6546
+    },
+    {
+      "day": 7,
+      "participants": 15,
+      "ties": 59,
+      "cross_team_ties": 52,
+      "mean_cross_team_weight": 11.0548
+    },
+    {
+      "day": 8,
+      "participants": 15,
+      "ties": 59,
+      "cross_team_ties": 52,
+      "mean_cross_team_weight": 12.3125
+    },
+    {
+      "day": 9,
+      "participants": 16,
+      "ties": 74,
+      "cross_team_ties": 62,
+      "mean_cross_team_weight": 11.7693
+    },
+    {
+      "day": 10,
+      "participants": 16,
+      "ties": 74,
+      "cross_team_ties": 62,
+      "mean_cross_team_weight": 13.1608
+    },
+    {
+      "day": 11,
+      "participants": 16,
+      "ties": 74,
+      "cross_team_ties": 62,
+      "mean_cross_team_weight": 14.946
+    },
+    {
+      "day": 12,
+      "participants": 16,
+      "ties": 74,
+      "cross_team_ties": 62,
+      "mean_cross_team_weight": 16.2422
+    },
+    {
+      "day": 13,
+      "participants": 15,
+      "ties": 63,
+      "cross_team_ties": 52,
+      "mean_cross_team_weight": 17.8479
+    },
+    {
+      "day": 14,
+      "participants": 15,
+      "ties": 63,
+      "cross_team_ties": 52,
+      "mean_cross_team_weight": 19.7096
+    },
+    {
+      "day": 15,
+      "participants": 16,
+      "ties": 78,
+      "cross_team_ties": 62,
+      "mean_cross_team_weight": 17.9807
+    },
+    {
+      "day": 16,
+      "participants": 16,
+      "ties": 78,
+      "cross_team_ties": 62,
+      "mean_cross_team_weight": 19.5487
+    },
+    {
+      "day": 17,
+      "participants": 16,
+      "ties": 78,
+      "cross_team_ties": 62,
+      "mean_cross_team_weight": 20.6101
+    },
+    {
+      "day": 18,
+      "participants": 16,
+      "ties": 78,
+      "cross_team_ties": 62,
+      "mean_cross_team_weight": 21.6396
+    },
+    {
+      "day": 19,
+      "participants": 16,
+      "ties": 78,
+      "cross_team_ties": 62,
+      "mean_cross_team_weight": 22.7108
+    },
+    {
+      "day": 20,
+      "participants": 16,
+      "ties": 78,
+      "cross_team_ties": 62,
+      "mean_cross_team_weight": 23.6773
+    }
+  ]
+}

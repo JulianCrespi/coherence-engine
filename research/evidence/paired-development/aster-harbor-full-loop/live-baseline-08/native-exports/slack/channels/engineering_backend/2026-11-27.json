@@ -1,0 +1,30 @@
+[
+  {
+    "user": "Imani",
+    "text": "I need to verify the account freshness clause before we say Telemetry meets it. Where\u2019s the current clause, and does it measure freshness from the account update to when it\u2019s visible to consumers?",
+    "ts": "2026-11-27T13:23:57.667722",
+    "date": "2026-11-27",
+    "thread_id": "slack_engineering_backend_2026-11-27T13:23:57.667722"
+  },
+  {
+    "user": "Jules",
+    "text": "Can you send the clause and point me to the account read path it covers? Once we know the start and end events, I can check whether we capture both timestamps on the same update. If one is missing, I\u2019ll flag the gap so we know what a test needs to measure.",
+    "ts": "2026-11-27T13:26:57.667722",
+    "date": "2026-11-27",
+    "thread_id": "slack_engineering_backend_2026-11-27T13:23:57.667722"
+  },
+  {
+    "user": "Emil",
+    "text": "The wording matters here. \u2018Visible to consumers within X\u2019 is a different promise from \u2018ingested within X.\u2019 Once we have the clause, I can turn it into a testable statement and flag any ambiguity in the clock, threshold, or exceptions.",
+    "ts": "2026-11-27T13:27:57.667722",
+    "date": "2026-11-27",
+    "thread_id": "slack_engineering_backend_2026-11-27T13:23:57.667722"
+  },
+  {
+    "user": "Imani",
+    "text": "Let\u2019s check back Monday, Nov 30. We\u2019ll review the exact wording and see whether our telemetry can verify the interval it defines. Until then, keep compliance with the clause open.",
+    "ts": "2026-11-27T13:30:57.667722",
+    "date": "2026-11-27",
+    "thread_id": "slack_engineering_backend_2026-11-27T13:23:57.667722"
+  }
+]

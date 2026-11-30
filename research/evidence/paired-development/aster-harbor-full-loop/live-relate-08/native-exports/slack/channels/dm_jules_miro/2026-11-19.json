@@ -1,0 +1,23 @@
+[
+  {
+    "user": "Miro",
+    "text": "Coffee thought. If my phone says \u2018Queue lag high,\u2019 I still have to figure out who\u2019s waiting. I\u2019d love a first line like \u2018Exports are running 12 minutes behind.\u2019",
+    "ts": "2026-11-19T15:57:00",
+    "date": "2026-11-19",
+    "thread_id": "slack_dm_jules_miro_2026-11-19T15:57:00"
+  },
+  {
+    "user": "Jules",
+    "text": "I\u2019d try that. Put the impact in the preview and keep the metric in the body. We could mock up one alert and see what people can tell from the lock screen.",
+    "ts": "2026-11-19T15:58:00",
+    "date": "2026-11-19",
+    "thread_id": "slack_dm_jules_miro_2026-11-19T15:57:00"
+  },
+  {
+    "user": "Miro",
+    "text": "Yeah, if I can tell it\u2019s exports and how far behind they are before I put my mug down, that\u2019s a win.",
+    "ts": "2026-11-19T16:00:00",
+    "date": "2026-11-19",
+    "thread_id": "slack_dm_jules_miro_2026-11-19T15:57:00"
+  }
+]

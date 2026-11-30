@@ -1,0 +1,521 @@
+{
+  "scope": "full native rehearsal with zero provider calls",
+  "offline": {
+    "baseline": {
+      "manifest": {
+        "path": "research/evidence/paired-development/aster-harbor-full-loop/offline-baseline/manifest.json",
+        "sha256": "72bad5dd163671cd58760df9d12a83e48a932be3420cfbec50b3614e7727b279"
+      },
+      "receipt": {
+        "path": "research/evidence/paired-development/aster-harbor-full-loop/offline-baseline/native-run-receipt.json",
+        "sha256": "cbe1283a651b7348312f0838f225b31fcabe117e7b85454f06e68a5c81e75ff9"
+      },
+      "route_coverage": {
+        "path": "research/evidence/paired-development/aster-harbor-full-loop/offline-baseline/route-coverage.json",
+        "sha256": "02750919c84ea57fe3e7985da6366b68eb768adfdd9288946e50945043552bce"
+      },
+      "native_exports": "local-artifact/native-exports",
+      "closed_days": 20,
+      "frozen_staffing": 4,
+      "retained_genesis_departures": 2,
+      "fixture_calls": 449,
+      "actual_provider_calls": 0
+    },
+    "relate_pass": {
+      "manifest": {
+        "path": "research/evidence/paired-development/aster-harbor-full-loop/offline-relate_pass/manifest.json",
+        "sha256": "13b3a5a89558cd4f5eef02c2c02913691ca3477edbd29343a42ff5b69b7bcf91"
+      },
+      "receipt": {
+        "path": "research/evidence/paired-development/aster-harbor-full-loop/offline-relate_pass/native-run-receipt.json",
+        "sha256": "c1ec80cf9dc569aaaf66acbb8b6ed015f4ab69dec63811eccede148762a7cbd2"
+      },
+      "route_coverage": {
+        "path": "research/evidence/paired-development/aster-harbor-full-loop/offline-relate_pass/route-coverage.json",
+        "sha256": "02750919c84ea57fe3e7985da6366b68eb768adfdd9288946e50945043552bce"
+      },
+      "native_exports": "local-artifact/native-exports",
+      "closed_days": 20,
+      "frozen_staffing": 4,
+      "retained_genesis_departures": 2,
+      "fixture_calls": 522,
+      "actual_provider_calls": 0,
+      "night_slots": 20,
+      "night_receipts": "local-artifact/night-receipts"
+    }
+  },
+  "tests": {
+    "path": "research/evidence/paired-development/aster-harbor-full-loop/unit-release.log",
+    "sha256": "a4d77c69b512cb6fb989b3c78eb706b0e918af4e7222f6494b57ec31628c88f4"
+  },
+  "runtime_recovery": {
+    "path": "research/evidence/paired-development/aster-harbor-full-loop/native-runtime-readiness.json",
+    "sha256": "24d19c53a7d369aa7ec99de50e9b729a9145c83113f5ae4c392594b9596477aa"
+  },
+  "offline_stopped_attempts": "local-artifact/attempts",
+  "frozen_live_manifests": {
+    "baseline": {
+      "path": "research/evidence/paired-development/aster-harbor-full-loop/live-baseline-01/manifest.json",
+      "sha256": "efbd0c727992984237fa39d230357a351be491166335f8b6f85823a2aa68f5c9"
+    },
+    "relate_pass": {
+      "path": "research/evidence/paired-development/aster-harbor-full-loop/live-relate-01/manifest.json",
+      "sha256": "0920d4bb685a4a21a3623fd75365e44b711431fe88eb41e43e7257da74766439"
+    }
+  },
+  "first_live_baseline_disposition": {
+    "manifest.json": {
+      "path": "research/evidence/paired-development/aster-harbor-full-loop/live-baseline-01/manifest.json",
+      "sha256": "efbd0c727992984237fa39d230357a351be491166335f8b6f85823a2aa68f5c9"
+    },
+    "launch-disposition.json": {
+      "path": "research/evidence/paired-development/aster-harbor-full-loop/live-baseline-01/launch-disposition.json",
+      "sha256": "3265909add124c94dd214c6f969671cb75387ee0f6b34dbcd8abfc5e8f2e2bea"
+    },
+    "stopped.json": {
+      "path": "research/evidence/paired-development/aster-harbor-full-loop/live-baseline-01/stopped.json",
+      "sha256": "7d67695b0d89a294c0569fc5fde5490cd20e07b4786426977049dd2c4430429c"
+    }
+  },
+  "current_exact_rehearsals": {
+    "baseline": {
+      "receipt": {
+        "path": "research/evidence/paired-development/aster-harbor-full-loop/namespace-offline-baseline/native-run-receipt.json",
+        "sha256": "d713cac458b1cd695ab54c9b067b272d40f8d2c1ae3bacc85c33ee1669727ffe"
+      },
+      "manifest": {
+        "path": "research/evidence/paired-development/aster-harbor-full-loop/namespace-offline-baseline/manifest.json",
+        "sha256": "e33ec81f182d16718600c3d27d1edc10eb60aeffc464dca085076241fb14c702"
+      },
+      "route_coverage": {
+        "path": "research/evidence/paired-development/aster-harbor-full-loop/namespace-offline-baseline/route-coverage.json",
+        "sha256": "02750919c84ea57fe3e7985da6366b68eb768adfdd9288946e50945043552bce"
+      }
+    },
+    "relate_pass": {
+      "receipt": {
+        "path": "research/evidence/paired-development/aster-harbor-full-loop/namespace-offline-relate_pass/native-run-receipt.json",
+        "sha256": "35a096a16aadae567697d13be6680e06f921b0e7638499e9f2cd0a97dd29478b"
+      },
+      "manifest": {
+        "path": "research/evidence/paired-development/aster-harbor-full-loop/namespace-offline-relate_pass/manifest.json",
+        "sha256": "39eaa3d476d75e19a5ec26cb7adf1985f6224dd4546bf8f5fe1c3a5d2dd3bf63"
+      },
+      "route_coverage": {
+        "path": "research/evidence/paired-development/aster-harbor-full-loop/namespace-offline-relate_pass/route-coverage.json",
+        "sha256": "02750919c84ea57fe3e7985da6366b68eb768adfdd9288946e50945043552bce"
+      }
+    }
+  },
+  "fresh_live_manifests": {
+    "baseline": {
+      "path": "research/evidence/paired-development/aster-harbor-full-loop/live-baseline-02/manifest.json",
+      "sha256": "4d1bcb8c2fa98c184496000804ff4917dd70ea43e47e6fcddb0f1042b3147b3d"
+    },
+    "relate_pass": {
+      "path": "research/evidence/paired-development/aster-harbor-full-loop/live-relate-02/manifest.json",
+      "sha256": "361671c1a39434de97df20b9fe63c4e86765cf4d306a0dc9111c2276255d1959"
+    }
+  },
+  "live_baseline_launch": {
+    "path": "research/evidence/paired-development/aster-harbor-full-loop/live-baseline-02/launch-disposition.json",
+    "sha256": "f07d616eb60d724c43ba4a23da522d8ca983752ebffb4273e85471d2b7d10243"
+  },
+  "fixture_export_reconciliation": {
+    "path": "research/evidence/paired-development/aster-harbor-full-loop/fixture-export-reconciliation.json",
+    "sha256": "fa3d6ebce6050dce29e9a04c9446d90e7f0c939ff6c1869a53f1246606e3d690"
+  },
+  "live_baseline_execution": {
+    "stopped.json": {
+      "path": "research/evidence/paired-development/aster-harbor-full-loop/live-baseline-02/stopped.json",
+      "sha256": "f1db39b8f252735925c3234b6c2c2e1ccfcaf66113f43b85f110a97c0db7947a"
+    },
+    "execution-disposition.json": {
+      "path": "research/evidence/paired-development/aster-harbor-full-loop/live-baseline-02/execution-disposition.json",
+      "sha256": "dcca732947206a97b1f8a979c7b1b63dde44dc78015e95039094d9e57c9ac9b8"
+    }
+  },
+  "live_case_probe": {
+    "manifest": {
+      "path": "research/evidence/paired-development/aster-harbor-case-probe.a4Rqms/live/manifest.json",
+      "sha256": "eae558ac8e5b0d2030c09901ffb13cf171b65278dde42f1b2ac9445ad2e39d68"
+    },
+    "approval": {
+      "path": "research/evidence/paired-development/aster-harbor-case-probe.a4Rqms/live/launch-disposition.json",
+      "sha256": "0a68723400d536489372395a9396ee005e16ed13c629e7e872278882387320b9"
+    },
+    "stop": {
+      "path": "research/evidence/paired-development/aster-harbor-case-probe.a4Rqms/live/stopped.json",
+      "sha256": "8615b6062e0f7c6b5a39be937493a41cfbaa3e54b593250e020cebb9889bb958"
+    },
+    "trace": {
+      "path": "research/evidence/paired-development/aster-harbor-case-probe.a4Rqms/live/runtime/models/session-00001/event-stream.jsonl",
+      "sha256": "572a5702138d4f3b8ebb812ec7cf0a1c2e658555deaf0c58a0044770abd82905"
+    }
+  },
+  "clock_replay_qualification": {
+    "baseline": {
+      "manifest": {
+        "path": "research/evidence/paired-development/aster-harbor-full-loop/clock-offline-baseline/manifest.json",
+        "sha256": "abd7ea0eb0dd8384e6c7448012c3d37dc76de7306b674cb730f84912dcb846d3"
+      },
+      "receipt": {
+        "path": "research/evidence/paired-development/aster-harbor-full-loop/clock-offline-baseline/native-run-receipt.json",
+        "sha256": "41967d3d24e24e2a44e6ff4606cec660c02cb651b30a91aa2b41fc5da54fe17c"
+      },
+      "replayed_planning_responses": 18,
+      "native_day_closes": 20
+    },
+    "relate_pass": {
+      "manifest": {
+        "path": "research/evidence/paired-development/aster-harbor-full-loop/clock-offline-relate_pass/manifest.json",
+        "sha256": "4f4937e968875fa3da0baf287fd4d887c234b7fd92d792e515c181b53d22fd0a"
+      },
+      "receipt": {
+        "path": "research/evidence/paired-development/aster-harbor-full-loop/clock-offline-relate_pass/native-run-receipt.json",
+        "sha256": "ee138f2c7556090f81f5c6b28c8720cb22374fbe2ebc7e75aa692f5504daa57a"
+      },
+      "replayed_planning_responses": 18,
+      "native_day_closes": 20
+    }
+  },
+  "verified_live_case_probe": {
+    "manifest.json": {
+      "path": "research/evidence/paired-development/aster-harbor-case-probe.bVQCs7/live/manifest.json",
+      "sha256": "2ff9800b4108e7f6ce9fac357e78c5057de9bdcb9f07e37b7b0a1ae036658257"
+    },
+    "qualification.json": {
+      "path": "research/evidence/paired-development/aster-harbor-case-probe.bVQCs7/live/qualification.json",
+      "sha256": "a74a14d395d3e0d798d674589202413d99d244aa914a78d7e1f81347b72a8206"
+    },
+    "launch-disposition.json": {
+      "path": "research/evidence/paired-development/aster-harbor-case-probe.bVQCs7/live/launch-disposition.json",
+      "sha256": "5fda341459fbf4c8e6c9611b8448d373625a117615c4e7f32c1f7d3485f193e0"
+    },
+    "runtime/account-receipt.json": {
+      "path": "research/evidence/paired-development/aster-harbor-case-probe.bVQCs7/live/runtime/account-receipt.json",
+      "sha256": "6db81c3cc208df6db92c35c0c1a76506c06e972049fc6849a3b628870468cc12"
+    },
+    "runtime/case-receipt.json": {
+      "path": "research/evidence/paired-development/aster-harbor-case-probe.bVQCs7/live/runtime/case-receipt.json",
+      "sha256": "a7c06b1536dbf4fd38bd789878075328c143c9967f380295d686d55f00e7bf4e"
+    }
+  },
+  "native_clock_event_readback": {
+    "path": "research/evidence/paired-development/aster-harbor-full-loop/clock-replay-event-readback.json",
+    "sha256": "e8627354d530fc0d4c124db530f5be25f61febbe3d02b9e31acc8d2b3feb21f1"
+  },
+  "repaired_bridge_rehearsals": {
+    "baseline": {
+      "manifest.json": {
+        "path": "research/evidence/paired-development/aster-harbor-full-loop/bridge-offline-baseline/manifest.json",
+        "sha256": "7f1a05c94ce54130257ff63375fa595494dd1397a0bebce69ba806b099404430"
+      },
+      "native-run-receipt.json": {
+        "path": "research/evidence/paired-development/aster-harbor-full-loop/bridge-offline-baseline/native-run-receipt.json",
+        "sha256": "6e79883f29cd98a27f26f5885dc4e496feaaad4e2d045c75269b5ad656dcf93e"
+      },
+      "route-coverage.json": {
+        "path": "research/evidence/paired-development/aster-harbor-full-loop/bridge-offline-baseline/route-coverage.json",
+        "sha256": "0caf3a09d3aa8268ab15a95f7c44f904e1fdba5d77fbf4c61a8c01de6fc67bea"
+      }
+    },
+    "relate_pass": {
+      "manifest.json": {
+        "path": "research/evidence/paired-development/aster-harbor-full-loop/bridge-offline-relate_pass/manifest.json",
+        "sha256": "52c22c448e3fa37e01a636a45ec65a551fa69d777adabc6f9f3126b6af52d097"
+      },
+      "native-run-receipt.json": {
+        "path": "research/evidence/paired-development/aster-harbor-full-loop/bridge-offline-relate_pass/native-run-receipt.json",
+        "sha256": "42683eaf564969a876652fe985cfeed9d5ef40e3d297879330e6e6123f9b4002"
+      },
+      "route-coverage.json": {
+        "path": "research/evidence/paired-development/aster-harbor-full-loop/bridge-offline-relate_pass/route-coverage.json",
+        "sha256": "0caf3a09d3aa8268ab15a95f7c44f904e1fdba5d77fbf4c61a8c01de6fc67bea"
+      }
+    }
+  },
+  "current_live_launches": {
+    "baseline": {
+      "manifest": {
+        "path": "research/evidence/paired-development/aster-harbor-full-loop/live-baseline-03/manifest.json",
+        "sha256": "1d4f46fdf746fa5fdf2f1efdaada8e76fbda12b96d783fae293e1d53767ccd0b"
+      },
+      "start": {
+        "path": "research/evidence/paired-development/aster-harbor-full-loop/live-baseline-03/launch-disposition.json",
+        "sha256": "33646bb160a4e8b8e9e39b3e650b3863e302818e620bc0dfb0c6b0e3f4ea8e68"
+      }
+    },
+    "relate_pass": {
+      "manifest": {
+        "path": "research/evidence/paired-development/aster-harbor-full-loop/live-relate-03/manifest.json",
+        "sha256": "0150ecec0754a67798fd8f7efa75b1f7ae02adeeea2d0c9644a9847fb979137e"
+      },
+      "start": {
+        "path": "research/evidence/paired-development/aster-harbor-full-loop/live-relate-03/launch-disposition.json",
+        "sha256": "0e6580c78b1cdfa419d4fe0c5e6d20fece1b8299304767aef97dc2bcc744af8a"
+      }
+    }
+  },
+  "bridge_unit_tests": {
+    "path": "research/evidence/paired-development/aster-harbor-full-loop/unit-scoped-bridge.log",
+    "sha256": "35fed069b95187f0cce5b6d34a5785ff11cc642dac311a18c1a32affc740b6fb"
+  },
+  "conversation_root_cause": {
+    "path": "research/evidence/paired-development/aster-harbor-full-loop/conversation-root-cause-readback.json",
+    "sha256": "767bd4238f8017975bc5085fe75ff1369af24b2994d1d6906ba217173d6bf8e1"
+  },
+  "conversation_rehearsals": {
+    "baseline": {
+      "manifest.json": {
+        "path": "research/evidence/paired-development/aster-harbor-full-loop/conversation-offline-baseline/manifest.json",
+        "sha256": "d514556333fda713dc1f8589fbd28d06039e5c8bc7230560ed581ee8ffa4e50c"
+      },
+      "native-run-receipt.json": {
+        "path": "research/evidence/paired-development/aster-harbor-full-loop/conversation-offline-baseline/native-run-receipt.json",
+        "sha256": "51b75dd4d0a8fd5d946b5d7218ffd6165f7e34557b4c032db90e47753eea76d1"
+      },
+      "runtime/route-coverage.json": {
+        "path": "research/evidence/paired-development/aster-harbor-full-loop/conversation-offline-baseline/runtime/route-coverage.json",
+        "sha256": "a17a8aa2feb99f949ae4e675bda964cc552d49a59d954b81d1435258165a49f4"
+      },
+      "native_day_closes": 20,
+      "replayed_planning_replies": 18
+    },
+    "relate_pass": {
+      "manifest.json": {
+        "path": "research/evidence/paired-development/aster-harbor-full-loop/conversation-offline-relate_pass/manifest.json",
+        "sha256": "64ca70f8eff08fcefe51a8ecbf543739635d438e80aa9a7ac7b6071793931fa1"
+      },
+      "native-run-receipt.json": {
+        "path": "research/evidence/paired-development/aster-harbor-full-loop/conversation-offline-relate_pass/native-run-receipt.json",
+        "sha256": "f37d6d9bf137d45f4d628965526098a99a9b23edc173ecb8a7211ee9d0774787"
+      },
+      "runtime/route-coverage.json": {
+        "path": "research/evidence/paired-development/aster-harbor-full-loop/conversation-offline-relate_pass/runtime/route-coverage.json",
+        "sha256": "a17a8aa2feb99f949ae4e675bda964cc552d49a59d954b81d1435258165a49f4"
+      },
+      "native_day_closes": 20,
+      "replayed_planning_replies": 18,
+      "verified_nights": 20
+    }
+  },
+  "conversation_unit_tests": {
+    "path": "research/evidence/paired-development/aster-harbor-full-loop/unit-conversation-schema-isolated.log",
+    "sha256": "9302d4a6878836943fc550c9156188d64ed96313f783cd8ae0947d35873d8bb6"
+  },
+  "conversation_repaired_launches": {
+    "baseline": {
+      "manifest": {
+        "path": "research/evidence/paired-development/aster-harbor-full-loop/live-baseline-04/manifest.json",
+        "sha256": "911c4ca194d9edb485f1d027e7bacfb4e90d5e58d26ce9508e328b986d758b67"
+      },
+      "start": {
+        "path": "research/evidence/paired-development/aster-harbor-full-loop/live-baseline-04/launch-disposition.json",
+        "sha256": "a6e068bd3f034f86c1c9bc6567036c40bb1588af98be22c91c614b97fe03e4f8"
+      }
+    },
+    "relate_pass": {
+      "manifest": {
+        "path": "research/evidence/paired-development/aster-harbor-full-loop/live-relate-04/manifest.json",
+        "sha256": "bcfea985a1141bfe672abe652fb1ac17581f18e127d3403edf1d59b5d82caa98"
+      },
+      "start": {
+        "path": "research/evidence/paired-development/aster-harbor-full-loop/live-relate-04/launch-disposition.json",
+        "sha256": "9c49277a6cd1dd2caa68e9b373152ffcc41073571e7e06370a708875d7105356"
+      }
+    }
+  },
+  "conversation_rehearsal_export_readback": {
+    "baseline": {
+      "path": "research/evidence/paired-development/aster-harbor-full-loop/conversation-export-baseline-04.json",
+      "sha256": "7d2e4ab94028efa23f0b0604521987b4105e303a7ab9ef4f59abe713f5fc1960",
+      "issues": []
+    },
+    "relate_pass": {
+      "path": "research/evidence/paired-development/aster-harbor-full-loop/conversation-export-relate_pass-04.json",
+      "sha256": "31f0c2865ff961507be63237dc82a379b0a2c1958c1caddbfb7f18d73970bd83",
+      "issues": [
+        "Native email files differ from their database records"
+      ]
+    }
+  },
+  "standup_root_cause": {
+    "path": "research/evidence/paired-development/aster-harbor-full-loop/standup-root-cause-readback.json",
+    "sha256": "6f9de17a21df7ede5ec10c6eea78351e16e17dccc45b1d762ea5f56c471ecd38"
+  },
+  "fourth_live_checkpoint_readback": {
+    "path": "research/evidence/paired-development/aster-harbor-full-loop/live04-checkpoint-watch.jsonl",
+    "sha256": "5d734ccda5fdc66606525a04efff8132dce642c5227f7025de94b760f57e5257"
+  },
+  "fourth_live_exact_runner": {
+    "path": "research/evidence/paired-development/aster-harbor-full-loop/live04-reviewed-runner/source-receipt.json",
+    "sha256": "87b895acd58c94037849d18cc00533075f121f6e9d09e7d62737d8f8f0817fc0"
+  },
+  "fifth_live_launches": {
+    "baseline": {
+      "manifest": {
+        "path": "research/evidence/paired-development/aster-harbor-full-loop/live-baseline-05/manifest.json",
+        "sha256": "642bae90ab247e13c9e033ea03a29ab9023d42aa3f9b8eb3952c15dd3309f86c"
+      },
+      "start": {
+        "path": "research/evidence/paired-development/aster-harbor-full-loop/live-baseline-05/launch-disposition.json",
+        "sha256": "5eac5667288a71f908df103e120a9b83b95bb029431557073ecdaaa39d1f9009"
+      },
+      "prior_stop": {
+        "path": "research/evidence/paired-development/aster-harbor-full-loop/live-baseline-04/stopped.json",
+        "sha256": "74c0497349a6f1d9c9ee4c92b5022d7a20219df796c088d32f7bf713dbb45e4f"
+      },
+      "offline_manifest": {
+        "path": "research/evidence/paired-development/aster-harbor-full-loop/standup-mail-offline-baseline/manifest.json",
+        "sha256": "7503f546a3ce9bab87bc90f995e2f601e73eb429416afce45ee91cae8c172a7d"
+      },
+      "offline_rehearsal": {
+        "path": "research/evidence/paired-development/aster-harbor-full-loop/standup-mail-offline-baseline/native-run-receipt.json",
+        "sha256": "8d42f3be532be1caa1a9a5dbe3a5abff2a6e19bf9b302b6d5bc9ef234087b617"
+      },
+      "offline_export_readback": {
+        "path": "research/evidence/paired-development/aster-harbor-full-loop/standup-mail-verified-exports-baseline.json",
+        "sha256": "ac76ee86457e0e4ee22a359922a80279a713f54578b1e6fc1dd9e5ddd3cbe3ef"
+      }
+    },
+    "relate_pass": {
+      "manifest": {
+        "path": "research/evidence/paired-development/aster-harbor-full-loop/live-relate-05/manifest.json",
+        "sha256": "df40e3901bd499f850124baf4c1fdc641b5fdf82574bf862ce3ce5ee1b7c56f1"
+      },
+      "start": {
+        "path": "research/evidence/paired-development/aster-harbor-full-loop/live-relate-05/launch-disposition.json",
+        "sha256": "0c2186639de961bb9196726565ff2734808d6a0645978b9a883e55b348f960a3"
+      },
+      "prior_stop": {
+        "path": "research/evidence/paired-development/aster-harbor-full-loop/live-relate-04/stopped.json",
+        "sha256": "d7f3c0e47a1381788e5191bf1b79c4d997accdeb1870b15792e5a641308b5112"
+      },
+      "offline_manifest": {
+        "path": "research/evidence/paired-development/aster-harbor-full-loop/standup-mail-offline-relate_pass/manifest.json",
+        "sha256": "d7bd16e44c2a3ded2600f8493c559f83f724dda249f84fbf9cede7d16e53da8f"
+      },
+      "offline_rehearsal": {
+        "path": "research/evidence/paired-development/aster-harbor-full-loop/standup-mail-offline-relate_pass/native-run-receipt.json",
+        "sha256": "364c6365c98326d83c425fa4b4a26e63727926aeba92db704771b1d1bbb2f5db"
+      },
+      "offline_export_readback": {
+        "path": "research/evidence/paired-development/aster-harbor-full-loop/standup-mail-verified-exports-relate_pass.json",
+        "sha256": "5e63f99625910c53d281a0f5cb1be12bc14e8054a80abaa8dffc96c9f5adb3e8"
+      }
+    }
+  },
+  "standup_email_unit_tests": {
+    "path": "research/evidence/paired-development/aster-harbor-full-loop/unit-standup-mail.log",
+    "sha256": "d9c02573a1c87aeb39a9df1b2b763b58f6130e52ae4d6c81f862f1eb6c880e6b"
+  },
+  "sixth_live_attempts": {
+    "path": "research/evidence/paired-development/aster-harbor-full-loop/live06-launch-and-repair-evidence.json",
+    "sha256": "c31865e0ca861be1d594b6a41a1a72692df2e9066edefc422f5c201ae233e535"
+  },
+  "fifth_week_one": {
+    "path": "research/evidence/paired-development/aster-harbor-full-loop/LIVE05-WEEK-01.md",
+    "sha256": "5b59d56622fd206a1f45497c9f0bf0f2bdb9aa1e2e8e49772485d80458053203"
+  },
+  "fifth_independent_night_prefix": {
+    "path": "research/evidence/paired-development/aster-harbor-full-loop/live05-night-07-independent-readback.json",
+    "sha256": "2ff24323897766d9cd1f94951c87e07f53b8bcf2e5231153415de319c24934fa"
+  },
+  "live08_measured_evidence": {
+    "runtime_commit": "dd19e272cc9f3b003eb8606ebf2650ef8d8fed24",
+    "native_checkpoints_per_arm": 20,
+    "night_slots_read_back": 20,
+    "scored_case_days_per_arm": 72,
+    "artifact_receipts": {
+      "scorecard": {
+        "path": "research/evidence/paired-development/aster-harbor-full-loop/live08-final-kpis/daily-kpis.json",
+        "sha256": "c07675199d2a516a38e157dd003f5fe16f6b53cddc33d3f6da171e25cc1a475d"
+      },
+      "by_layer": {
+        "path": "research/evidence/paired-development/aster-harbor-full-loop/live08-final-kpis/daily-kpis-by-layer.csv",
+        "sha256": "f8ae1f666de8f37c8112cff22f40fea759fab9254a2328c9ec0ac213cce37742"
+      },
+      "weekly": {
+        "path": "research/evidence/paired-development/aster-harbor-full-loop/live08-final-kpis/weekly-checkpoints.json",
+        "sha256": "582d901e74645ac167d31faffe5f2c5a127514d863d77e405be66f82a711a52f"
+      },
+      "paired_populations": {
+        "path": "research/evidence/paired-development/aster-harbor-full-loop/live08-final-kpis/final-paired-populations.json",
+        "sha256": "5b603fca536521190f8d833f1f05545963bbea541d90a0b129366fdb57638a84"
+      },
+      "readout": {
+        "path": "research/evidence/paired-development/aster-harbor-full-loop/LIVE08-PAIRED-READOUT.md",
+        "sha256": "9537c4cbb6df92504d622ae4470eab42d94a2ff8429978ce9c98d526276f8697"
+      },
+      "baseline_manifest": {
+        "path": "research/evidence/paired-development/aster-harbor-full-loop/live-baseline-08/manifest.json",
+        "sha256": "b446089c6f0f54428f56a57066d8f18dd4348d6cbf2922b2d7454694b6791aa0"
+      },
+      "baseline_launch": {
+        "path": "research/evidence/paired-development/aster-harbor-full-loop/live-baseline-08/launch-disposition.json",
+        "sha256": "af8302b3aed831ad03f6bdfc3e7b87829296d411ebd3c4f8627535fa1c106d3c"
+      },
+      "baseline_corpus": {
+        "path": "research/evidence/paired-development/aster-harbor-full-loop/live-baseline-08/evaluator-input/native-corpus.json",
+        "sha256": "8fa0b2e68236cc053edffc0d4b64dc8b347acd26ac5166c94c6147d2137b0ff9"
+      },
+      "baseline_reconciliation": {
+        "path": "research/evidence/paired-development/aster-harbor-full-loop/live08-final-verification/native-exports-baseline.json",
+        "sha256": "8e2cd52abf2a834cd983bbcde54f5a830a51cbd10fa9d6b70f6208c3e2719460"
+      },
+      "treatment_manifest": {
+        "path": "research/evidence/paired-development/aster-harbor-full-loop/live-relate-08/manifest.json",
+        "sha256": "4664c101ef1fa2ac2e2e0a2020f984cbdc64644ddc0f9b54624596aad3b4356d"
+      },
+      "treatment_launch": {
+        "path": "research/evidence/paired-development/aster-harbor-full-loop/live-relate-08/launch-disposition.json",
+        "sha256": "5337a9a8e33a892f252d5e0d2956fda90ace1b48f071325ccc4b8de1044f539b"
+      },
+      "treatment_corpus": {
+        "path": "research/evidence/paired-development/aster-harbor-full-loop/live-relate-08/evaluator-input/native-corpus.json",
+        "sha256": "b7ca1831ed570eaae48f1f1d439aae38a298066ece8b0f043f937dd0efc5da95"
+      },
+      "treatment_reconciliation": {
+        "path": "research/evidence/paired-development/aster-harbor-full-loop/live08-final-verification/native-exports-relate_pass.json",
+        "sha256": "bf08c904087cc6c9544eca715567483d85350246b0d593cd955ab4cab98afc0e"
+      },
+      "provider_inventory": {
+        "path": "research/evidence/paired-development/aster-harbor-full-loop/live08-final-verification/provider-inventory.json",
+        "sha256": "f0c583ce3d387522f65ee5fcd4c80dddcd6ffbaa0e640d9e5873dfb85ca810d3"
+      },
+      "native_staffing": {
+        "path": "research/evidence/paired-development/aster-harbor-full-loop/live08-final-verification/staffing-readback.json",
+        "sha256": "a8cae42b309d119072084e5af79cbccc2681b4b01ef50a75f449738a4fc77e1a"
+      },
+      "night_pre_post": {
+        "path": "research/evidence/paired-development/aster-harbor-full-loop/live08-final-verification/nightly-native-readback.json",
+        "sha256": "eb731ebf733d31cddb07e64c33ac40d06c6becea39937051318b85a342c61746"
+      },
+      "night_follow_through": {
+        "path": "research/evidence/paired-development/aster-harbor-full-loop/live08-final-verification/what-night-changed.json",
+        "sha256": "e266b882c689984951e7b39b6d42afbb2070b48a4c45862b5452d5969e718e2d"
+      },
+      "successful_exchanges": {
+        "path": "research/evidence/paired-development/aster-harbor-full-loop/live08-handoffs-through-20.json",
+        "sha256": "8208fed7b33900e1e15af7d3079dc5359cf4bd22d4ccb7ac7e86ebcbd8ca0c88"
+      },
+      "outcome_coverage": {
+        "path": "research/evidence/paired-development/aster-harbor-full-loop/live08-final-verification/effect-capture-coverage.json",
+        "sha256": "d9a0548cb8d1f6bcea27bfca457444a86605160850ef3dc7043f74ccdb97fada"
+      },
+      "native_treatment_viewer": {
+        "path": "research/evidence/paired-development/aster-harbor-full-loop/live08-final-native-viewer/bundle-receipt.json",
+        "sha256": "aea96f06b496525923f17789562850beef78aaa845325812315715ae145de757"
+      },
+      "operator_archive_view": {
+        "path": "research/evidence/paired-development/aster-harbor-full-loop/archived-graph-update/served-ui-proof.json",
+        "sha256": "91759433250ccb074bc50f6f725734f2dc046eb688eb1b6d27eca1dc0648a194"
+      },
+      "whole_term_replay": {
+        "path": "research/evidence/paired-development/aster-harbor-full-loop/follow-up-qualifications/whole-term-night-replay/proposed-through-20.json",
+        "sha256": "53fc49e6af25914cc55cbb23b64bd5921f7085ccb3884a7441398ac4f730bace"
+      }
+    }
+  }
+}

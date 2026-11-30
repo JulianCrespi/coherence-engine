@@ -1,0 +1,30 @@
+[
+  {
+    "user": "Mina",
+    "text": "Tiny win before we go? I kept a basil plant alive long enough to put some on my toast this morning. I checked. There are still leaves left.",
+    "ts": "2026-11-12T17:30:00",
+    "date": "2026-11-12",
+    "thread_id": "slack_dm_lian_mina_sora_2026-11-12T17:30:00"
+  },
+  {
+    "user": "Sora",
+    "text": "I caught the bus without running. Walked right on. I'll take it.",
+    "ts": "2026-11-12T17:31:00",
+    "date": "2026-11-12",
+    "thread_id": "slack_dm_lian_mina_sora_2026-11-12T17:30:00"
+  },
+  {
+    "user": "Lian",
+    "text": "I'm voting for the basil. Mina, are you naming the plant or can we call it Toast?",
+    "ts": "2026-11-12T17:34:00",
+    "date": "2026-11-12",
+    "thread_id": "slack_dm_lian_mina_sora_2026-11-12T17:30:00"
+  },
+  {
+    "user": "Mina",
+    "text": "Toast it is. I'll tell it when I get home.",
+    "ts": "2026-11-12T17:35:00",
+    "date": "2026-11-12",
+    "thread_id": "slack_dm_lian_mina_sora_2026-11-12T17:30:00"
+  }
+]

@@ -1,0 +1,81 @@
+{
+  "scope": "stopped live attempt evidence and zero-call format regression",
+  "arms": {
+    "baseline": {
+      "manifest": {
+        "path": "research/evidence/paired-development/aster-harbor-full-loop/live-baseline-03/manifest.json",
+        "sha256": "1d4f46fdf746fa5fdf2f1efdaada8e76fbda12b96d783fae293e1d53767ccd0b"
+      },
+      "launch": {
+        "path": "research/evidence/paired-development/aster-harbor-full-loop/live-baseline-03/launch-disposition.json",
+        "sha256": "33646bb160a4e8b8e9e39b3e650b3863e302818e620bc0dfb0c6b0e3f4ea8e68"
+      },
+      "stop": {
+        "path": "research/evidence/paired-development/aster-harbor-full-loop/live-baseline-03/stopped.json",
+        "sha256": "b368f7faba74423071e9428ff2b7688cf36c078115d99e7121fc6014ed97fc91"
+      },
+      "last_request": {
+        "path": "research/evidence/paired-development/aster-harbor-full-loop/live-baseline-03/runtime/model-sessions/session-00028/request.json",
+        "sha256": "cae51846f9ee88a8effcca2a81928f979d03ba2f9b6480ba5f40afcaa78aeb69"
+      },
+      "admitted_packet": {
+        "path": "research/evidence/paired-development/aster-harbor-full-loop/live-baseline-03/runtime/model-sessions/session-00028/admitted-packet.json",
+        "sha256": "3930ef6a64b91dc8feff0d05b4842feb265392df827eb316248278cfd5fd20d0"
+      },
+      "provider_result": {
+        "path": "research/evidence/paired-development/aster-harbor-full-loop/live-baseline-03/runtime/model-sessions/session-00028/result.json",
+        "sha256": "580c59ebd613df2cb62e608b67f051b15cea0f01257c1071d1b0e14942413806"
+      },
+      "scheduled_host": "Miro",
+      "actual_first_speaker": "Lian",
+      "replay_refusal": "Invalid synthetic meeting turns",
+      "corrected_fixture_host_order": [
+        "Miro",
+        "Lian",
+        "Miro"
+      ],
+      "new_fixture_speaker_enum": [
+        "Miro",
+        "Lian"
+      ]
+    },
+    "relate": {
+      "manifest": {
+        "path": "research/evidence/paired-development/aster-harbor-full-loop/live-relate-03/manifest.json",
+        "sha256": "0150ecec0754a67798fd8f7efa75b1f7ae02adeeea2d0c9644a9847fb979137e"
+      },
+      "launch": {
+        "path": "research/evidence/paired-development/aster-harbor-full-loop/live-relate-03/launch-disposition.json",
+        "sha256": "0e6580c78b1cdfa419d4fe0c5e6d20fece1b8299304767aef97dc2bcc744af8a"
+      },
+      "stop": {
+        "path": "research/evidence/paired-development/aster-harbor-full-loop/live-relate-03/stopped.json",
+        "sha256": "4b3a9083d693b4aea36afd56eafeabf24f8ba611705d1ff56f5307988948c211"
+      },
+      "last_request": {
+        "path": "research/evidence/paired-development/aster-harbor-full-loop/live-relate-03/runtime/model-sessions/session-00033/request.json",
+        "sha256": "e699b8d8023d9fb3f67ebcc5d9b751ad3be9d2c559871905b974bfd57b52d01b"
+      },
+      "admitted_packet": {
+        "path": "research/evidence/paired-development/aster-harbor-full-loop/live-relate-03/runtime/model-sessions/session-00033/admitted-packet.json",
+        "sha256": "d4499d4ba1469818e31bb71690d3f0c0495ac1ed900cef91484d7211b36ffcfe"
+      },
+      "provider_result": {
+        "path": "research/evidence/paired-development/aster-harbor-full-loop/live-relate-03/runtime/model-sessions/session-00033/result.json",
+        "sha256": "c8a4735d7b759927a04b69d1509a230a8d10a8a51742488b4891c75b43fa3956"
+      },
+      "scheduled_host": "Miro",
+      "actual_first_speaker": "Lian",
+      "replay_refusal": "Invalid synthetic meeting turns",
+      "corrected_fixture_host_order": [
+        "Miro",
+        "Lian",
+        "Miro"
+      ],
+      "new_fixture_speaker_enum": [
+        "Miro",
+        "Lian"
+      ]
+    }
+  }
+}

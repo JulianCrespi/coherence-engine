@@ -1,0 +1,25 @@
+{
+  "binding": {
+    "admission": {
+      "admitted_prompt_sha256": "269d1af2b23279dd9fc1f0f392d5e73f0b515e064aa474f1dcf43203532e943b",
+      "legacy_prompt_sha256": "87092c47ebc3e78069d6fe36747ab2dc8553bd175031981872891d095e5c490e",
+      "native_file_sha256": "818ee3bd81597cc23e4a2bce139ba94c351eb6b33f1ef1e8a52e9add7c20e4ab",
+      "source_versions": []
+    },
+    "assignment": null,
+    "cutoff": "2026-11-02T16:30:25.152835-03:00",
+    "day": 1,
+    "phase": "simulation",
+    "principal": "service:orgforge:meeting_transcript",
+    "site": "normal_day.py:3425",
+    "work": "native:normal_day.py:3425"
+  },
+  "client_sha256": "50ab38ba21d0d9f8346f32f41848382f15b556190f3c7a07e885a4fb73e379c8",
+  "model": "gpt-6.2-sol",
+  "packet_sha256": "3930ef6a64b91dc8feff0d05b4842feb265392df827eb316248278cfd5fd20d0",
+  "reasoning_effort": "low",
+  "route": "signed-in ChatGPT",
+  "runtime_sha256": "e1c3d034b7fd295d160d6ab412357f9c54241c8ed7a2a861f4730b8a4dd88ddb",
+  "schema_sha256": null,
+  "session_id": "arm-baseline-03:day-1:call-28"
+}

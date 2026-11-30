@@ -1,0 +1,23 @@
+[
+  {
+    "user": "Emil",
+    "text": "I caught the bus just as it pulled up. Saved me twenty minutes in the rain. What about you?",
+    "ts": "2026-11-25T17:30:00",
+    "date": "2026-11-25",
+    "thread_id": "slack_dm_emil_mina_2026-11-25T17:30:00"
+  },
+  {
+    "user": "Mina",
+    "text": "My basil finally sprouted. I leaned in to make sure it wasn\u2019t just a bit of moss. Two tiny leaves!",
+    "ts": "2026-11-25T17:33:00",
+    "date": "2026-11-25",
+    "thread_id": "slack_dm_emil_mina_2026-11-25T17:30:00"
+  },
+  {
+    "user": "Emil",
+    "text": "Two leaves counts. I\u2019d be checking for a third in the morning.",
+    "ts": "2026-11-25T17:34:00",
+    "date": "2026-11-25",
+    "thread_id": "slack_dm_emil_mina_2026-11-25T17:30:00"
+  }
+]

@@ -1,0 +1,8 @@
+{
+  "review": "normal automatic host review approved the scoped command",
+  "manifest_sha256": "eae558ac8e5b0d2030c09901ffb13cf171b65278dde42f1b2ac9445ad2e39d68",
+  "execution_disposition": "stopped",
+  "reason": "Signed-in model request timed out after 180 seconds",
+  "scoped_call_evidence": "Twelve completed native operations, then the mailbox stopped responding at the thirteenth request.",
+  "successful_exchange": false
+}

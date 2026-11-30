@@ -1,0 +1,37 @@
+[
+  {
+    "user": "Imani",
+    "text": "We need separate alerts for ingestion and uptime. A passing uptime probe tells us the endpoint responds. It can still respond while accepted telemetry stalls before it becomes queryable. I want each page to say what we observed and tell the responder where to start. How do we do that without paging twice for every outage?",
+    "ts": "2026-11-10T15:35:43.550730",
+    "date": "2026-11-10",
+    "thread_id": "slack_engineering_backend_2026-11-10T15:35:43.550730"
+  },
+  {
+    "user": "Jules",
+    "text": "I'd keep the external uptime probe and add a synthetic event that follows the normal ingestion path. Give each event a unique ID and check for that ID on the read side within a freshness window. A quiet customer stream can be healthy, so the synthetic event gives us a steady signal. If the producer never confirms submission, flag the check as inconclusive and show the submission failure separately.",
+    "ts": "2026-11-10T15:43:43.550730",
+    "date": "2026-11-10",
+    "thread_id": "slack_engineering_backend_2026-11-10T15:35:43.550730"
+  },
+  {
+    "user": "Imani",
+    "text": "That gives us a useful distinction. If the probe fails, the uptime page should name the endpoint and the observed failure. If a confirmed event misses its query deadline, the ingestion page should say that. We can group notifications when the affected scope matches, while keeping both signals visible. An uptime page can resolve while the ingestion backlog is still draining.",
+    "ts": "2026-11-10T15:46:43.550730",
+    "date": "2026-11-10",
+    "thread_id": "slack_engineering_backend_2026-11-10T15:35:43.550730"
+  },
+  {
+    "user": "Jules",
+    "text": "I'll exercise those cases in staging. I'll pause a consumer while the endpoint keeps answering, then make the endpoint unreachable and restore it while accepted events are still delayed. I'll also stop the synthetic producer to check that we surface missing coverage. We can run the rules in shadow mode afterward and use the observed delays to pick a freshness window before we page anyone.",
+    "ts": "2026-11-10T15:49:43.550730",
+    "date": "2026-11-10",
+    "thread_id": "slack_engineering_backend_2026-11-10T15:35:43.550730"
+  },
+  {
+    "user": "Imani",
+    "text": "Let's do that. Give each alert its own recovery condition and first runbook step. For uptime, confirm reachability from an independent probe. For ingestion, trace the last confirmed synthetic event through the pipeline and check backlog age. Before we enable paging, I want to see the staging timelines and confirm that an uptime recovery leaves an active ingestion alert open.",
+    "ts": "2026-11-10T15:53:43.550730",
+    "date": "2026-11-10",
+    "thread_id": "slack_engineering_backend_2026-11-10T15:35:43.550730"
+  }
+]

@@ -1,0 +1,23 @@
+[
+  {
+    "user": "Imani",
+    "text": "Have you tried that little dumpling place around the corner? I keep walking past it and thinking I should go in.",
+    "ts": "2026-11-24T12:00:00",
+    "date": "2026-11-24",
+    "thread_id": "slack_dm_imani_jules_2026-11-24T12:00:00"
+  },
+  {
+    "user": "Jules",
+    "text": "I haven\u2019t, but I\u2019m in. Want to split an order of steamed ones and an order of crispy ones?",
+    "ts": "2026-11-24T12:01:00",
+    "date": "2026-11-24",
+    "thread_id": "slack_dm_imani_jules_2026-11-24T12:00:00"
+  },
+  {
+    "user": "Imani",
+    "text": "Deal. And if they have scallion pancakes, we\u2019re getting those too.",
+    "ts": "2026-11-24T12:02:00",
+    "date": "2026-11-24",
+    "thread_id": "slack_dm_imani_jules_2026-11-24T12:00:00"
+  }
+]

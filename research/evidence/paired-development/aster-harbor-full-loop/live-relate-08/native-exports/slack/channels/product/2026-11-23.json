@@ -1,0 +1,86 @@
+[
+  {
+    "user": "Lian",
+    "text": "Who owns the decision on whether the signed freshness clauses are satisfied? We still need the signed wording and the evidence we\u2019ll use to verify it.",
+    "ts": "2026-11-23T16:32:00",
+    "date": "2026-11-23",
+    "thread_id": "slack_product_2026-11-23T16:32:00"
+  },
+  {
+    "user": "Ren",
+    "text": "Can we get the signed copy and the records that show when data was updated and when it reached the client? I\u2019ll check which timestamps the clause uses, what limit it sets, and whether the records cover the required period.",
+    "ts": "2026-11-23T16:35:00",
+    "date": "2026-11-23",
+    "thread_id": "slack_product_2026-11-23T16:32:00"
+  },
+  {
+    "user": "Sora",
+    "text": "Which sites and clients are in scope? Once we have that list, I can check where we have field records and flag any gaps in what we can verify.",
+    "ts": "2026-11-23T16:38:00",
+    "date": "2026-11-23",
+    "thread_id": "slack_product_2026-11-23T16:32:00"
+  },
+  {
+    "user": "Lian",
+    "text": "Can we reconvene on Nov 24 with the signed copy, the site and client list, and a proposed decision owner? Let\u2019s keep verification open until the owner can review the evidence against the signed wording.",
+    "ts": "2026-11-23T16:39:00",
+    "date": "2026-11-23",
+    "thread_id": "slack_product_2026-11-23T16:32:00"
+  },
+  {
+    "user": "Ren",
+    "text": "I want to refine the prompts we use to check operator comprehension. If we ask whether a status message is clear, an operator can say yes without showing what they think it means. Can we use the same scenario to check whether they understand the state and know what to do next?",
+    "ts": "2026-11-23T17:05:00",
+    "date": "2026-11-23",
+    "thread_id": "slack_product_2026-11-23T17:05:00"
+  },
+  {
+    "user": "Ren",
+    "text": "I\u2019d start with two questions. \u201cWhat do you think is happening right now?\u201d Then, once we capture that answer, \u201cWhat would you do next, if anything?\u201d I\u2019d score the answers separately so we can see where someone reads the state correctly but chooses the wrong action.",
+    "ts": "2026-11-23T17:06:00",
+    "date": "2026-11-23",
+    "thread_id": "slack_product_2026-11-23T17:05:00"
+  },
+  {
+    "user": "Lian",
+    "text": "Can we decide whether the first pass should measure unaided comprehension? If so, who owns the list of acceptable answers? We may have more than one valid next step, especially when waiting is an option.",
+    "ts": "2026-11-23T17:12:00",
+    "date": "2026-11-23",
+    "thread_id": "slack_product_2026-11-23T17:05:00"
+  },
+  {
+    "user": "Ren",
+    "text": "I\u2019d measure unaided comprehension first. Record the initial answers before asking what on the screen informed them. I can draft the scoring guide with an expected state, acceptable next actions, and examples of answers that leave either unclear. We can accept equivalent wording.",
+    "ts": "2026-11-23T17:18:00",
+    "date": "2026-11-23",
+    "thread_id": "slack_product_2026-11-23T17:05:00"
+  },
+  {
+    "user": "Lian",
+    "text": "Ren, please own the prompts and scoring guide. I\u2019ll get the workflow owner to confirm the acceptable actions before the pilot. Can we include a scenario where waiting is correct so we can see whether \u201cwhat would you do next\u201d nudges people to intervene?",
+    "ts": "2026-11-23T17:21:00",
+    "date": "2026-11-23",
+    "thread_id": "slack_product_2026-11-23T17:05:00"
+  },
+  {
+    "user": "Ren",
+    "text": "Yes. I\u2019ll keep \u201cif anything\u201d in every scenario and include one where waiting is correct and one where action is required. For each scenario, I\u2019ll report how many operators got the state right, how many chose an acceptable action, and how many did both, with the number of responses alongside each count.",
+    "ts": "2026-11-23T17:24:00",
+    "date": "2026-11-23",
+    "thread_id": "slack_product_2026-11-23T17:05:00"
+  },
+  {
+    "user": "Lian",
+    "text": "Let\u2019s use those two scenarios for the pilot. I\u2019ll coordinate the workflow review and confirm who can run the sessions. Ren, can you have whoever runs them score a few of the same responses you score? I\u2019d like us to settle any disagreements before we use the results to revise the copy.",
+    "ts": "2026-11-23T17:27:00",
+    "date": "2026-11-23",
+    "thread_id": "slack_product_2026-11-23T17:05:00"
+  },
+  {
+    "user": "Ren",
+    "text": "I\u2019ll draft the two scenarios and scoring guide, then score a sample independently with the facilitator. We\u2019ll resolve disagreements against the confirmed workflow and update the guide before scoring the rest. In the readout, I\u2019ll include a few anonymous responses so we can see which wording led operators to misread the state or choose a different action.",
+    "ts": "2026-11-23T17:31:00",
+    "date": "2026-11-23",
+    "thread_id": "slack_product_2026-11-23T17:05:00"
+  }
+]

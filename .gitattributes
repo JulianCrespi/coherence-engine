@@ -1,0 +1,5 @@
+# Preserve archival exports and their original record separators.
+research/evidence/**/*.csv -text whitespace=cr-at-eol
+research/evidence/**/*.eml -text
+research/evidence/**/*.log -text whitespace=-blank-at-eol,-blank-at-eof
+research/pilots/orgforge-native/*.patch -text whitespace=-blank-at-eol

@@ -1,0 +1,23 @@
+[
+  {
+    "user": "Ren",
+    "text": "I don\u2019t have the signed wording for account freshness. Which timestamp starts the clock, what\u2019s the cutoff, and how should we count accounts with a missing timestamp? Can you point me to the signed clause so I can build the check against it?",
+    "ts": "2026-11-11T17:30:00",
+    "date": "2026-11-11",
+    "thread_id": "slack_product_2026-11-11T17:30:00"
+  },
+  {
+    "user": "Lian",
+    "text": "Who owns the call if the signed clause leaves any of those cases open? Let\u2019s identify who can provide the signed copy and who can confirm how to handle any gaps. Can we check back on November 12?",
+    "ts": "2026-11-11T17:32:00",
+    "date": "2026-11-11",
+    "thread_id": "slack_product_2026-11-11T17:30:00"
+  },
+  {
+    "user": "Ren",
+    "text": "I\u2019ll check back on November 12. Once we have the signed wording, I\u2019ll map it to the timestamp field and cutoff and flag any missing-timestamp cases the clause leaves open. I\u2019ll keep the freshness check pending until we have the wording and an owner for any remaining decisions.",
+    "ts": "2026-11-11T17:36:00",
+    "date": "2026-11-11",
+    "thread_id": "slack_product_2026-11-11T17:30:00"
+  }
+]

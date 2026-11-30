@@ -1,0 +1,17 @@
+{
+  "error": null,
+  "model": "gpt-6.2-sol",
+  "output_text": "[\n  {\"speaker\":\"Imani\",\"message\":\"Apple slices with peanut butter are my usual. A little cinnamon if I remember.\"},\n  {\"speaker\":\"Sora\",\"message\":\"Pretzels. The little twists have the best crunch.\"},\n  {\"speaker\":\"Lian\",\"message\":\"Dark chocolate for me. But are we talking plain pretzels or the peanut butter kind?\"},\n  {\"speaker\":\"Imani\",\"message\":\"Wait, the peanut butter ones might bump apples down to second place.\"}\n]",
+  "reasoning_effort": "low",
+  "response_id": "01a223eb-5c0f-7be0-8490-51cc57123428",
+  "seconds": 5.613,
+  "session_id": "arm-baseline-02:day-1:call-21",
+  "status": "completed",
+  "usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 9856,
+    "input_tokens": 12453,
+    "output_tokens": 107,
+    "reasoning_output_tokens": 0
+  }
+}

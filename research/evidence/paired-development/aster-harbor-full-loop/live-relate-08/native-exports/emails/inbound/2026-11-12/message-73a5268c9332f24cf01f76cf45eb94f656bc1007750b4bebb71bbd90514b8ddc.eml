@@ -1,0 +1,20 @@
+Content-Type: multipart/alternative;
+ boundary="orgforge-73a5268c9332f24cf01f76cf45eb94f656bc1007"
+MIME-Version: 1.0
+From: Flint Pier <elena.varela@flintpier.example>
+To: Teo <teo@asterharbor.example>
+Subject: Re: Tideglass readings after reconnect at Flint Pier
+Date: 2026-11-12T10:16:05
+X-OrgForge-Direction: inbound
+
+--orgforge-73a5268c9332f24cf01f76cf45eb94f656bc1007
+Content-Type: text/plain; charset="utf-8"
+MIME-Version: 1.0
+Content-Transfer-Encoding: base64
+
+SGkgVGVvLAoKSeKAmW0gcmVhY2hpbmcgb3V0IGZyb20gRmxpbnQgUGllci4gQ291bGQgeW91IHNo
+YXJlIGEgYnJpZWYgb3ZlcnZpZXcgb2Ygd2hhdCBBc3RlciBIYXJib3IgSW5zdHJ1bWVudHMgb2Zm
+ZXJzIGFuZCB0aGUga2luZHMgb2YgYXBwbGljYXRpb25zIHlvdXIgaW5zdHJ1bWVudHMgYXJlIGRl
+c2lnbmVkIGZvcj8KClRoYW5rcywKRmxpbnQgUGllcg==
+
+--orgforge-73a5268c9332f24cf01f76cf45eb94f656bc1007--

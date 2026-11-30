@@ -2,7 +2,9 @@
 
 This is the working repository for Coherence Engine. Start with the
 [project checkpoint](HANDOFF.md). See [README.md](README.md) for demo setup
-and [research](research/README.md) for paired-evaluator work. The root
+and [research](research/README.md) for paired-evaluator work.
+Use the [documentation index](docs/README.md) to find design and evidence records.
+The [session guide](docs/SESSION_GUIDE.md) covers research and verification. The root
 [LICENSE](LICENSE) governs the project.
 
 - Aster Harbor Instruments is fictional. North and South are its customer

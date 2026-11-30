@@ -1,0 +1,30 @@
+[
+  {
+    "user": "Teo",
+    "text": "Quick Flint Pier renewal question. Can we call a reading that comes in just after reconnect \u201ccurrent\u201d? I\u2019d like to settle that line before the draft goes around.",
+    "ts": "2026-11-10T17:30:00",
+    "date": "2026-11-10",
+    "thread_id": "slack_digital-hq_2026-11-10T17:30:00"
+  },
+  {
+    "user": "Jules",
+    "text": "I\u2019d leave it open for now. Reconnect tells us when the reading arrived. I\u2019m still checking that we map the device timestamp correctly and that duplicate suppression behaves on replay. Then we can calculate the reading\u2019s age and compare it with Flint Pier\u2019s signed freshness terms.",
+    "ts": "2026-11-10T17:33:00",
+    "date": "2026-11-10",
+    "thread_id": "slack_digital-hq_2026-11-10T17:30:00"
+  },
+  {
+    "user": "Teo",
+    "text": "Got it. I\u2019ll flag that line as pending and keep the rest of the draft moving. Can you send me the age you verify and whether it meets the signed terms?",
+    "ts": "2026-11-10T17:35:00",
+    "date": "2026-11-10",
+    "thread_id": "slack_digital-hq_2026-11-10T17:30:00"
+  },
+  {
+    "user": "Jules",
+    "text": "Yep. I\u2019ll run another reconnect test and trace the device timestamp through to the delivered reading. Once I\u2019ve checked what happens to duplicates, I\u2019ll send you the age and how it compares with the signed terms.",
+    "ts": "2026-11-10T17:39:00",
+    "date": "2026-11-10",
+    "thread_id": "slack_digital-hq_2026-11-10T17:30:00"
+  }
+]

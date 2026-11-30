@@ -1,0 +1,10 @@
+{
+  "review": "normal automatic host review approved the scoped command",
+  "manifest_sha256": "4d1bcb8c2fa98c184496000804ff4917dd70ea43e47e6fcddb0f1042b3147b3d",
+  "scope": "20-day baseline only",
+  "execution_disposition": "started_live",
+  "observed_completed_at_receipt": 6,
+  "route": "signed-in ChatGPT",
+  "model": "gpt-6.2-sol",
+  "reasoning_effort": "low"
+}

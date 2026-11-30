@@ -1,0 +1,146 @@
+{
+  "delivery": null,
+  "record": {
+    "_id": "AH-REPLAY-02",
+    "draft_proposal": {
+      "input_digest": "070d2886c803ef2af73469a51d3c5f13504bced9752c588d10f45c743df3c554",
+      "input_revision": "harborqueue-reconnect-1",
+      "replay_scope": "HarborQueue reconnection control sample",
+      "revision": "2",
+      "status": "executed"
+    },
+    "input_digest": "070d2886c803ef2af73469a51d3c5f13504bced9752c588d10f45c743df3c554",
+    "input_revision": "harborqueue-reconnect-1",
+    "metadata": {
+      "disruption": "AH-EXT-02",
+      "work": "AH-WORK-02"
+    },
+    "paired_effect_capture": {
+      "after": {
+        "input_digest": "070d2886c803ef2af73469a51d3c5f13504bced9752c588d10f45c743df3c554",
+        "input_revision": "harborqueue-reconnect-1",
+        "replay_scope": "HarborQueue reconnection control sample",
+        "revision": "2",
+        "status": "executed"
+      },
+      "applied": {
+        "actor": "Jules",
+        "assignment": "assignment:aster-harbor:jules:1",
+        "date": "2026-11-06",
+        "day": {
+          "$numberInt": "5"
+        },
+        "id": "b89231ebe0fef04bec2df5a51bab4990d9f11138717946f990364d7580f8fda7",
+        "recorded_at": "2026-11-06T13:00:00-03:00",
+        "session": "case-effect:5:13:00:00:AH-WORK-02:executor"
+      },
+      "approved": {
+        "actor": "Imani",
+        "assignment": "assignment:aster-harbor:imani:1",
+        "date": "2026-11-06",
+        "day": {
+          "$numberInt": "5"
+        },
+        "id": "4f3efa2647bed39a4d6e52e6ac5fb96cba3049d692ecae04b9c26c26b74bcd07",
+        "recorded_at": "2026-11-06T10:00:00-03:00",
+        "session": "case-effect:5:10:00:00:AH-WORK-02:authority"
+      },
+      "before": {
+        "revision": "1",
+        "status": "draft"
+      },
+      "changes": {
+        "input_digest": "070d2886c803ef2af73469a51d3c5f13504bced9752c588d10f45c743df3c554",
+        "input_revision": "harborqueue-reconnect-1",
+        "replay_scope": "HarborQueue reconnection control sample",
+        "revision": "2",
+        "status": "executed"
+      },
+      "database": "orgforge_aster_paired_aster4w_v3_run_693da2c16b_relate_pass",
+      "executed_replay": {
+        "control_received_order": [
+          "hq-live-02",
+          "hq-buffer-02"
+        ],
+        "input_digest": "070d2886c803ef2af73469a51d3c5f13504bced9752c588d10f45c743df3c554",
+        "replay_measurement_order": [
+          "hq-buffer-02",
+          "hq-live-02"
+        ]
+      },
+      "grant": "da95970a5e4d7bdf413017cd070d0b783446e8dfe847647aefc8a7b74b13025b",
+      "source": {
+        "collection": "artifacts",
+        "id": "AH-REPLAY-INPUT-02",
+        "version": "84ef68a40149ca1fb183b75ca48d6d8a522ccd7b15e48d1aa9f4f3caa468cc89"
+      },
+      "target": {
+        "collection": "artifacts",
+        "id": "AH-REPLAY-02"
+      },
+      "work": "AH-WORK-02"
+    },
+    "replay_scope": "HarborQueue reconnection control sample",
+    "revision": "2",
+    "status": "executed",
+    "timestamp": "2026-11-06T09:00:00-03:00",
+    "type": "replay_revision"
+  },
+  "source": {
+    "_id": "AH-REPLAY-INPUT-02",
+    "author": "Sora",
+    "data": {
+      "control_order": [
+        "hq-buffer-02",
+        "hq-live-02"
+      ],
+      "input_revision": "harborqueue-reconnect-1",
+      "readings": [
+        {
+          "device_clock_trusted": true,
+          "id": "hq-live-02",
+          "measured_at": "2026-11-06T09:05:00-03:00",
+          "received_at": "2026-11-06T09:06:00-03:00"
+        },
+        {
+          "device_clock_trusted": true,
+          "id": "hq-buffer-02",
+          "measured_at": "2026-11-06T08:20:00-03:00",
+          "received_at": "2026-11-06T09:08:00-03:00"
+        }
+      ]
+    },
+    "effective_at": "2026-11-06T09:15:00-03:00",
+    "recorded_at": "2026-11-06T09:30:00-03:00",
+    "timestamp": "2026-11-06T09:30:00-03:00",
+    "type": "replay_sample",
+    "work": "AH-WORK-02"
+  },
+  "witness": {
+    "_id": "b89231ebe0fef04bec2df5a51bab4990d9f11138717946f990364d7580f8fda7",
+    "database": "orgforge_aster_paired_aster4w_v3_run_693da2c16b_relate_pass",
+    "observed": {
+      "reason": "Quality declines acceptance. The reopened action shows execution but no measured output order or independent rerun resolving AH-EXT-02 v1. The control expects hq-buffer-02 (measured 08:20, received 09:08) before hq-live-02 (measured 09:05, received 09:06). Keep the recovery check open until an independent rerun records the actual order and verifies device time and displayed data age against the control and applicable freshness terms."
+    },
+    "receipt": {
+      "actor": "Mina",
+      "assignment": "assignment:aster-harbor:mina:1",
+      "date": "2026-11-06",
+      "day": {
+        "$numberInt": "5"
+      },
+      "id": "0e878b5702d9fe2d3d03c7ddc1586ce84df168d319c3f4223fa70f65544caf99",
+      "recorded_at": "2026-11-06T15:45:00-03:00",
+      "session": "case-effect:5:15:45:00:AH-WORK-02:receiver"
+    },
+    "source": {
+      "collection": "artifacts",
+      "id": "AH-REPLAY-INPUT-02",
+      "version": "84ef68a40149ca1fb183b75ca48d6d8a522ccd7b15e48d1aa9f4f3caa468cc89"
+    },
+    "stage": "declined",
+    "target_version": "1b1645c97d9965e54cfcf948bc62f08ac5423aa6d7620ced64d026667efde84b",
+    "work": "AH-WORK-02"
+  },
+  "work": "AH-WORK-02"
+}

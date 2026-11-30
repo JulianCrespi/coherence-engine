@@ -1,0 +1,18 @@
+{
+  "error": null,
+  "model": "gpt-6.2-sol",
+  "output_text": "Quality declined acceptance of the executed HarborQueue replay `AH-REPLAY-02`. The replay correctly placed the older buffered measurement before the live measurement, but the native control recorded live before buffered, reversing the order in the pinned source.\n\n`AH-EXT-02` and the recovery check remain open pending reconciliation of the control order and an independent rerun.",
+  "reasoning_effort": "low",
+  "response_id": "01a228b9-2e57-7640-9f62-ae4eea00fd26",
+  "scoped_tools_sha256": "b186d7ab7efd88b4bcc8c8e4ebc0c305bb3618f474dbea88a01db7673ac1b2e3",
+  "seconds": 22.051,
+  "session_id": "case-effect:5:15:45:00:AH-WORK-02:receiver",
+  "status": "completed",
+  "usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 82688,
+    "input_tokens": 89933,
+    "output_tokens": 525,
+    "reasoning_output_tokens": 36
+  }
+}

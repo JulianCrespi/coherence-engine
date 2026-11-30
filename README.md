@@ -4,9 +4,8 @@
 
 *Relate by Neo4j Hackathon 2026 · Research prototype · Proprietary software*
 
-This is the working repository for the demo and the research. See the
-[project checkpoint](HANDOFF.md) for the next work and the
-[project changelog](CHANGELOG.md) for completed milestones.
+Aster Harbor Instruments is the fictional company featured in the public demo and research. North and South are its two customer sites in the demo. See the
+[project checkpoint](HANDOFF.md) for ongoing work. The [documentation index](docs/README.md) covers the design, decisions, and research evidence.
 
 ## Vision
 
@@ -14,7 +13,7 @@ What if an organization could learn from its own experience?
 
 Every organization generates knowledge through conversations, decisions, customer interactions, and operational challenges. Much of that knowledge remains fragmented across teams, applications, and people's memories.
 
-Coherence Engine explores an organizational intelligence layer that preserves experience, connects knowledge, and helps teams act on what they collectively know. The hackathon prototype follows Aster Harbor Instruments, a fictional company that serves two customer sites, North and South.
+Coherence Engine explores an organizational intelligence layer that preserves experience, connects knowledge, and helps teams act on what they collectively know. The hackathon prototype follows a contract change and cross-team discovery at Aster Harbor Instruments.
 
 ## Run the judge walkthrough
 
@@ -95,7 +94,7 @@ The research explores five capabilities. The hackathon prototype illustrates con
 
 ## Research background and status
 
-Coherence Engine builds on Julián Crespi's independent Daydreamer research into persistent AI memory, knowledge graphs, and human-agent collaboration. The hackathon implementation applies those ideas to organizational learning. The public [research workspace](research/README.md) contains the paired evaluator, synthetic fixtures, and study readouts.
+Coherence Engine builds on Julián Crespi's independent Daydreamer research into persistent AI memory, knowledge graphs, and human-agent collaboration. The hackathon implementation applies those ideas to organizational learning. The public [research workspace](research/README.md) contains the paired evaluator, synthetic studies, and evidence. The [archive viewer](research/archive/README.md) runs locally from the bundled four-week simulation.
 
 Coherence Engine is an experimental research prototype for the 2026 Relate by Neo4j Hackathon. The fictional demonstration establishes the behavior of the implemented scenarios. Longitudinal organizational learning remains an open research question.
 

@@ -1,0 +1,37 @@
+[
+  {
+    "user": "Jules",
+    "text": "When we escalate a timestamp discrepancy, the next responder needs to know which clocks we\u2019re comparing. An event timestamp and an ingest timestamp can differ because of clock skew or because the event spent time in transit. Can we agree on the evidence that lets someone reproduce the discrepancy before we assign a cause?",
+    "ts": "2026-11-19T15:57:00",
+    "date": "2026-11-19",
+    "thread_id": "slack_digital-hq_2026-11-19T15:57:00"
+  },
+  {
+    "user": "Jules",
+    "text": "I\u2019d start with a small sample of affected events and an unaffected comparison from the same source. For each event, capture the event ID, raw event timestamp with its offset, ingest timestamp, and the query and time window used to find it. Keep the raw values and normalize copies to UTC for comparison. If a field is missing, mark it explicitly so responders can still escalate with what they have.",
+    "ts": "2026-11-19T16:03:00",
+    "date": "2026-11-19",
+    "thread_id": "slack_digital-hq_2026-11-19T15:57:00"
+  },
+  {
+    "user": "Mina",
+    "text": "For ticket closure, I want someone outside the investigation to rerun the query and verify the same event IDs and times. If a correction is made, I also want a fresh sample that shows the expected behavior. If the customer supplied the original example, keep the customer-visible timestamp and its display time zone so we can verify what they actually saw.",
+    "ts": "2026-11-19T16:09:00",
+    "date": "2026-11-19",
+    "thread_id": "slack_digital-hq_2026-11-19T15:57:00"
+  },
+  {
+    "user": "Ren",
+    "text": "Let\u2019s define the signed delta as ingest time minus event time, in milliseconds. For each source in the query window, give me the number of events checked, the number outside the agreed tolerance, and the number missing either timestamp. If we don\u2019t have a tolerance yet, report the observed deltas and sample counts so we can see what a proposed cutoff would flag.",
+    "ts": "2026-11-19T16:15:00",
+    "date": "2026-11-19",
+    "thread_id": "slack_digital-hq_2026-11-19T15:57:00"
+  },
+  {
+    "user": "Imani",
+    "text": "I\u2019m comfortable using that evidence to open an escalation while the cause is still unknown. We should call the failure mode clock skew only after checking the source clock against a trusted reference. Let\u2019s use the first few escalations to see which fields responders can reliably collect, then agree on a tolerance with the source owners before using it for paging.",
+    "ts": "2026-11-19T16:16:00",
+    "date": "2026-11-19",
+    "thread_id": "slack_digital-hq_2026-11-19T15:57:00"
+  }
+]

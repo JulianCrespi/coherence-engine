@@ -1,0 +1,48 @@
+{
+  "account_result_sha256": "1a59d4571d7c815b50a33bbadf7f5c41de4a78915db57819937c0738bbd655a5",
+  "admitted_packet_sha256": "92b17c49c95984f62888793dc8591b74f4ed6e4b7b375768cafaa68b27271a27",
+  "expanded_source_scope_replay": {
+    "disposition": "denied",
+    "note": "Candidate omitted a visible version or cited one without the raw term",
+    "spans": []
+  },
+  "fabricated_source_failed": "Verbatim quote must occur at the supplied range in the cited source version",
+  "model_calls_in_stopped_treatment": 325,
+  "old_stop_sha256": "e85b8cf47f0b4f0263bd40d932b265725f41d15b0c93b708177691c7ceb045b4",
+  "original_native_outcome": "Unadmitted or repeated witness version",
+  "original_source_scope_replay": {
+    "disposition": "candidate",
+    "note": "The request leaves open whether “current” describes the freshness of the measurement or how recently the console received it. Buffered delivery can separate those times. The record does not establish which clock governs the label or how the console handles buffered readings.",
+    "raw_term": "current",
+    "spans": [
+      {
+        "channel": "email",
+        "effective_at": "2026-11-03T09:00:00-03:00",
+        "end": 127,
+        "meaning": "Freshness based on when the reading was taken.",
+        "quote": "what clock the console uses to decide that a reading is current",
+        "recorded_at": "2026-11-03T09:00:00-03:00",
+        "sha256": "684ffb1a495b193561e5cc17eeb44ea904ae66a8ecdcf1cb0cc8e9408708d01c",
+        "source_id": "AH-EXT-01",
+        "source_locator": "authored-disruption:AH-EXT-01",
+        "start": 64,
+        "version": 1
+      },
+      {
+        "channel": "email",
+        "effective_at": "2026-11-03T09:00:00-03:00",
+        "end": 180,
+        "meaning": "Recency based on when the console received the reading.",
+        "quote": "what the label means after buffered data arrives",
+        "recorded_at": "2026-11-03T09:00:00-03:00",
+        "sha256": "684ffb1a495b193561e5cc17eeb44ea904ae66a8ecdcf1cb0cc8e9408708d01c",
+        "source_id": "AH-EXT-01",
+        "source_locator": "authored-disruption:AH-EXT-01",
+        "start": 132,
+        "version": 1
+      }
+    ]
+  },
+  "overlap_refused": true,
+  "scope": "Retained live response evaluated by the already rehearsed repair, zero new model calls"
+}

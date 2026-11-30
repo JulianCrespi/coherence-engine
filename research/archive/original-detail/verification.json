@@ -1,0 +1,35 @@
+{
+  "archive_generation": "20261129T011504494908Z-bf225526",
+  "viewer": "http://127.0.0.1:8768/graph-detail",
+  "readback": {
+    "businessNodes": 489,
+    "businessEdges": 748,
+    "archiveNodes": 40369,
+    "archiveEdges": 73189,
+    "exactPersonNeighborhoods": 16,
+    "teoEdges": 593,
+    "passages": 1771,
+    "dimensions": 256,
+    "blocked": [
+      "future vector",
+      "stale generation",
+      "non-person identity"
+    ],
+    "styling": [
+      "node size persists",
+      "type order"
+    ],
+    "browserErrors": []
+  },
+  "served_asset_sha256": {
+    "index.html": "b496f715f2609b6c7587ce7a5afe1dc481c6ea84721a8abd0e41ed40c963e494",
+    "serve.py": "b0c2513602e94a4eaf3b323a44670d6307f37beafa089f99dc38b5ac8e1c3532",
+    "archive_graph.py": "539c7711594bd4f088870e733e1722f907d3a6fdc39c2953bfbc051b442f428b",
+    "relate.js": "a7a33d6ceb72500ebec870ef9cffe8f71b290f0d7f6088a0c11d841756d75e38",
+    "archive_worker.py": "b88f304d9a9f058a09b4f21a61af77ea59f531fc893f3a7e5d78e5a62fde4df5",
+    "archive_detail.py": "8a712df383a57d10b4e0bd2cb4988605acc0d67ccdc7e5c49fbdf8ba9e719c9e",
+    "graph-detail.html": "802400217dc77419706cf41b9698af99260570dc9db78ee25af7465445207349",
+    "graph-detail.css": "93210097194637b3c28f8edbba81aaeb74a560777d2951b0bed3a7d9be43e886",
+    "graph-detail.js": "b29aff0077c37c876e2f48c6c432a5361cd0497dc92160a3dbc9bc2f74dbea92"
+  }
+}

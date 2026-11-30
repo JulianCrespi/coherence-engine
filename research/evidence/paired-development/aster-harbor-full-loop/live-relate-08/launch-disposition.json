@@ -1,0 +1,15 @@
+{
+  "arm": "relate_pass",
+  "execution_disposition": "started_live",
+  "first_response_id": "01a22496-bcd9-7760-b04e-978327086441",
+  "first_response_receipt_sha256": "625633b4b160b760fd8624197aad752cc0c36a7f6ec8f3d14a2faec0a2ead962",
+  "frozen_branch_files_verified": 31,
+  "manifest_sha256": "4664c101ef1fa2ac2e2e0a2020f984cbdc64644ddc0f9b54624596aad3b4356d",
+  "model": "gpt-6.2-sol",
+  "reasoning_effort": "low",
+  "request_timeout_seconds": 2100,
+  "review": "normal host execution review for this exact independent arm command",
+  "route": "signed-in ChatGPT",
+  "start_evidence_at_provider": "first_completed_response",
+  "tool_session": 83926
+}

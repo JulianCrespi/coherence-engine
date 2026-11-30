@@ -1,0 +1,21 @@
+{
+  "status": "NATIVE_EXISTING_BASELINE_REPAIRED_READBACK",
+  "database_write_count": 0,
+  "model_calls": 0,
+  "artifact_count": 4,
+  "native_clock": "2026-11-02T09:00:00",
+  "next_confluence_ids": [
+    "CONF-ENG-003",
+    "CONF-MKT-003"
+  ],
+  "snapshot_sha256": "0b10cfdc18346ef1638e4123e994f848dbf87aabd980c578dcb32c443a986389",
+  "initial_graph_sha256": "479e61bd8a82e5a21ac7ebe117d5856d4af1726d24baf2a88362267ef23c5386",
+  "initial_state_sha256": "4a3c86c3907cbecb2a6f76e04b2ef14091e7a78b82401aec9a1e536d2cd422ae",
+  "confluence_registry_ids": [
+    "CONF-ENG-001",
+    "CONF-ENG-002",
+    "CONF-MKT-001",
+    "CONF-MKT-002"
+  ],
+  "rng_sha256": "cb2649eaeba7a48b28707a7feee8302d60d3345f51e15079e0dc4a41ecbb4fd0"
+}

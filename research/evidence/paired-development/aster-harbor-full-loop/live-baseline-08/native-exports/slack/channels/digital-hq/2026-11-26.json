@@ -1,0 +1,72 @@
+[
+  {
+    "user": "Talia",
+    "text": "A replay can show an event at a different time from the field log. Before we call that drift, we need to know which timestamp each view shows. Can we agree on a check that follows one event from capture through replay and tells us where the difference first appears?",
+    "ts": "2026-11-26T17:30:00",
+    "date": "2026-11-26",
+    "thread_id": "slack_digital-hq_2026-11-26T17:30:00"
+  },
+  {
+    "user": "Talia",
+    "text": "I\u2019d start with one event we can match by ID. Keep the raw capture timestamp and its offset, then record the ingest timestamp, the timestamp replay reads, and what the viewer displays. If replay uses a fallback, capture which field it used. That gives us a way to tell whether the value changed or the viewer just formatted it differently.",
+    "ts": "2026-11-26T17:37:00",
+    "date": "2026-11-26",
+    "thread_id": "slack_digital-hq_2026-11-26T17:30:00"
+  },
+  {
+    "user": "Jules",
+    "text": "I\u2019d run a small fixture with a known capture instant and an intentionally later ingest time. Replay it twice with different viewer time zones and compare the selected timestamp before formatting. Then remove capture time and verify that replay reports the fallback it actually used. That should catch a field-selection bug without waiting for a field repro.",
+    "ts": "2026-11-26T17:38:00",
+    "date": "2026-11-26",
+    "thread_id": "slack_digital-hq_2026-11-26T17:30:00"
+  },
+  {
+    "user": "Ren",
+    "text": "Let\u2019s compare normalized instants at the precision both inputs preserve, and record the signed delta in milliseconds. Keep the original strings so we can spot rounding or offset differences. Count missing capture time separately from mismatches, and report how many events had both values available for comparison.",
+    "ts": "2026-11-26T17:40:00",
+    "date": "2026-11-26",
+    "thread_id": "slack_digital-hq_2026-11-26T17:30:00"
+  },
+  {
+    "user": "Sora",
+    "text": "Include an event captured offline and uploaded after reconnect. A big capture-to-ingest gap is expected there. Give field staff one line they can attach to a ticket with the event ID, the raw device time and offset if available, the replay timestamp source, and the displayed time.",
+    "ts": "2026-11-26T17:47:00",
+    "date": "2026-11-26",
+    "thread_id": "slack_digital-hq_2026-11-26T17:30:00"
+  },
+  {
+    "user": "Talia",
+    "text": "Let\u2019s use the delayed-ingest fixture, the missing-capture fixture, and one offline capture. For each event, record the selected source, the normalized delta against that source, and the displayed time with its zone. Flag the first stage where the instant changes, and record expected fallbacks separately.",
+    "ts": "2026-11-26T17:51:00",
+    "date": "2026-11-26",
+    "thread_id": "slack_digital-hq_2026-11-26T17:30:00"
+  },
+  {
+    "user": "Inez",
+    "text": "Who\u2019s covering freshness escalations on Friday, Nov 27? I don\u2019t have a confirmed primary, backup, or handoff time. Sora, can you check who can take the field page? Imani, can you confirm who can take the platform escalation?",
+    "ts": "2026-11-26T17:30:00",
+    "date": "2026-11-26",
+    "thread_id": "slack_digital-hq_2026-11-26T17:30:00"
+  },
+  {
+    "user": "Sora",
+    "text": "What hours does Friday\u2019s shift need to cover? I can check who can take the first page and who can back them up. If those hours span a field handoff, I\u2019ll confirm who can pick up on each side.",
+    "ts": "2026-11-26T17:34:00",
+    "date": "2026-11-26",
+    "thread_id": "slack_digital-hq_2026-11-26T17:30:00"
+  },
+  {
+    "user": "Imani",
+    "text": "Who\u2019s available on the platform side for those same hours? I\u2019ll check the roster and verify directly with whoever is listed. If you find a field contact first, please send me their hours so I can check for a gap at handoff.",
+    "ts": "2026-11-26T17:36:00",
+    "date": "2026-11-26",
+    "thread_id": "slack_digital-hq_2026-11-26T17:30:00"
+  },
+  {
+    "user": "Inez",
+    "text": "Friday\u2019s coverage is still open. I\u2019ll confirm the shift hours and share them with both of you. Let\u2019s check in Friday, Nov 27, before the shift starts to record who\u2019s accepted each role, when the handoff happens, and any hours we still need to cover.",
+    "ts": "2026-11-26T17:37:00",
+    "date": "2026-11-26",
+    "thread_id": "slack_digital-hq_2026-11-26T17:30:00"
+  }
+]

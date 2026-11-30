@@ -1,0 +1,51 @@
+[
+  {
+    "user": "Ren",
+    "text": "We need to tell whether operators understand what the screen is asking them to do. If our prompt repeats the button label, someone can give the expected answer by matching words. I\u2019d show the screen in a realistic state and ask, \u201cWhat would you do next, and what on the screen led you to that choice?\u201d",
+    "ts": "2026-11-09T17:07:03.429680",
+    "date": "2026-11-09",
+    "thread_id": "slack_product_2026-11-09T17:07:03.429680"
+  },
+  {
+    "user": "Ren",
+    "text": "I\u2019d score the first answer on two dimensions: whether they chose the appropriate action and whether they identified the cue that makes it appropriate. A correct action with a missing or incorrect cue deserves its own tally. We can capture any follow-up separately so a moderator\u2019s hint doesn\u2019t change the first-pass score.",
+    "ts": "2026-11-09T17:08:03.429680",
+    "date": "2026-11-09",
+    "thread_id": "slack_product_2026-11-09T17:07:03.429680"
+  },
+  {
+    "user": "Lian",
+    "text": "I\u2019d like us to decide whether every screen needs both questions. Asking what led to the choice could feel repetitive on routine screens. Can we start with two states where the same action is available but the right choice changes? Who will pick those states and confirm what an operator should do in each?",
+    "ts": "2026-11-09T17:10:03.429680",
+    "date": "2026-11-09",
+    "thread_id": "slack_product_2026-11-09T17:07:03.429680"
+  },
+  {
+    "user": "Ren",
+    "text": "I\u2019ll pick the pair and ask an operations reviewer to confirm the expected action and cue before we run it. I\u2019d ask \u201cWhat would you do next?\u201d first, record the answer, then ask \u201cWhat on the screen led you to that choice?\u201d I\u2019ll alternate which state comes first so we can see whether the first example gives away the second.",
+    "ts": "2026-11-09T17:15:03.429680",
+    "date": "2026-11-09",
+    "thread_id": "slack_product_2026-11-09T17:07:03.429680"
+  },
+  {
+    "user": "Lian",
+    "text": "Let\u2019s use the two-state pilot. I\u2019ll line up the operations reviewer. Can you also define what we\u2019ll do with an answer like \u201cI\u2019d wait and check with my lead\u201d? That could be the right response if the screen leaves the operator without enough information.",
+    "ts": "2026-11-09T17:22:03.429680",
+    "date": "2026-11-09",
+    "thread_id": "slack_product_2026-11-09T17:07:03.429680"
+  },
+  {
+    "user": "Ren",
+    "text": "I\u2019ll have the reviewer document when waiting or escalating is appropriate and which cues support it. I\u2019ll record uncertainty in the operator\u2019s own words, then score the action and cue against that rubric. I\u2019ll bring counts and representative responses by state so we can see whether people misunderstood the screen or interpreted the question differently.",
+    "ts": "2026-11-09T17:28:03.429680",
+    "date": "2026-11-09",
+    "thread_id": "slack_product_2026-11-09T17:07:03.429680"
+  },
+  {
+    "user": "Lian",
+    "text": "Agreed. You own the prompts, rubric, and pilot readout. I\u2019ll coordinate the reviewer and own the decision after the pilot. If operators consistently miss the same cue, we\u2019ll review the screen. If they read the cue correctly but answer different questions, we\u2019ll revise the wording and rerun the pair.",
+    "ts": "2026-11-09T17:30:03.429680",
+    "date": "2026-11-09",
+    "thread_id": "slack_product_2026-11-09T17:07:03.429680"
+  }
+]

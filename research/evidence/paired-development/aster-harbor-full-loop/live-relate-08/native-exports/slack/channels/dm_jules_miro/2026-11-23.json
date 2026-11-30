@@ -1,0 +1,23 @@
+[
+  {
+    "user": "Miro",
+    "text": "I\u2019d put \u201cLast updated 2:47 PM\u201d right next to the status. If I\u2019m checking it at 3:10, I want to know how old that green dot is without opening another panel.",
+    "ts": "2026-11-23T16:32:00",
+    "date": "2026-11-23",
+    "thread_id": "slack_dm_jules_miro_2026-11-23T16:32:00"
+  },
+  {
+    "user": "Jules",
+    "text": "Yeah, I\u2019d try \u201cUpdated 23 min ago\u201d in that same spot. Easier to read at a glance. And if the feed stalls, the age should keep ticking.",
+    "ts": "2026-11-23T16:36:00",
+    "date": "2026-11-23",
+    "thread_id": "slack_dm_jules_miro_2026-11-23T16:32:00"
+  },
+  {
+    "user": "Miro",
+    "text": "That\u2019d save me at least one afternoon of clicking refresh and squinting at the same green dot.",
+    "ts": "2026-11-23T16:37:00",
+    "date": "2026-11-23",
+    "thread_id": "slack_dm_jules_miro_2026-11-23T16:32:00"
+  }
+]

@@ -1,0 +1,80 @@
+{
+  "work": "qualification:tideglass",
+  "title": "Tideglass freshness wording for the Flint Pier review",
+  "engineering_owner": "agent:aster-harbor:jules",
+  "cutoff": "2026-11-23T17:30:00-03:00",
+  "records": [
+    {
+      "id": "AHQ-101",
+      "version": 1,
+      "channel": "jira",
+      "text": "Flint Pier asks whether a reading shown as current is recent enough for its dispatch decision. The commercial review needs the clock behind that label. Jules owns the engineering check. No threshold or customer commitment has been approved.",
+      "effective_at": "2026-11-20T10:00:00-03:00",
+      "recorded_at": "2026-11-20T10:03:00-03:00",
+      "sha256": "2b757c290692e4f9d8f20b2842b76e91c61340f6bf1901f7c27b01a238d65cce"
+    },
+    {
+      "id": "AHQ-102",
+      "version": 1,
+      "channel": "confluence",
+      "text": "The console's status badge uses current to mean the most recently received packet. After replay, the latest received packet can carry an older measurement timestamp.",
+      "effective_at": "2026-11-20T11:00:00-03:00",
+      "recorded_at": "2026-11-20T11:08:00-03:00",
+      "sha256": "11aa9a5354b41acbb47496b14b996782655d40b8dfa5d072ed8edbc0b3f7bae8"
+    },
+    {
+      "id": "AHQ-103",
+      "version": 1,
+      "channel": "slack",
+      "text": "For the dispatch review, current refers to time since the device sampled the measurement. Sales is waiting for a check of the console clock before proposing wording.",
+      "effective_at": "2026-11-20T13:30:00-03:00",
+      "recorded_at": "2026-11-20T13:34:00-03:00",
+      "sha256": "726c640e37fe0459b1054b58d7aef658c19ad2bf8510125489d2d04ff97582f3"
+    }
+  ],
+  "pulses": [
+    {
+      "id": "pulse:2a516b212f45b4a9f79cada8361645eaae33e9c7b39b3406dbabe0ab4ece1caf",
+      "kind": "request",
+      "author": "agent:aster-harbor:teo",
+      "recipient": "agent:aster-harbor:jules",
+      "request": "",
+      "text": "Jules, for the Flint Pier dispatch wording, which timestamp actually drives the console’s “current” label: device sample time, gateway receipt time, or another clock? Please cite the implementation or a trace that distinguishes them when an older sample arrives late, and flag what the console does if the sample time is missing or unreliable. If verification is pending, please share what remains and when the next shift can expect an answer. Any freshness threshold or dispatch commitment needs separate approval.",
+      "recorded_at": "2026-11-20T16:30:00-03:00",
+      "source": "AHQ-103",
+      "source_version": 1,
+      "source_sha256": "726c640e37fe0459b1054b58d7aef658c19ad2bf8510125489d2d04ff97582f3",
+      "effective_at": "2026-11-20T13:30:00-03:00",
+      "session": "commercial",
+      "assignment": "assignment:aster-harbor:teo:1"
+    },
+    {
+      "id": "pulse:2e6b07d7750001ca52d944d492d141a9af8f3e9a90547dfec8104907cefe5411",
+      "kind": "reply",
+      "author": "agent:aster-harbor:jules",
+      "recipient": "agent:aster-harbor:teo",
+      "request": "pulse:2a516b212f45b4a9f79cada8361645eaae33e9c7b39b3406dbabe0ab4ece1caf",
+      "text": "Teo, AHQ-102 documents “current” as the most recently received packet. During replay, an older device sample can arrive later and carry the badge. For the Flint Pier review I’d use: “The console shows the most recently received packet. Its measurement may have been sampled earlier, especially after replay.” The dispatch question in AHQ-103 is about elapsed time since device sampling. The badge alone cannot establish that age. Verification is pending: the available record has no implementation reference or trace identifying gateway receipt versus a later ingest clock, and it doesn’t establish what appears when sample time is missing or unreliable. I own that check and will report at the next engineering shift handoff with an implementation reference or timestamped replay trace and the missing/unreliable-time result, or with the blocker and an updated ETA. Any freshness threshold or dispatch commitment requires separate approval.",
+      "recorded_at": "2026-11-23T15:00:00-03:00",
+      "source": "AHQ-102",
+      "source_version": 1,
+      "source_sha256": "11aa9a5354b41acbb47496b14b996782655d40b8dfa5d072ed8edbc0b3f7bae8",
+      "effective_at": "2026-11-20T11:00:00-03:00",
+      "session": "engineering",
+      "assignment": "assignment:aster-harbor:jules:1"
+    }
+  ],
+  "observations": [
+    {
+      "id": "observation:1316531d50552cec8992fe361acb78aee72f153370c12311cc5b2b372aca2d3e",
+      "text": "The console documentation defines “current” as the most recently received packet and says replay can put an older measurement behind that badge. This supports receipt ordering at the documentation level. The exact receipt event or clock and behavior with missing or unreliable device sample time are unverified. Teo’s dispatch question concerns elapsed time since device sampling (AHQ-103). Jules owns verification (AHQ-101). At the next engineering shift handoff, report the implementation or a replay trace that distinguishes device sample time from gateway receipt and any later ingest time, plus results for missing or unreliable sample time. If evidence is still unavailable, report the blocker and updated ETA then. Any dispatch threshold or customer commitment needs separate approval.",
+      "recorded_at": "2026-11-23T15:00:00-03:00",
+      "effective_at": "2026-11-20T11:00:00-03:00",
+      "session": "engineering",
+      "subject": "qualification:tideglass",
+      "source": "AHQ-102",
+      "source_version": 1
+    }
+  ],
+  "review": null
+}

@@ -1,0 +1,25 @@
+Content-Type: multipart/alternative;
+ boundary="orgforge-cd3ecf833f149612deea8e8c6f1cafff6b2b0dff"
+MIME-Version: 1.0
+From: Elena Varela <elena.varela@flintpier.example>
+To: Teo <teo@asterharbor.example>
+Subject: Feature request for refrigerated terminal operations
+Date: 2026-11-11T15:18:22
+X-OrgForge-Direction: inbound
+
+--orgforge-cd3ecf833f149612deea8e8c6f1cafff6b2b0dff
+Content-Type: text/plain; charset="us-ascii"
+MIME-Version: 1.0
+Content-Transfer-Encoding: 7bit
+
+Dear Teo,
+
+We are exploring additional ways your instruments could support our refrigerated terminal operations at Flint Pier. Could you consider adding configurable alerts for sustained temperature deviations and a shift handover report that shows when each deviation began and whether it was acknowledged? These features would help supervisors see which issues still need attention as shifts change.
+
+If similar features are already available, I would appreciate an overview of how they work.
+
+Regards,
+Elena Varela
+Director of Refrigerated Terminal Operations
+Flint Pier
+--orgforge-cd3ecf833f149612deea8e8c6f1cafff6b2b0dff--

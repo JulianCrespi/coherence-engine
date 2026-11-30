@@ -1,0 +1,58 @@
+[
+  {
+    "user": "Jules",
+    "text": "I\u2019d like to review what our replay ordering check actually proves. I want it to catch a replay that applies a later event before an earlier one, even when both runs finish with the same record count. What ordering does the consumer rely on, and where can we observe it?",
+    "ts": "2026-11-10T16:44:25.400363",
+    "date": "2026-11-10",
+    "thread_id": "slack_digital-hq_2026-11-10T16:44:25.400363"
+  },
+  {
+    "user": "Jules",
+    "text": "I\u2019d start with a small fixture that interleaves two keys, redelivers one event, and resumes from a checkpoint. If ordering is guaranteed per key, I\u2019ll compare the applied sequence for each key with the expected sequence and check that redelivery has no second effect. I\u2019d record arrival order too so we can see where a failure starts.",
+    "ts": "2026-11-10T16:47:25.400363",
+    "date": "2026-11-10",
+    "thread_id": "slack_digital-hq_2026-11-10T16:44:25.400363"
+  },
+  {
+    "user": "Inez",
+    "text": "For the November 10 review, can we record the fixture version, the checkpoint used, and who will rerun it? If the review carries over to November 11, the next person should be able to reproduce the run from the handoff.",
+    "ts": "2026-11-10T16:52:25.400363",
+    "date": "2026-11-10",
+    "thread_id": "slack_digital-hq_2026-11-10T16:44:25.400363"
+  },
+  {
+    "user": "Imani",
+    "text": "Confirm the ordering contract before we write the assertion. In particular, which field or position defines sequence, and is the guarantee per key or per partition? Once that\u2019s settled, swap two events within the guaranteed scope and verify that the check fails at the point where the consumer applies them.",
+    "ts": "2026-11-10T16:55:25.400363",
+    "date": "2026-11-10",
+    "thread_id": "slack_digital-hq_2026-11-10T16:44:25.400363"
+  },
+  {
+    "user": "Jules",
+    "text": "I\u2019ll split the fixture into two cases: a clean replay and a restart at a precise boundary. For the restart, I\u2019ll try stopping after the consumer applies an event but before it saves the checkpoint. If the harness can hold that boundary, the resumed run should exercise duplicate delivery with a known expected sequence.",
+    "ts": "2026-11-10T17:01:25.400363",
+    "date": "2026-11-10",
+    "thread_id": "slack_digital-hq_2026-11-10T16:44:25.400363"
+  },
+  {
+    "user": "Inez",
+    "text": "I\u2019ll put the run date next to each result. For the restart case, the handoff should include the exact stop point and whether we reached it. If we carry that case into November 11, we can leave it open with a named owner and a specific rerun step.",
+    "ts": "2026-11-10T17:08:25.400363",
+    "date": "2026-11-10",
+    "thread_id": "slack_digital-hq_2026-11-10T16:44:25.400363"
+  },
+  {
+    "user": "Imani",
+    "text": "I\u2019d sign off on the check once the clean and resumed runs pass and the deliberately swapped sequence fails. The failure should show the affected key or partition and the first expected and observed positions that differ. Any broader replay readiness decision needs its own evidence.",
+    "ts": "2026-11-10T17:11:25.400363",
+    "date": "2026-11-10",
+    "thread_id": "slack_digital-hq_2026-11-10T16:44:25.400363"
+  },
+  {
+    "user": "Jules",
+    "text": "I\u2019ll confirm the ordering scope and sequence source, then run the clean replay, checkpoint restart, and deliberate inversion. I\u2019ll capture the expected and observed sequences with the fixture version. If I can\u2019t reliably stop between application and checkpoint save, I\u2019ll record that gap for the next run.",
+    "ts": "2026-11-10T17:18:25.400363",
+    "date": "2026-11-10",
+    "thread_id": "slack_digital-hq_2026-11-10T16:44:25.400363"
+  }
+]

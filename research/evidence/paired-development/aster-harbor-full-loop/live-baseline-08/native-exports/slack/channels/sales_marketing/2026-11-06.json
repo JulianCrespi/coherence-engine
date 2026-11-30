@@ -1,0 +1,37 @@
+[
+  {
+    "user": "Ava",
+    "text": "I want the preview wording to distinguish three things a customer might tell us: they have a question, they can\u2019t complete a step, or they\u2019re concerned about what the preview means for rollout. If we call all three escalations, the handoff loses what the customer actually needs. Can we agree on when to escalate and what we can promise when we do?",
+    "ts": "2026-11-06T14:56:00",
+    "date": "2026-11-06",
+    "thread_id": "slack_sales_marketing_2026-11-06T14:56:00"
+  },
+  {
+    "user": "Teo",
+    "text": "Escalate a blocked preview step or a decision with a customer-stated deadline. A rollout concern can qualify on either ground. For renewal, capture the date the customer gives us and the decision they need by then. Confirm when we\u2019ll update them and leave the resolution date open.",
+    "ts": "2026-11-06T14:57:00",
+    "date": "2026-11-06",
+    "thread_id": "slack_sales_marketing_2026-11-06T14:56:00"
+  },
+  {
+    "user": "Ava",
+    "text": "I\u2019d also check whether the customer is blocked today or worried they\u2019ll be blocked at rollout. For a current blocker, I\u2019d say, \u201cI\u2019ll route this for review and update you by [time] on who\u2019s handling it and what we know.\u201d For a rollout concern, I\u2019d ask what they need to decide and by when.",
+    "ts": "2026-11-06T15:03:00",
+    "date": "2026-11-06",
+    "thread_id": "slack_sales_marketing_2026-11-06T14:56:00"
+  },
+  {
+    "user": "Teo",
+    "text": "That works. If we know the renewal date internally, we can use it to prioritize the review. In the customer note, tie urgency to the decision and timing they\u2019ve shared. Give an update time we can meet even if the review is still open.",
+    "ts": "2026-11-06T15:10:00",
+    "date": "2026-11-06",
+    "thread_id": "slack_sales_marketing_2026-11-06T14:56:00"
+  },
+  {
+    "user": "Ava",
+    "text": "For a question, answer it or say what we\u2019re checking. For a current blocker or a time-sensitive decision, use \u201cI\u2019ll route this for review and update you by [time].\u201d In the handoff, keep the customer\u2019s wording and capture the affected step or decision, any deadline they gave us, and the update time we promised. If they raise a rollout concern without a deadline, ask when they need an answer.",
+    "ts": "2026-11-06T15:15:00",
+    "date": "2026-11-06",
+    "thread_id": "slack_sales_marketing_2026-11-06T14:56:00"
+  }
+]

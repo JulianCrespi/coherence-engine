@@ -1,0 +1,100 @@
+[
+  {
+    "user": "Talia",
+    "text": "I\u2019d start with the first question we ask when a replay looks wrong. Did Backend produce a different result, or is Telemetry showing an incomplete view? Can we agree on what to compare for a single attempt?",
+    "ts": "2026-11-13T17:27:44.144244",
+    "date": "2026-11-13",
+    "thread_id": "slack_digital-hq_2026-11-13T17:27:44.144244"
+  },
+  {
+    "user": "Imani",
+    "text": "I\u2019d use Backend\u2019s recorded outcome for the attempt and have Telemetry report which events it received. That comparison requires a shared attempt ID. Until we verify that both sides carry it through retries, I\u2019d leave the cause open when records can\u2019t be matched.",
+    "ts": "2026-11-13T17:35:44.144244",
+    "date": "2026-11-13",
+    "thread_id": "slack_digital-hq_2026-11-13T17:27:44.144244"
+  },
+  {
+    "user": "Inez",
+    "text": "For the November 13 handoff, I\u2019d record who supplies the Backend outcome and who checks the Telemetry events. If either contact is still open when we write the note, let\u2019s mark it as pending with a date to revisit.",
+    "ts": "2026-11-13T17:38:44.144244",
+    "date": "2026-11-13",
+    "thread_id": "slack_digital-hq_2026-11-13T17:27:44.144244"
+  },
+  {
+    "user": "Talia",
+    "text": "Let\u2019s use two examples once we have samples: one completed attempt and one retry. The retry is where I want to see whether we can tell which attempt produced each event. What can we show an investigator if one side has no matching record?",
+    "ts": "2026-11-13T17:45:44.144244",
+    "date": "2026-11-13",
+    "thread_id": "slack_digital-hq_2026-11-13T17:27:44.144244"
+  },
+  {
+    "user": "Imani",
+    "text": "Show which source has a matching record and mark the comparison as incomplete. If both sides have records for the same attempt and disagree, show the two recorded values. I\u2019d hold off on a production readiness call until Backend and Telemetry have reviewed the examples together.",
+    "ts": "2026-11-13T17:48:44.144244",
+    "date": "2026-11-13",
+    "thread_id": "slack_digital-hq_2026-11-13T17:27:44.144244"
+  },
+  {
+    "user": "Inez",
+    "text": "I\u2019d put the sample review on Monday, November 16, subject to both teams confirming availability. The November 13 note can carry the proposed date, the contacts once confirmed, and a link to the examples when they\u2019re ready.",
+    "ts": "2026-11-13T17:49:44.144244",
+    "date": "2026-11-13",
+    "thread_id": "slack_digital-hq_2026-11-13T17:27:44.144244"
+  },
+  {
+    "user": "Talia",
+    "text": "I\u2019ll draft the comparison around the attempt ID, Backend\u2019s recorded outcome, and the events Telemetry received. I\u2019ll bring the completed attempt and retry to the proposed November 16 review and ask Backend to confirm how the ID behaves across retries. That gives us a concrete check before we rely on the comparison in an investigation.",
+    "ts": "2026-11-13T17:50:44.144244",
+    "date": "2026-11-13",
+    "thread_id": "slack_digital-hq_2026-11-13T17:27:44.144244"
+  },
+  {
+    "user": "Ren",
+    "text": "Our operator comprehension check needs to tell us whether someone can make the right call on shift. Can they explain what the displayed status means, choose the next action, and recognize when to escalate? A yes-or-no question about whether the screen is clear gives us no evidence on those decisions.",
+    "ts": "2026-11-13T13:38:00",
+    "date": "2026-11-13",
+    "thread_id": "slack_digital-hq_2026-11-13T13:38:00"
+  },
+  {
+    "user": "Ren",
+    "text": "I\u2019d use two short scenarios, one routine and one that calls for escalation. Ask for the next action and what on the screen led to it before offering any hints. Score the action and the reasoning separately, so we can spot a correct choice made for the wrong reason.",
+    "ts": "2026-11-13T13:44:00",
+    "date": "2026-11-13",
+    "thread_id": "slack_digital-hq_2026-11-13T13:38:00"
+  },
+  {
+    "user": "Teo",
+    "text": "Two scenarios fit the renewal timeline. Can we run them in the next operator walkthrough and agree up front which outcomes would change what we say in the renewal review?",
+    "ts": "2026-11-13T13:46:00",
+    "date": "2026-11-13",
+    "thread_id": "slack_digital-hq_2026-11-13T13:38:00"
+  },
+  {
+    "user": "Ren",
+    "text": "Yes. Before the walkthrough, let\u2019s write down the accepted actions and the cues that justify them. If someone misses the escalation or gets there only after a hint, we should treat that as a finding to fix and recheck. We can record awkward wording separately when the operator still makes and explains the right call.",
+    "ts": "2026-11-13T13:50:00",
+    "date": "2026-11-13",
+    "thread_id": "slack_digital-hq_2026-11-13T13:38:00"
+  },
+  {
+    "user": "Teo",
+    "text": "That works. For renewal, give me the counts for each scenario and flag any unresolved escalation miss. If the group is small, I\u2019ll describe what those operators did and keep the claim to that group.",
+    "ts": "2026-11-13T13:55:00",
+    "date": "2026-11-13",
+    "thread_id": "slack_digital-hq_2026-11-13T13:38:00"
+  },
+  {
+    "user": "Ren",
+    "text": "I\u2019ll draft the prompts and a scoring sheet with the operator\u2019s first action, the cue they cite, and any help they receive. I\u2019ll report independent correct decisions over the number who attempted each scenario, with a short example where the reasoning exposed confusion.",
+    "ts": "2026-11-13T13:57:00",
+    "date": "2026-11-13",
+    "thread_id": "slack_digital-hq_2026-11-13T13:38:00"
+  },
+  {
+    "user": "Teo",
+    "text": "Let\u2019s use that in the next walkthrough. If we find an escalation miss, I\u2019ll carry it into the renewal review as open until the revised cue is checked again.",
+    "ts": "2026-11-13T14:02:00",
+    "date": "2026-11-13",
+    "thread_id": "slack_digital-hq_2026-11-13T13:38:00"
+  }
+]

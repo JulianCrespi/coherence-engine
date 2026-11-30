@@ -1,0 +1,110 @@
+{
+  "arm": "baseline",
+  "calls": [
+    {
+      "day": 1,
+      "model": "gpt-6.2-sol",
+      "phase": "simulation",
+      "reasoning_effort": "low",
+      "receipt_sha256": "8b89a97f50db3bedaee841371df4966e859546f882d8fe15f873fdafe8441ced",
+      "request_sha256": "dd6f188cbe0bd0ea140490ff515de3e511f009f8b13b0458eb6b59332c2173a5",
+      "response_id": "01a223ba-c5a5-7a30-aeb5-25c1429cff90",
+      "session_id": "plnlv1:day-1:call-1",
+      "status": "completed"
+    },
+    {
+      "day": 1,
+      "model": "gpt-6.2-sol",
+      "phase": "simulation",
+      "reasoning_effort": "low",
+      "receipt_sha256": "60292a4ededc10b59ffbd13895e4f1285ba59fc225f19ecc368300c6fd0f39d6",
+      "request_sha256": "de7f8b91300a0a342de491331b750b409db714ba9b0de36b9c5f0d7d4d6994a8",
+      "response_id": "01a223ba-d81d-7bf0-bc5f-79445f028570",
+      "session_id": "plnlv1:day-1:call-2",
+      "status": "completed"
+    },
+    {
+      "day": 1,
+      "model": "gpt-6.2-sol",
+      "phase": "simulation",
+      "reasoning_effort": "low",
+      "receipt_sha256": "d9687772bcf9584ee34895e44a11b57c69e075882cf8cd5608b1ac6b646084c8",
+      "request_sha256": "7583c88cee914408fe5b550cd35a7840b82faa5004996d9a4232e6d2b70a6d3c",
+      "response_id": "01a223bb-0d21-7a30-9638-c8b1cb0660fe",
+      "session_id": "plnlv1:day-1:call-3",
+      "status": "completed"
+    },
+    {
+      "day": 1,
+      "model": "gpt-6.2-sol",
+      "phase": "simulation",
+      "reasoning_effort": "low",
+      "receipt_sha256": "121217337f55fba9e905db6aee558e39f0a2f6f38e3182c72ea70516f52ba6d8",
+      "request_sha256": "5f7df9c3553992d0e9e5244fce5fa51afcea1aff07c343fce640db74527377df",
+      "response_id": "01a223bb-4396-7751-b088-44867ddc1af4",
+      "session_id": "plnlv1:day-1:call-4",
+      "status": "completed"
+    },
+    {
+      "day": 1,
+      "model": "gpt-6.2-sol",
+      "phase": "simulation",
+      "reasoning_effort": "low",
+      "receipt_sha256": "5b4889469dbef2b22e43ca518c7d2191224ea0d09f1d6d7aacecc35f96d20ee2",
+      "request_sha256": "f346fd86fe0eab454f4088a55906898007af5183bfb3ed28c27def59f7382304",
+      "response_id": "01a223bb-6ced-79d2-b700-3850ac93ba44",
+      "session_id": "plnlv1:day-1:call-5",
+      "status": "completed"
+    },
+    {
+      "day": 1,
+      "model": "gpt-6.2-sol",
+      "phase": "simulation",
+      "reasoning_effort": "low",
+      "receipt_sha256": "683bfb0110d2f6e7dac30ce22876a953fd7f490f9a1966632216be0ea99d7575",
+      "request_sha256": "b9d590dbef327934e01c94446ef12d54c33fc45023abb3b418a1fadfe3c5ea99",
+      "response_id": "01a223bb-9a3c-7a73-85b3-559db2d0b463",
+      "session_id": "plnlv1:day-1:call-6",
+      "status": "completed"
+    },
+    {
+      "day": 1,
+      "model": "gpt-6.2-sol",
+      "phase": "simulation",
+      "reasoning_effort": "low",
+      "receipt_sha256": "3f1dc5194395156c57ea069d7d424e2d5d1fc66169d758c3d6a19b61e639b9ec",
+      "request_sha256": "3b81e4b414c389ed6317ceeec62d7472ade83897ef83d5e940924156355753af",
+      "response_id": "01a223bb-d30b-7ce0-a03d-b1022bba8fc9",
+      "session_id": "plnlv1:day-1:call-7",
+      "status": "completed"
+    },
+    {
+      "day": 1,
+      "model": "gpt-6.2-sol",
+      "phase": "simulation",
+      "reasoning_effort": "low",
+      "receipt_sha256": "59cc874108ef948a80d899b9d906a06b17146000592d9dc9a5cca9f2228617b9",
+      "request_sha256": "5aea64d32cd75e41f0fed8075a5c22cab0553a8c0e7730a4c069919f5992417f",
+      "response_id": "01a223bb-f732-7853-86d0-3738f01e8fc5",
+      "session_id": "plnlv1:day-1:call-8",
+      "status": "completed"
+    },
+    {
+      "day": 1,
+      "model": "gpt-6.2-sol",
+      "phase": "simulation",
+      "reasoning_effort": "low",
+      "receipt_sha256": "5422a5ba3308e03ac1eb37e7de76a12c7ea0deebf2fb9b6215f4497cb1fb9ca7",
+      "request_sha256": "1a2dd0c21876edeb1f3431d8ba0e98bcdc9f645ad1fa89d7ce4fa2a9afc235d6",
+      "response_id": "01a223bc-1b0d-7ad2-ae43-faf062f17072",
+      "session_id": "plnlv1:day-1:call-9",
+      "status": "completed"
+    }
+  ],
+  "input_sha256": "e3310827710cb980ac39ddd14e67186faf7e9fd7c3d015bf8197f69679a2b2dc",
+  "model": "gpt-6.2-sol",
+  "reasoning_effort": "low",
+  "route": "signed-in ChatGPT",
+  "run_id": "plnlv1",
+  "status": "completed"
+}

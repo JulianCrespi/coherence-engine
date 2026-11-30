@@ -1,0 +1,5 @@
+{
+  "manifest_sha256": "eae558ac8e5b0d2030c09901ffb13cf171b65278dde42f1b2ac9445ad2e39d68",
+  "reason": "Signed-in model request timed out after 180 seconds",
+  "status": "refused_or_failed"
+}

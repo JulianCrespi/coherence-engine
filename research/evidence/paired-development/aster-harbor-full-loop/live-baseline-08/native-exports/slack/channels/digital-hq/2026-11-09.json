@@ -1,0 +1,44 @@
+[
+  {
+    "user": "Bram",
+    "text": "Picture a unit coming back online. The backend saves a reading, but the acknowledgment drops, so the client sends it again. That retry should count once. Now picture the unit rebooting and sending a fresh reading with the same local sequence number. If we check the sequence alone, we could drop the fresh reading. Can we agree on what identifies the same reading across both checks?",
+    "ts": "2026-11-09T17:30:00",
+    "date": "2026-11-09",
+    "thread_id": "slack_digital-hq_2026-11-09T17:30:00"
+  },
+  {
+    "user": "Sora",
+    "text": "The client needs to save the reading ID with the queued item and reuse it on every retry, including after a reboot. I want to check what older firmware actually persists. If a unit only sends a sequence number and can reuse it after a reboot, I\u2019d keep that unit on the current path until we know what else we can use.",
+    "ts": "2026-11-09T17:38:00",
+    "date": "2026-11-09",
+    "thread_id": "slack_digital-hq_2026-11-09T17:30:00"
+  },
+  {
+    "user": "Lian",
+    "text": "Can we agree that the backend owns the final duplicate decision for readings with a stable ID, and the client owns preserving that ID through retries? Sora, can you own the firmware compatibility list? Jules, can you own the backend check and the rollout evidence? I\u2019d like both before we set an enablement date.",
+    "ts": "2026-11-09T17:39:00",
+    "date": "2026-11-09",
+    "thread_id": "slack_digital-hq_2026-11-09T17:30:00"
+  },
+  {
+    "user": "Jules",
+    "text": "I\u2019ll test three cases first. Drop the acknowledgment after commit and verify that the retry gets a success response with one stored reading. Send two copies at once and verify that we still store one. Then reboot and send a fresh reading with a reused sequence number and a new ID. Both readings should be present. I\u2019ll enforce uniqueness at the write so concurrent requests can\u2019t both pass a preliminary check and insert.",
+    "ts": "2026-11-09T17:47:00",
+    "date": "2026-11-09",
+    "thread_id": "slack_digital-hq_2026-11-09T17:30:00"
+  },
+  {
+    "user": "Bram",
+    "text": "I\u2019ll help Sora check the oldest queue format we still support. Let\u2019s include an upgrade with a reading already queued and possibly already saved on the backend. If the upgrade gives that queued reading a new ID, the backend could save it twice. We need to see what identity those entries actually carry before deciding how to replay them.",
+    "ts": "2026-11-09T17:53:00",
+    "date": "2026-11-09",
+    "thread_id": "slack_digital-hq_2026-11-09T17:30:00"
+  },
+  {
+    "user": "Sora",
+    "text": "I\u2019ll own the firmware list and run the reboot and upgrade cases with Bram. Jules, I\u2019ll send you the client traces so you can match each attempt to the backend result. Let\u2019s enable the new check first for firmware that preserves IDs across retries and reboots. We\u2019ll keep older queued entries on their existing replay path until we\u2019ve verified the upgrade behavior.",
+    "ts": "2026-11-09T17:56:00",
+    "date": "2026-11-09",
+    "thread_id": "slack_digital-hq_2026-11-09T17:30:00"
+  }
+]

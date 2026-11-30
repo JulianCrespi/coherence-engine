@@ -1,0 +1,7 @@
+{
+  "arm": "relate_pass",
+  "error_type": "TreatmentDenied",
+  "manifest_sha256": "df40e3901bd499f850124baf4c1fdc641b5fdf82574bf862ce3ce5ee1b7c56f1",
+  "reason": "Unadmitted or repeated witness version",
+  "status": "invalid"
+}

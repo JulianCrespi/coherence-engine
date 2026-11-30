@@ -1,0 +1,7 @@
+{
+  "status": "FAILED_INITIAL_NATIVE_STATE_READBACK",
+  "restored_exports_root": "generated",
+  "blocker": "Native initial social graph, stress, or simulator state differs",
+  "model_calls": 0,
+  "scores": 0
+}

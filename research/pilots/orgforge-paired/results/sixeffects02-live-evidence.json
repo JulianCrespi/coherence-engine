@@ -1,0 +1,130 @@
+{
+  "arm_outputs": {
+    "baseline": {
+      "case_session_ledger": {
+        "path": "research/evidence/six-effect-study/live-baseline-02/case-tool-ledger.json",
+        "sha256": "93a50c650c7d5711fe1ae5ce69332472618a6c49fbe31c92fc4fc27adc8dda29"
+      },
+      "checkpoints": 20,
+      "completed_model_calls": 719,
+      "effect_statuses": {
+        "on_time": 5,
+        "unassessed": 1
+      },
+      "evaluator_receipt": {
+        "path": "research/evidence/six-effect-study/live-baseline-02/evaluator-input/native-receipt.json",
+        "sha256": "4fe0727dc175987f33c6007435387fd9d8e8fe785266c48447761d0108d9d2d3"
+      },
+      "export_reconciliation": {
+        "path": "research/evidence/six-effect-study/live-baseline-02/export-verification.json",
+        "sha256": "98f7059cc083e4a03e22f803beb7ed8bc18e0e65c8572ae68f1fde1caaebead2"
+      },
+      "manifest": {
+        "path": "research/evidence/six-effect-study/live-baseline-02/manifest.json",
+        "sha256": "c5e812278d7942487e2dc30fd3646043c68c80df5441b93e549ab68be0e6d154"
+      },
+      "native_readback": {
+        "path": "research/evidence/six-effect-study/live-baseline-02/native-run-receipt.json",
+        "sha256": "fb9fb3350ed4774b6714edbd085f188d8a13f4c013ba09e08e7910a5bba9ec4d"
+      },
+      "provider_receipt": {
+        "path": "research/evidence/six-effect-study/live-baseline-02/model-ledger.json",
+        "sha256": "09e73fa43ecc4cba2a670ef2e0facd54c5c01545046e9928206bb46db568c6a8"
+      }
+    },
+    "relate_pass": {
+      "case_session_ledger": {
+        "path": "research/evidence/six-effect-study/live-relate_pass-02/case-tool-ledger.json",
+        "sha256": "8f5961d24e3eee547089eef99d1c47ca4379f779c28b6f8f1bef2cf8aad677c4"
+      },
+      "checkpoints": 20,
+      "completed_model_calls": 755,
+      "effect_statuses": {
+        "on_time": 4,
+        "unassessed": 2
+      },
+      "evaluator_receipt": {
+        "path": "research/evidence/six-effect-study/live-relate_pass-02/evaluator-input/native-receipt.json",
+        "sha256": "87825fce573fb545608c24cac5cb457a68769d79f1886135bf9bf1dade9bfe3c"
+      },
+      "export_reconciliation": {
+        "path": "research/evidence/six-effect-study/live-relate_pass-02/export-verification.json",
+        "sha256": "742e6f9746ad7a791036cbfe6718150ab7e30f6824397d3179e961f7023d8a44"
+      },
+      "manifest": {
+        "path": "research/evidence/six-effect-study/live-relate_pass-02/manifest.json",
+        "sha256": "0fa2b7310906942db85aaf3ff089a7287da09951c7c232ba05369fce4969a0f5"
+      },
+      "native_readback": {
+        "path": "research/evidence/six-effect-study/live-relate_pass-02/native-run-receipt.json",
+        "sha256": "8bc203363f4caf25fe2748ff847af7ba9e28ae5f370c8f1e963f69659a99eb0b"
+      },
+      "provider_receipt": {
+        "path": "research/evidence/six-effect-study/live-relate_pass-02/model-ledger.json",
+        "sha256": "a0b0ad1e2e2a818fc7a36b754795b5aac86544283250fe30bbfe4d58840d90f2"
+      }
+    }
+  },
+  "coverage_rule": "No live deadline misses were assessed without independently complete capture.",
+  "daily_csv": {
+    "path": "research/evidence/six-effect-study/sixeffects02-kpis/daily-kpis.csv",
+    "sha256": "53b161261fd76238465557af45c2814a125b05f5ab60f4b56dfa1bf3f0c8f4b1"
+  },
+  "daily_kpis": {
+    "path": "research/evidence/six-effect-study/sixeffects02-kpis/daily-kpis.json",
+    "sha256": "a757ccfe3440361e851a19e1b02d6cc2bc59de0733882f3a8c09aa5406e4daf0"
+  },
+  "days": 20,
+  "exact_case_judgments": {
+    "path": "research/evidence/six-effect-study/sixeffects02-judgments/deadline-cases.json",
+    "sha256": "e63956287a6dbe18dd25831a4f2afc27e84817358e92159f1f1f00b242801e9c"
+  },
+  "frozen_comparator": {
+    "path": "research/evidence/archive-and-preview/aster-harbor-coherence-preview/comparison/compare.py",
+    "sha256": "e156edc5355e7970dde532a5b323b69de299e6ce67b99582fff2ddc5f1e96be9"
+  },
+  "frozen_runtime_commit": "ca040e4d326bee16a9664567db7c92828193d6a6",
+  "judge_packet_manifest": {
+    "path": "research/evidence/six-effect-study/sixeffects02-review-packets/manifest.json",
+    "sha256": "abed7ba55b37db82a64f99eb95cdaffa3ca940d7a001756d5e321e6dff4ca0d5"
+  },
+  "late_recoveries": {
+    "baseline": 0,
+    "relate_pass": 0
+  },
+  "model": "gpt-6.2-sol",
+  "normal_pair_clearance": {
+    "path": "research/evidence/six-effect-study/pair-clearance-disposition-02.json",
+    "sha256": "d6109fc90211202a2201677c852c7eb5f372649671b65e88019ae4e36fa4b9f9"
+  },
+  "offline_readback_controls": {
+    "path": "research/evidence/six-effect-study/controls-postflight-readback/qualification.json",
+    "sha256": "345e044550b2a5b7fb7772f86405e4e246fe0d4756bf5c2af7f27148249c48e1"
+  },
+  "postflight_unit_tests": {
+    "path": "research/evidence/six-effect-study/live-postflight-unit-suite.log",
+    "sha256": "74d91daa9ad51f526986296e2e3693c24f1df93b05046457067001ccd354ab3f"
+  },
+  "primary_judgment_generator": {
+    "path": "research/evidence/six-effect-study/review-six-effect-outcomes.py",
+    "sha256": "28fd2374d53f376c9a49dfb4107fc338c4d82f0dbb353178986e6b05c7bdadb1"
+  },
+  "reasoning_effort": "low",
+  "review_judgments": {
+    "baseline": {
+      "path": "research/evidence/six-effect-study/sixeffects02-judgments/baseline-judgments.json",
+      "sha256": "b70b2b3d360e39cc76d76180e66f6ed5dca3f53b6e9c1c3383e663edc0398801"
+    },
+    "relate_pass": {
+      "path": "research/evidence/six-effect-study/sixeffects02-judgments/relate_pass-judgments.json",
+      "sha256": "443414890584e006542f63bf22105f8246e280e7d971be81fb9f1aabec60904b"
+    }
+  },
+  "route": "signed-in ChatGPT",
+  "run": "sixeffects02",
+  "scoring_adapter_sha256": "bfcc5113ed89a5d8cc86e3fbcffc8048a2effcc987a93d577c91b8a5db71952c",
+  "weekly_kpis": {
+    "path": "research/evidence/six-effect-study/sixeffects02-kpis/weekly-checkpoints.json",
+    "sha256": "441c61f5b46b973de22bbe8fd6602554f64b217f87f71ce52c30fbf0f5802f52"
+  }
+}

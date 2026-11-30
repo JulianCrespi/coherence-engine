@@ -1,0 +1,23 @@
+[
+  {
+    "user": "Ren",
+    "text": "Which timestamp should I use to measure replay delay? I\u2019d measure from when the original request was first received to when the replay was received, and count missing timestamps or negative delays separately. Do we have both values for each request we replay?",
+    "ts": "2026-11-09T17:30:00",
+    "date": "2026-11-09",
+    "thread_id": "slack_product_2026-11-09T17:30:00"
+  },
+  {
+    "user": "Lian",
+    "text": "Who owns the decision on which timestamps we use for the replay metric? Jules, can you confirm what the replay record captures? Once we know what\u2019s available, I can coordinate sign-off on the definition.",
+    "ts": "2026-11-09T17:31:00",
+    "date": "2026-11-09",
+    "thread_id": "slack_product_2026-11-09T17:30:00"
+  },
+  {
+    "user": "Jules",
+    "text": "Does the replay record carry the original receipt time alongside the replay receipt time? I\u2019ll check with one test request and replay it after a known pause. I\u2019ll share what each timestamp actually tracks on Nov 10 so we can see whether Ren\u2019s measurement is feasible.",
+    "ts": "2026-11-09T17:34:00",
+    "date": "2026-11-09",
+    "thread_id": "slack_product_2026-11-09T17:30:00"
+  }
+]

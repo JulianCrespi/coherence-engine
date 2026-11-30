@@ -1,0 +1,117 @@
+{
+  "stage": "isolated Atlas Local native genesis fixture",
+  "server_version": "8.3.17",
+  "loopback_port": 27031,
+  "model_calls": 0,
+  "capture": {
+    "snapshot_sha256": "7c489c8788f1056c53381161742ca18bc0c8dc81ecd89214bbfff0fb7552aa90",
+    "database": "orgforge_aster_paired_canary_09b027feba_genesis",
+    "collection_rows": {
+      "checkpoints": 0,
+      "confluence_pages": 1,
+      "conversation_summaries": 0,
+      "dept_plans": 0,
+      "events": 1,
+      "jira_tickets": 0,
+      "pull_requests": 0,
+      "sim_config": 2,
+      "slack_messages": 0,
+      "zoom_transcripts": 0
+    },
+    "event_history_rows": 1,
+    "export_files": 1,
+    "initial_graph_sha256": "cb5c1a13da88c16a0d957565a642c8917b0713a8f1f341542189bf8c0dcecafc"
+  },
+  "arms": [
+    {
+      "restored": {
+        "snapshot_sha256": "7c489c8788f1056c53381161742ca18bc0c8dc81ecd89214bbfff0fb7552aa90",
+        "database": "orgforge_aster_paired_canary_09b027feba_baseline",
+        "collection_rows": {
+          "checkpoints": 0,
+          "confluence_pages": 1,
+          "conversation_summaries": 0,
+          "dept_plans": 0,
+          "events": 1,
+          "jira_tickets": 0,
+          "pull_requests": 0,
+          "sim_config": 2,
+          "slack_messages": 0,
+          "zoom_transcripts": 0
+        },
+        "event_history_rows": 1,
+        "export_files": 1
+      },
+      "initial": {
+        "snapshot_sha256": "7c489c8788f1056c53381161742ca18bc0c8dc81ecd89214bbfff0fb7552aa90",
+        "initial_graph_sha256": "cb5c1a13da88c16a0d957565a642c8917b0713a8f1f341542189bf8c0dcecafc",
+        "initial_state_sha256": "9d1f1064ba5fa89527059af7de5b4f23363b80dc068836aea93caef8839db39a",
+        "rng_sha256": "f3ba252213aae7cba4f6a7195e5b93287e734b70dbc5a48734f7b6a234ebdb72"
+      },
+      "ready_indexes": {
+        "status": {
+          "confluence_search": "READY",
+          "event_text_search": "READY"
+        },
+        "expected_rows": {
+          "confluence_pages": 1,
+          "events": 1
+        },
+        "indexed_rows": {
+          "confluence_pages": 1,
+          "events": 1
+        }
+      },
+      "search_hits": [
+        {
+          "_id": "fixture-canary"
+        }
+      ]
+    },
+    {
+      "restored": {
+        "snapshot_sha256": "7c489c8788f1056c53381161742ca18bc0c8dc81ecd89214bbfff0fb7552aa90",
+        "database": "orgforge_aster_paired_canary_09b027feba_relate_pass",
+        "collection_rows": {
+          "checkpoints": 0,
+          "confluence_pages": 1,
+          "conversation_summaries": 0,
+          "dept_plans": 0,
+          "events": 1,
+          "jira_tickets": 0,
+          "pull_requests": 0,
+          "sim_config": 2,
+          "slack_messages": 0,
+          "zoom_transcripts": 0
+        },
+        "event_history_rows": 1,
+        "export_files": 1
+      },
+      "initial": {
+        "snapshot_sha256": "7c489c8788f1056c53381161742ca18bc0c8dc81ecd89214bbfff0fb7552aa90",
+        "initial_graph_sha256": "cb5c1a13da88c16a0d957565a642c8917b0713a8f1f341542189bf8c0dcecafc",
+        "initial_state_sha256": "9d1f1064ba5fa89527059af7de5b4f23363b80dc068836aea93caef8839db39a",
+        "rng_sha256": "f3ba252213aae7cba4f6a7195e5b93287e734b70dbc5a48734f7b6a234ebdb72"
+      },
+      "ready_indexes": {
+        "status": {
+          "confluence_search": "READY",
+          "event_text_search": "READY"
+        },
+        "expected_rows": {
+          "confluence_pages": 1,
+          "events": 1
+        },
+        "indexed_rows": {
+          "confluence_pages": 1,
+          "events": 1
+        }
+      },
+      "search_hits": [
+        {
+          "_id": "fixture-canary"
+        }
+      ]
+    }
+  ]
+}

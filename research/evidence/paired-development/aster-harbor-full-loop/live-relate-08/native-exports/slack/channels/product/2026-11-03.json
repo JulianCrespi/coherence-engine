@@ -1,0 +1,44 @@
+[
+  {
+    "user": "Ren",
+    "text": "I\u2019d like to align our freshness wording with what each contract actually promises. \u201cUpdated daily\u201d leaves two things unclear: when customers can expect the data and how recent that data will be. A pipeline can finish on time while publishing older source data. Which of those two measures does each contract commit to?",
+    "ts": "2026-11-03T11:57:00",
+    "date": "2026-11-03",
+    "thread_id": "slack_product_2026-11-03T11:57:00"
+  },
+  {
+    "user": "Ren",
+    "text": "For a delivery deadline, I\u2019d measure the time when the complete update becomes visible to the customer. For a freshness limit, I\u2019d measure the age of the latest source data the update fully covers. Before we put a number in the copy, I\u2019ll check the contract for the time zone, reporting window, and any exceptions.",
+    "ts": "2026-11-03T12:03:00",
+    "date": "2026-11-03",
+    "thread_id": "slack_product_2026-11-03T11:57:00"
+  },
+  {
+    "user": "Lian",
+    "text": "Can we agree to use the contract\u2019s measure in customer-facing copy and have the contract owner approve the wording? Ren, can you bring the exact clause and proposed wording for each variant? I\u2019ll identify who signs off where ownership is unclear.",
+    "ts": "2026-11-03T12:08:00",
+    "date": "2026-11-03",
+    "thread_id": "slack_product_2026-11-03T11:57:00"
+  },
+  {
+    "user": "Ren",
+    "text": "Yes. I\u2019ll pair each clause with the proposed copy and the timestamp we\u2019d use to verify it. One case I\u2019ll check explicitly is a partial update that appears before the deadline. If the clause requires a complete delivery, the first visible records are too early a signal to count it as met.",
+    "ts": "2026-11-03T12:10:00",
+    "date": "2026-11-03",
+    "thread_id": "slack_product_2026-11-03T11:57:00"
+  },
+  {
+    "user": "Lian",
+    "text": "Let\u2019s make that the review standard. What decision do we need if a clause leaves the deadline or the meaning of \u201ccomplete\u201d open? I\u2019ll own getting the contract owner\u2019s interpretation. We can move the unambiguous wording through review in the meantime.",
+    "ts": "2026-11-03T12:12:00",
+    "date": "2026-11-03",
+    "thread_id": "slack_product_2026-11-03T11:57:00"
+  },
+  {
+    "user": "Ren",
+    "text": "I\u2019ll bring a draft that marks which wording follows directly from the clause and which needs a decision. For each open item, I\u2019ll include a concrete example, such as a partial update arriving before the deadline and the remaining records arriving after it. The owner\u2019s ruling on that example will give us something we can apply consistently in both the copy and the reporting.",
+    "ts": "2026-11-03T12:20:00",
+    "date": "2026-11-03",
+    "thread_id": "slack_product_2026-11-03T11:57:00"
+  }
+]

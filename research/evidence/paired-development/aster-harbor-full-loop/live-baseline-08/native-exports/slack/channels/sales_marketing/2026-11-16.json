@@ -1,0 +1,51 @@
+[
+  {
+    "user": "Ava",
+    "text": "Can we confirm who owns a freshness escalation from first report through the customer update? A customer saying \u201cthe dashboard hasn\u2019t changed\u201d is reporting what they see. A customer saying \u201cthe data is late\u201d may be pointing to a missed delivery expectation. We should capture their wording and verify the last successful refresh before we describe the cause.",
+    "ts": "2026-11-16T17:30:00",
+    "date": "2026-11-16",
+    "thread_id": "slack_sales_marketing_2026-11-16T17:30:00"
+  },
+  {
+    "user": "Teo",
+    "text": "Route both to the team responsible for the affected data feed. Account owns the reply. Loop me in if the delay threatens a renewal milestone or a date we\u2019ve committed to.",
+    "ts": "2026-11-16T17:36:00",
+    "date": "2026-11-16",
+    "thread_id": "slack_sales_marketing_2026-11-16T17:30:00"
+  },
+  {
+    "user": "Ava",
+    "text": "That works when we know which feed is involved. If the customer can only name the view, can the team that owns that view take the first look and keep the case until the feed owner accepts it? I want Account to have someone to check with during the handoff.",
+    "ts": "2026-11-16T17:40:00",
+    "date": "2026-11-16",
+    "thread_id": "slack_sales_marketing_2026-11-16T17:30:00"
+  },
+  {
+    "user": "Teo",
+    "text": "Yes. If the view owner is unclear too, send it to the support queue for assignment. For a renewal-sensitive case, tell me which decision or commitment is at risk and when it\u2019s due.",
+    "ts": "2026-11-16T17:48:00",
+    "date": "2026-11-16",
+    "thread_id": "slack_sales_marketing_2026-11-16T17:30:00"
+  },
+  {
+    "user": "Ava",
+    "text": "I\u2019ll include the customer\u2019s wording, the affected view or feed, the expected refresh time and time zone if known, and the last timestamp they can see. If we\u2019re still checking, I\u2019ll give them a time for the next update and keep any recovery estimate provisional until the technical owner confirms it.",
+    "ts": "2026-11-16T17:53:00",
+    "date": "2026-11-16",
+    "thread_id": "slack_sales_marketing_2026-11-16T17:30:00"
+  },
+  {
+    "user": "Teo",
+    "text": "If the next update falls after a customer decision or commitment, flag it to me when you open the case. I\u2019ll handle the commercial follow-up while the technical owner investigates.",
+    "ts": "2026-11-16T18:00:00",
+    "date": "2026-11-16",
+    "thread_id": "slack_sales_marketing_2026-11-16T17:30:00"
+  },
+  {
+    "user": "Ava",
+    "text": "Agreed. Account owns customer updates. The feed owner leads the investigation when the feed is known. Otherwise, the view owner takes the first look, or Support assigns someone if the view owner is unclear. The current technical owner stays with the case until the receiving owner accepts it. Teo joins when a renewal milestone or customer commitment is at risk.",
+    "ts": "2026-11-16T18:06:00",
+    "date": "2026-11-16",
+    "thread_id": "slack_sales_marketing_2026-11-16T17:30:00"
+  }
+]

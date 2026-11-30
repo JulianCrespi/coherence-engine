@@ -1,0 +1,8 @@
+{
+  "review": "normal automatic host review approved the scoped command",
+  "manifest_sha256": "efbd0c727992984237fa39d230357a351be491166335f8b6f85823a2aa68f5c9",
+  "execution_disposition": "stopped_before_model",
+  "reason": "Genesis database is already occupied",
+  "exit_code": 1,
+  "model_calls": 0
+}

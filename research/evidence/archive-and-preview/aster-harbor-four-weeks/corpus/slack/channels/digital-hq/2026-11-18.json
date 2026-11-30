@@ -1,0 +1,226 @@
+[
+  {
+    "user": "Sora",
+    "text": "Flint Pier, Tideglass sensors: I\u2019m stuck on how to tell whether the firmware replayed the buffer in order or HarborQueue just delivered it in a burst after reconnect. Which ingestion timestamps should I line up with the device log?",
+    "ts": "2026-11-18T12:43:00",
+    "date": "2026-11-18",
+    "thread_id": "slack_digital-hq_2026-11-18T12:43:00"
+  },
+  {
+    "user": "Imani",
+    "text": "Delivery order alone can\u2019t tell us what the firmware sent first. CONF-ENG-026 has the replay criteria; send me the device log in send order and I\u2019ll check it against the source timestamps and receipt sequence in ingestion, including any duplicates we dropped. The console\u2019s delivery time tells us when a reading landed, and its data age is what we use for freshness.",
+    "ts": "2026-11-18T12:45:00",
+    "date": "2026-11-18",
+    "thread_id": "slack_digital-hq_2026-11-18T12:43:00"
+  },
+  {
+    "user": "Ava",
+    "text": "\u201cHow old is the reading?\u201d was Flint Pier\u2019s question for the renewal. Last I confirmed, they were treating data age and network uptime separately. Teo has SALES-108 now and should verify the account clause before we call any of those replayed readings current.",
+    "ts": "2026-11-18T12:49:00",
+    "date": "2026-11-18",
+    "thread_id": "slack_digital-hq_2026-11-18T12:43:00"
+  },
+  {
+    "user": "Sora",
+    "text": "Flint Pier, Tideglass sensors: I\u2019ll send the reconnect trace in firmware send order, with the original device timestamps and the console\u2019s delivery time and data age. I\u2019ll loop Teo in for the renewal wording once we\u2019ve matched the readings to ingestion.",
+    "ts": "2026-11-18T12:51:00",
+    "date": "2026-11-18",
+    "thread_id": "slack_digital-hq_2026-11-18T12:43:00"
+  },
+  {
+    "user": "Ren",
+    "text": "Orchard Span could see a reading arrive right after reconnect and assume the temperature is current. Can we agree what earns the \u201cCurrent\u201d label before we use that word in the customer brief?",
+    "ts": "2026-11-18T16:46:45.345457",
+    "date": "2026-11-18",
+    "thread_id": "slack_digital-hq_2026-11-18T16:46:45.345457"
+  },
+  {
+    "user": "Ren",
+    "text": "We confirmed yesterday that age comes from the mapped device timestamp. What clock do we compare it against, and what cutoff does Orchard\u2019s signed clause give us?",
+    "ts": "2026-11-18T16:48:45.345457",
+    "date": "2026-11-18",
+    "thread_id": "slack_digital-hq_2026-11-18T16:46:45.345457"
+  },
+  {
+    "user": "Jules",
+    "text": "1) A replayed sample keeps its original mapped device time even if it arrives seconds ago. 2) If we can\u2019t map the device time reliably, I\u2019d show \u201cAge unavailable\u201d and withhold \u201cCurrent.\u201d I can check both cases against the offline receipt fixtures.",
+    "ts": "2026-11-18T16:54:45.345457",
+    "date": "2026-11-18",
+    "thread_id": "slack_digital-hq_2026-11-18T16:46:45.345457"
+  },
+  {
+    "user": "Teo",
+    "text": "Orchard Span, next customer call: I can say the console shows when a reading was taken and when it arrived. I\u2019ll pull the signed Orchard clause before quoting a cutoff or making an SLA commitment. We have a separate renewal conversation for Flint Pier.",
+    "ts": "2026-11-18T16:56:45.345457",
+    "date": "2026-11-18",
+    "thread_id": "slack_digital-hq_2026-11-18T16:46:45.345457"
+  },
+  {
+    "user": "Ren",
+    "text": "For PROD-112, I\u2019ll draft \u201cReading age\u201d as elapsed time from the mapped device timestamp to the console\u2019s reference time, pending confirmation of that clock. Can we also check that a newer delivery time never lets an older replay replace the reading shown as latest?",
+    "ts": "2026-11-18T16:59:45.345457",
+    "date": "2026-11-18",
+    "thread_id": "slack_digital-hq_2026-11-18T16:46:45.345457"
+  },
+  {
+    "user": "Jules",
+    "text": "3) I\u2019ll run a batch with a live sample, a late replay of an older sample, and a duplicate of the live sample. I\u2019ll check which reading stays latest, whether the duplicate leaves its age alone, and which clock the console uses to calculate that age.",
+    "ts": "2026-11-18T17:02:45.345457",
+    "date": "2026-11-18",
+    "thread_id": "slack_digital-hq_2026-11-18T16:46:45.345457"
+  },
+  {
+    "user": "Teo",
+    "text": "Orchard Span, next customer call: I\u2019ll use \u201cYou can see how old the reading is and when it arrived.\u201d I\u2019ll bring the signed clause back here so Product, Field, Backend, and Support can review the exact \u201cCurrent\u201d wording before it goes into the account brief.",
+    "ts": "2026-11-18T17:06:45.345457",
+    "date": "2026-11-18",
+    "thread_id": "slack_digital-hq_2026-11-18T16:46:45.345457"
+  },
+  {
+    "user": "Miro",
+    "text": "\u201cCurrent\u201d \u2014 I\u2019m stuck on which signed cutoff to apply when HarborQueue delivers a reading at 09:00 that the device took at 08:40. CONF-ENG-028 has our wording from Day 11, but where can I verify whether Orchard Span allows a data age of 20 minutes?",
+    "ts": "2026-11-19T09:00:00",
+    "date": "2026-11-18",
+    "thread_id": "slack_digital-hq_2026-11-19T09:00:00"
+  },
+  {
+    "user": "Teo",
+    "text": "Orchard Span \u2014 before the next customer call, I\u2019ll pull the signed freshness clause and check both the cutoff and whether the exact minute counts. The Day 13 wording discussion with Ren and Jules didn\u2019t verify either.",
+    "ts": "2026-11-19T09:02:00",
+    "date": "2026-11-18",
+    "thread_id": "slack_digital-hq_2026-11-19T09:00:00"
+  },
+  {
+    "user": "Miro",
+    "text": "\u201cReplayed\u201d \u2014 for the console example I\u2019ll show device time 08:40, delivery time 09:00, and data age 20 min. Once you have the signed clause, I\u2019ll use it to check whether that reading also qualifies as \u201cCurrent\u201d at 09:00.",
+    "ts": "2026-11-19T09:06:00",
+    "date": "2026-11-18",
+    "thread_id": "slack_digital-hq_2026-11-19T09:00:00"
+  },
+  {
+    "user": "Miro",
+    "text": "Freshness unverified \u2014 a buffered reading arrives at 10:20 with a device time of 10:00, and the operator sees an age of 20 minutes. If we show Current before verifying Orchard Span\u2019s signed cutoff, we\u2019re making a promise we may have to take back.",
+    "ts": "2026-11-19T09:46:00",
+    "date": "2026-11-18",
+    "thread_id": "slack_digital-hq_2026-11-19T09:46:00"
+  },
+  {
+    "user": "Miro",
+    "text": "Receipt unverified \u2014 after an outage, a reading arrives with a device timestamp, but HarborQueue hasn\u2019t validated the receipt yet. I\u2019d keep both timestamps visible and mark the displayed age as reported while validation is pending.",
+    "ts": "2026-11-19T09:47:00",
+    "date": "2026-11-18",
+    "thread_id": "slack_digital-hq_2026-11-19T09:46:00"
+  },
+  {
+    "user": "Inez",
+    "text": "I\u2019d keep those labels separate because support has two different next steps. For Receipt unverified, check the validation state with backend. For Freshness unverified on a validated Orchard Span reading, ask Teo to confirm the signed cutoff and whether the exact cutoff minute counts.",
+    "ts": "2026-11-19T09:49:00",
+    "date": "2026-11-18",
+    "thread_id": "slack_digital-hq_2026-11-19T09:46:00"
+  },
+  {
+    "user": "Miro",
+    "text": "Freshness unverified \u2014 HarborQueue validates the receipt, but the 20-minute Orchard Span reading stays in that state while Teo checks the clause. If the same reading gets replayed at 10:23, duplicate suppression should keep the original row from looking newly delivered.",
+    "ts": "2026-11-19T09:54:00",
+    "date": "2026-11-18",
+    "thread_id": "slack_digital-hq_2026-11-19T09:46:00"
+  },
+  {
+    "user": "Inez",
+    "text": "Let\u2019s test a later receipt for an older device reading too. A 09:55 sample delivered at 10:24 belongs in history, and the 10:00 sample should stay in the latest-reading panel.",
+    "ts": "2026-11-19T10:00:00",
+    "date": "2026-11-18",
+    "thread_id": "slack_digital-hq_2026-11-19T09:46:00"
+  },
+  {
+    "user": "Miro",
+    "text": "Current \u2014 a validated reading can carry that label while the device is offline if its age still qualifies under the signed account rule. I\u2019d show Offline on the device row so operators can see the link state and the reading\u2019s freshness at the same time.",
+    "ts": "2026-11-19T10:04:00",
+    "date": "2026-11-18",
+    "thread_id": "slack_digital-hq_2026-11-19T09:46:00"
+  },
+  {
+    "user": "Inez",
+    "text": "Proposed handoff for the label checklist \u2014 outgoing owner Miro, incoming owner Inez, effective Day 14. I\u2019ll add pending validation, duplicate replay, out-of-order delivery, and the offline case to the pilot checklist. The Orchard Span boundary case stays open until Teo confirms the signed wording.",
+    "ts": "2026-11-19T10:07:00",
+    "date": "2026-11-18",
+    "thread_id": "slack_digital-hq_2026-11-19T09:46:00"
+  },
+  {
+    "user": "Inez",
+    "text": "I\u2019m stuck on who takes Ava\u2019s escalations when HarborQueue replays buffered readings. Outgoing owner is Ava, incoming owner is blank, and I don\u2019t have an effective date. Did we confirm either in the Day 11 discussion?",
+    "ts": "2026-11-19T10:18:00",
+    "date": "2026-11-18",
+    "thread_id": "slack_digital-hq_2026-11-19T10:18:00"
+  },
+  {
+    "user": "Imani",
+    "text": "HarborQueue can deliver an old reading as soon as connectivity returns, so delivery time alone can make it look current. CONF-ENG-027 is where we discussed using data age and the account\u2019s freshness clause, but I don\u2019t see a named successor or a cutover date there.",
+    "ts": "2026-11-19T10:22:00",
+    "date": "2026-11-18",
+    "thread_id": "slack_digital-hq_2026-11-19T10:18:00"
+  },
+  {
+    "user": "Inez",
+    "text": "Got it. I\u2019ll record Ava as the outgoing owner, with the incoming owner and effective date both pending. I\u2019ll check with Ava on who\u2019s taking it and when they\u2019re starting before I update the escalation route.",
+    "ts": "2026-11-19T10:24:00",
+    "date": "2026-11-18",
+    "thread_id": "slack_digital-hq_2026-11-19T10:18:00"
+  },
+  {
+    "user": "Mina",
+    "text": "Unknown \u2014 I\u2019m stuck on which signed Orchard Span clause to use when I verify the console\u2019s \u201ccurrent\u201d label. HarborQueue can deliver an old reading as soon as the device reconnects. Teo, can you drop the signed clause here so I can check the label against the account\u2019s data-age wording?",
+    "ts": "2026-11-19T14:38:00",
+    "date": "2026-11-18",
+    "thread_id": "slack_digital-hq_2026-11-19T14:38:00"
+  },
+  {
+    "user": "Teo",
+    "text": "Orchard Span \u2014 I\u2019m lining up the next SLA follow-up and want to quote the signed wording there too. CONF-ENG-028 has the wording we reviewed, and I\u2019ll pull the signed clause and post it here before the follow-up.",
+    "ts": "2026-11-19T14:39:00",
+    "date": "2026-11-18",
+    "thread_id": "slack_digital-hq_2026-11-19T14:38:00"
+  },
+  {
+    "user": "Mina",
+    "text": "Confirmed \u2014 I can check the replay behavior now. I\u2019ll leave the \u201ccurrent\u201d label check open until I can compare the replayed reading\u2019s data age with the signed clause.",
+    "ts": "2026-11-19T14:42:00",
+    "date": "2026-11-18",
+    "thread_id": "slack_digital-hq_2026-11-19T14:38:00"
+  },
+  {
+    "user": "Teo",
+    "text": "Orchard Span, next renewal call. Quick sign-off for outreach: can I say readings delivered after reconnect are current?",
+    "ts": "2026-11-19T14:38:00",
+    "date": "2026-11-18",
+    "thread_id": "slack_digital-hq_2026-11-19T14:38:00"
+  },
+  {
+    "user": "Imani",
+    "text": "An older buffered reading can land as soon as HarborQueue reconnects. I\u2019m still checking replay order against the delivery records, and the delivery timestamp only confirms when the reading arrived.",
+    "ts": "2026-11-19T14:41:00",
+    "date": "2026-11-18",
+    "thread_id": "slack_digital-hq_2026-11-19T14:38:00"
+  },
+  {
+    "user": "Teo",
+    "text": "Orchard Span, same call. I need one line I can stand behind without walking it back afterward\u2014can we say \u2018current within your freshness SLA\u2019 while I get Mina the signed clause?",
+    "ts": "2026-11-19T14:44:00",
+    "date": "2026-11-18",
+    "thread_id": "slack_digital-hq_2026-11-19T14:38:00"
+  },
+  {
+    "user": "Imani",
+    "text": "That same delivery record can show a recent arrival and a stale reading. I can clear \u2018buffered readings are delivered after reconnect\u2019 for outreach, and once Mina has the signed clause we can check the console\u2019s data age against Orchard Span\u2019s freshness limit.",
+    "ts": "2026-11-19T14:45:00",
+    "date": "2026-11-18",
+    "thread_id": "slack_digital-hq_2026-11-19T14:38:00"
+  },
+  {
+    "user": "Teo",
+    "text": "Orchard Span, next call: I\u2019ll use the buffered-delivery line. I\u2019ll post the signed clause in Mina\u2019s thread before we put any freshness promise in the copy.",
+    "ts": "2026-11-19T14:47:00",
+    "date": "2026-11-18",
+    "thread_id": "slack_digital-hq_2026-11-19T14:38:00"
+  }
+]

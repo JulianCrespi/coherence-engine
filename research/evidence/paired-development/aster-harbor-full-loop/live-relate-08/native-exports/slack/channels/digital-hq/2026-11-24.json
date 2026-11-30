@@ -1,0 +1,58 @@
+[
+  {
+    "user": "Jules",
+    "text": "I want to pin down what the client can tell an operator after it saves a receipt offline. If the app restarts before reconnecting, the operator should be able to reopen the receipt and see whether it was saved locally or confirmed by the server.",
+    "ts": "2026-11-24T17:12:46.730115",
+    "date": "2026-11-24",
+    "thread_id": "slack_digital-hq_2026-11-24T17:12:46.730115"
+  },
+  {
+    "user": "Jules",
+    "text": "My first pass would be to commit the receipt and its pending upload in one local transaction, then show \u201cSaved on this device.\u201d On reconnect, retry with the same receipt ID and persist the server\u2019s acknowledgment before showing \u201cConfirmed.\u201d I\u2019d start by killing the app at each of those boundaries.",
+    "ts": "2026-11-24T17:16:46.730115",
+    "date": "2026-11-24",
+    "thread_id": "slack_digital-hq_2026-11-24T17:12:46.730115"
+  },
+  {
+    "user": "Sora",
+    "text": "Give the operator a receipt reference they can find again after a restart. If local storage is full, say the receipt couldn\u2019t be saved and keep the entry on screen so they can retry. A pending badge in that case will send the crew on to the next job thinking they\u2019re covered.",
+    "ts": "2026-11-24T17:22:46.730115",
+    "date": "2026-11-24",
+    "thread_id": "slack_digital-hq_2026-11-24T17:12:46.730115"
+  },
+  {
+    "user": "Imani",
+    "text": "I\u2019d reserve \u201cConfirmed\u201d for a server response that identifies the receipt and means it has been durably accepted. We also need a way to see receipts that stay pending after reconnect. Server metrics will only cover the attempts that reach us.",
+    "ts": "2026-11-24T17:24:46.730115",
+    "date": "2026-11-24",
+    "thread_id": "slack_digital-hq_2026-11-24T17:12:46.730115"
+  },
+  {
+    "user": "Jules",
+    "text": "Let\u2019s make the timeout case explicit. If the server accepted the receipt and the response got lost, a retry with the same ID should return the existing acceptance. If that ID comes back with different content, surface a conflict and keep the local receipt available for review.",
+    "ts": "2026-11-24T17:29:46.730115",
+    "date": "2026-11-24",
+    "thread_id": "slack_digital-hq_2026-11-24T17:12:46.730115"
+  },
+  {
+    "user": "Sora",
+    "text": "For the field check, I\u2019d save two receipts in airplane mode, force-close the app, reopen it, then reconnect on an unstable link. Both references should still be visible, and each status should move independently. If one needs attention, put the reason on that receipt so the operator knows which job to revisit.",
+    "ts": "2026-11-24T17:32:46.730115",
+    "date": "2026-11-24",
+    "thread_id": "slack_digital-hq_2026-11-24T17:12:46.730115"
+  },
+  {
+    "user": "Imani",
+    "text": "I\u2019d gate rollout on those recovery checks and a count of pending receipts by age that clients report when they reconnect. That count describes devices that have checked in. We\u2019ll need to read it alongside last contact time before making any claim about the fleet.",
+    "ts": "2026-11-24T17:37:46.730115",
+    "date": "2026-11-24",
+    "thread_id": "slack_digital-hq_2026-11-24T17:12:46.730115"
+  },
+  {
+    "user": "Jules",
+    "text": "I\u2019ll draft the state transitions and test cases around local save failure, restart, lost acknowledgment, and conflicting content. I\u2019ll also verify what the upload endpoint guarantees before we wire up \u201cConfirmed.\u201d The acceptance test is that an operator can reopen either receipt and trust the status shown for it.",
+    "ts": "2026-11-24T17:42:46.730115",
+    "date": "2026-11-24",
+    "thread_id": "slack_digital-hq_2026-11-24T17:12:46.730115"
+  }
+]

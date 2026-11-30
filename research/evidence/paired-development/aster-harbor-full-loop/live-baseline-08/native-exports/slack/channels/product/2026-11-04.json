@@ -1,0 +1,16 @@
+[
+  {
+    "user": "Lian",
+    "text": "Who owns the Flint Pier contract? Ren, can you confirm who has final sign-off? If ownership is still open, who should make the assignment?",
+    "ts": "2026-11-04T13:03:00",
+    "date": "2026-11-04",
+    "thread_id": "slack_product_2026-11-04T13:03:00"
+  },
+  {
+    "user": "Ren",
+    "text": "I can\u2019t confirm the owner yet. I\u2019ll check whether the current contract record names a person with final sign-off and follow up by November 5. If the record leaves that open, who should we ask to assign the owner?",
+    "ts": "2026-11-04T13:05:00",
+    "date": "2026-11-04",
+    "thread_id": "slack_product_2026-11-04T13:03:00"
+  }
+]

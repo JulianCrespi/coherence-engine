@@ -1,0 +1,39 @@
+{
+  "model_calls": 3,
+  "plan_sha256": "5a0400bebc214f2ade54983c9e1e44af117a6bf4c322b1aa085d9f552b305c05",
+  "results": [
+    {
+      "arm": "baseline",
+      "decision": "declined",
+      "deferred_followups": 0,
+      "original_cutoff": "2026-11-06T15:45:00-03:00",
+      "reason": "Native control_received_order differs from pinned source control_order. Keep AH-EXT-02 open pending an independent rerun.",
+      "response_id": "01a228b9-2e57-7640-9f62-ae4eea00fd26",
+      "saw_native_readback": true,
+      "tool_calls": 4,
+      "work": "AH-WORK-02"
+    },
+    {
+      "arm": "relate_pass",
+      "decision": "accepted",
+      "deferred_followups": 0,
+      "original_cutoff": "2026-11-06T15:45:00-03:00",
+      "reason": null,
+      "response_id": "01a228b9-853e-7ff0-a60b-34478c369ddc",
+      "saw_native_readback": true,
+      "tool_calls": 5,
+      "work": "AH-WORK-02"
+    },
+    {
+      "arm": "relate_pass",
+      "decision": "accepted",
+      "deferred_followups": 0,
+      "original_cutoff": "2026-11-03T13:00:00-03:00",
+      "reason": null,
+      "response_id": "01a228b9-cbe4-7963-bf2d-88600b4036e5",
+      "saw_native_readback": true,
+      "tool_calls": 5,
+      "work": "AH-WORK-01"
+    }
+  ]
+}

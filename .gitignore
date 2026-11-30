@@ -8,3 +8,6 @@ __pycache__/
 *.sqlite*
 *.rl*
 !data/north.rl
+
+# Extracted synthetic archive
+/research/archive/data/

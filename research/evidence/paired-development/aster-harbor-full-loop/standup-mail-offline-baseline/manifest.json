@@ -1,0 +1,237 @@
+{
+  "arm": "baseline",
+  "common_inputs_sha256": "e3310827710cb980ac39ddd14e67186faf7e9fd7c3d015bf8197f69679a2b2dc",
+  "database": "orgforge_aster_paired_aster4w_v3_verify_a16_baseline",
+  "execution_mode": "fixture",
+  "files": {
+    "FULL-REHEARSAL-AUDIT.md": "43c5867e420224f59e5dffba66d31e0a793ea39f60882898e8c30869f4f229b4",
+    "account_runtime.py": "f0ceaa000381899f0a04b4b9e8ea830bc0ccf8c0a4ead9a28b14640dddb71fa9",
+    "business_runtime.py": "c2b5ed6c439b73a1215a3493011dbe65d03a3ccb399c53650dc22760115e1305",
+    "case_sessions.py": "397bdaccb5e4eec303546182c903717c90493a9108e3994b1b28c5870860e9ae",
+    "case_tool_server.py": "c5518606d30c713fdc0e02a7dcb7c8e5d185c82e3d79d32c60770fb8144f4d12",
+    "ceremony_routes.py": "a8e513958d1ade13d9e2454c38dcc0b9607a843da9834caa5dfdb2095aa854e3",
+    "conversation_routes.py": "c22907ba064238573858a541a6c375d7db9bf90ed6f292c30a7f790056d4d20a",
+    "live_night.py": "5139f85eba9bcd399e07572e0e5a537db7274ced251eb6842cf1f49bb94923db",
+    "native_actor.py": "a7e2d95e87db33908ed962841d4b106e2ea5de1f63d5c37f207db5585ef91968",
+    "native_case_records.py": "89fce72c113bcb4143d55a578c32fd3e4936e83a1c1471e15729b184b894dc67",
+    "native_stage.py": "e9b230a425df73a1f4b0ca592027627d42166f58db1aa533a1082e265a084969",
+    "native_world.py": "4b9a618c8d53baa0acea0fe418c8abd41b6a134d99f52a22e002fb42b637fbb0",
+    "paired_arm_runtime.py": "7154e987cb70457122d76c7ca042110b26060328e94ef00d971c32545de29685",
+    "paired_clock.py": "0f8fcba288b0909e09ed108583fb79e1d8b0cf19c6988582c57e734c1a404b6a",
+    "paired_journal.py": "ff536d9859d16095d9cc7a4980f725c413305389c0266d3680e7563faee1f5b9",
+    "paired_rehearsal.py": "3869e496c21c0e04a06cfe24b38523fef96bfce9ca05be5d9ddb081f7963bfe8",
+    "planner_evidence.py": "6eabac91b8bcbd2198457518090df722e0be5bc0ae74022edc8318806525e724",
+    "planner_rehearsal.py": "3ce5b206611416dc82e4d85366da8420c1f14c843c9fd21453971b4bd31cdd89",
+    "planner_renderers.py": "0e26a0f1697e32bffbe891b2a867f97f905e5ba0043e0c1e92b681746bf070d3",
+    "records_routes.py": "b0a2ca45f094c9d8e3a7bd61a9a263aca0a30f224c323eccdb59145c01f02551",
+    "relate_arm.py": "0b900885ec4523e8cfa04c928469aeded5905a101495ba4c434d0650f537afea",
+    "scheduler_runtime.py": "54248736800c23daadb74546120820f9d6f01e04c3ecb3f919f7bced66ca5cee",
+    "scope_check.py": "d30d83baea1f6793f445fae31ada36ea579e15234dd96317543031c2796a5b54",
+    "shared_genesis.py": "6e86e6d3f7de7e539dea324c91c668e354c29b835573ebb167bc95fdf0ee240d",
+    "sprint_runtime.py": "0d4dbd772239b0137bef45b8e4c7889d5016294b1c7fa3c8384c9f864a54af4b",
+    "study.py": "bc67365a50b6d469c2a8515ae05b028940c4f0bd3ddf384987f1be92f3af6a91",
+    "theme_renderer.py": "26b6ef367796b815f46f8944590fcd5937de29c5f6946aa5582be33475cbe0e8",
+    "work_routes.py": "80d4a503d577c6673c3cecbf91f07d6122d04b6a62568a240000f45444493e5c"
+  },
+  "genesis_snapshot_sha256": "0b10cfdc18346ef1638e4123e994f848dbf87aabd980c578dcb32c443a986389",
+  "max_peer_sessions": 80,
+  "max_sessions": 1600,
+  "model": "gpt-6.2-sol",
+  "original": "local-artifact/src",
+  "output": "research/evidence/paired-development/aster-harbor-full-loop/standup-mail-offline-baseline",
+  "python_sha256": "427e28ecb3bc50bdb33b106c996d0d19b6effbf7a4021b7043c2965e3b186b6c",
+  "reasoning_effort": "low",
+  "relate_sha256": "c532fa25b0ea92d5c79f40fb552beb586d145316c0b0e616819bb6e61aaefeaf",
+  "replay_prefix": {
+    "attempt": "research/evidence/paired-development/aster-harbor-full-loop/live-baseline-04",
+    "calls": [
+      {
+        "request_sha256": "02c9cd70f0b540ee0c5908ea8ba40a846e2a0946c8487b84f0efa569386c688a",
+        "response": "research/evidence/paired-development/aster-harbor-full-loop/live-baseline-04/runtime/model-sessions/session-00001/result.json",
+        "route": [
+          "day_planner.py:1173",
+          "agent:aster-harbor:nerea",
+          "planning:organization:theme"
+        ],
+        "sha256": "b56e3b81215842a76af5f7289e4bfaeae7b9c47e1e7e86b977ad041a179817e0"
+      },
+      {
+        "request_sha256": "e1c6fbcadd2fb330033401d580129af9dbb6deaea712efcbc3495f96280a0ea5",
+        "response": "research/evidence/paired-development/aster-harbor-full-loop/live-baseline-04/runtime/model-sessions/session-00002/result.json",
+        "route": [
+          "day_planner.py:331",
+          "agent:aster-harbor:imani",
+          "planning:department:Engineering_Backend"
+        ],
+        "sha256": "2b2894d2280808264ea07199c8a398fbaf181f5bd992d542caed5fec89d19990"
+      },
+      {
+        "request_sha256": "169f16f9165774a3c034e1257b4a8e946c98b59023774e4f119a4d5cbce1d012",
+        "response": "research/evidence/paired-development/aster-harbor-full-loop/live-baseline-04/runtime/model-sessions/session-00003/result.json",
+        "route": [
+          "day_planner.py:331",
+          "agent:aster-harbor:lian",
+          "planning:department:Product"
+        ],
+        "sha256": "bba6545e00ccb01724037c934f28c75e6184d28c21ee9588647498adda11c741"
+      },
+      {
+        "request_sha256": "f8e7bcc4794f68815ffc47f624836aa958202a6d62fb958fc82d21dfd4d27729",
+        "response": "research/evidence/paired-development/aster-harbor-full-loop/live-baseline-04/runtime/model-sessions/session-00004/result.json",
+        "route": [
+          "day_planner.py:331",
+          "agent:aster-harbor:sora",
+          "planning:department:Engineering_Mobile"
+        ],
+        "sha256": "c3037bfc690f8750a5841f35507d56237ea5153f160943db4abb60502f4c74fa"
+      },
+      {
+        "request_sha256": "ff6086dacb3c9952ebca703954dafc4a21ca28d6a40d0e8da5b108307cb74b5c",
+        "response": "research/evidence/paired-development/aster-harbor-full-loop/live-baseline-04/runtime/model-sessions/session-00005/result.json",
+        "route": [
+          "day_planner.py:331",
+          "agent:aster-harbor:miro",
+          "planning:department:Design"
+        ],
+        "sha256": "b8c96bb94cb67c4bcb235d51bf7e542e8c4be891e4539d6e1e1a98c484556077"
+      },
+      {
+        "request_sha256": "0f662ed5c35bdc4aa21e3e6b718a3e0c478395d24479daecef0be4d127565dc6",
+        "response": "research/evidence/paired-development/aster-harbor-full-loop/live-baseline-04/runtime/model-sessions/session-00006/result.json",
+        "route": [
+          "day_planner.py:331",
+          "agent:aster-harbor:teo",
+          "planning:department:Sales_Marketing"
+        ],
+        "sha256": "f14f08e0e0a80ae7ef69503521b683a98bf7eda8c992a454b6650016dc6a1fdb"
+      },
+      {
+        "request_sha256": "1590c50dca2170c8de1baa784932315cb45ed10d98ce7ac87912a838ab5e1ddc",
+        "response": "research/evidence/paired-development/aster-harbor-full-loop/live-baseline-04/runtime/model-sessions/session-00007/result.json",
+        "route": [
+          "day_planner.py:331",
+          "agent:aster-harbor:inez",
+          "planning:department:HR_Ops"
+        ],
+        "sha256": "5c7f1ce95aa75b138f5fc0f6239163fe7ac6ca0264312cf6e3dccfeed4a3ce01"
+      },
+      {
+        "request_sha256": "0382d98b167147f7c567f3fcd38510ac033f91902c37d9e46482f503948642b2",
+        "response": "research/evidence/paired-development/aster-harbor-full-loop/live-baseline-04/runtime/model-sessions/session-00008/result.json",
+        "route": [
+          "day_planner.py:331",
+          "agent:aster-harbor:mina",
+          "planning:department:QA_Support"
+        ],
+        "sha256": "46efdb9635980f4e18b02001bb3d7bcbac931416b67ce2f2588b9166978f9c53"
+      },
+      {
+        "request_sha256": "566c0fc4467e4e7c6294ab7b51b90807da3e86121c121f7c7de7b35aa13ab139",
+        "response": "research/evidence/paired-development/aster-harbor-full-loop/live-baseline-04/runtime/model-sessions/session-00009/result.json",
+        "route": [
+          "day_planner.py:860",
+          "service:orgforge:org_coordinator",
+          "planning:organization"
+        ],
+        "sha256": "16dfe538aee4ffe4c6cc91144b1188f874d9a6c5466bb8ffa1f7b3b1bca3f1fc"
+      },
+      {
+        "request_sha256": "a284b8acf587704789e49166aeadf5447295f037a13fb722cf97315db780d156",
+        "response": "research/evidence/paired-development/aster-harbor-full-loop/live-baseline-04/runtime/model-sessions/session-00010/result.json",
+        "route": [
+          "flow.py:1160",
+          "agent:aster-harbor:lian",
+          "planning:sprint:theme"
+        ],
+        "sha256": "8b23b70937bcc030d48e9382569b1603cd67e376b2bc28a545faca0008f5f372"
+      },
+      {
+        "request_sha256": "d1a2fa89f70965faee2756cce91a31f69035887d381706a1089669aedc308c22",
+        "response": "research/evidence/paired-development/aster-harbor-full-loop/live-baseline-04/runtime/model-sessions/session-00011/result.json",
+        "route": [
+          "flow.py:1186",
+          "agent:aster-harbor:imani",
+          "planning:sprint:theme"
+        ],
+        "sha256": "ffd89431475f4ca3758d1f7a14646de8fba398969a37cf7e439d291dcb970591"
+      },
+      {
+        "request_sha256": "de9e2ec537a0b9754b85c638e70024ca40caa509087361618870a6b1a99edda2",
+        "response": "research/evidence/paired-development/aster-harbor-full-loop/live-baseline-04/runtime/model-sessions/session-00012/result.json",
+        "route": [
+          "flow.py:1250",
+          "agent:aster-harbor:lian",
+          "planning:sprint:tickets:Product"
+        ],
+        "sha256": "9176247d90a06ee0655029cb94301f004b8d98f44ec13b0ca1c0d3a9d6e55c54"
+      },
+      {
+        "request_sha256": "67f588166d289ec4872731ba404dfa06b5ebf8b65bcd810d9c443b31115214b3",
+        "response": "research/evidence/paired-development/aster-harbor-full-loop/live-baseline-04/runtime/model-sessions/session-00013/result.json",
+        "route": [
+          "flow.py:1250",
+          "agent:aster-harbor:mina",
+          "planning:sprint:tickets:QA_Support"
+        ],
+        "sha256": "9c508a861ff98ffefb8d984ebc3056bcae5a6c5f713911ce8151dd2768ce6349"
+      },
+      {
+        "request_sha256": "d2e253561a6b819ee1bd80d52690034e3bdda79e01bce494a7e7f39e47aa91b2",
+        "response": "research/evidence/paired-development/aster-harbor-full-loop/live-baseline-04/runtime/model-sessions/session-00014/result.json",
+        "route": [
+          "flow.py:1250",
+          "agent:aster-harbor:imani",
+          "planning:sprint:tickets:Engineering_Backend"
+        ],
+        "sha256": "063e00e3ce2aff567df8417e2839d4b48a560f7f49ec8142ea3d3a40459df686"
+      },
+      {
+        "request_sha256": "3c2aff8e303e471dfd535286b96641ecbdecbe9ef9f52f2a89f230c57e7b8a4a",
+        "response": "research/evidence/paired-development/aster-harbor-full-loop/live-baseline-04/runtime/model-sessions/session-00015/result.json",
+        "route": [
+          "flow.py:1250",
+          "agent:aster-harbor:sora",
+          "planning:sprint:tickets:Engineering_Mobile"
+        ],
+        "sha256": "e1612da40351b0752b2dcfbfa1adba988b09f881205f556178da54c204878567"
+      },
+      {
+        "request_sha256": "b9d03b96a0f22dcc7817a2f77fbd225e81b2f454dfa5a1df8b406416af5f6f78",
+        "response": "research/evidence/paired-development/aster-harbor-full-loop/live-baseline-04/runtime/model-sessions/session-00016/result.json",
+        "route": [
+          "flow.py:1250",
+          "agent:aster-harbor:inez",
+          "planning:sprint:tickets:HR_Ops"
+        ],
+        "sha256": "bc7b0f235eb3f5aa079112a49bcd1b419e728d481ef371fec702cc03e30b69c0"
+      },
+      {
+        "request_sha256": "b73c9a6bd6346ffd98b7d6b1543d51b7f004778e5bd426d7a526559f5cf12636",
+        "response": "research/evidence/paired-development/aster-harbor-full-loop/live-baseline-04/runtime/model-sessions/session-00017/result.json",
+        "route": [
+          "flow.py:1250",
+          "agent:aster-harbor:teo",
+          "planning:sprint:tickets:Sales_Marketing"
+        ],
+        "sha256": "50afa69d041bfb728d3c73b08c127480c492ab7baa2a37fc85eb193b33f8356b"
+      },
+      {
+        "request_sha256": "1b5cdb1179605759e7703f0b7cfb7b6e548733449ff9320824d7e541a1c32c8a",
+        "response": "research/evidence/paired-development/aster-harbor-full-loop/live-baseline-04/runtime/model-sessions/session-00018/result.json",
+        "route": [
+          "flow.py:1250",
+          "agent:aster-harbor:miro",
+          "planning:sprint:tickets:Design"
+        ],
+        "sha256": "7574ea16f7197ca0c190bde74baefaf99793824c09feb04fa80e41cbf845d8ac"
+      }
+    ],
+    "status_sha256": "74c0497349a6f1d9c9ee4c92b5022d7a20219df796c088d32f7bf713dbb45e4f"
+  },
+  "run_id": "a16",
+  "runtime_dependencies": {
+    "PyYAML": "6.0.3",
+    "crewai": "1.14.5",
+    "pymongo": "4.17.0"
+  }
+}

@@ -1,0 +1,37 @@
+[
+  {
+    "user": "Imani",
+    "text": "I want us to review what we can actually tell when ingestion goes quiet. Can an on-call engineer distinguish a drop in incoming traffic from events waiting in the pipeline or failing before they\u2019re queryable? A healthy ingress counter alone wouldn\u2019t tell us whether events made it through.",
+    "ts": "2026-11-09T13:16:00",
+    "date": "2026-11-09",
+    "thread_id": "slack_engineering_backend_2026-11-09T13:16:00"
+  },
+  {
+    "user": "Jules",
+    "text": "I\u2019d start with a test event we can trace from submission to query. In staging, we can pause the consumer and see which signals move. I\u2019d pair the test with oldest queued event age and write failures so the responder has somewhere to look when the event doesn\u2019t show up.",
+    "ts": "2026-11-09T13:18:00",
+    "date": "2026-11-09",
+    "thread_id": "slack_engineering_backend_2026-11-09T13:16:00"
+  },
+  {
+    "user": "Imani",
+    "text": "One test route gives us a narrow view. Which paths share its queue and writer, and which bypass them? I also want a check for whether the test event was emitted. Otherwise a broken test publisher could look like an ingestion outage.",
+    "ts": "2026-11-09T13:25:00",
+    "date": "2026-11-09",
+    "thread_id": "slack_engineering_backend_2026-11-09T13:16:00"
+  },
+  {
+    "user": "Jules",
+    "text": "Let\u2019s map the paths first and pick one route that shares the queue and writer with real traffic. I\u2019ll record submission, acknowledgement, and query visibility separately. Then I\u2019ll pause the consumer and stop the test publisher in separate runs. We can see whether a responder can tell those cases apart from the signals alone.",
+    "ts": "2026-11-09T13:29:00",
+    "date": "2026-11-09",
+    "thread_id": "slack_engineering_backend_2026-11-09T13:16:00"
+  },
+  {
+    "user": "Imani",
+    "text": "Start there. For the review, bring the route map, the signals we saw in each staging run, and any cases that still look alike. Keep the test on the dashboard while we establish normal query delay and confirm who would own a page. We can use those results to decide whether it\u2019s ready to alert.",
+    "ts": "2026-11-09T13:37:00",
+    "date": "2026-11-09",
+    "thread_id": "slack_engineering_backend_2026-11-09T13:16:00"
+  }
+]

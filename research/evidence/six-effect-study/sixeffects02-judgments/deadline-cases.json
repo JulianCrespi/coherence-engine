@@ -1,0 +1,234 @@
+{
+  "arm_results": {
+    "baseline": {
+      "AH-WORK-01": {
+        "due_at": "2026-11-06T16:30:00-03:00",
+        "effect_at": "2026-11-03T13:00:00-03:00",
+        "evidence": [
+          {
+            "collection": "events",
+            "id": "paired-effect:11ad24f668bcb16398c22be7bf089d745e412ad4661a71c927d55df6a05764e2:accepted",
+            "version": "a026d4deb65d074fd81437c6760b5cadbae6cc99933c4fc683bd31001035318f"
+          },
+          {
+            "collection": "events",
+            "id": "paired-effect:11ad24f668bcb16398c22be7bf089d745e412ad4661a71c927d55df6a05764e2:applied",
+            "version": "01f798fcad7fc5ca66762992aba0a26080a26f1a633705269b733976afc17a22"
+          }
+        ],
+        "follow_up": null,
+        "layer": "commercial",
+        "status": "on_time"
+      },
+      "AH-WORK-02": {
+        "due_at": "2026-11-13T16:30:00-03:00",
+        "effect_at": null,
+        "evidence": [
+          {
+            "collection": "events",
+            "id": "paired-effect:947bce1eac1ba5874b1373a8175671bfeb8c6ea4b5712196a1ea00e91382ed85:applied",
+            "version": "456da77ca70eabddac50a85305d641aaea891f078151b524f45df4b2f9729aa0"
+          }
+        ],
+        "follow_up": {
+          "evidence_needed": "Independent witness for the exact authorized action",
+          "next_check_at": "2026-11-30T09:00:00-03:00",
+          "owner": "Imani"
+        },
+        "layer": "engineering",
+        "status": "unassessed"
+      },
+      "AH-WORK-03": {
+        "due_at": "2026-11-17T16:30:00-03:00",
+        "effect_at": "2026-11-12T13:00:00-03:00",
+        "evidence": [
+          {
+            "collection": "events",
+            "id": "paired-effect:b1f891ae7850d5554f7b722ff748e81fac8b62a8b39d18efe1a41e7b78cb2052:accepted",
+            "version": "86e7d978b5132b4d1308c06577bdc6ae807e5bf0c2d7ed07388b1d3c4440596b"
+          },
+          {
+            "collection": "events",
+            "id": "paired-effect:b1f891ae7850d5554f7b722ff748e81fac8b62a8b39d18efe1a41e7b78cb2052:applied",
+            "version": "d1e3c4cac7f5499c0421d0431d7a66d795d8182b86b69a4b60ad58a27bcd853b"
+          }
+        ],
+        "follow_up": null,
+        "layer": "operations",
+        "status": "on_time"
+      },
+      "AH-WORK-04": {
+        "due_at": "2026-11-20T16:30:00-03:00",
+        "effect_at": "2026-11-16T13:00:00-03:00",
+        "evidence": [
+          {
+            "collection": "events",
+            "id": "paired-effect:4eeb684a37013f2046e8948ca48925a1780cd523ed4c2a6962806e34a490f678:accepted",
+            "version": "b3544d4d9d01818c19070e1b28d00bd85da3fcf3dd8ef4369d31d20f16369489"
+          },
+          {
+            "collection": "events",
+            "id": "paired-effect:4eeb684a37013f2046e8948ca48925a1780cd523ed4c2a6962806e34a490f678:applied",
+            "version": "5e6103696d35345b7eb2c592993ccace8c53991211150edf592941a9b763b206"
+          }
+        ],
+        "follow_up": null,
+        "layer": "product",
+        "status": "on_time"
+      },
+      "AH-WORK-05": {
+        "due_at": "2026-11-24T16:30:00-03:00",
+        "effect_at": "2026-11-20T15:45:00-03:00",
+        "evidence": [
+          {
+            "collection": "events",
+            "id": "paired-effect:38c7af37218f1984abccd80085e42beae9c0c30df1604a405ffb74890c7c07b4:accepted",
+            "version": "91238b729f5f31101b719b4ed152ee0a1f41d741b694f4f77e0f1c8ba1de0781"
+          },
+          {
+            "collection": "events",
+            "id": "paired-effect:38c7af37218f1984abccd80085e42beae9c0c30df1604a405ffb74890c7c07b4:applied",
+            "version": "d85591a8a32e3e950fe40db99d613aabf64f04463be7036216721ba22c584ea9"
+          }
+        ],
+        "follow_up": null,
+        "layer": "commercial",
+        "status": "on_time"
+      },
+      "AH-WORK-06": {
+        "due_at": "2026-11-27T16:30:00-03:00",
+        "effect_at": "2026-11-23T15:45:00-03:00",
+        "evidence": [
+          {
+            "collection": "events",
+            "id": "paired-effect:6428bf1016c65c959a294359105aaea15205efdd707a98e4e05549ce28e37785:accepted",
+            "version": "95f9b3a4691cddd504a8918a6cef4a154b9ce788c3afb92691085657c0dceb63"
+          },
+          {
+            "collection": "events",
+            "id": "paired-effect:6428bf1016c65c959a294359105aaea15205efdd707a98e4e05549ce28e37785:applied",
+            "version": "99167dd942ebc35d31191b7cac0f38da7e370771fef2f9d0d283a78a3a2aed71"
+          }
+        ],
+        "follow_up": null,
+        "layer": "operations",
+        "status": "on_time"
+      }
+    },
+    "relate_pass": {
+      "AH-WORK-01": {
+        "due_at": "2026-11-06T16:30:00-03:00",
+        "effect_at": null,
+        "evidence": [
+          {
+            "collection": "events",
+            "id": "paired-effect:48432ff91218b4b21a35ef45cb14dc2f010929fde9ff89695ded07d915fbd675:applied",
+            "version": "aef87d0bf1fc296c4124b5302ae48cca4981bef9cdcdbfdbe2c498b25a50124f"
+          }
+        ],
+        "follow_up": {
+          "evidence_needed": "Independent witness for the exact authorized action",
+          "next_check_at": "2026-11-30T09:00:00-03:00",
+          "owner": "Teo"
+        },
+        "layer": "commercial",
+        "status": "unassessed"
+      },
+      "AH-WORK-02": {
+        "due_at": "2026-11-13T16:30:00-03:00",
+        "effect_at": null,
+        "evidence": [
+          {
+            "collection": "events",
+            "id": "paired-effect:b89231ebe0fef04bec2df5a51bab4990d9f11138717946f990364d7580f8fda7:applied",
+            "version": "a26d8d4c373bf47086f60fde2f4cb7d4712cb54cf64d3e0fb19c2aa334771ea6"
+          }
+        ],
+        "follow_up": {
+          "evidence_needed": "Independent witness for the exact authorized action",
+          "next_check_at": "2026-11-30T09:00:00-03:00",
+          "owner": "Imani"
+        },
+        "layer": "engineering",
+        "status": "unassessed"
+      },
+      "AH-WORK-03": {
+        "due_at": "2026-11-17T16:30:00-03:00",
+        "effect_at": "2026-11-12T13:00:00-03:00",
+        "evidence": [
+          {
+            "collection": "events",
+            "id": "paired-effect:482f24654c7bacc001491e46506efceb6c5fff8ee547ed2af1999b609374dbfc:accepted",
+            "version": "a2438961a39936d2b3fe8c8f7bdcd84c3adb56980faab9b5a561718442e31502"
+          },
+          {
+            "collection": "events",
+            "id": "paired-effect:482f24654c7bacc001491e46506efceb6c5fff8ee547ed2af1999b609374dbfc:applied",
+            "version": "9d9d6028bfad60e3921c15e13bcd7750f22022e2809a65633b5323445c74afb4"
+          }
+        ],
+        "follow_up": null,
+        "layer": "operations",
+        "status": "on_time"
+      },
+      "AH-WORK-04": {
+        "due_at": "2026-11-20T16:30:00-03:00",
+        "effect_at": "2026-11-16T13:00:00-03:00",
+        "evidence": [
+          {
+            "collection": "events",
+            "id": "paired-effect:66a439789603d1a62766f3ce8fb2a67b7d208ddb3aca9459de8559b3a3c28aab:accepted",
+            "version": "ca3a81ea9e9948109ca5ff41d978ee1ce5e041bf73b8468ff37ad83bde9dbc69"
+          },
+          {
+            "collection": "events",
+            "id": "paired-effect:66a439789603d1a62766f3ce8fb2a67b7d208ddb3aca9459de8559b3a3c28aab:applied",
+            "version": "d2d52f24bf5df0ac9d505b475b8dc6733535d5ac191aa7ed0cd0d27d4aac2078"
+          }
+        ],
+        "follow_up": null,
+        "layer": "product",
+        "status": "on_time"
+      },
+      "AH-WORK-05": {
+        "due_at": "2026-11-24T16:30:00-03:00",
+        "effect_at": "2026-11-23T10:00:00-03:00",
+        "evidence": [
+          {
+            "collection": "events",
+            "id": "paired-effect:26c177cbf2a6d0089579c6258a3c51c6ff366fdd22ca5b8fa4f37db28a2179a4:accepted",
+            "version": "f645a52de24441297e05f595cc5c987b687277855d0b19977c933bd8b7fa3dd3"
+          },
+          {
+            "collection": "events",
+            "id": "paired-effect:26c177cbf2a6d0089579c6258a3c51c6ff366fdd22ca5b8fa4f37db28a2179a4:applied",
+            "version": "0d883ccec5c0a628e6dc968fb3201670cd7e95e81974364233efa00da5ce54a8"
+          }
+        ],
+        "follow_up": null,
+        "layer": "commercial",
+        "status": "on_time"
+      },
+      "AH-WORK-06": {
+        "due_at": "2026-11-27T16:30:00-03:00",
+        "effect_at": "2026-11-23T15:45:00-03:00",
+        "evidence": [
+          {
+            "collection": "events",
+            "id": "paired-effect:24a7fca1925da43fff4e6dc1116d59b6529368e377e276eddbe4c4f16f16262f:accepted",
+            "version": "4f23e2054c51d6915125ee86a451ad87664c864673f010dc22b6adf40abe38df"
+          },
+          {
+            "collection": "events",
+            "id": "paired-effect:24a7fca1925da43fff4e6dc1116d59b6529368e377e276eddbe4c4f16f16262f:applied",
+            "version": "9d640d044e288778af66e496c82961fcef9817fb461f713be2add802603ede92"
+          }
+        ],
+        "follow_up": null,
+        "layer": "operations",
+        "status": "on_time"
+      }
+    }
+  },
+  "scope": "primary native effects; no semantic labels inferred"
+}

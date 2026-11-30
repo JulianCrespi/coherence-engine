@@ -1,0 +1,1006 @@
+<frozen importlib._bootstrap>:1342: ImportWarning: Cannot set an attribute on 'crewai.rag' for child module 'embeddings'
+local-artifact/core.py:357: DeprecationWarning: function_calling_llm is deprecated and will be removed in a future release.
+  if self.function_calling_llm and not isinstance(
+local-artifact/core.py:365: DeprecationWarning: deprecated
+  if self.allow_code_execution:
+local-artifact/core.py:376: DeprecationWarning: deprecated
+  if self.reasoning and self.planning_config is None:
+local-artifact/crew.py:574: DeprecationWarning: function_calling_llm is deprecated and will be removed in a future release.
+  if self.function_calling_llm and not isinstance(self.function_calling_llm, LLM):
+local-artifact/utils.py:368: DeprecationWarning: function_calling_llm is deprecated and will be removed in a future release.
+  crew.function_calling_llm,
+local-artifact/utils.py:104: DeprecationWarning: function_calling_llm is deprecated and will be removed in a future release.
+  if not agent.function_calling_llm:  # type: ignore[attr-defined]
+local-artifact/core.py:1066: DeprecationWarning: function_calling_llm is deprecated and will be removed in a future release.
+  function_calling_llm=self.function_calling_llm,
+local-artifact/crew.py:1556: DeprecationWarning: deprecated
+  if hasattr(agent, "allow_code_execution") and getattr(
+local-artifact/crew.py:1563: DeprecationWarning: deprecated
+  and hasattr(agent, "multimodal")
+local-artifact/crew.py:1564: DeprecationWarning: deprecated
+  and getattr(agent, "multimodal", False)
+
+
+<frozen importlib._bootstrap>:488: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x11391b1f0>
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+<frozen importlib._bootstrap>:488: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x11391b790>
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+<frozen importlib._bootstrap>:488: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x11391ae30>
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+<frozen importlib._bootstrap>:488: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x11391b880>
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+╭────────────────────────── Tracing Preference Saved ──────────────────────────╮
+│                                                                              │
+│  Info: Tracing has been disabled.                                            │
+│                                                                              │
+│  Your preference has been saved. Future Crew/Flow executions will not        │
+│  collect traces.                                                             │
+│                                                                              │
+│  To enable tracing later, do any one of these:                               │
+│  • Set tracing=True in your Crew/Flow code                                   │
+│  • Set CREWAI_TRACING_ENABLED=true in your project's .env file               │
+│  • Run: crewai traces enable                                                 │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+/opt/homebrew/Cellar/python@3.13/3.13.5/Frameworks/Python.framework/Versions/3.13/lib/python3.13/inspect.py:2427: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x1142558a0>
+  annotation = annotations.get(name, _empty)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/homebrew/Cellar/python@3.13/3.13.5/Frameworks/Python.framework/Versions/3.13/lib/python3.13/inspect.py:2427: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x114255a80>
+  annotation = annotations.get(name, _empty)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+
+
+╭────────────────────────── Tracing Preference Saved ──────────────────────────╮
+│                                                                              │
+│  Info: Tracing has been disabled.                                            │
+│                                                                              │
+│  Your preference has been saved. Future Crew/Flow executions will not        │
+│  collect traces.                                                             │
+│                                                                              │
+│  To enable tracing later, do any one of these:                               │
+│  • Set tracing=True in your Crew/Flow code                                   │
+│  • Set CREWAI_TRACING_ENABLED=true in your project's .env file               │
+│  • Run: crewai traces enable                                                 │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+
+
+╭────────────────────────── Tracing Preference Saved ──────────────────────────╮
+│                                                                              │
+│  Info: Tracing has been disabled.                                            │
+│                                                                              │
+│  Your preference has been saved. Future Crew/Flow executions will not        │
+│  collect traces.                                                             │
+│                                                                              │
+│  To enable tracing later, do any one of these:                               │
+│  • Set tracing=True in your Crew/Flow code                                   │
+│  • Set CREWAI_TRACING_ENABLED=true in your project's .env file               │
+│  • Run: crewai traces enable                                                 │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+/opt/homebrew/Cellar/python@3.13/3.13.5/Frameworks/Python.framework/Versions/3.13/lib/python3.13/threading.py:293: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x114256110>
+  if hasattr(lock, '_acquire_restore'):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/homebrew/Cellar/python@3.13/3.13.5/Frameworks/Python.framework/Versions/3.13/lib/python3.13/threading.py:293: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x114255990>
+  if hasattr(lock, '_acquire_restore'):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/homebrew/Cellar/python@3.13/3.13.5/Frameworks/Python.framework/Versions/3.13/lib/python3.13/threading.py:293: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x114256020>
+  if hasattr(lock, '_acquire_restore'):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/homebrew/Cellar/python@3.13/3.13.5/Frameworks/Python.framework/Versions/3.13/lib/python3.13/threading.py:293: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x114255e40>
+  if hasattr(lock, '_acquire_restore'):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/homebrew/Cellar/python@3.13/3.13.5/Frameworks/Python.framework/Versions/3.13/lib/python3.13/threading.py:293: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x1142564d0>
+  if hasattr(lock, '_acquire_restore'):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/homebrew/Cellar/python@3.13/3.13.5/Frameworks/Python.framework/Versions/3.13/lib/python3.13/threading.py:293: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x114256980>
+  if hasattr(lock, '_acquire_restore'):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/homebrew/Cellar/python@3.13/3.13.5/Frameworks/Python.framework/Versions/3.13/lib/python3.13/threading.py:293: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x114255f30>
+  if hasattr(lock, '_acquire_restore'):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/homebrew/Cellar/python@3.13/3.13.5/Frameworks/Python.framework/Versions/3.13/lib/python3.13/threading.py:293: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x1142567a0>
+  if hasattr(lock, '_acquire_restore'):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+
+
+╭────────────────────────── Tracing Preference Saved ──────────────────────────╮
+│                                                                              │
+│  Info: Tracing has been disabled.                                            │
+│                                                                              │
+│  Your preference has been saved. Future Crew/Flow executions will not        │
+│  collect traces.                                                             │
+│                                                                              │
+│  To enable tracing later, do any one of these:                               │
+│  • Set tracing=True in your Crew/Flow code                                   │
+│  • Set CREWAI_TRACING_ENABLED=true in your project's .env file               │
+│  • Run: crewai traces enable                                                 │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+<frozen abc>:117: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x114255f30>
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+<frozen abc>:117: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x114256d40>
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+
+
+╭────────────────────────── Tracing Preference Saved ──────────────────────────╮
+│                                                                              │
+│  Info: Tracing has been disabled.                                            │
+│                                                                              │
+│  Your preference has been saved. Future Crew/Flow executions will not        │
+│  collect traces.                                                             │
+│                                                                              │
+│  To enable tracing later, do any one of these:                               │
+│  • Set tracing=True in your Crew/Flow code                                   │
+│  • Set CREWAI_TRACING_ENABLED=true in your project's .env file               │
+│  • Run: crewai traces enable                                                 │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+local-artifact/flow.py:2622: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x114256e30>
+  async def _execute_method(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+local-artifact/flow.py:2622: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x114255e40>
+  async def _execute_method(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+local-artifact/flow.py:2622: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x114257010>
+  async def _execute_method(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+local-artifact/flow.py:2622: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x114255f30>
+  async def _execute_method(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+local-artifact/flow.py:2622: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x1142564d0>
+  async def _execute_method(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+local-artifact/flow.py:2622: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x1142576a0>
+  async def _execute_method(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+
+
+╭────────────────────────── Tracing Preference Saved ──────────────────────────╮
+│                                                                              │
+│  Info: Tracing has been disabled.                                            │
+│                                                                              │
+│  Your preference has been saved. Future Crew/Flow executions will not        │
+│  collect traces.                                                             │
+│                                                                              │
+│  To enable tracing later, do any one of these:                               │
+│  • Set tracing=True in your Crew/Flow code                                   │
+│  • Set CREWAI_TRACING_ENABLED=true in your project's .env file               │
+│  • Run: crewai traces enable                                                 │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+
+
+╭────────────────────────── Tracing Preference Saved ──────────────────────────╮
+│                                                                              │
+│  Info: Tracing has been disabled.                                            │
+│                                                                              │
+│  Your preference has been saved. Future Crew/Flow executions will not        │
+│  collect traces.                                                             │
+│                                                                              │
+│  To enable tracing later, do any one of these:                               │
+│  • Set tracing=True in your Crew/Flow code                                   │
+│  • Set CREWAI_TRACING_ENABLED=true in your project's .env file               │
+│  • Run: crewai traces enable                                                 │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+/opt/homebrew/Cellar/python@3.13/3.13.5/Frameworks/Python.framework/Versions/3.13/lib/python3.13/concurrent/futures/thread.py:154: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x114257970>
+  self._work_queue = queue.SimpleQueue()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/homebrew/Cellar/python@3.13/3.13.5/Frameworks/Python.framework/Versions/3.13/lib/python3.13/concurrent/futures/thread.py:154: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x1142564d0>
+  self._work_queue = queue.SimpleQueue()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/homebrew/Cellar/python@3.13/3.13.5/Frameworks/Python.framework/Versions/3.13/lib/python3.13/concurrent/futures/thread.py:154: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x114257d30>
+  self._work_queue = queue.SimpleQueue()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/homebrew/Cellar/python@3.13/3.13.5/Frameworks/Python.framework/Versions/3.13/lib/python3.13/concurrent/futures/thread.py:154: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x114256020>
+  self._work_queue = queue.SimpleQueue()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/homebrew/Cellar/python@3.13/3.13.5/Frameworks/Python.framework/Versions/3.13/lib/python3.13/concurrent/futures/thread.py:154: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x114257f10>
+  self._work_queue = queue.SimpleQueue()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/homebrew/Cellar/python@3.13/3.13.5/Frameworks/Python.framework/Versions/3.13/lib/python3.13/concurrent/futures/thread.py:154: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x114257e20>
+  self._work_queue = queue.SimpleQueue()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/homebrew/Cellar/python@3.13/3.13.5/Frameworks/Python.framework/Versions/3.13/lib/python3.13/concurrent/futures/thread.py:154: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x11439c220>
+  self._work_queue = queue.SimpleQueue()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/homebrew/Cellar/python@3.13/3.13.5/Frameworks/Python.framework/Versions/3.13/lib/python3.13/concurrent/futures/thread.py:154: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x11439c310>
+  self._work_queue = queue.SimpleQueue()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+
+
+╭────────────────────────── Tracing Preference Saved ──────────────────────────╮
+│                                                                              │
+│  Info: Tracing has been disabled.                                            │
+│                                                                              │
+│  Your preference has been saved. Future Crew/Flow executions will not        │
+│  collect traces.                                                             │
+│                                                                              │
+│  To enable tracing later, do any one of these:                               │
+│  • Set tracing=True in your Crew/Flow code                                   │
+│  • Set CREWAI_TRACING_ENABLED=true in your project's .env file               │
+│  • Run: crewai traces enable                                                 │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+
+
+╭────────────────────────── Tracing Preference Saved ──────────────────────────╮
+│                                                                              │
+│  Info: Tracing has been disabled.                                            │
+│                                                                              │
+│  Your preference has been saved. Future Crew/Flow executions will not        │
+│  collect traces.                                                             │
+│                                                                              │
+│  To enable tracing later, do any one of these:                               │
+│  • Set tracing=True in your Crew/Flow code                                   │
+│  • Set CREWAI_TRACING_ENABLED=true in your project's .env file               │
+│  • Run: crewai traces enable                                                 │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+
+
+local-artifact/text.py:760: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x114257e20>
+  styles = tuple(style_map[_style_id] for _style_id in sorted(stack))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+local-artifact/text.py:760: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x114257d30>
+  styles = tuple(style_map[_style_id] for _style_id in sorted(stack))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+local-artifact/text.py:760: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x114255f30>
+  styles = tuple(style_map[_style_id] for _style_id in sorted(stack))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+local-artifact/text.py:760: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x1142564d0>
+  styles = tuple(style_map[_style_id] for _style_id in sorted(stack))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+local-artifact/text.py:760: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x114257f10>
+  styles = tuple(style_map[_style_id] for _style_id in sorted(stack))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+local-artifact/text.py:760: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x114257970>
+  styles = tuple(style_map[_style_id] for _style_id in sorted(stack))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+local-artifact/text.py:760: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x114256110>
+  styles = tuple(style_map[_style_id] for _style_id in sorted(stack))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+local-artifact/text.py:760: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x11439c7c0>
+  styles = tuple(style_map[_style_id] for _style_id in sorted(stack))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+local-artifact/text.py:760: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x11439cb80>
+  styles = tuple(style_map[_style_id] for _style_id in sorted(stack))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+local-artifact/text.py:760: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x11439c4f0>
+  styles = tuple(style_map[_style_id] for _style_id in sorted(stack))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+╭────────────────────────── Tracing Preference Saved ──────────────────────────╮
+│                                                                              │
+│  Info: Tracing has been disabled.                                            │
+│                                                                              │
+│  Your preference has been saved. Future Crew/Flow executions will not        │
+│  collect traces.                                                             │
+│                                                                              │
+│  To enable tracing later, do any one of these:                               │
+│  • Set tracing=True in your Crew/Flow code                                   │
+│  • Set CREWAI_TRACING_ENABLED=true in your project's .env file               │
+│  • Run: crewai traces enable                                                 │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+
+
+╭────────────────────────── Tracing Preference Saved ──────────────────────────╮
+│                                                                              │
+│  Info: Tracing has been disabled.                                            │
+│                                                                              │
+│  Your preference has been saved. Future Crew/Flow executions will not        │
+│  collect traces.                                                             │
+│                                                                              │
+│  To enable tracing later, do any one of these:                               │
+│  • Set tracing=True in your Crew/Flow code                                   │
+│  • Set CREWAI_TRACING_ENABLED=true in your project's .env file               │
+│  • Run: crewai traces enable                                                 │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+local-artifact/scanner.py:289: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x11439cf40>
+  or self.index-key.index > 1024:
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+local-artifact/scanner.py:289: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x11439d300>
+  or self.index-key.index > 1024:
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+local-artifact/scanner.py:289: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x114257e20>
+  or self.index-key.index > 1024:
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+local-artifact/scanner.py:289: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x114257d30>
+  or self.index-key.index > 1024:
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+local-artifact/scanner.py:289: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x11439cb80>
+  or self.index-key.index > 1024:
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+local-artifact/scanner.py:289: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x11439c7c0>
+  or self.index-key.index > 1024:
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+
+
+╭────────────────────────── Tracing Preference Saved ──────────────────────────╮
+│                                                                              │
+│  Info: Tracing has been disabled.                                            │
+│                                                                              │
+│  Your preference has been saved. Future Crew/Flow executions will not        │
+│  collect traces.                                                             │
+│                                                                              │
+│  To enable tracing later, do any one of these:                               │
+│  • Set tracing=True in your Crew/Flow code                                   │
+│  • Set CREWAI_TRACING_ENABLED=true in your project's .env file               │
+│  • Run: crewai traces enable                                                 │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+local-artifact/fields.py:1432: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x114256f20>
+  raise AttributeError(f'{type(self).__name__!r} object has no attribute {item!r}')
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+local-artifact/fields.py:1432: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x114257880>
+  raise AttributeError(f'{type(self).__name__!r} object has no attribute {item!r}')
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+local-artifact/fields.py:1432: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x1142572e0>
+  raise AttributeError(f'{type(self).__name__!r} object has no attribute {item!r}')
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+local-artifact/fields.py:1432: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x114257e20>
+  raise AttributeError(f'{type(self).__name__!r} object has no attribute {item!r}')
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+local-artifact/fields.py:1432: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x114256b60>
+  raise AttributeError(f'{type(self).__name__!r} object has no attribute {item!r}')
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+local-artifact/fields.py:1432: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x114257790>
+  raise AttributeError(f'{type(self).__name__!r} object has no attribute {item!r}')
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+
+
+╭────────────────────────── Tracing Preference Saved ──────────────────────────╮
+│                                                                              │
+│  Info: Tracing has been disabled.                                            │
+│                                                                              │
+│  Your preference has been saved. Future Crew/Flow executions will not        │
+│  collect traces.                                                             │
+│                                                                              │
+│  To enable tracing later, do any one of these:                               │
+│  • Set tracing=True in your Crew/Flow code                                   │
+│  • Set CREWAI_TRACING_ENABLED=true in your project's .env file               │
+│  • Run: crewai traces enable                                                 │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+
+
+╭────────────────────────── Tracing Preference Saved ──────────────────────────╮
+│                                                                              │
+│  Info: Tracing has been disabled.                                            │
+│                                                                              │
+│  Your preference has been saved. Future Crew/Flow executions will not        │
+│  collect traces.                                                             │
+│                                                                              │
+│  To enable tracing later, do any one of these:                               │
+│  • Set tracing=True in your Crew/Flow code                                   │
+│  • Set CREWAI_TRACING_ENABLED=true in your project's .env file               │
+│  • Run: crewai traces enable                                                 │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+/opt/homebrew/Cellar/python@3.13/3.13.5/Frameworks/Python.framework/Versions/3.13/lib/python3.13/threading.py:461: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x114256d40>
+  def __init__(self, value=1):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/homebrew/Cellar/python@3.13/3.13.5/Frameworks/Python.framework/Versions/3.13/lib/python3.13/threading.py:461: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x114257e20>
+  def __init__(self, value=1):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/homebrew/Cellar/python@3.13/3.13.5/Frameworks/Python.framework/Versions/3.13/lib/python3.13/threading.py:461: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x114255e40>
+  def __init__(self, value=1):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/homebrew/Cellar/python@3.13/3.13.5/Frameworks/Python.framework/Versions/3.13/lib/python3.13/threading.py:461: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x11439d5d0>
+  def __init__(self, value=1):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/homebrew/Cellar/python@3.13/3.13.5/Frameworks/Python.framework/Versions/3.13/lib/python3.13/threading.py:461: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x11439d4e0>
+  def __init__(self, value=1):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/homebrew/Cellar/python@3.13/3.13.5/Frameworks/Python.framework/Versions/3.13/lib/python3.13/threading.py:461: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x11439d3f0>
+  def __init__(self, value=1):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/homebrew/Cellar/python@3.13/3.13.5/Frameworks/Python.framework/Versions/3.13/lib/python3.13/threading.py:461: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x11439d8a0>
+  def __init__(self, value=1):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/homebrew/Cellar/python@3.13/3.13.5/Frameworks/Python.framework/Versions/3.13/lib/python3.13/threading.py:461: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x11439d6c0>
+  def __init__(self, value=1):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+
+
+╭────────────────────────── Tracing Preference Saved ──────────────────────────╮
+│                                                                              │
+│  Info: Tracing has been disabled.                                            │
+│                                                                              │
+│  Your preference has been saved. Future Crew/Flow executions will not        │
+│  collect traces.                                                             │
+│                                                                              │
+│  To enable tracing later, do any one of these:                               │
+│  • Set tracing=True in your Crew/Flow code                                   │
+│  • Set CREWAI_TRACING_ENABLED=true in your project's .env file               │
+│  • Run: crewai traces enable                                                 │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+
+
+╭────────────────────────── Tracing Preference Saved ──────────────────────────╮
+│                                                                              │
+│  Info: Tracing has been disabled.                                            │
+│                                                                              │
+│  Your preference has been saved. Future Crew/Flow executions will not        │
+│  collect traces.                                                             │
+│                                                                              │
+│  To enable tracing later, do any one of these:                               │
+│  • Set tracing=True in your Crew/Flow code                                   │
+│  • Set CREWAI_TRACING_ENABLED=true in your project's .env file               │
+│  • Run: crewai traces enable                                                 │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+
+
+local-artifact/text.py:760: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x1142572e0>
+  styles = tuple(style_map[_style_id] for _style_id in sorted(stack))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+local-artifact/text.py:760: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x11439dc60>
+  styles = tuple(style_map[_style_id] for _style_id in sorted(stack))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+local-artifact/text.py:760: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x11439c9a0>
+  styles = tuple(style_map[_style_id] for _style_id in sorted(stack))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+local-artifact/text.py:760: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x114256d40>
+  styles = tuple(style_map[_style_id] for _style_id in sorted(stack))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+local-artifact/text.py:760: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x11439dd50>
+  styles = tuple(style_map[_style_id] for _style_id in sorted(stack))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+local-artifact/text.py:760: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x11439d8a0>
+  styles = tuple(style_map[_style_id] for _style_id in sorted(stack))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+local-artifact/text.py:760: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x11439de40>
+  styles = tuple(style_map[_style_id] for _style_id in sorted(stack))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+local-artifact/text.py:760: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x11439e110>
+  styles = tuple(style_map[_style_id] for _style_id in sorted(stack))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+local-artifact/text.py:760: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x11439e2f0>
+  styles = tuple(style_map[_style_id] for _style_id in sorted(stack))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+╭────────────────────────── Tracing Preference Saved ──────────────────────────╮
+│                                                                              │
+│  Info: Tracing has been disabled.                                            │
+│                                                                              │
+│  Your preference has been saved. Future Crew/Flow executions will not        │
+│  collect traces.                                                             │
+│                                                                              │
+│  To enable tracing later, do any one of these:                               │
+│  • Set tracing=True in your Crew/Flow code                                   │
+│  • Set CREWAI_TRACING_ENABLED=true in your project's .env file               │
+│  • Run: crewai traces enable                                                 │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+
+
+╭────────────────────────── Tracing Preference Saved ──────────────────────────╮
+│                                                                              │
+│  Info: Tracing has been disabled.                                            │
+│                                                                              │
+│  Your preference has been saved. Future Crew/Flow executions will not        │
+│  collect traces.                                                             │
+│                                                                              │
+│  To enable tracing later, do any one of these:                               │
+│  • Set tracing=True in your Crew/Flow code                                   │
+│  • Set CREWAI_TRACING_ENABLED=true in your project's .env file               │
+│  • Run: crewai traces enable                                                 │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+local-artifact/scanner.py:289: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x1142572e0>
+  or self.index-key.index > 1024:
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+local-artifact/scanner.py:289: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x114256d40>
+  or self.index-key.index > 1024:
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+local-artifact/scanner.py:289: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x11439e2f0>
+  or self.index-key.index > 1024:
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+local-artifact/scanner.py:289: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x11439d8a0>
+  or self.index-key.index > 1024:
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+local-artifact/scanner.py:289: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x11439dd50>
+  or self.index-key.index > 1024:
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+
+
+╭────────────────────────── Tracing Preference Saved ──────────────────────────╮
+│                                                                              │
+│  Info: Tracing has been disabled.                                            │
+│                                                                              │
+│  Your preference has been saved. Future Crew/Flow executions will not        │
+│  collect traces.                                                             │
+│                                                                              │
+│  To enable tracing later, do any one of these:                               │
+│  • Set tracing=True in your Crew/Flow code                                   │
+│  • Set CREWAI_TRACING_ENABLED=true in your project's .env file               │
+│  • Run: crewai traces enable                                                 │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+local-artifact/main.py:1003: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x114257880>
+  if hasattr(attribute, '__get__'):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+local-artifact/main.py:1003: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x114257b50>
+  if hasattr(attribute, '__get__'):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+local-artifact/main.py:1003: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x114256f20>
+  if hasattr(attribute, '__get__'):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+local-artifact/main.py:1003: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x114257a60>
+  if hasattr(attribute, '__get__'):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+local-artifact/main.py:1003: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x11439dd50>
+  if hasattr(attribute, '__get__'):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+local-artifact/main.py:1003: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x11439d8a0>
+  if hasattr(attribute, '__get__'):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+
+
+╭────────────────────────── Tracing Preference Saved ──────────────────────────╮
+│                                                                              │
+│  Info: Tracing has been disabled.                                            │
+│                                                                              │
+│  Your preference has been saved. Future Crew/Flow executions will not        │
+│  collect traces.                                                             │
+│                                                                              │
+│  To enable tracing later, do any one of these:                               │
+│  • Set tracing=True in your Crew/Flow code                                   │
+│  • Set CREWAI_TRACING_ENABLED=true in your project's .env file               │
+│  • Run: crewai traces enable                                                 │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+
+
+╭────────────────────────── Tracing Preference Saved ──────────────────────────╮
+│                                                                              │
+│  Info: Tracing has been disabled.                                            │
+│                                                                              │
+│  Your preference has been saved. Future Crew/Flow executions will not        │
+│  collect traces.                                                             │
+│                                                                              │
+│  To enable tracing later, do any one of these:                               │
+│  • Set tracing=True in your Crew/Flow code                                   │
+│  • Set CREWAI_TRACING_ENABLED=true in your project's .env file               │
+│  • Run: crewai traces enable                                                 │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+/opt/homebrew/Cellar/python@3.13/3.13.5/Frameworks/Python.framework/Versions/3.13/lib/python3.13/concurrent/futures/thread.py:156: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x114257a60>
+  self._threads = set()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/homebrew/Cellar/python@3.13/3.13.5/Frameworks/Python.framework/Versions/3.13/lib/python3.13/concurrent/futures/thread.py:156: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x114257880>
+  self._threads = set()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/homebrew/Cellar/python@3.13/3.13.5/Frameworks/Python.framework/Versions/3.13/lib/python3.13/concurrent/futures/thread.py:156: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x11439e200>
+  self._threads = set()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/homebrew/Cellar/python@3.13/3.13.5/Frameworks/Python.framework/Versions/3.13/lib/python3.13/concurrent/futures/thread.py:156: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x11439df30>
+  self._threads = set()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/homebrew/Cellar/python@3.13/3.13.5/Frameworks/Python.framework/Versions/3.13/lib/python3.13/concurrent/futures/thread.py:156: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x114256f20>
+  self._threads = set()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/homebrew/Cellar/python@3.13/3.13.5/Frameworks/Python.framework/Versions/3.13/lib/python3.13/concurrent/futures/thread.py:156: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x11439c7c0>
+  self._threads = set()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/homebrew/Cellar/python@3.13/3.13.5/Frameworks/Python.framework/Versions/3.13/lib/python3.13/concurrent/futures/thread.py:156: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x11439e890>
+  self._threads = set()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/homebrew/Cellar/python@3.13/3.13.5/Frameworks/Python.framework/Versions/3.13/lib/python3.13/concurrent/futures/thread.py:156: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x11439e980>
+  self._threads = set()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+
+
+╭────────────────────────── Tracing Preference Saved ──────────────────────────╮
+│                                                                              │
+│  Info: Tracing has been disabled.                                            │
+│                                                                              │
+│  Your preference has been saved. Future Crew/Flow executions will not        │
+│  collect traces.                                                             │
+│                                                                              │
+│  To enable tracing later, do any one of these:                               │
+│  • Set tracing=True in your Crew/Flow code                                   │
+│  • Set CREWAI_TRACING_ENABLED=true in your project's .env file               │
+│  • Run: crewai traces enable                                                 │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+
+
+╭────────────────────────── Tracing Preference Saved ──────────────────────────╮
+│                                                                              │
+│  Info: Tracing has been disabled.                                            │
+│                                                                              │
+│  Your preference has been saved. Future Crew/Flow executions will not        │
+│  collect traces.                                                             │
+│                                                                              │
+│  To enable tracing later, do any one of these:                               │
+│  • Set tracing=True in your Crew/Flow code                                   │
+│  • Set CREWAI_TRACING_ENABLED=true in your project's .env file               │
+│  • Run: crewai traces enable                                                 │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+
+
+╭────────────────────────── Tracing Preference Saved ──────────────────────────╮
+│                                                                              │
+│  Info: Tracing has been disabled.                                            │
+│                                                                              │
+│  Your preference has been saved. Future Crew/Flow executions will not        │
+│  collect traces.                                                             │
+│                                                                              │
+│  To enable tracing later, do any one of these:                               │
+│  • Set tracing=True in your Crew/Flow code                                   │
+│  • Set CREWAI_TRACING_ENABLED=true in your project's .env file               │
+│  • Run: crewai traces enable                                                 │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+/opt/homebrew/Cellar/python@3.13/3.13.5/Frameworks/Python.framework/Versions/3.13/lib/python3.13/pathlib/_local.py:128: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x114257a60>
+  path = os.fspath(arg)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/homebrew/Cellar/python@3.13/3.13.5/Frameworks/Python.framework/Versions/3.13/lib/python3.13/pathlib/_local.py:128: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x114256f20>
+  path = os.fspath(arg)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/homebrew/Cellar/python@3.13/3.13.5/Frameworks/Python.framework/Versions/3.13/lib/python3.13/pathlib/_local.py:128: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x11439e6b0>
+  path = os.fspath(arg)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/homebrew/Cellar/python@3.13/3.13.5/Frameworks/Python.framework/Versions/3.13/lib/python3.13/pathlib/_local.py:128: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x11439ec50>
+  path = os.fspath(arg)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/homebrew/Cellar/python@3.13/3.13.5/Frameworks/Python.framework/Versions/3.13/lib/python3.13/pathlib/_local.py:128: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x114257880>
+  path = os.fspath(arg)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/homebrew/Cellar/python@3.13/3.13.5/Frameworks/Python.framework/Versions/3.13/lib/python3.13/pathlib/_local.py:128: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x11439ee30>
+  path = os.fspath(arg)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/homebrew/Cellar/python@3.13/3.13.5/Frameworks/Python.framework/Versions/3.13/lib/python3.13/pathlib/_local.py:128: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x11439df30>
+  path = os.fspath(arg)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/homebrew/Cellar/python@3.13/3.13.5/Frameworks/Python.framework/Versions/3.13/lib/python3.13/pathlib/_local.py:128: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x11439ea70>
+  path = os.fspath(arg)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/homebrew/Cellar/python@3.13/3.13.5/Frameworks/Python.framework/Versions/3.13/lib/python3.13/pathlib/_local.py:128: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x11439e200>
+  path = os.fspath(arg)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/homebrew/Cellar/python@3.13/3.13.5/Frameworks/Python.framework/Versions/3.13/lib/python3.13/pathlib/_local.py:128: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x11439f010>
+  path = os.fspath(arg)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/homebrew/Cellar/python@3.13/3.13.5/Frameworks/Python.framework/Versions/3.13/lib/python3.13/pathlib/_local.py:128: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x11439ef20>
+  path = os.fspath(arg)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/homebrew/Cellar/python@3.13/3.13.5/Frameworks/Python.framework/Versions/3.13/lib/python3.13/pathlib/_local.py:128: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x11439f100>
+  path = os.fspath(arg)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+
+
+╭────────────────────────── Tracing Preference Saved ──────────────────────────╮
+│                                                                              │
+│  Info: Tracing has been disabled.                                            │
+│                                                                              │
+│  Your preference has been saved. Future Crew/Flow executions will not        │
+│  collect traces.                                                             │
+│                                                                              │
+│  To enable tracing later, do any one of these:                               │
+│  • Set tracing=True in your Crew/Flow code                                   │
+│  • Set CREWAI_TRACING_ENABLED=true in your project's .env file               │
+│  • Run: crewai traces enable                                                 │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+
+
+╭────────────────────────── Tracing Preference Saved ──────────────────────────╮
+│                                                                              │
+│  Info: Tracing has been disabled.                                            │
+│                                                                              │
+│  Your preference has been saved. Future Crew/Flow executions will not        │
+│  collect traces.                                                             │
+│                                                                              │
+│  To enable tracing later, do any one of these:                               │
+│  • Set tracing=True in your Crew/Flow code                                   │
+│  • Set CREWAI_TRACING_ENABLED=true in your project's .env file               │
+│  • Run: crewai traces enable                                                 │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+[planner] Sales_Marketing plan parse returned <class 'list'> instead of dict. Using fallback. Content: []...
+local-artifact/error.py:6: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x114256f20>
+  def __init__(self, name, index, line, column, buffer, pointer):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+local-artifact/error.py:6: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x114257a60>
+  def __init__(self, name, index, line, column, buffer, pointer):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+local-artifact/error.py:6: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x11439f100>
+  def __init__(self, name, index, line, column, buffer, pointer):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+local-artifact/error.py:6: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x11439f010>
+  def __init__(self, name, index, line, column, buffer, pointer):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+local-artifact/error.py:6: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x114257880>
+  def __init__(self, name, index, line, column, buffer, pointer):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+local-artifact/error.py:6: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x11439ea70>
+  def __init__(self, name, index, line, column, buffer, pointer):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+
+
+╭────────────────────────── Tracing Preference Saved ──────────────────────────╮
+│                                                                              │
+│  Info: Tracing has been disabled.                                            │
+│                                                                              │
+│  Your preference has been saved. Future Crew/Flow executions will not        │
+│  collect traces.                                                             │
+│                                                                              │
+│  To enable tracing later, do any one of these:                               │
+│  • Set tracing=True in your Crew/Flow code                                   │
+│  • Set CREWAI_TRACING_ENABLED=true in your project's .env file               │
+│  • Run: crewai traces enable                                                 │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+local-artifact/flow.py:2622: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x11439d8a0>
+  async def _execute_method(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+local-artifact/flow.py:2622: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x11439e2f0>
+  async def _execute_method(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+local-artifact/flow.py:2622: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x11439dd50>
+  async def _execute_method(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+local-artifact/flow.py:2622: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x11439f100>
+  async def _execute_method(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+local-artifact/flow.py:2622: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x11439e3e0>
+  async def _execute_method(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+local-artifact/flow.py:2622: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x11439e200>
+  async def _execute_method(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+
+
+╭────────────────────────── Tracing Preference Saved ──────────────────────────╮
+│                                                                              │
+│  Info: Tracing has been disabled.                                            │
+│                                                                              │
+│  Your preference has been saved. Future Crew/Flow executions will not        │
+│  collect traces.                                                             │
+│                                                                              │
+│  To enable tracing later, do any one of these:                               │
+│  • Set tracing=True in your Crew/Flow code                                   │
+│  • Set CREWAI_TRACING_ENABLED=true in your project's .env file               │
+│  • Run: crewai traces enable                                                 │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+
+
+╭────────────────────────── Tracing Preference Saved ──────────────────────────╮
+│                                                                              │
+│  Info: Tracing has been disabled.                                            │
+│                                                                              │
+│  Your preference has been saved. Future Crew/Flow executions will not        │
+│  collect traces.                                                             │
+│                                                                              │
+│  To enable tracing later, do any one of these:                               │
+│  • Set tracing=True in your Crew/Flow code                                   │
+│  • Set CREWAI_TRACING_ENABLED=true in your project's .env file               │
+│  • Run: crewai traces enable                                                 │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+/opt/homebrew/Cellar/python@3.13/3.13.5/Frameworks/Python.framework/Versions/3.13/lib/python3.13/concurrent/futures/thread.py:156: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x11439e6b0>
+  self._threads = set()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/homebrew/Cellar/python@3.13/3.13.5/Frameworks/Python.framework/Versions/3.13/lib/python3.13/concurrent/futures/thread.py:156: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x11439f100>
+  self._threads = set()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/homebrew/Cellar/python@3.13/3.13.5/Frameworks/Python.framework/Versions/3.13/lib/python3.13/concurrent/futures/thread.py:156: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x11439ee30>
+  self._threads = set()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/homebrew/Cellar/python@3.13/3.13.5/Frameworks/Python.framework/Versions/3.13/lib/python3.13/concurrent/futures/thread.py:156: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x11439e2f0>
+  self._threads = set()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/homebrew/Cellar/python@3.13/3.13.5/Frameworks/Python.framework/Versions/3.13/lib/python3.13/concurrent/futures/thread.py:156: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x11439f970>
+  self._threads = set()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/homebrew/Cellar/python@3.13/3.13.5/Frameworks/Python.framework/Versions/3.13/lib/python3.13/concurrent/futures/thread.py:156: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x11439fb50>
+  self._threads = set()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/homebrew/Cellar/python@3.13/3.13.5/Frameworks/Python.framework/Versions/3.13/lib/python3.13/concurrent/futures/thread.py:156: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x11439fc40>
+  self._threads = set()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/homebrew/Cellar/python@3.13/3.13.5/Frameworks/Python.framework/Versions/3.13/lib/python3.13/concurrent/futures/thread.py:156: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x11439fd30>
+  self._threads = set()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+
+
+╭────────────────────────── Tracing Preference Saved ──────────────────────────╮
+│                                                                              │
+│  Info: Tracing has been disabled.                                            │
+│                                                                              │
+│  Your preference has been saved. Future Crew/Flow executions will not        │
+│  collect traces.                                                             │
+│                                                                              │
+│  To enable tracing later, do any one of these:                               │
+│  • Set tracing=True in your Crew/Flow code                                   │
+│  • Set CREWAI_TRACING_ENABLED=true in your project's .env file               │
+│  • Run: crewai traces enable                                                 │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+
+
+╭────────────────────────── Tracing Preference Saved ──────────────────────────╮
+│                                                                              │
+│  Info: Tracing has been disabled.                                            │
+│                                                                              │
+│  Your preference has been saved. Future Crew/Flow executions will not        │
+│  collect traces.                                                             │
+│                                                                              │
+│  To enable tracing later, do any one of these:                               │
+│  • Set tracing=True in your Crew/Flow code                                   │
+│  • Set CREWAI_TRACING_ENABLED=true in your project's .env file               │
+│  • Run: crewai traces enable                                                 │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+
+
+local-artifact/text.py:760: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x11439fc40>
+  styles = tuple(style_map[_style_id] for _style_id in sorted(stack))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+local-artifact/text.py:760: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x11439fe20>
+  styles = tuple(style_map[_style_id] for _style_id in sorted(stack))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+local-artifact/text.py:760: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x11439f880>
+  styles = tuple(style_map[_style_id] for _style_id in sorted(stack))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+local-artifact/text.py:760: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x11439fd30>
+  styles = tuple(style_map[_style_id] for _style_id in sorted(stack))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+local-artifact/text.py:760: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x11439ee30>
+  styles = tuple(style_map[_style_id] for _style_id in sorted(stack))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+local-artifact/text.py:760: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x11439e6b0>
+  styles = tuple(style_map[_style_id] for _style_id in sorted(stack))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+local-artifact/text.py:760: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x11439ff10>
+  styles = tuple(style_map[_style_id] for _style_id in sorted(stack))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+local-artifact/text.py:760: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x1144cc040>
+  styles = tuple(style_map[_style_id] for _style_id in sorted(stack))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+local-artifact/text.py:760: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x1144cc400>
+  styles = tuple(style_map[_style_id] for _style_id in sorted(stack))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+local-artifact/text.py:760: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x1144cc5e0>
+  styles = tuple(style_map[_style_id] for _style_id in sorted(stack))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+╭────────────────────────── Tracing Preference Saved ──────────────────────────╮
+│                                                                              │
+│  Info: Tracing has been disabled.                                            │
+│                                                                              │
+│  Your preference has been saved. Future Crew/Flow executions will not        │
+│  collect traces.                                                             │
+│                                                                              │
+│  To enable tracing later, do any one of these:                               │
+│  • Set tracing=True in your Crew/Flow code                                   │
+│  • Set CREWAI_TRACING_ENABLED=true in your project's .env file               │
+│  • Run: crewai traces enable                                                 │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+
+
+╭────────────────────────── Tracing Preference Saved ──────────────────────────╮
+│                                                                              │
+│  Info: Tracing has been disabled.                                            │
+│                                                                              │
+│  Your preference has been saved. Future Crew/Flow executions will not        │
+│  collect traces.                                                             │
+│                                                                              │
+│  To enable tracing later, do any one of these:                               │
+│  • Set tracing=True in your Crew/Flow code                                   │
+│  • Set CREWAI_TRACING_ENABLED=true in your project's .env file               │
+│  • Run: crewai traces enable                                                 │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+
+
+╭────────────────────────── Tracing Preference Saved ──────────────────────────╮
+│                                                                              │
+│  Info: Tracing has been disabled.                                            │
+│                                                                              │
+│  Your preference has been saved. Future Crew/Flow executions will not        │
+│  collect traces.                                                             │
+│                                                                              │
+│  To enable tracing later, do any one of these:                               │
+│  • Set tracing=True in your Crew/Flow code                                   │
+│  • Set CREWAI_TRACING_ENABLED=true in your project's .env file               │
+│  • Run: crewai traces enable                                                 │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+local-artifact/_generate_schema.py:982: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x11439fe20>
+  args = tuple(self._resolve_forward_ref(a) if isinstance(a, ForwardRef) else a for a in args)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+local-artifact/_generate_schema.py:982: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x11439e6b0>
+  args = tuple(self._resolve_forward_ref(a) if isinstance(a, ForwardRef) else a for a in args)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+local-artifact/_generate_schema.py:982: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x11439f880>
+  args = tuple(self._resolve_forward_ref(a) if isinstance(a, ForwardRef) else a for a in args)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+local-artifact/_generate_schema.py:982: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x11439ee30>
+  args = tuple(self._resolve_forward_ref(a) if isinstance(a, ForwardRef) else a for a in args)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+local-artifact/_generate_schema.py:982: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x1144cc310>
+  args = tuple(self._resolve_forward_ref(a) if isinstance(a, ForwardRef) else a for a in args)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+local-artifact/_generate_schema.py:982: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x1144cc5e0>
+  args = tuple(self._resolve_forward_ref(a) if isinstance(a, ForwardRef) else a for a in args)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+local-artifact/_generate_schema.py:982: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x11439fd30>
+  args = tuple(self._resolve_forward_ref(a) if isinstance(a, ForwardRef) else a for a in args)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+local-artifact/_generate_schema.py:982: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x1144cc040>
+  args = tuple(self._resolve_forward_ref(a) if isinstance(a, ForwardRef) else a for a in args)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+local-artifact/_generate_schema.py:982: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x1144cc9a0>
+  args = tuple(self._resolve_forward_ref(a) if isinstance(a, ForwardRef) else a for a in args)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+local-artifact/_generate_schema.py:982: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x1144cca90>
+  args = tuple(self._resolve_forward_ref(a) if isinstance(a, ForwardRef) else a for a in args)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+
+
+╭────────────────────────── Tracing Preference Saved ──────────────────────────╮
+│                                                                              │
+│  Info: Tracing has been disabled.                                            │
+│                                                                              │
+│  Your preference has been saved. Future Crew/Flow executions will not        │
+│  collect traces.                                                             │
+│                                                                              │
+│  To enable tracing later, do any one of these:                               │
+│  • Set tracing=True in your Crew/Flow code                                   │
+│  • Set CREWAI_TRACING_ENABLED=true in your project's .env file               │
+│  • Run: crewai traces enable                                                 │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+local-artifact/error.py:6: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x11439e6b0>
+  def __init__(self, name, index, line, column, buffer, pointer):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+local-artifact/error.py:6: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x11439ee30>
+  def __init__(self, name, index, line, column, buffer, pointer):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+----------------------------------------------------------------------
+Ran 84 tests in 13.720s
+
+OK (skipped=2)

@@ -1,0 +1,23 @@
+[
+  {
+    "user": "Jules",
+    "text": "I\u2019m trying a five-minute walk after lunch to see if I\u2019m any less of a potato at 2.",
+    "ts": "2026-11-23T14:03:00",
+    "date": "2026-11-23",
+    "thread_id": "slack_dm_jules_ren_2026-11-23T14:03:00"
+  },
+  {
+    "user": "Ren",
+    "text": "Give your sleepiness a score out of five at 2 each day. I\u2019d try three days with the walk and three without, just to see if there\u2019s a pattern.",
+    "ts": "2026-11-23T14:04:00",
+    "date": "2026-11-23",
+    "thread_id": "slack_dm_jules_ren_2026-11-23T14:03:00"
+  },
+  {
+    "user": "Jules",
+    "text": "Deal. Five is \u2018I could nap in this chair.\u2019 Today\u2019s a five.",
+    "ts": "2026-11-23T14:06:00",
+    "date": "2026-11-23",
+    "thread_id": "slack_dm_jules_ren_2026-11-23T14:03:00"
+  }
+]

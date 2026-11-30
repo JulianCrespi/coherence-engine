@@ -1,0 +1,23 @@
+[
+  {
+    "user": "Teo",
+    "text": "I\u2019ve got one slice of lemon cake left. Looking forward to eating it on the balcony. You?",
+    "ts": "2026-11-16T17:30:00",
+    "date": "2026-11-16",
+    "thread_id": "slack_dm_jules_teo_2026-11-16T17:30:00"
+  },
+  {
+    "user": "Jules",
+    "text": "I\u2019m trying a different route on my evening walk. There\u2019s a side street with a ton of jasmine, and I want to see where it comes out.",
+    "ts": "2026-11-16T17:32:00",
+    "date": "2026-11-16",
+    "thread_id": "slack_dm_jules_teo_2026-11-16T17:30:00"
+  },
+  {
+    "user": "Teo",
+    "text": "That sounds lovely. If the cake makes it past the kitchen, I\u2019ll call that a win.",
+    "ts": "2026-11-16T17:34:00",
+    "date": "2026-11-16",
+    "thread_id": "slack_dm_jules_teo_2026-11-16T17:30:00"
+  }
+]

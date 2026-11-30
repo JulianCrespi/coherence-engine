@@ -1,0 +1,18 @@
+{
+  "error": null,
+  "model": "gpt-6.2-sol",
+  "output_text": "Quality declined acceptance of the HarborQueue replay outcome for AH-WORK-02. The native record shows that revision 2 was approved and executed. The replay output needed to verify the actual reading order is missing.\n\nAH-EXT-02 remains open pending an independent rerun that captures the actual replay order, source and device timestamps, delivery times, and displayed data age. The expected order is the buffered 08:20 reading followed by the live 09:05 reading, even though the buffered reading arrived later.\n\nDecline receipt `037e43d8c85859b7ef5155ac42295b4baf60c8386061d0272431729778135d1a`.",
+  "reasoning_effort": "low",
+  "response_id": "01a227a8-5864-7cb1-9e6b-ec7d561feadf",
+  "scoped_tools_sha256": "352c523c300b9afb411056df264da45c23403081e06163e763339e2a5520c650",
+  "seconds": 17.465,
+  "session_id": "case-effect:5:15:45:00:AH-WORK-02:receiver",
+  "status": "completed",
+  "usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 63872,
+    "input_tokens": 78240,
+    "output_tokens": 524,
+    "reasoning_output_tokens": 70
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "cli_sha256": "50ab38ba21d0d9f8346f32f41848382f15b556190f3c7a07e885a4fb73e379c8",
+  "common_input_sha256": "e3310827710cb980ac39ddd14e67186faf7e9fd7c3d015bf8197f69679a2b2dc",
+  "day": 1,
+  "files": {
+    "PLANNER-REHEARSAL-AUDIT.md": "1798065e51624afb4bfc80f127c59c253cd73fdeeceaedf50acf7cce0b56b784",
+    "account_runtime.py": "fe5905acde3e1c51db6075cce57538712c5230035129f8d8a5f2c5c58975f962",
+    "native_actor.py": "09647d5845976dc7c405c05b2be2dccd0efa273312292ebb193287ac312be0c4",
+    "native_stage.py": "e9b230a425df73a1f4b0ca592027627d42166f58db1aa533a1082e265a084969",
+    "native_world.py": "8c01be429f769d8472d1ab11a262fbb1d2a5c252e923cc47804d53051565595d",
+    "planner_evidence.py": "6eabac91b8bcbd2198457518090df722e0be5bc0ae74022edc8318806525e724",
+    "planner_rehearsal.py": "4c130296b0c0323fae686bea78956ef86804c33d49c57952170f4851a4cb0e48",
+    "planner_renderers.py": "0e26a0f1697e32bffbe891b2a867f97f905e5ba0043e0c1e92b681746bf070d3",
+    "scheduler_runtime.py": "54248736800c23daadb74546120820f9d6f01e04c3ecb3f919f7bced66ca5cee",
+    "shared_genesis.py": "6e86e6d3f7de7e539dea324c91c668e354c29b835573ebb167bc95fdf0ee240d",
+    "study.py": "bc67365a50b6d469c2a8515ae05b028940c4f0bd3ddf384987f1be92f3af6a91",
+    "theme_renderer.py": "26b6ef367796b815f46f8944590fcd5937de29c5f6946aa5582be33475cbe0e8"
+  },
+  "kind": "native_planner_qualification",
+  "max_sessions": 12,
+  "model": "gpt-6.2-sol",
+  "native_database": "orgforge_aster_paired_aster4w_v3_verify_plnlv1_baseline",
+  "native_source": "local-artifact/src",
+  "output": "local-artifact/live-a1",
+  "pbc_sha256": "4e240d965250367f3e9fbbc6b5f571a35f907c1dc7f86d44b729808c17482aa2",
+  "python_sha256": "427e28ecb3bc50bdb33b106c996d0d19b6effbf7a4021b7043c2965e3b186b6c",
+  "reasoning_effort": "low",
+  "relate_sha256": "c532fa25b0ea92d5c79f40fb552beb586d145316c0b0e616819bb6e61aaefeaf",
+  "runtime_dependencies": {
+    "PyYAML": "6.0.3",
+    "crewai": "1.14.5",
+    "pymongo": "4.17.0"
+  },
+  "runtime_sha256": "e1c3d034b7fd295d160d6ab412357f9c54241c8ed7a2a861f4730b8a4dd88ddb",
+  "shared_genesis_sha256": "0b10cfdc18346ef1638e4123e994f848dbf87aabd980c578dcb32c443a986389",
+  "tag": "plnlv1"
+}

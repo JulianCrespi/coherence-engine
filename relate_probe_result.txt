@@ -1,0 +1,6 @@
+relate-db 1.2.0, Python 3.14.4, Darwin arm64
+Seed contains two paths. The delivery query returns one.
+Exit before commit {"day_1": [{"evidence": "V1", "hours": 48, "owner": "operator", "process": "notify"}], "day_10": [{"evidence": "V1", "hours": 48, "owner": "operator", "process": "notify"}], "other_scope": [], "outbox": []}
+Exit after commit {"day_1": [{"evidence": "V1", "hours": 48, "owner": "operator", "process": "notify"}], "day_10": [{"evidence": "V2", "hours": 24, "owner": "operator", "process": "notify"}], "other_scope": [], "outbox": [{"id": "amendment-notice", "status": "pending"}]}
+PASS. One scoped query and two process-exit boundaries passed.
+Untested: principal authentication, policy revocation, power loss, message delivery, duplicate effects, and agent decisions.

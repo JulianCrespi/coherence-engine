@@ -1,0 +1,25 @@
+Content-Type: multipart/alternative;
+ boundary="orgforge-acf2b01a6fc80506e3effc57b67160ef74c3cd89"
+MIME-Version: 1.0
+From: Teo <teo@asterharbor.example>
+To: Elena <elena.varela@flintpier.example>
+Subject: Re: Feature request for refrigerated terminal operations
+Date: 2026-11-25T17:30:00
+X-OrgForge-Direction: outbound
+
+--orgforge-acf2b01a6fc80506e3effc57b67160ef74c3cd89
+Content-Type: text/plain; charset="utf-8"
+MIME-Version: 1.0
+Content-Transfer-Encoding: base64
+
+SGkgRWxlbmEsCgpUaGFua3MgZm9yIHJlYWNoaW5nIG91dC4gSSB1bmRlcnN0YW5kIEZsaW50IFBp
+ZXIgaXMgbG9va2luZyBmb3IgYSBzaGlmdCBoYW5kb3ZlciBzdW1tYXJ5IHRoYXQgc2hvd3Mgd2hp
+Y2ggdGVtcGVyYXR1cmUgZXhjdXJzaW9ucyBhcmUgc3RpbGwgb3BlbiBhbmQgaG93IGxvbmcgZWFj
+aCBoYXMgYmVlbiBvcGVuLgoKSeKAmWxsIGZvbGxvdyB1cCB0aHJvdWdoIG91ciByZWd1bGFyIGFj
+Y291bnQgcHJvY2Vzcy4gSeKAmWxsIGNoZWNrIHdpdGggUHJvZHVjdCB0byBzZWUgd2hldGhlciBU
+aWRlZ2xhc3Mgb2ZmZXJzIGEgc2ltaWxhciB2aWV3IHRvZGF5IGFuZCBzaGFyZSB5b3VyIHJlcXVl
+c3QgZm9yIGNvbnNpZGVyYXRpb24gaW4gZnV0dXJlIGRldmVsb3BtZW50LiBJ4oCZbGwgZ2V0IGJh
+Y2sgdG8geW91IHdpdGggd2hhdOKAmXMgYXZhaWxhYmxlIHRvZGF5IGFuZCBhbnkgbmV4dCBzdGVw
+cyBmcm9tIFByb2R1Y3QuCgpCZXN0LApUZW8=
+
+--orgforge-acf2b01a6fc80506e3effc57b67160ef74c3cd89--

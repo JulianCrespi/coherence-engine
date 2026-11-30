@@ -1,0 +1,265 @@
+{
+  "generation": "20261129T011504494908Z-bf225526",
+  "work_components": [
+    471,
+    8,
+    3,
+    3,
+    2,
+    2
+  ],
+  "remaining_by_type": {
+    "CRMTouchpoint": 16,
+    "ConfluencePage": 2,
+    "DatabaseEmailRecord": 7,
+    "ExternalParty": 9,
+    "Organization": 1
+  },
+  "remaining": [
+    {
+      "id": "observation:record:salesforce/opportunities/OPP-1001.json:d90475c3f0b9fa1f",
+      "kind": "CRMTouchpoint",
+      "name": "{\"sender\":\"Teo\",\"subject\":\"Re: Could we get a daily cold storage exception report?\",\"timestamp\":\"2026-11-03T15:09:20.926418\"}",
+      "day": 2,
+      "recorded_at": "2026-11-03T15:09:20.926418"
+    },
+    {
+      "id": "observation:record:salesforce/opportunities/OPP-1001.json:cc50b6db0e600c18",
+      "kind": "CRMTouchpoint",
+      "name": "{\"embed_id\":\"sales_email_SALES-101_4\",\"sender\":\"Ava\",\"subject\":\"Tideglass renewal follow-up on reading freshness\",\"timestamp\":\"202",
+      "day": 4,
+      "recorded_at": "2026-11-05T09:57:49"
+    },
+    {
+      "id": "observation:record:salesforce/opportunities/OPP-1001.json:1a224b9f2609e815",
+      "kind": "CRMTouchpoint",
+      "name": "{\"embed_id\":\"reply_customer_devika_4\",\"sender\":\"Teo\",\"subject\":\"Re: Scheduled temperature reports for shift handoffs\",\"timestamp\":",
+      "day": 5,
+      "recorded_at": "2026-11-06T12:35:12.042135"
+    },
+    {
+      "id": "observation:record:salesforce/opportunities/OPP-1001.json:c4fb677c9971cdfb",
+      "kind": "CRMTouchpoint",
+      "name": "{\"embed_id\":\"reply_customer_orchard_span_produce_4\",\"sender\":\"Teo\",\"subject\":\"Re: Re: Re: Scheduled temperature reports for shift ",
+      "day": 5,
+      "recorded_at": "2026-11-06T12:59:12.042135"
+    },
+    {
+      "id": "observation:record:salesforce/opportunities/OPP-1001.json:8dd1ad67a99d77ce",
+      "kind": "CRMTouchpoint",
+      "name": "{\"embed_id\":\"reply_customer_devika_5\",\"sender\":\"Teo\",\"subject\":\"Re: Could we export temperature readings by room and shift?\",\"time",
+      "day": 6,
+      "recorded_at": "2026-11-09T11:14:00"
+    },
+    {
+      "id": "observation:record:salesforce/opportunities/OPP-1001.json:7db5242c401eb597",
+      "kind": "CRMTouchpoint",
+      "name": "{\"embed_id\":\"reply_customer_devika_6\",\"sender\":\"Teo\",\"subject\":\"Re: Request for a daily cold storage alert summary\",\"timestamp\":\"2",
+      "day": 7,
+      "recorded_at": "2026-11-10T09:57:00"
+    },
+    {
+      "id": "observation:record:salesforce/opportunities/OPP-1001.json:c6e257d455ffec92",
+      "kind": "CRMTouchpoint",
+      "name": "{\"embed_id\":\"reply_customer_orchard_span_produce_6\",\"sender\":\"Teo\",\"subject\":\"Re: Re: Re: Request for a daily cold storage alert s",
+      "day": 7,
+      "recorded_at": "2026-11-10T10:21:00"
+    },
+    {
+      "id": "observation:record:salesforce/opportunities/OPP-1001.json:c8e4c1382dcc073e",
+      "kind": "CRMTouchpoint",
+      "name": "{\"embed_id\":\"reply_customer_devika_9\",\"sender\":\"Teo\",\"subject\":\"Re: Request for shift-level temperature alert exports\",\"timestamp\"",
+      "day": 11,
+      "recorded_at": "2026-11-16T09:21:00"
+    },
+    {
+      "id": "observation:record:salesforce/opportunities/OPP-1001.json:4fa25b6bbf0675b0",
+      "kind": "CRMTouchpoint",
+      "name": "{\"embed_id\":\"reply_customer_orchard_span_produce_9\",\"sender\":\"Teo\",\"subject\":\"Re: Re: Re: Request for shift-level temperature aler",
+      "day": 11,
+      "recorded_at": "2026-11-16T09:45:00"
+    },
+    {
+      "id": "observation:record:salesforce/opportunities/OPP-1001.json:52c42db6d02cf6d2",
+      "kind": "CRMTouchpoint",
+      "name": "{\"embed_id\":\"reply_customer_devika_10\",\"sender\":\"Teo\",\"subject\":\"Re: Feature request for cold room alert reminders\",\"timestamp\":\"2",
+      "day": 11,
+      "recorded_at": "2026-11-16T16:23:08.239640"
+    },
+    {
+      "id": "observation:record:salesforce/opportunities/OPP-1001.json:ca47c6c585481830",
+      "kind": "CRMTouchpoint",
+      "name": "{\"embed_id\":\"reply_customer_orchard_span_produce_10\",\"sender\":\"Teo\",\"subject\":\"Re: Re: Re: Feature request for cold room alert rem",
+      "day": 11,
+      "recorded_at": "2026-11-16T16:47:08.239640"
+    },
+    {
+      "id": "observation:record:salesforce/opportunities/OPP-1001.json:6e6aed8a3d8dfffc",
+      "kind": "CRMTouchpoint",
+      "name": "{\"embed_id\":\"reply_customer_orchard_span_produce_13\",\"sender\":\"Teo\",\"subject\":\"Re: Re: Re: Re: Re: Feature request for cold room a",
+      "day": 14,
+      "recorded_at": "2026-11-19T14:46:00"
+    },
+    {
+      "id": "observation:record:salesforce/opportunities/OPP-1001.json:c068ccb996bd3995",
+      "kind": "CRMTouchpoint",
+      "name": "{\"embed_id\":\"reply_customer_devika_14\",\"sender\":\"Teo\",\"subject\":\"Re: Temperature alerts that identify the cold room\",\"timestamp\":\"",
+      "day": 16,
+      "recorded_at": "2026-11-23T13:48:26.413292"
+    },
+    {
+      "id": "observation:record:salesforce/opportunities/OPP-1001.json:b5a855f9c4dc2e1c",
+      "kind": "CRMTouchpoint",
+      "name": "{\"embed_id\":\"reply_customer_devika_16\",\"sender\":\"Teo\",\"subject\":\"Re: Request for a daily temperature excursion report\",\"timestamp\"",
+      "day": 18,
+      "recorded_at": "2026-11-25T13:39:52.959840"
+    },
+    {
+      "id": "observation:record:salesforce/opportunities/OPP-1001.json:06f8921ece127ad7",
+      "kind": "CRMTouchpoint",
+      "name": "{\"embed_id\":\"reply_customer_devika_19\",\"sender\":\"Teo\",\"subject\":\"Re: Alert when a cold-room reading goes missing\",\"timestamp\":\"202",
+      "day": 21,
+      "recorded_at": "2026-11-30T09:43:00"
+    },
+    {
+      "id": "observation:record:salesforce/opportunities/OPP-1001.json:f2bb77e19c4756c6",
+      "kind": "CRMTouchpoint",
+      "name": "{\"embed_id\":\"reply_customer_orchard_span_produce_20\",\"sender\":\"Teo\",\"subject\":\"Re: Re: Re: Alert when a cold-room reading goes mis",
+      "day": 21,
+      "recorded_at": "2026-11-30T10:48:51.383915"
+    },
+    {
+      "id": "record:confluence/retros/CONF-RETRO-001.md",
+      "kind": "ConfluencePage",
+      "name": "CONF-RETRO-001 | Sprint #1 Retrospective",
+      "day": 0,
+      "recorded_at": null
+    },
+    {
+      "id": "record:confluence/retros/CONF-RETRO-002.md",
+      "kind": "ConfluencePage",
+      "name": "CONF-RETRO-002 \u00b7 Sprint #2 Retrospective",
+      "day": 0,
+      "recorded_at": null
+    },
+    {
+      "id": "mail-row:reply_customer_devika_4",
+      "kind": "DatabaseEmailRecord",
+      "name": "Re: Scheduled temperature reports for shift handoffs",
+      "day": 5,
+      "recorded_at": "2026-11-06T12:35:12.042135"
+    },
+    {
+      "id": "mail-row:reply_customer_devika_6",
+      "kind": "DatabaseEmailRecord",
+      "name": "Re: Request for a daily cold storage alert summary",
+      "day": 7,
+      "recorded_at": "2026-11-10T09:57:00"
+    },
+    {
+      "id": "mail-row:ack_vendor_maren_8",
+      "kind": "DatabaseEmailRecord",
+      "name": "Re: Device timestamp mapping and offline receipt validation",
+      "day": 8,
+      "recorded_at": "2026-11-11T09:00:00"
+    },
+    {
+      "id": "mail-row:reply_customer_devika_9",
+      "kind": "DatabaseEmailRecord",
+      "name": "Re: Request for shift-level temperature alert exports",
+      "day": 11,
+      "recorded_at": "2026-11-16T09:21:00"
+    },
+    {
+      "id": "mail-row:reply_customer_devika_10",
+      "kind": "DatabaseEmailRecord",
+      "name": "Re: Feature request for cold room alert reminders",
+      "day": 11,
+      "recorded_at": "2026-11-16T16:23:08.239640"
+    },
+    {
+      "id": "mail-row:ack_vendor_maren_14",
+      "kind": "DatabaseEmailRecord",
+      "name": "Re: Device timestamp mapping and offline receipt validation",
+      "day": 14,
+      "recorded_at": "2026-11-19T09:15:00"
+    },
+    {
+      "id": "mail-row:ack_vendor_maren_20",
+      "kind": "DatabaseEmailRecord",
+      "name": "Re: HarborQueue replay ordering after depot or terminal reconnects",
+      "day": 20,
+      "recorded_at": "2026-11-27T09:15:00"
+    },
+    {
+      "id": "person:Marta Ellison",
+      "kind": "ExternalParty",
+      "name": "Marta Ellison",
+      "day": 1,
+      "recorded_at": null
+    },
+    {
+      "id": "party:github",
+      "kind": "ExternalParty",
+      "name": "GitHub",
+      "day": 0,
+      "recorded_at": null
+    },
+    {
+      "id": "party:github actions",
+      "kind": "ExternalParty",
+      "name": "GitHub Actions",
+      "day": 0,
+      "recorded_at": null
+    },
+    {
+      "id": "party:pagerduty",
+      "kind": "ExternalParty",
+      "name": "PagerDuty",
+      "day": 0,
+      "recorded_at": null
+    },
+    {
+      "id": "party:aws cost explorer",
+      "kind": "ExternalParty",
+      "name": "AWS Cost Explorer",
+      "day": 0,
+      "recorded_at": null
+    },
+    {
+      "id": "party:datadog",
+      "kind": "ExternalParty",
+      "name": "Datadog",
+      "day": 0,
+      "recorded_at": null
+    },
+    {
+      "id": "party:devika",
+      "kind": "ExternalParty",
+      "name": "Devika",
+      "day": 0,
+      "recorded_at": null
+    },
+    {
+      "id": "party:elias",
+      "kind": "ExternalParty",
+      "name": "Elias",
+      "day": 0,
+      "recorded_at": null
+    },
+    {
+      "id": "party:maren",
+      "kind": "ExternalParty",
+      "name": "Maren",
+      "day": 0,
+      "recorded_at": null
+    },
+    {
+      "id": "organization:aster-harbor",
+      "kind": "Organization",
+      "name": "Aster Harbor Instruments",
+      "day": 0,
+      "recorded_at": null
+    }
+  ]
+}

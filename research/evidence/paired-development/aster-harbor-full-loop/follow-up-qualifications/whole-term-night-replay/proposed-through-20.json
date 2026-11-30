@@ -1,0 +1,25 @@
+{
+  "scope": "isolated policy replay with zero model calls",
+  "through": 20,
+  "count": 72,
+  "changes": [
+    {
+      "day": 16,
+      "work": "AH-WORK-03",
+      "model_response_id": "01a224ff-8912-7792-b761-ac7502ecf139",
+      "recorded": "denied",
+      "replay": "candidate",
+      "reason": "The engineering records use \u201ctime\u201d for two different events in a reading\u2019s history. A buffered reading can arrive recently even when the device recorded it much earlier.",
+      "raw_term": "time"
+    },
+    {
+      "day": 17,
+      "work": "AH-WORK-03",
+      "model_response_id": "01a22506-771e-7c21-9881-be5792c4e0ed",
+      "recorded": "denied",
+      "replay": "candidate",
+      "reason": "The engineering records use \u201ctime\u201d for two events in a reading\u2019s history. Delivery time denotes arrival, and device time denotes when the device recorded the reading.",
+      "raw_term": "time"
+    }
+  ]
+}

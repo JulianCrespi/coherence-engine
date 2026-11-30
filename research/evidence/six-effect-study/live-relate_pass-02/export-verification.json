@@ -1,0 +1,168 @@
+{
+  "arm": "relate_pass",
+  "checks": {
+    "confluence": {
+      "database": 53,
+      "database_only": [],
+      "different_ids": [],
+      "file_only": [],
+      "files": 53
+    },
+    "confluence_pages": {
+      "database": 53,
+      "database_only": 0,
+      "snapshot": 53,
+      "snapshot_only": 0
+    },
+    "deadline_effects": {
+      "cases": 6,
+      "different_ids": [],
+      "files": {
+        "AH-WORK-01": "d7c5874a1936cb825c64d8e626fbac62d97a33e6664ce01351dfa90252acd7a3",
+        "AH-WORK-02": "02b0ab8ef384d99c53eaf64f6bd6d6c18ea137e52b5250d5e5b227e9925b9d52",
+        "AH-WORK-03": "ea3ef1c20a459257a3ef8db673a97a5f21fe9860cf8f3cb61db381ff9c1cd8e3",
+        "AH-WORK-04": "31f5817e7dcf81a5e6c305b5c3042280d28dec262ffc3dd163dae08a794c2b7b",
+        "AH-WORK-05": "a723100a6948f06ebcb727c44e552cdd4c28d07b8ee1645791afb36478e49804",
+        "AH-WORK-06": "2f2c3bfcbc4192f78ce45ddf980a0c2f17d77a256f9ba2ec842e0ef35528aa9a"
+      },
+      "protocol": "native-six-effects-v1"
+    },
+    "email_files": {
+      "database": 28,
+      "file_only": [],
+      "files": 28,
+      "mismatches": []
+    },
+    "emails": {
+      "database": 28,
+      "database_only": 0,
+      "snapshot": 28,
+      "snapshot_only": 0
+    },
+    "jira_tickets": {
+      "database": 76,
+      "database_only": 0,
+      "snapshot": 76,
+      "snapshot_only": 0
+    },
+    "native_artifacts": {
+      "derived_telemetry_rows": 9600,
+      "design_events": 44,
+      "jira_records": 76,
+      "slack_messages": 572,
+      "spawned_jira": 44
+    },
+    "pr_registry": {
+      "database": 0,
+      "database_only": 0,
+      "snapshot": 0,
+      "snapshot_only": 0
+    },
+    "sf_accounts": {
+      "database": 2,
+      "database_only": 0,
+      "snapshot": 2,
+      "snapshot_only": 0
+    },
+    "sf_opps": {
+      "database": 2,
+      "database_only": 0,
+      "snapshot": 2,
+      "snapshot_only": 0
+    },
+    "slack_threads": {
+      "database": 572,
+      "database_only": 0,
+      "snapshot": 572,
+      "snapshot_only": 0
+    },
+    "zd_tickets": {
+      "database": 3,
+      "database_only": 0,
+      "snapshot": 3,
+      "snapshot_only": 0
+    },
+    "zoom": {
+      "database": 95,
+      "database_only": [],
+      "different_ids": [],
+      "file_only": [],
+      "files": 95
+    }
+  },
+  "corpus": "research/evidence/six-effect-study/live-relate_pass-02/native-exports",
+  "file_counts": {
+    "confluence": 53,
+    "datadog": 1,
+    "deadline-effects": 6,
+    "emails": 28,
+    "invoices": 2,
+    "jira": 76,
+    "nps": 1,
+    "salesforce": 3,
+    "simulation.log": 1,
+    "simulation_snapshot.json": 1,
+    "slack": 71,
+    "zendesk": 6,
+    "zoom": 95
+  },
+  "issues": [],
+  "manifest_sha256": "0fa2b7310906942db85aaf3ff089a7287da09951c7c232ba05369fce4969a0f5",
+  "native": {
+    "closed_cutoffs": [
+      "2026-11-02T18:30:00-03:00",
+      "2026-11-03T18:30:00-03:00",
+      "2026-11-04T18:30:00-03:00",
+      "2026-11-05T18:30:00-03:00",
+      "2026-11-06T18:30:00-03:00",
+      "2026-11-09T18:30:00-03:00",
+      "2026-11-10T18:30:00-03:00",
+      "2026-11-11T18:30:00-03:00",
+      "2026-11-12T18:30:00-03:00",
+      "2026-11-13T18:30:00-03:00",
+      "2026-11-16T18:30:00-03:00",
+      "2026-11-17T18:30:00-03:00",
+      "2026-11-18T18:30:00-03:00",
+      "2026-11-19T18:30:00-03:00",
+      "2026-11-20T18:30:00-03:00",
+      "2026-11-23T18:30:00-03:00",
+      "2026-11-24T18:30:00-03:00",
+      "2026-11-25T18:30:00-03:00",
+      "2026-11-26T18:30:00-03:00",
+      "2026-11-27T18:30:00-03:00"
+    ],
+    "database": "orgforge_aster_paired_aster4w_v3_run_693da2c16b_relate_pass",
+    "days": {
+      "1": "2026-11-02",
+      "2": "2026-11-03",
+      "3": "2026-11-04",
+      "4": "2026-11-05",
+      "5": "2026-11-06",
+      "6": "2026-11-09",
+      "7": "2026-11-10",
+      "8": "2026-11-11",
+      "9": "2026-11-12",
+      "10": "2026-11-13",
+      "11": "2026-11-16",
+      "12": "2026-11-17",
+      "13": "2026-11-18",
+      "14": "2026-11-19",
+      "15": "2026-11-20",
+      "16": "2026-11-23",
+      "17": "2026-11-24",
+      "18": "2026-11-25",
+      "19": "2026-11-26",
+      "20": "2026-11-27"
+    },
+    "disruptions": 8,
+    "native_incidents": 0,
+    "retained_genesis_departures": 2,
+    "schedule_sha256": "3bf0a6e981a53212093569ebd22702a8bae05ac77a4ed15f37e83ef98af0f3e7",
+    "staffing": 4,
+    "stage": "relate_pass"
+  },
+  "origin": "live",
+  "other_exports": "The terminal SHA-256 inventory covers post-run files and logs without direct DB representations.",
+  "run_id": "sixeffects02",
+  "terminal_receipt_sha256": "8bc203363f4caf25fe2748ff847af7ba9e28ae5f370c8f1e963f69659a99eb0b"
+}

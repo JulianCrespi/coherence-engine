@@ -1,0 +1,23 @@
+{
+  "binding": {
+    "assignment": "assignment:aster-harbor:ava:1",
+    "cutoff": "2026-11-03T13:00:00-03:00",
+    "day": 2,
+    "phase": "simulation",
+    "principal": "agent:aster-harbor:ava",
+    "recipient_for": null,
+    "site": "case:work",
+    "work": "AH-WORK-01"
+  },
+  "client_sha256": "50ab38ba21d0d9f8346f32f41848382f15b556190f3c7a07e885a4fb73e379c8",
+  "model": "gpt-6.2-sol",
+  "packet_sha256": "d3bc8ae311377d6f21b9701e1b7c4630413e9a8c45fed33de2b6ff2ad1c13045",
+  "reasoning_effort": "low",
+  "request_timeout_seconds": 2100,
+  "route": "signed-in ChatGPT",
+  "runtime_sha256": "e1c3d034b7fd295d160d6ab412357f9c54241c8ed7a2a861f4730b8a4dd88ddb",
+  "schema_sha256": null,
+  "scoped_server": "aster_harbor_case",
+  "session_id": "case-effect:2:13:00:00:AH-WORK-01:receiver",
+  "tool_command_sha256": "2934b1ad2dde73b106b45cb5fcc92720ac6e3b5808af33098923eb473b85e615"
+}

@@ -1,0 +1,107 @@
+[
+  {
+    "user": "Jules",
+    "text": "We need to decide what ordering we can promise when telemetry is replayed. If two events from the same stream arrive out of order, or one is delivered twice, can a consumer reconstruct the intended sequence? I don\u2019t have a replay trace for this review, so let\u2019s agree on the evidence we\u2019d need to answer that.",
+    "ts": "2026-11-20T16:37:00",
+    "date": "2026-11-20",
+    "thread_id": "slack_digital-hq_2026-11-20T16:37:00"
+  },
+  {
+    "user": "Jules",
+    "text": "I\u2019d start with one stream and a known sequence. Deliver events out of order, repeat one, then restart replay from a checkpoint. Compare the consumer\u2019s applied sequence with the original and record any gaps, reversals, or duplicate applications. Let\u2019s also run two streams together to see whether a gap in one delays the other.",
+    "ts": "2026-11-20T16:39:00",
+    "date": "2026-11-20",
+    "thread_id": "slack_digital-hq_2026-11-20T16:37:00"
+  },
+  {
+    "user": "Lian",
+    "text": "What decision do we want out of that run? I\u2019d start with whether consumers can rely on per-stream order across a restart. If the fix involves waiting for missing events, we\u2019ll need to agree on the delay consumers can tolerate. Jules, can you own the test, with Imani owning the decision on what we can promise?",
+    "ts": "2026-11-20T16:47:00",
+    "date": "2026-11-20",
+    "thread_id": "slack_digital-hq_2026-11-20T16:37:00"
+  },
+  {
+    "user": "Imani",
+    "text": "I can own that decision. One clean run would show what happened under those conditions. Before we publish a guarantee, I want us to identify which field defines order and specify what happens when a gap persists, including whether replay waits, skips, or stops. The trace should show what the consumer actually applied.",
+    "ts": "2026-11-20T16:53:00",
+    "date": "2026-11-20",
+    "thread_id": "slack_digital-hq_2026-11-20T16:37:00"
+  },
+  {
+    "user": "Jules",
+    "text": "I\u2019ll own the test and share the input sequence, delivery order, checkpoint, and consumer output. I\u2019ll include a case where the missing event never arrives and capture how long the affected stream waits and whether the other stream keeps moving. Imani can use those results to decide what guarantee we can document.",
+    "ts": "2026-11-20T16:58:00",
+    "date": "2026-11-20",
+    "thread_id": "slack_digital-hq_2026-11-20T16:37:00"
+  },
+  {
+    "user": "Talia",
+    "text": "When a duplicate shows up after replay, we need to find where the second copy first appears. Was the same queued event sent twice, did two writes land, or did one stored record show up twice in the client? Start with one affected event and trace its ID across the queue, send attempts, stored records, and client view.",
+    "ts": "2026-11-20T17:30:00",
+    "date": "2026-11-20",
+    "thread_id": "slack_digital-hq_2026-11-20T17:30:00"
+  },
+  {
+    "user": "Talia",
+    "text": "For each send attempt, capture the event ID, the idempotency key if present, and whether the client saw an acknowledgment. Two sends can be a normal retry. If the same key reaches the backend and two writes land, check deduplication. If the key changes between attempts for the same event, start with the client replay path. If a link in the trace is missing, record the gap.",
+    "ts": "2026-11-20T17:34:00",
+    "date": "2026-11-20",
+    "thread_id": "slack_digital-hq_2026-11-20T17:30:00"
+  },
+  {
+    "user": "Lian",
+    "text": "Can we agree that the first pass ends when we identify where the duplicate first appears or name the evidence we\u2019re missing? I suggest Talia own the trace and hand it off to Jules for a backend finding or Sora for a client finding. Who owns the next capture if the trace stops at the client-to-backend boundary?",
+    "ts": "2026-11-20T17:41:00",
+    "date": "2026-11-20",
+    "thread_id": "slack_digital-hq_2026-11-20T17:30:00"
+  },
+  {
+    "user": "Jules",
+    "text": "I\u2019ll take the backend side of a trace that stops at that boundary. If the existing records leave it unclear, I\u2019d run two controlled cases with a test event: an acknowledged send and a committed send where the client never sees the acknowledgment. Compare attempts and committed writes. The second case tells us whether a retry after a lost acknowledgment can create another record.",
+    "ts": "2026-11-20T17:46:00",
+    "date": "2026-11-20",
+    "thread_id": "slack_digital-hq_2026-11-20T17:30:00"
+  },
+  {
+    "user": "Sora",
+    "text": "I\u2019ll own the client capture. The field steps should fit on one screen: note the app version and reconnect time, record the affected event ID and visible count, then capture the queue and send history before clearing anything. If the backend confirms one stored record, I\u2019ll check whether reconnect causes the client to display it twice.",
+    "ts": "2026-11-20T17:54:00",
+    "date": "2026-11-20",
+    "thread_id": "slack_digital-hq_2026-11-20T17:30:00"
+  },
+  {
+    "user": "Teo",
+    "text": "Quick Slack check for the Flint Pier renewal. Can I call a buffered reading current if it came through just after reconnect? I\u2019m trying to finish the talking points today.",
+    "ts": "2026-11-20T17:30:00",
+    "date": "2026-11-20",
+    "thread_id": "slack_digital-hq_2026-11-20T17:30:00"
+  },
+  {
+    "user": "Imani",
+    "text": "Hold off on \u201ccurrent.\u201d I\u2019m tracing the HarborQueue delivery in telemetry. Reconnect and delivery tell us when the reading got through. I need to verify the device timestamp to work out how old it was at delivery, then check that age against the freshness criteria that apply to Flint Pier. Those terms are still under review.",
+    "ts": "2026-11-20T17:34:00",
+    "date": "2026-11-20",
+    "thread_id": "slack_digital-hq_2026-11-20T17:30:00"
+  },
+  {
+    "user": "Teo",
+    "text": "I need a line I can use today. Can I say \u201cthe buffered reading was delivered shortly after reconnect\u201d and keep freshness out of that sentence?",
+    "ts": "2026-11-20T17:38:00",
+    "date": "2026-11-20",
+    "thread_id": "slack_digital-hq_2026-11-20T17:30:00"
+  },
+  {
+    "user": "Imani",
+    "text": "Yes, if the trace confirms that timing. Until then, I\u2019d leave out \u201cshortly after.\u201d The reconnect timing can inform the separate uptime discussion once I\u2019ve checked it.",
+    "ts": "2026-11-20T17:41:00",
+    "date": "2026-11-20",
+    "thread_id": "slack_digital-hq_2026-11-20T17:30:00"
+  },
+  {
+    "user": "Teo",
+    "text": "I\u2019ll leave \u201ccurrent\u201d out of today\u2019s draft and hold the timing line until you confirm it. I\u2019ll keep the uptime point separate and leave freshness open until we have the device timestamp and the applicable terms.",
+    "ts": "2026-11-20T17:45:00",
+    "date": "2026-11-20",
+    "thread_id": "slack_digital-hq_2026-11-20T17:30:00"
+  }
+]

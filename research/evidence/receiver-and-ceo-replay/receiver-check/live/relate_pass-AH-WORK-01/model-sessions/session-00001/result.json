@@ -1,0 +1,18 @@
+{
+  "error": null,
+  "model": "gpt-6.2-sol",
+  "output_text": "Accepted the delivery readback for the already approved and released Whitecap Depot dispatch wording. The native record matched the released wording and identified the trusted 08:25 device measurement as the basis for measurement age. Service receipt was recorded separately at 09:02.\n\nRecorded the remaining open issues: Product confirmation of the implemented clock, age calculation, threshold, and labels; reconnect examples and backend replay for buffered and newly measured readings; Support confirmation of operator wording; and the signed Whitecap clause or contract locator for Commercial’s renewal review.",
+  "reasoning_effort": "low",
+  "response_id": "01a228b9-cbe4-7963-bf2d-88600b4036e5",
+  "scoped_tools_sha256": "0c4b9d9754ec5fa4a522f2655eb06e1434a8f962b4d959ff1b89c4915d5fbcc0",
+  "seconds": 20.135,
+  "session_id": "case-effect:2:13:00:00:AH-WORK-01:receiver",
+  "status": "completed",
+  "usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 80128,
+    "input_tokens": 96021,
+    "output_tokens": 570,
+    "reasoning_output_tokens": 75
+  }
+}

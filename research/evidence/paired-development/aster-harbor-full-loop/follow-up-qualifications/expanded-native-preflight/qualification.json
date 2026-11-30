@@ -1,0 +1,31 @@
+{
+  "mode": "offline fixture",
+  "scored_arms": 0,
+  "actual_provider_calls": 0,
+  "arms": {
+    "baseline": {
+      "local-artifact/manifest.json": "868aa5cb068dcf28508fe2784782f97f7868386666d3ebdda2d4075c2f3b82ff",
+      "local-artifact/native-run-receipt.json": "10d4d78b80bc8de9d5c73cd29868e698f2f1f8f8251d4878d77138da7a9e5be8",
+      "local-artifact/operating-references.json": "0b10d625dc7d3f15c5350c6067657aaf75c667710700fdba81dba019c4438bb4",
+      "local-artifact/broader-a18-verified-exports-baseline.json": "8672cc023d837a0c4ed39ca893b5059d12e4a7f4d0997de782efbbb76396bc35"
+    },
+    "relate_pass": {
+      "local-artifact/manifest.json": "0680878dd14205a7bd1b0fd66bbdaeb317798958cca1ca516ca3f1da6191aba4",
+      "local-artifact/native-run-receipt.json": "3315739e1391290a5c9e5bc9ff4c2b76ddaf1d8037695f4dd5fc9e27bf20a84b",
+      "local-artifact/operating-references.json": "0b10d625dc7d3f15c5350c6067657aaf75c667710700fdba81dba019c4438bb4",
+      "local-artifact/broader-a18-verified-exports-relate_pass.json": "9ea9fe5d5bd2446143ee2d0ed65da1934ded730c9d5b0cb875072b26bf7ffc6f"
+    }
+  },
+  "file_pins": {
+    "native_case_records.py": "7dae535d0be34a0263ff496c41762eb9bb1ac334587858a29a5d97cc97da483e",
+    "paired_arm_runtime.py": "ddbe13aab7420cf08dd5c5f02b765c02f5f2d70c5b95e9d9d6a65dac8a4a7a31",
+    "paired_rehearsal.py": "d24322666aaeeb1dfc76f6f18e05304f09a284b43f61f4493bc2d47ae3119882",
+    "paired_live.py": "a8b861ce842858513077efb78394f79925d687d866ee2f837f12e6f151351eca",
+    "live_night.py": "7a6959129d65b7b5f8a8a1abd6716048af3df337c53f109c185e96b2bb815d69",
+    "relate_arm.py": "8810be5a1c3c39bb4a9e81b917716a7dce232170d43fe0c7e3b4f9793ae81436",
+    "test_live_night.py": "f09cbe9137cb61d74bd1c242f75748cab77115e49b9627ff5584b219f1733132",
+    "test_relate_arm.py": "ef5be028170ab6364a6f41bb1a72019415fca495ad5ddddebd01be56e1d5e63b",
+    "test_operating_refs.py": "fd7b54b2e433abb63b6c617a53129fe602ba977f420fb37945e550eb95eb3584",
+    "FULL-REHEARSAL-AUDIT.md": "3bec8d5a304f3a697c04688648799fda65f724b74076dd8d984cb6adee506c41"
+  }
+}

@@ -1,0 +1,22 @@
+Content-Type: multipart/alternative;
+ boundary="orgforge-ba2ba5cb4fa7243290379a833cf543212cab066d"
+MIME-Version: 1.0
+From: Elena Varela <elena.varela@flintpier.example>
+To: Teo <teo@asterharbor.example>
+Subject: Feature request for refrigerated terminal operations
+Date: 2026-11-17T11:59:29
+X-OrgForge-Direction: inbound
+
+--orgforge-ba2ba5cb4fa7243290379a833cf543212cab066d
+Content-Type: text/plain; charset="us-ascii"
+MIME-Version: 1.0
+Content-Transfer-Encoding: 7bit
+
+Dear Teo,
+
+We are exploring how Aster Harbor Instruments could support more of our refrigerated terminal operations at Flint Pier. Our team would benefit from configurable temperature alerts by storage zone and a shift handover report that highlights unresolved exceptions. Could you let us know which of these capabilities are available today and whether you would consider any gaps as feature requests?
+
+Regards,
+Elena Varela
+Director of Refrigerated Terminal Operations, Flint Pier
+--orgforge-ba2ba5cb4fa7243290379a833cf543212cab066d--

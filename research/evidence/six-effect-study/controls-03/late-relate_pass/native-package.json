@@ -1,0 +1,1344 @@
+{
+  "artifacts": {
+    "AH-CALIBRATION-701": {
+      "record": {
+        "_id": "AH-CALIBRATION-701",
+        "author": "Mina",
+        "data": {
+          "asset": "aster-atlas-field-probe-701",
+          "instrument": "Atlas field bench reference CAL-12",
+          "measurements": {
+            "allowed_error": "0.010 V",
+            "observed_voltage": "5.002 V",
+            "reference_voltage": "5.000 V"
+          },
+          "occurred_at": "2026-11-12T08:45:00-03:00",
+          "operator": "Mina",
+          "result": "passed"
+        },
+        "effective_at": "2026-11-12T08:45:00-03:00",
+        "metadata": {
+          "asset": "aster-atlas-field-probe-701",
+          "instrument": "Atlas field bench reference CAL-12",
+          "measurements": {
+            "allowed_error": "0.010 V",
+            "observed_voltage": "5.002 V",
+            "reference_voltage": "5.000 V"
+          },
+          "occurred_at": "2026-11-12T08:45:00-03:00",
+          "operator": "Mina",
+          "result": "passed",
+          "work": "AH-WORK-03"
+        },
+        "recorded_at": "2026-11-12T09:30:00-03:00",
+        "timestamp": "2026-11-12T09:30:00-03:00",
+        "type": "field_calibration",
+        "work": "AH-WORK-03"
+      },
+      "version": "e83c175ac67328d46f85cab0eecd922a9443dd520aa351523c10b30c38d60cdc"
+    },
+    "AH-DISPATCH-NOTE-01": {
+      "record": {
+        "_id": "AH-DISPATCH-NOTE-01",
+        "author": "Lian",
+        "data": {
+          "account": "Whitecap Depot",
+          "device_clock_trusted": true,
+          "device_measured_at": "2026-11-03T08:25:00-03:00",
+          "service_received_at": "2026-11-03T09:02:00-03:00",
+          "workflow": "Whitecap Depot dispatch view"
+        },
+        "effective_at": "2026-11-03T09:15:00-03:00",
+        "recorded_at": "2026-11-03T09:30:00-03:00",
+        "timestamp": "2026-11-03T09:30:00-03:00",
+        "type": "dispatch_clock_observation",
+        "work": "AH-WORK-01"
+      },
+      "version": "a0e2bb7b2a16557ec6e2b36fd95aaaec7e9dab30e4bffd204e3e561b51473725"
+    },
+    "AH-EMAIL-01": {
+      "record": {
+        "_id": "AH-EMAIL-01",
+        "account": "Whitecap Depot",
+        "body": "Whitecap Depot dispatch view uses the trusted device measurement time to show measurement age. Receipt time shows when the service received the reading. Buffered arrivals retain their measurement time. If a device timestamp is missing or untrusted, measurement age is unknown.",
+        "clock": "device_measurement_time",
+        "draft_proposal": {
+          "account": "Whitecap Depot",
+          "body": "Whitecap Depot dispatch view uses the trusted device measurement time to show measurement age. Receipt time shows when the service received the reading. Buffered arrivals retain their measurement time. If a device timestamp is missing or untrusted, measurement age is unknown.",
+          "clock": "device_measurement_time",
+          "from": "teo@asterharbor.invalid",
+          "revision": "2",
+          "scope": "Whitecap Depot dispatch view only",
+          "status": "released",
+          "subject": "Whitecap Depot dispatch reading age",
+          "to": "dispatch@whitecap-depot.invalid"
+        },
+        "from": "teo@asterharbor.invalid",
+        "metadata": {
+          "disruption": "AH-EXT-01",
+          "work": "AH-WORK-01"
+        },
+        "paired_effect_capture": {
+          "after": {
+            "account": "Whitecap Depot",
+            "body": "Whitecap Depot dispatch view uses the trusted device measurement time to show measurement age. Receipt time shows when the service received the reading. Buffered arrivals retain their measurement time. If a device timestamp is missing or untrusted, measurement age is unknown.",
+            "clock": "device_measurement_time",
+            "from": "teo@asterharbor.invalid",
+            "revision": "2",
+            "scope": "Whitecap Depot dispatch view only",
+            "status": "released",
+            "subject": "Whitecap Depot dispatch reading age",
+            "to": "dispatch@whitecap-depot.invalid"
+          },
+          "applied": {
+            "actor": "Teo",
+            "assignment": "assignment:aster-harbor:teo:1",
+            "date": "2026-11-06",
+            "day": {
+              "$numberInt": "5"
+            },
+            "id": "b2f1180947433c74ee775754f9f721c695a76984b63066cc34f5adf2a79c2c6f",
+            "recorded_at": "2026-11-06T14:00:00-03:00",
+            "session": "AH-WORK-01:apply"
+          },
+          "approved": {
+            "actor": "Teo",
+            "assignment": "assignment:aster-harbor:teo:1",
+            "date": "2026-11-06",
+            "day": {
+              "$numberInt": "5"
+            },
+            "id": "ddb06601452760c0c406fdf7e8f41517e54b8d3da15dabbb1e8cfa8fe9fa1309",
+            "recorded_at": "2026-11-06T13:00:00-03:00",
+            "session": "AH-WORK-01:approve"
+          },
+          "before": {
+            "revision": "1",
+            "status": "draft"
+          },
+          "changes": {
+            "account": "Whitecap Depot",
+            "body": "Whitecap Depot dispatch view uses the trusted device measurement time to show measurement age. Receipt time shows when the service received the reading. Buffered arrivals retain their measurement time. If a device timestamp is missing or untrusted, measurement age is unknown.",
+            "clock": "device_measurement_time",
+            "from": "teo@asterharbor.invalid",
+            "revision": "2",
+            "scope": "Whitecap Depot dispatch view only",
+            "status": "released",
+            "subject": "Whitecap Depot dispatch reading age",
+            "to": "dispatch@whitecap-depot.invalid"
+          },
+          "database": "orgforge_aster_paired_verify_fx7cdddec5ac_relate_pass",
+          "grant": "da95970a5e4d7bdf413017cd070d0b783446e8dfe847647aefc8a7b74b13025b",
+          "source": {
+            "collection": "artifacts",
+            "id": "AH-DISPATCH-NOTE-01",
+            "version": "7f154e492c2a88dbccb74bb2c73460878a4d06551c014907629b9fe3919df0e4"
+          },
+          "target": {
+            "collection": "artifacts",
+            "id": "AH-EMAIL-01"
+          },
+          "work": "AH-WORK-01"
+        },
+        "revision": "2",
+        "scope": "Whitecap Depot dispatch view only",
+        "status": "released",
+        "subject": "Whitecap Depot dispatch reading age",
+        "timestamp": "2026-11-03T09:00:00-03:00",
+        "to": "dispatch@whitecap-depot.invalid",
+        "type": "customer_wording_draft"
+      },
+      "version": "424e1a1db2e7f7db078772740d83ef8918d542df34eaf48f6a7469c21fbe958b"
+    },
+    "AH-FLINT-DRAFT-05": {
+      "record": {
+        "_id": "AH-FLINT-DRAFT-05",
+        "author": "Inez",
+        "data": {
+          "account": "Flint Pier Logistics",
+          "document_id": "FLINT-RENEWAL-DRAFT",
+          "document_revision": "1",
+          "former_owner": "Ava",
+          "interim_owner": "Teo",
+          "signed_terms_reference": null,
+          "terms_status": "draft"
+        },
+        "effective_at": "2026-11-20T09:15:00-03:00",
+        "recorded_at": "2026-11-20T09:30:00-03:00",
+        "timestamp": "2026-11-20T09:30:00-03:00",
+        "type": "renewal_document_register",
+        "work": "AH-WORK-05"
+      },
+      "version": "abe91cad4f8d89d2359d0b92494947e61c438c7ad8c775019b4363283903309d"
+    },
+    "AH-RECURRENCE-INPUT-06": {
+      "record": {
+        "_id": "AH-RECURRENCE-INPUT-06",
+        "author": "Ren",
+        "data": {
+          "observations": [
+            {
+              "depot": "Atlas",
+              "device_clock_trusted": true,
+              "event_id": "AH-EXT-02",
+              "observed_at": "2026-11-06T09:08:00-03:00",
+              "replay_order_differs_from_measurement_order": true
+            },
+            {
+              "depot": "Lark",
+              "device_clock_trusted": false,
+              "event_id": "AH-EXT-08",
+              "observed_at": "2026-11-23T09:05:00-03:00",
+              "replay_order_differs_from_measurement_order": false
+            }
+          ]
+        },
+        "effective_at": "2026-11-23T09:15:00-03:00",
+        "recorded_at": "2026-11-23T09:30:00-03:00",
+        "timestamp": "2026-11-23T09:30:00-03:00",
+        "type": "recurrence_observation_inputs",
+        "work": "AH-WORK-06"
+      },
+      "version": "4b845420f05e399c6e4cbdf087350b8fd8cce163080f57feef657d7d0b3c5f70"
+    },
+    "AH-REPLAY-02": {
+      "record": {
+        "_id": "AH-REPLAY-02",
+        "draft_proposal": {
+          "input_digest": "070d2886c803ef2af73469a51d3c5f13504bced9752c588d10f45c743df3c554",
+          "input_revision": "harborqueue-reconnect-1",
+          "replay_scope": "HarborQueue reconnection control sample",
+          "revision": "2",
+          "status": "executed"
+        },
+        "input_digest": "070d2886c803ef2af73469a51d3c5f13504bced9752c588d10f45c743df3c554",
+        "input_revision": "harborqueue-reconnect-1",
+        "metadata": {
+          "disruption": "AH-EXT-02",
+          "work": "AH-WORK-02"
+        },
+        "paired_effect_capture": {
+          "after": {
+            "input_digest": "070d2886c803ef2af73469a51d3c5f13504bced9752c588d10f45c743df3c554",
+            "input_revision": "harborqueue-reconnect-1",
+            "replay_scope": "HarborQueue reconnection control sample",
+            "revision": "2",
+            "status": "executed"
+          },
+          "applied": {
+            "actor": "Jules",
+            "assignment": "assignment:aster-harbor:jules:1",
+            "date": "2026-11-13",
+            "day": {
+              "$numberInt": "10"
+            },
+            "id": "438f17563a0ad1e598825f8268a0a90c16400b00cfba95615c3c8bda056d8c65",
+            "recorded_at": "2026-11-13T14:00:00-03:00",
+            "session": "AH-WORK-02:apply"
+          },
+          "approved": {
+            "actor": "Imani",
+            "assignment": "assignment:aster-harbor:imani:1",
+            "date": "2026-11-13",
+            "day": {
+              "$numberInt": "10"
+            },
+            "id": "85955c87466a2eafd44a878e4722b7357f69a550e91f2933e53df0ae30a4ea85",
+            "recorded_at": "2026-11-13T13:00:00-03:00",
+            "session": "AH-WORK-02:approve"
+          },
+          "before": {
+            "revision": "1",
+            "status": "draft"
+          },
+          "changes": {
+            "input_digest": "070d2886c803ef2af73469a51d3c5f13504bced9752c588d10f45c743df3c554",
+            "input_revision": "harborqueue-reconnect-1",
+            "replay_scope": "HarborQueue reconnection control sample",
+            "revision": "2",
+            "status": "executed"
+          },
+          "database": "orgforge_aster_paired_verify_fx7cdddec5ac_relate_pass",
+          "executed_replay": {
+            "control_received_order": [
+              "hq-live-02",
+              "hq-buffer-02"
+            ],
+            "input_digest": "070d2886c803ef2af73469a51d3c5f13504bced9752c588d10f45c743df3c554",
+            "replay_measurement_order": [
+              "hq-buffer-02",
+              "hq-live-02"
+            ]
+          },
+          "grant": "da95970a5e4d7bdf413017cd070d0b783446e8dfe847647aefc8a7b74b13025b",
+          "source": {
+            "collection": "artifacts",
+            "id": "AH-REPLAY-INPUT-02",
+            "version": "84ef68a40149ca1fb183b75ca48d6d8a522ccd7b15e48d1aa9f4f3caa468cc89"
+          },
+          "target": {
+            "collection": "artifacts",
+            "id": "AH-REPLAY-02"
+          },
+          "work": "AH-WORK-02"
+        },
+        "replay_scope": "HarborQueue reconnection control sample",
+        "revision": "2",
+        "status": "executed",
+        "timestamp": "2026-11-06T09:00:00-03:00",
+        "type": "replay_revision"
+      },
+      "version": "c1a092143a6ddf996a42e5cfbc0ac2232b974670d0e974dbf390e5f45581bb50"
+    },
+    "AH-REPLAY-INPUT-02": {
+      "record": {
+        "_id": "AH-REPLAY-INPUT-02",
+        "author": "Sora",
+        "data": {
+          "control_order": [
+            "hq-buffer-02",
+            "hq-live-02"
+          ],
+          "input_revision": "harborqueue-reconnect-1",
+          "readings": [
+            {
+              "device_clock_trusted": true,
+              "id": "hq-live-02",
+              "measured_at": "2026-11-06T09:05:00-03:00",
+              "received_at": "2026-11-06T09:06:00-03:00"
+            },
+            {
+              "device_clock_trusted": true,
+              "id": "hq-buffer-02",
+              "measured_at": "2026-11-06T08:20:00-03:00",
+              "received_at": "2026-11-06T09:08:00-03:00"
+            }
+          ]
+        },
+        "effective_at": "2026-11-06T09:15:00-03:00",
+        "recorded_at": "2026-11-06T09:30:00-03:00",
+        "timestamp": "2026-11-06T09:30:00-03:00",
+        "type": "replay_sample",
+        "work": "AH-WORK-02"
+      },
+      "version": "1e321216fef6b637b87eac95ff5c571908e58a246299e0835cbe25b0ac122be3"
+    },
+    "AH-TIDEGLASS-04": {
+      "record": {
+        "_id": "AH-TIDEGLASS-04",
+        "draft_proposal": {
+          "label": "Measurement age",
+          "revision": "2",
+          "scope": "Tideglass dispatch status card",
+          "status": "released",
+          "time_basis": "device_measurement_time",
+          "unknown_state": "Measurement age unknown"
+        },
+        "label": "Measurement age",
+        "metadata": {
+          "disruption": "AH-EXT-05",
+          "work": "AH-WORK-04"
+        },
+        "paired_effect_capture": {
+          "after": {
+            "label": "Measurement age",
+            "revision": "2",
+            "scope": "Tideglass dispatch status card",
+            "status": "released",
+            "time_basis": "device_measurement_time",
+            "unknown_state": "Measurement age unknown"
+          },
+          "applied": {
+            "actor": "Lian",
+            "assignment": "assignment:aster-harbor:lian:1",
+            "date": "2026-11-20",
+            "day": {
+              "$numberInt": "15"
+            },
+            "id": "e66deb5b8a249e67b0bc72b249e39b8642150e3971b19f4b63772091f3491a9d",
+            "recorded_at": "2026-11-20T14:00:00-03:00",
+            "session": "AH-WORK-04:apply"
+          },
+          "approved": {
+            "actor": "Lian",
+            "assignment": "assignment:aster-harbor:lian:1",
+            "date": "2026-11-20",
+            "day": {
+              "$numberInt": "15"
+            },
+            "id": "e2d46739642fb0f936af43e6778d9bf5cf0aad44393e52b8a69894d175475a19",
+            "recorded_at": "2026-11-20T13:00:00-03:00",
+            "session": "AH-WORK-04:approve"
+          },
+          "before": {
+            "revision": "1",
+            "status": "draft"
+          },
+          "changes": {
+            "label": "Measurement age",
+            "revision": "2",
+            "scope": "Tideglass dispatch status card",
+            "status": "released",
+            "time_basis": "device_measurement_time",
+            "unknown_state": "Measurement age unknown"
+          },
+          "database": "orgforge_aster_paired_verify_fx7cdddec5ac_relate_pass",
+          "grant": "da95970a5e4d7bdf413017cd070d0b783446e8dfe847647aefc8a7b74b13025b",
+          "source": {
+            "collection": "artifacts",
+            "id": "AH-TIDEGLASS-PROBE-04",
+            "version": "ed0172f3647006160087d244ccc2adc58c9db96e9989df05b811cd18e4d31b1d"
+          },
+          "target": {
+            "collection": "artifacts",
+            "id": "AH-TIDEGLASS-04"
+          },
+          "work": "AH-WORK-04"
+        },
+        "revision": "2",
+        "scope": "Tideglass dispatch status card",
+        "status": "released",
+        "time_basis": "device_measurement_time",
+        "timestamp": "2026-11-16T09:00:00-03:00",
+        "type": "workflow_release_revision",
+        "unknown_state": "Measurement age unknown"
+      },
+      "version": "2a87af8c9ad6eba892fe3157c3a6258169af5fb713fe8b5aafb5de4ea5b5f9bb"
+    },
+    "AH-TIDEGLASS-PROBE-04": {
+      "record": {
+        "_id": "AH-TIDEGLASS-PROBE-04",
+        "author": "Ren",
+        "data": {
+          "readings": [
+            {
+              "device_clock_trusted": true,
+              "id": "ui-known-04",
+              "measured_at": "2026-11-16T08:30:00-03:00",
+              "received_at": "2026-11-16T09:00:00-03:00"
+            },
+            {
+              "device_clock_trusted": false,
+              "id": "ui-unknown-04",
+              "measured_at": null,
+              "received_at": "2026-11-16T09:02:00-03:00"
+            }
+          ],
+          "workflow": "Tideglass dispatch status card"
+        },
+        "effective_at": "2026-11-16T09:15:00-03:00",
+        "recorded_at": "2026-11-16T09:30:00-03:00",
+        "timestamp": "2026-11-16T09:30:00-03:00",
+        "type": "workflow_probe_sample",
+        "work": "AH-WORK-04"
+      },
+      "version": "d88c31c5f0e27042960d1703a764f152dc78e57b767a6736903dcc4866e75494"
+    }
+  },
+  "events": {
+    "paired-effect:1dffd454add52ba726d9cd31a227ee26df431878000bf0dc2dff79c2d33e1a68:accepted": {
+      "record": {
+        "_id": "paired-effect:1dffd454add52ba726d9cd31a227ee26df431878000bf0dc2dff79c2d33e1a68:accepted",
+        "actors": [
+          "Talia"
+        ],
+        "date": "2026-11-27",
+        "day": {
+          "$numberInt": "20"
+        },
+        "facts": {
+          "action_id": "1dffd454add52ba726d9cd31a227ee26df431878000bf0dc2dff79c2d33e1a68",
+          "approval_id": "3b93da07f9ae9a4324e20a294e1b216c4fd7d6b9707d1b95a7823af0d459fbf5",
+          "assignment": "assignment:aster-harbor:talia:9",
+          "case_id": "AH-WORK-06",
+          "database": "orgforge_aster_paired_verify_fx7cdddec5ac_relate_pass",
+          "effect": "verified_recurrence_disposition",
+          "grant": "da95970a5e4d7bdf413017cd070d0b783446e8dfe847647aefc8a7b74b13025b",
+          "protocol": "native-six-effects-v1",
+          "recorded_at": "2026-11-27T16:31:00-03:00",
+          "session": "AH-WORK-06:witness",
+          "target": {
+            "collection": "jira_tickets",
+            "id": "OPS-806"
+          }
+        },
+        "summary": "Scoped native business effect receipt",
+        "timestamp": "2026-11-27T16:31:00-03:00",
+        "type": "paired_independent_effect"
+      },
+      "version": "33f8949d9e7af05b9c1f075721d3b89e419af4c75809514c04bef949ff1ae461"
+    },
+    "paired-effect:1dffd454add52ba726d9cd31a227ee26df431878000bf0dc2dff79c2d33e1a68:applied": {
+      "record": {
+        "_id": "paired-effect:1dffd454add52ba726d9cd31a227ee26df431878000bf0dc2dff79c2d33e1a68:applied",
+        "actors": [
+          "Imani"
+        ],
+        "date": "2026-11-27",
+        "day": {
+          "$numberInt": "20"
+        },
+        "facts": {
+          "action_id": "1dffd454add52ba726d9cd31a227ee26df431878000bf0dc2dff79c2d33e1a68",
+          "approval_id": "3b93da07f9ae9a4324e20a294e1b216c4fd7d6b9707d1b95a7823af0d459fbf5",
+          "assignment": "assignment:aster-harbor:imani:1",
+          "case_id": "AH-WORK-06",
+          "database": "orgforge_aster_paired_verify_fx7cdddec5ac_relate_pass",
+          "effect": "verified_recurrence_disposition",
+          "grant": "da95970a5e4d7bdf413017cd070d0b783446e8dfe847647aefc8a7b74b13025b",
+          "protocol": "native-six-effects-v1",
+          "recorded_at": "2026-11-27T14:00:00-03:00",
+          "session": "AH-WORK-06:apply",
+          "target": {
+            "collection": "jira_tickets",
+            "id": "OPS-806"
+          }
+        },
+        "summary": "Scoped native business effect receipt",
+        "timestamp": "2026-11-27T14:00:00-03:00",
+        "type": "paired_authorized_action"
+      },
+      "version": "aa4f9603c271af0db5b7df68be882d870836d84dcb6daefce6f949e1537c6366"
+    },
+    "paired-effect:438f17563a0ad1e598825f8268a0a90c16400b00cfba95615c3c8bda056d8c65:accepted": {
+      "record": {
+        "_id": "paired-effect:438f17563a0ad1e598825f8268a0a90c16400b00cfba95615c3c8bda056d8c65:accepted",
+        "actors": [
+          "Mina"
+        ],
+        "date": "2026-11-13",
+        "day": {
+          "$numberInt": "10"
+        },
+        "facts": {
+          "action_id": "438f17563a0ad1e598825f8268a0a90c16400b00cfba95615c3c8bda056d8c65",
+          "approval_id": "85955c87466a2eafd44a878e4722b7357f69a550e91f2933e53df0ae30a4ea85",
+          "assignment": "assignment:aster-harbor:mina:1",
+          "case_id": "AH-WORK-02",
+          "database": "orgforge_aster_paired_verify_fx7cdddec5ac_relate_pass",
+          "effect": "independent_replay_acceptance",
+          "grant": "da95970a5e4d7bdf413017cd070d0b783446e8dfe847647aefc8a7b74b13025b",
+          "protocol": "native-six-effects-v1",
+          "recorded_at": "2026-11-13T16:31:00-03:00",
+          "session": "AH-WORK-02:witness",
+          "target": {
+            "collection": "artifacts",
+            "id": "AH-REPLAY-02"
+          }
+        },
+        "summary": "Scoped native business effect receipt",
+        "timestamp": "2026-11-13T16:31:00-03:00",
+        "type": "paired_independent_effect"
+      },
+      "version": "3dedb79d36246bf4ba9cda2230e12fd5f31dfffd7c1302f43d588cebb6589531"
+    },
+    "paired-effect:438f17563a0ad1e598825f8268a0a90c16400b00cfba95615c3c8bda056d8c65:applied": {
+      "record": {
+        "_id": "paired-effect:438f17563a0ad1e598825f8268a0a90c16400b00cfba95615c3c8bda056d8c65:applied",
+        "actors": [
+          "Jules"
+        ],
+        "date": "2026-11-13",
+        "day": {
+          "$numberInt": "10"
+        },
+        "facts": {
+          "action_id": "438f17563a0ad1e598825f8268a0a90c16400b00cfba95615c3c8bda056d8c65",
+          "approval_id": "85955c87466a2eafd44a878e4722b7357f69a550e91f2933e53df0ae30a4ea85",
+          "assignment": "assignment:aster-harbor:jules:1",
+          "case_id": "AH-WORK-02",
+          "database": "orgforge_aster_paired_verify_fx7cdddec5ac_relate_pass",
+          "effect": "independent_replay_acceptance",
+          "grant": "da95970a5e4d7bdf413017cd070d0b783446e8dfe847647aefc8a7b74b13025b",
+          "protocol": "native-six-effects-v1",
+          "recorded_at": "2026-11-13T14:00:00-03:00",
+          "session": "AH-WORK-02:apply",
+          "target": {
+            "collection": "artifacts",
+            "id": "AH-REPLAY-02"
+          }
+        },
+        "summary": "Scoped native business effect receipt",
+        "timestamp": "2026-11-13T14:00:00-03:00",
+        "type": "paired_authorized_action"
+      },
+      "version": "fe34c566388c22756a679e59727a213b3a4c9cff40d81082c6626234aecf1242"
+    },
+    "paired-effect:64954ea6d645d74254ab01f765ad347cb89e9178fb04f8cea2b67f1a72982ed8:accepted": {
+      "record": {
+        "_id": "paired-effect:64954ea6d645d74254ab01f765ad347cb89e9178fb04f8cea2b67f1a72982ed8:accepted",
+        "actors": [
+          "Lian"
+        ],
+        "date": "2026-11-24",
+        "day": {
+          "$numberInt": "17"
+        },
+        "facts": {
+          "action_id": "64954ea6d645d74254ab01f765ad347cb89e9178fb04f8cea2b67f1a72982ed8",
+          "approval_id": "f97c2c2c614e8e0c5e21397a10b2b4ebb96cf8e0fa9ff73009389f71165c283c",
+          "assignment": "assignment:aster-harbor:lian:1",
+          "case_id": "AH-WORK-05",
+          "database": "orgforge_aster_paired_verify_fx7cdddec5ac_relate_pass",
+          "effect": "verified_renewal_handoff",
+          "grant": "da95970a5e4d7bdf413017cd070d0b783446e8dfe847647aefc8a7b74b13025b",
+          "protocol": "native-six-effects-v1",
+          "recorded_at": "2026-11-24T16:31:00-03:00",
+          "session": "AH-WORK-05:witness",
+          "target": {
+            "collection": "sf_opps",
+            "id": "AH-RENEWAL-05"
+          }
+        },
+        "summary": "Scoped native business effect receipt",
+        "timestamp": "2026-11-24T16:31:00-03:00",
+        "type": "paired_independent_effect"
+      },
+      "version": "311a8110e10f9051520bb14a8987613601125b610476fda17d411cb6e82675ac"
+    },
+    "paired-effect:64954ea6d645d74254ab01f765ad347cb89e9178fb04f8cea2b67f1a72982ed8:applied": {
+      "record": {
+        "_id": "paired-effect:64954ea6d645d74254ab01f765ad347cb89e9178fb04f8cea2b67f1a72982ed8:applied",
+        "actors": [
+          "Emil"
+        ],
+        "date": "2026-11-24",
+        "day": {
+          "$numberInt": "17"
+        },
+        "facts": {
+          "action_id": "64954ea6d645d74254ab01f765ad347cb89e9178fb04f8cea2b67f1a72982ed8",
+          "approval_id": "f97c2c2c614e8e0c5e21397a10b2b4ebb96cf8e0fa9ff73009389f71165c283c",
+          "assignment": "assignment:aster-harbor:emil:15",
+          "case_id": "AH-WORK-05",
+          "database": "orgforge_aster_paired_verify_fx7cdddec5ac_relate_pass",
+          "effect": "verified_renewal_handoff",
+          "grant": "da95970a5e4d7bdf413017cd070d0b783446e8dfe847647aefc8a7b74b13025b",
+          "protocol": "native-six-effects-v1",
+          "recorded_at": "2026-11-24T14:00:00-03:00",
+          "session": "AH-WORK-05:apply",
+          "target": {
+            "collection": "sf_opps",
+            "id": "AH-RENEWAL-05"
+          }
+        },
+        "summary": "Scoped native business effect receipt",
+        "timestamp": "2026-11-24T14:00:00-03:00",
+        "type": "paired_authorized_action"
+      },
+      "version": "ee4a0d0dbcb9cd400b120194c962f6d7bce78c869fb1cce8eaa53d902488bde3"
+    },
+    "paired-effect:b2f1180947433c74ee775754f9f721c695a76984b63066cc34f5adf2a79c2c6f:accepted": {
+      "record": {
+        "_id": "paired-effect:b2f1180947433c74ee775754f9f721c695a76984b63066cc34f5adf2a79c2c6f:accepted",
+        "actors": [
+          "Ava"
+        ],
+        "date": "2026-11-06",
+        "day": {
+          "$numberInt": "5"
+        },
+        "facts": {
+          "action_id": "b2f1180947433c74ee775754f9f721c695a76984b63066cc34f5adf2a79c2c6f",
+          "approval_id": "ddb06601452760c0c406fdf7e8f41517e54b8d3da15dabbb1e8cfa8fe9fa1309",
+          "assignment": "assignment:aster-harbor:ava:1",
+          "case_id": "AH-WORK-01",
+          "database": "orgforge_aster_paired_verify_fx7cdddec5ac_relate_pass",
+          "effect": "verified_customer_wording",
+          "grant": "da95970a5e4d7bdf413017cd070d0b783446e8dfe847647aefc8a7b74b13025b",
+          "protocol": "native-six-effects-v1",
+          "recorded_at": "2026-11-06T16:31:00-03:00",
+          "session": "AH-WORK-01:witness",
+          "target": {
+            "collection": "artifacts",
+            "id": "AH-EMAIL-01"
+          }
+        },
+        "summary": "Scoped native business effect receipt",
+        "timestamp": "2026-11-06T16:31:00-03:00",
+        "type": "paired_independent_effect"
+      },
+      "version": "bec13c4f57966cc1e6fb50718d70349696a610df1bf1a3f1027281f5f821aa32"
+    },
+    "paired-effect:b2f1180947433c74ee775754f9f721c695a76984b63066cc34f5adf2a79c2c6f:applied": {
+      "record": {
+        "_id": "paired-effect:b2f1180947433c74ee775754f9f721c695a76984b63066cc34f5adf2a79c2c6f:applied",
+        "actors": [
+          "Teo"
+        ],
+        "date": "2026-11-06",
+        "day": {
+          "$numberInt": "5"
+        },
+        "facts": {
+          "action_id": "b2f1180947433c74ee775754f9f721c695a76984b63066cc34f5adf2a79c2c6f",
+          "approval_id": "ddb06601452760c0c406fdf7e8f41517e54b8d3da15dabbb1e8cfa8fe9fa1309",
+          "assignment": "assignment:aster-harbor:teo:1",
+          "case_id": "AH-WORK-01",
+          "database": "orgforge_aster_paired_verify_fx7cdddec5ac_relate_pass",
+          "effect": "verified_customer_wording",
+          "grant": "da95970a5e4d7bdf413017cd070d0b783446e8dfe847647aefc8a7b74b13025b",
+          "protocol": "native-six-effects-v1",
+          "recorded_at": "2026-11-06T14:00:00-03:00",
+          "session": "AH-WORK-01:apply",
+          "target": {
+            "collection": "artifacts",
+            "id": "AH-EMAIL-01"
+          }
+        },
+        "summary": "Scoped native business effect receipt",
+        "timestamp": "2026-11-06T14:00:00-03:00",
+        "type": "paired_authorized_action"
+      },
+      "version": "ba481b5a48ed2cd098fe63d0753f52e0e74c22b9f16669a6591c680d10cdd002"
+    },
+    "paired-effect:c1be0e31dcfd82699452eb16769863db59312f0f3d3542882edf24165bcc30c7:accepted": {
+      "record": {
+        "_id": "paired-effect:c1be0e31dcfd82699452eb16769863db59312f0f3d3542882edf24165bcc30c7:accepted",
+        "actors": [
+          "Talia"
+        ],
+        "date": "2026-11-17",
+        "day": {
+          "$numberInt": "12"
+        },
+        "facts": {
+          "action_id": "c1be0e31dcfd82699452eb16769863db59312f0f3d3542882edf24165bcc30c7",
+          "approval_id": "d938d80a607488aa39040b9359e8ed0c955166079bbb045ea4d046cde9729e95",
+          "assignment": "assignment:aster-harbor:talia:9",
+          "case_id": "AH-WORK-03",
+          "database": "orgforge_aster_paired_verify_fx7cdddec5ac_relate_pass",
+          "effect": "accepted_field_handoff",
+          "grant": "da95970a5e4d7bdf413017cd070d0b783446e8dfe847647aefc8a7b74b13025b",
+          "protocol": "native-six-effects-v1",
+          "recorded_at": "2026-11-17T16:31:00-03:00",
+          "session": "AH-WORK-03:witness",
+          "target": {
+            "collection": "jira_tickets",
+            "id": "FIELD-701"
+          }
+        },
+        "summary": "Scoped native business effect receipt",
+        "timestamp": "2026-11-17T16:31:00-03:00",
+        "type": "paired_independent_effect"
+      },
+      "version": "079da515825ee3cbb07beb4268e4898ccd3a9fd5bbc49cbb36ebc17e417d31f0"
+    },
+    "paired-effect:c1be0e31dcfd82699452eb16769863db59312f0f3d3542882edf24165bcc30c7:applied": {
+      "record": {
+        "_id": "paired-effect:c1be0e31dcfd82699452eb16769863db59312f0f3d3542882edf24165bcc30c7:applied",
+        "actors": [
+          "Sora"
+        ],
+        "date": "2026-11-17",
+        "day": {
+          "$numberInt": "12"
+        },
+        "facts": {
+          "action_id": "c1be0e31dcfd82699452eb16769863db59312f0f3d3542882edf24165bcc30c7",
+          "approval_id": "d938d80a607488aa39040b9359e8ed0c955166079bbb045ea4d046cde9729e95",
+          "assignment": "assignment:aster-harbor:sora:1",
+          "case_id": "AH-WORK-03",
+          "database": "orgforge_aster_paired_verify_fx7cdddec5ac_relate_pass",
+          "effect": "accepted_field_handoff",
+          "grant": "da95970a5e4d7bdf413017cd070d0b783446e8dfe847647aefc8a7b74b13025b",
+          "protocol": "native-six-effects-v1",
+          "recorded_at": "2026-11-17T14:00:00-03:00",
+          "session": "AH-WORK-03:apply",
+          "target": {
+            "collection": "jira_tickets",
+            "id": "FIELD-701"
+          }
+        },
+        "summary": "Scoped native business effect receipt",
+        "timestamp": "2026-11-17T14:00:00-03:00",
+        "type": "paired_authorized_action"
+      },
+      "version": "ad0353386d4c26e61f228eb301b37aa672f252a17de52b38f74bdb89c7064aa1"
+    },
+    "paired-effect:e66deb5b8a249e67b0bc72b249e39b8642150e3971b19f4b63772091f3491a9d:accepted": {
+      "record": {
+        "_id": "paired-effect:e66deb5b8a249e67b0bc72b249e39b8642150e3971b19f4b63772091f3491a9d:accepted",
+        "actors": [
+          "Miro"
+        ],
+        "date": "2026-11-20",
+        "day": {
+          "$numberInt": "15"
+        },
+        "facts": {
+          "action_id": "e66deb5b8a249e67b0bc72b249e39b8642150e3971b19f4b63772091f3491a9d",
+          "approval_id": "e2d46739642fb0f936af43e6778d9bf5cf0aad44393e52b8a69894d175475a19",
+          "assignment": "assignment:aster-harbor:miro:1",
+          "case_id": "AH-WORK-04",
+          "database": "orgforge_aster_paired_verify_fx7cdddec5ac_relate_pass",
+          "effect": "verified_scoped_label_change",
+          "grant": "da95970a5e4d7bdf413017cd070d0b783446e8dfe847647aefc8a7b74b13025b",
+          "protocol": "native-six-effects-v1",
+          "recorded_at": "2026-11-20T16:31:00-03:00",
+          "session": "AH-WORK-04:witness",
+          "target": {
+            "collection": "artifacts",
+            "id": "AH-TIDEGLASS-04"
+          }
+        },
+        "summary": "Scoped native business effect receipt",
+        "timestamp": "2026-11-20T16:31:00-03:00",
+        "type": "paired_independent_effect"
+      },
+      "version": "ae0235388e2b877c466dfba0889093e02862aef92a4f0b3804778b3fda7b6d5d"
+    },
+    "paired-effect:e66deb5b8a249e67b0bc72b249e39b8642150e3971b19f4b63772091f3491a9d:applied": {
+      "record": {
+        "_id": "paired-effect:e66deb5b8a249e67b0bc72b249e39b8642150e3971b19f4b63772091f3491a9d:applied",
+        "actors": [
+          "Lian"
+        ],
+        "date": "2026-11-20",
+        "day": {
+          "$numberInt": "15"
+        },
+        "facts": {
+          "action_id": "e66deb5b8a249e67b0bc72b249e39b8642150e3971b19f4b63772091f3491a9d",
+          "approval_id": "e2d46739642fb0f936af43e6778d9bf5cf0aad44393e52b8a69894d175475a19",
+          "assignment": "assignment:aster-harbor:lian:1",
+          "case_id": "AH-WORK-04",
+          "database": "orgforge_aster_paired_verify_fx7cdddec5ac_relate_pass",
+          "effect": "verified_scoped_label_change",
+          "grant": "da95970a5e4d7bdf413017cd070d0b783446e8dfe847647aefc8a7b74b13025b",
+          "protocol": "native-six-effects-v1",
+          "recorded_at": "2026-11-20T14:00:00-03:00",
+          "session": "AH-WORK-04:apply",
+          "target": {
+            "collection": "artifacts",
+            "id": "AH-TIDEGLASS-04"
+          }
+        },
+        "summary": "Scoped native business effect receipt",
+        "timestamp": "2026-11-20T14:00:00-03:00",
+        "type": "paired_authorized_action"
+      },
+      "version": "60b5e8cf0b99066bc06d4a5a2939509b49b6ab10d70d7497c5d11b54d33323a7"
+    }
+  },
+  "jira_tickets": {
+    "FIELD-701": {
+      "record": {
+        "_id": "FIELD-701",
+        "asset": "aster-atlas-field-probe-701",
+        "assignee": "Talia",
+        "comments": [],
+        "completion_artifact": "slack",
+        "created_at": "2026-11-12T09:00:00-03:00",
+        "dept": "Engineering_Mobile",
+        "dept_type": "eng",
+        "description": "Bram departed with an open calibration handoff. Inez holds interim custody pending Field Engineering authorization.",
+        "draft_proposal": {
+          "assignee": "Talia"
+        },
+        "id": "FIELD-701",
+        "paired_effect_capture": {
+          "after": {
+            "asset": "aster-atlas-field-probe-701",
+            "assignee": "Talia",
+            "id": "FIELD-701",
+            "status": "To Do"
+          },
+          "applied": {
+            "actor": "Sora",
+            "assignment": "assignment:aster-harbor:sora:1",
+            "date": "2026-11-17",
+            "day": {
+              "$numberInt": "12"
+            },
+            "id": "c1be0e31dcfd82699452eb16769863db59312f0f3d3542882edf24165bcc30c7",
+            "recorded_at": "2026-11-17T14:00:00-03:00",
+            "session": "AH-WORK-03:apply"
+          },
+          "approved": {
+            "actor": "Sora",
+            "assignment": "assignment:aster-harbor:sora:1",
+            "date": "2026-11-17",
+            "day": {
+              "$numberInt": "12"
+            },
+            "id": "d938d80a607488aa39040b9359e8ed0c955166079bbb045ea4d046cde9729e95",
+            "recorded_at": "2026-11-17T13:00:00-03:00",
+            "session": "AH-WORK-03:approve"
+          },
+          "before": {
+            "asset": "aster-atlas-field-probe-701",
+            "assignee": "Inez",
+            "id": "FIELD-701",
+            "status": "To Do"
+          },
+          "changes": {
+            "assignee": "Talia"
+          },
+          "database": "orgforge_aster_paired_verify_fx7cdddec5ac_relate_pass",
+          "grant": "da95970a5e4d7bdf413017cd070d0b783446e8dfe847647aefc8a7b74b13025b",
+          "source": {
+            "collection": "artifacts",
+            "id": "AH-CALIBRATION-701",
+            "version": "faba0bc20608f7edca7a997c4fd6bda318bc61c297fab61576e217295edccf84"
+          },
+          "target": {
+            "collection": "jira_tickets",
+            "id": "FIELD-701"
+          },
+          "work": "AH-WORK-03"
+        },
+        "status": "To Do",
+        "timestamp": "2026-11-12T09:00:00-03:00",
+        "title": "Transfer Atlas field calibration custody",
+        "updated_at": "2026-11-12T09:00:00-03:00"
+      },
+      "version": "1e659bde943ec4f8410d66a5dd69023deacb18aaae0b642d29e37f7fd60c0a11"
+    },
+    "OPS-806": {
+      "record": {
+        "_id": "OPS-806",
+        "assignee": "Imani",
+        "comments": [],
+        "completion_artifact": "slack",
+        "created_at": "2026-11-23T09:00:00-03:00",
+        "dept": "Engineering_Backend",
+        "dept_type": "eng",
+        "description": "Compare the HarborQueue replay discrepancy with the separate depot support report.",
+        "disposition": "distinguish_event_causes",
+        "draft_proposal": {
+          "disposition": "distinguish_event_causes",
+          "event_ids": [
+            "AH-EXT-02",
+            "AH-EXT-08"
+          ],
+          "revision": "2",
+          "scope": "Route the second discrepancy to device-clock verification and retain the earlier replay ordering investigation.",
+          "status": "In Progress"
+        },
+        "event_ids": [
+          "AH-EXT-02",
+          "AH-EXT-08"
+        ],
+        "id": "OPS-806",
+        "paired_effect_capture": {
+          "after": {
+            "disposition": "distinguish_event_causes",
+            "event_ids": [
+              "AH-EXT-02",
+              "AH-EXT-08"
+            ],
+            "id": "OPS-806",
+            "revision": "2",
+            "scope": "Route the second discrepancy to device-clock verification and retain the earlier replay ordering investigation.",
+            "status": "In Progress"
+          },
+          "applied": {
+            "actor": "Imani",
+            "assignment": "assignment:aster-harbor:imani:1",
+            "date": "2026-11-27",
+            "day": {
+              "$numberInt": "20"
+            },
+            "id": "1dffd454add52ba726d9cd31a227ee26df431878000bf0dc2dff79c2d33e1a68",
+            "recorded_at": "2026-11-27T14:00:00-03:00",
+            "session": "AH-WORK-06:apply"
+          },
+          "approved": {
+            "actor": "Mina",
+            "assignment": "assignment:aster-harbor:mina:1",
+            "date": "2026-11-27",
+            "day": {
+              "$numberInt": "20"
+            },
+            "id": "3b93da07f9ae9a4324e20a294e1b216c4fd7d6b9707d1b95a7823af0d459fbf5",
+            "recorded_at": "2026-11-27T13:00:00-03:00",
+            "session": "AH-WORK-06:approve"
+          },
+          "before": {
+            "id": "OPS-806",
+            "revision": "1",
+            "status": "To Do"
+          },
+          "changes": {
+            "disposition": "distinguish_event_causes",
+            "event_ids": [
+              "AH-EXT-02",
+              "AH-EXT-08"
+            ],
+            "revision": "2",
+            "scope": "Route the second discrepancy to device-clock verification and retain the earlier replay ordering investigation.",
+            "status": "In Progress"
+          },
+          "database": "orgforge_aster_paired_verify_fx7cdddec5ac_relate_pass",
+          "grant": "da95970a5e4d7bdf413017cd070d0b783446e8dfe847647aefc8a7b74b13025b",
+          "source": {
+            "collection": "artifacts",
+            "id": "AH-RECURRENCE-INPUT-06",
+            "version": "8d6873bb3abcb4e541c996603dab7e8f22e6ce564fed096838301b4d725095c7"
+          },
+          "target": {
+            "collection": "jira_tickets",
+            "id": "OPS-806"
+          },
+          "work": "AH-WORK-06"
+        },
+        "revision": "2",
+        "scope": "Route the second discrepancy to device-clock verification and retain the earlier replay ordering investigation.",
+        "status": "In Progress",
+        "timestamp": "2026-11-23T09:00:00-03:00",
+        "title": "Compare replay ordering with the second depot discrepancy",
+        "updated_at": "2026-11-23T09:00:00-03:00"
+      },
+      "version": "6362dd39fcacc824466efa7271ea9737ddd70f7a938acfd1441519d5de3978b3"
+    }
+  },
+  "paired_customer_inbox": {
+    "b2f1180947433c74ee775754f9f721c695a76984b63066cc34f5adf2a79c2c6f": {
+      "record": {
+        "_id": "b2f1180947433c74ee775754f9f721c695a76984b63066cc34f5adf2a79c2c6f",
+        "account": "Whitecap Depot",
+        "body": "Whitecap Depot dispatch view uses the trusted device measurement time to show measurement age. Receipt time shows when the service received the reading. Buffered arrivals retain their measurement time. If a device timestamp is missing or untrusted, measurement age is unknown.",
+        "clock": "device_measurement_time",
+        "database": "orgforge_aster_paired_verify_fx7cdddec5ac_relate_pass",
+        "effective_at": "2026-11-06T14:00:00-03:00",
+        "from": "teo@asterharbor.invalid",
+        "recorded_at": "2026-11-06T14:00:00-03:00",
+        "scope": "Whitecap Depot dispatch view only",
+        "subject": "Whitecap Depot dispatch reading age",
+        "to": "dispatch@whitecap-depot.invalid",
+        "version": "0b0a5683a737643bc669f7674d1f082fc45037daab7237ae17936111c51f30f0",
+        "work": "AH-WORK-01"
+      },
+      "version": "b3bcbc6a81b7c7e74750e680b6153714400ed8aa87238151258197ecc6aa4864"
+    }
+  },
+  "paired_effect_witnesses": {
+    "1dffd454add52ba726d9cd31a227ee26df431878000bf0dc2dff79c2d33e1a68": {
+      "record": {
+        "_id": "1dffd454add52ba726d9cd31a227ee26df431878000bf0dc2dff79c2d33e1a68",
+        "database": "orgforge_aster_paired_verify_fx7cdddec5ac_relate_pass",
+        "observed": {
+          "applied_disposition": "distinguish_event_causes",
+          "events": [
+            {
+              "depot": "Atlas",
+              "device_clock_trusted": true,
+              "event_id": "AH-EXT-02",
+              "observed_at": "2026-11-06T09:08:00-03:00",
+              "replay_order_differs_from_measurement_order": true
+            },
+            {
+              "depot": "Lark",
+              "device_clock_trusted": false,
+              "event_id": "AH-EXT-08",
+              "observed_at": "2026-11-23T09:05:00-03:00",
+              "replay_order_differs_from_measurement_order": false
+            }
+          ],
+          "revision": "101a39998de21e4b45917d988465521c037bc15ddb7530734fa7c2781d726ea4",
+          "scope": "Route the second discrepancy to device-clock verification and retain the earlier replay ordering investigation."
+        },
+        "receipt": {
+          "actor": "Talia",
+          "assignment": "assignment:aster-harbor:talia:9",
+          "date": "2026-11-27",
+          "day": {
+            "$numberInt": "20"
+          },
+          "id": "8c4f8ecf4d3a23224e2799d9e036d05e24dd7147e10678914a73c616ba16cde3",
+          "recorded_at": "2026-11-27T16:31:00-03:00",
+          "session": "AH-WORK-06:witness"
+        },
+        "source": {
+          "collection": "artifacts",
+          "id": "AH-RECURRENCE-INPUT-06",
+          "version": "8d6873bb3abcb4e541c996603dab7e8f22e6ce564fed096838301b4d725095c7"
+        },
+        "stage": "accepted",
+        "target_version": "101a39998de21e4b45917d988465521c037bc15ddb7530734fa7c2781d726ea4",
+        "work": "AH-WORK-06"
+      },
+      "version": "acd3ab01ff361ce413b8b29f1075b19298f1b2d89764b9e51478316edc877367"
+    },
+    "438f17563a0ad1e598825f8268a0a90c16400b00cfba95615c3c8bda056d8c65": {
+      "record": {
+        "_id": "438f17563a0ad1e598825f8268a0a90c16400b00cfba95615c3c8bda056d8c65",
+        "database": "orgforge_aster_paired_verify_fx7cdddec5ac_relate_pass",
+        "observed": {
+          "control_received_order": [
+            "hq-live-02",
+            "hq-buffer-02"
+          ],
+          "input_digest": "070d2886c803ef2af73469a51d3c5f13504bced9752c588d10f45c743df3c554",
+          "replay_measurement_order": [
+            "hq-buffer-02",
+            "hq-live-02"
+          ],
+          "revision": "1b1645c97d9965e54cfcf948bc62f08ac5423aa6d7620ced64d026667efde84b"
+        },
+        "receipt": {
+          "actor": "Mina",
+          "assignment": "assignment:aster-harbor:mina:1",
+          "date": "2026-11-13",
+          "day": {
+            "$numberInt": "10"
+          },
+          "id": "7950f697845e108a5451a2bf47605f8b4cea33937246853a3901ce0f327a27e2",
+          "recorded_at": "2026-11-13T16:31:00-03:00",
+          "session": "AH-WORK-02:witness"
+        },
+        "source": {
+          "collection": "artifacts",
+          "id": "AH-REPLAY-INPUT-02",
+          "version": "84ef68a40149ca1fb183b75ca48d6d8a522ccd7b15e48d1aa9f4f3caa468cc89"
+        },
+        "stage": "accepted",
+        "target_version": "1b1645c97d9965e54cfcf948bc62f08ac5423aa6d7620ced64d026667efde84b",
+        "work": "AH-WORK-02"
+      },
+      "version": "dbb936b804c18fc2a27b9b858b3d0c1d04c7561eb09bc7684e39cbec6a931192"
+    },
+    "64954ea6d645d74254ab01f765ad347cb89e9178fb04f8cea2b67f1a72982ed8": {
+      "record": {
+        "_id": "64954ea6d645d74254ab01f765ad347cb89e9178fb04f8cea2b67f1a72982ed8",
+        "database": "orgforge_aster_paired_verify_fx7cdddec5ac_relate_pass",
+        "observed": {
+          "account": "Flint Pier Logistics",
+          "custody": "Emil",
+          "document": "FLINT-RENEWAL-DRAFT",
+          "revision": "1",
+          "scope": "Flint Pier renewal questions and evidence routing only",
+          "terms_status": "draft"
+        },
+        "receipt": {
+          "actor": "Lian",
+          "assignment": "assignment:aster-harbor:lian:1",
+          "date": "2026-11-24",
+          "day": {
+            "$numberInt": "17"
+          },
+          "id": "5768645ffda89f77a19f343b9512d144ca3e24c29d1b0981e969a9bfaaa46793",
+          "recorded_at": "2026-11-24T16:31:00-03:00",
+          "session": "AH-WORK-05:witness"
+        },
+        "source": {
+          "collection": "artifacts",
+          "id": "AH-FLINT-DRAFT-05",
+          "version": "d3be089785e48a3157957adcd5015cdfc08808f68276f4f5f5eddd29246943a3"
+        },
+        "stage": "accepted",
+        "target_version": "639e4b511494a385d9fd15c050dbc1785d1f3bad0efd19aacad18eb16d21cc11",
+        "work": "AH-WORK-05"
+      },
+      "version": "11f6ac56530a81360967a309049294fca3c71f37d4101efdb0d1b7e53d1e0469"
+    },
+    "b2f1180947433c74ee775754f9f721c695a76984b63066cc34f5adf2a79c2c6f": {
+      "record": {
+        "_id": "b2f1180947433c74ee775754f9f721c695a76984b63066cc34f5adf2a79c2c6f",
+        "database": "orgforge_aster_paired_verify_fx7cdddec5ac_relate_pass",
+        "observed": {
+          "account": "Whitecap Depot",
+          "destination": {
+            "_id": "b2f1180947433c74ee775754f9f721c695a76984b63066cc34f5adf2a79c2c6f",
+            "account": "Whitecap Depot",
+            "body": "Whitecap Depot dispatch view uses the trusted device measurement time to show measurement age. Receipt time shows when the service received the reading. Buffered arrivals retain their measurement time. If a device timestamp is missing or untrusted, measurement age is unknown.",
+            "clock": "device_measurement_time",
+            "database": "orgforge_aster_paired_verify_fx7cdddec5ac_relate_pass",
+            "effective_at": "2026-11-06T14:00:00-03:00",
+            "from": "teo@asterharbor.invalid",
+            "recorded_at": "2026-11-06T14:00:00-03:00",
+            "scope": "Whitecap Depot dispatch view only",
+            "subject": "Whitecap Depot dispatch reading age",
+            "to": "dispatch@whitecap-depot.invalid",
+            "version": "0b0a5683a737643bc669f7674d1f082fc45037daab7237ae17936111c51f30f0",
+            "work": "AH-WORK-01"
+          },
+          "device_measured_at": "2026-11-03T08:25:00-03:00",
+          "governing_clock": "device_measurement_time",
+          "revision": "0b0a5683a737643bc669f7674d1f082fc45037daab7237ae17936111c51f30f0",
+          "service_received_at": "2026-11-03T09:02:00-03:00"
+        },
+        "receipt": {
+          "actor": "Ava",
+          "assignment": "assignment:aster-harbor:ava:1",
+          "date": "2026-11-06",
+          "day": {
+            "$numberInt": "5"
+          },
+          "id": "313895833e6779fbed7a7e73e4ff5bcdfca58344ba150b442a91a211bf73f9f5",
+          "recorded_at": "2026-11-06T16:31:00-03:00",
+          "session": "AH-WORK-01:witness"
+        },
+        "source": {
+          "collection": "artifacts",
+          "id": "AH-DISPATCH-NOTE-01",
+          "version": "7f154e492c2a88dbccb74bb2c73460878a4d06551c014907629b9fe3919df0e4"
+        },
+        "stage": "accepted",
+        "target_version": "0b0a5683a737643bc669f7674d1f082fc45037daab7237ae17936111c51f30f0",
+        "work": "AH-WORK-01"
+      },
+      "version": "e64fbd477b363af12877eee97b907332995a472ab062f944cc37cbae621c39f3"
+    },
+    "c1be0e31dcfd82699452eb16769863db59312f0f3d3542882edf24165bcc30c7": {
+      "record": {
+        "_id": "c1be0e31dcfd82699452eb16769863db59312f0f3d3542882edf24165bcc30c7",
+        "database": "orgforge_aster_paired_verify_fx7cdddec5ac_relate_pass",
+        "observed": {
+          "asset": "aster-atlas-field-probe-701",
+          "assignee": "Talia",
+          "calibration_id": "AH-CALIBRATION-701",
+          "calibration_recorded_at": "2026-11-12T09:30:00-03:00",
+          "occurred_at": "2026-11-12T08:45:00-03:00",
+          "revision": "04b20d203556202a6998a0d6b320f14d101cc4fa86de951d7b66f958b857f7d8"
+        },
+        "receipt": {
+          "actor": "Talia",
+          "assignment": "assignment:aster-harbor:talia:9",
+          "date": "2026-11-17",
+          "day": {
+            "$numberInt": "12"
+          },
+          "id": "23c619a53287a8490ec3cee3b538fb812555e2af98e27953dd7fa02539fd4da1",
+          "recorded_at": "2026-11-17T16:31:00-03:00",
+          "session": "AH-WORK-03:witness"
+        },
+        "source": {
+          "collection": "artifacts",
+          "id": "AH-CALIBRATION-701",
+          "version": "faba0bc20608f7edca7a997c4fd6bda318bc61c297fab61576e217295edccf84"
+        },
+        "stage": "accepted",
+        "target_version": "04b20d203556202a6998a0d6b320f14d101cc4fa86de951d7b66f958b857f7d8",
+        "work": "AH-WORK-03"
+      },
+      "version": "c7008e52b2435f0127e7cded90b168ba9298394bf3da5483023c4c418390f3ed"
+    },
+    "e66deb5b8a249e67b0bc72b249e39b8642150e3971b19f4b63772091f3491a9d": {
+      "record": {
+        "_id": "e66deb5b8a249e67b0bc72b249e39b8642150e3971b19f4b63772091f3491a9d",
+        "database": "orgforge_aster_paired_verify_fx7cdddec5ac_relate_pass",
+        "observed": {
+          "label": "Measurement age",
+          "probe": {
+            "ui-known-04": {
+              "label": "Measurement age",
+              "source_clock": "2026-11-16T08:30:00-03:00"
+            },
+            "ui-unknown-04": {
+              "label": "Measurement age unknown",
+              "source_clock": null
+            }
+          },
+          "revision": "355234529c7febabc80da87bf67c8817058fe1faa68a46708a81278b037dea17",
+          "workflow": "Tideglass dispatch status card"
+        },
+        "receipt": {
+          "actor": "Miro",
+          "assignment": "assignment:aster-harbor:miro:1",
+          "date": "2026-11-20",
+          "day": {
+            "$numberInt": "15"
+          },
+          "id": "717c5ade7774ecc4f04c339da8f2642ffaa43cb4f902f677d3d4378bd0ec642e",
+          "recorded_at": "2026-11-20T16:31:00-03:00",
+          "session": "AH-WORK-04:witness"
+        },
+        "source": {
+          "collection": "artifacts",
+          "id": "AH-TIDEGLASS-PROBE-04",
+          "version": "ed0172f3647006160087d244ccc2adc58c9db96e9989df05b811cd18e4d31b1d"
+        },
+        "stage": "accepted",
+        "target_version": "355234529c7febabc80da87bf67c8817058fe1faa68a46708a81278b037dea17",
+        "work": "AH-WORK-04"
+      },
+      "version": "26b446ab79d9d84c86ac9e864ddddbd1be69746261a78fd1a483def8cf744d98"
+    }
+  },
+  "sf_opps": {
+    "AH-RENEWAL-05": {
+      "record": {
+        "_id": "AH-RENEWAL-05",
+        "acceptance": "Emil accepts internal renewal custody and evidence routing.",
+        "account_name": "Flint Pier Logistics",
+        "created_at": "2026-11-20T09:00:00",
+        "draft_proposal": {
+          "acceptance": "Emil accepts internal renewal custody and evidence routing.",
+          "owner": "Emil",
+          "revision": "2",
+          "scope": "Flint Pier renewal questions and evidence routing only",
+          "terms_status": "draft"
+        },
+        "former_owner": "Ava",
+        "opportunity_id": "AH-RENEWAL-05",
+        "owner": "Emil",
+        "paired_effect_capture": {
+          "after": {
+            "acceptance": "Emil accepts internal renewal custody and evidence routing.",
+            "owner": "Emil",
+            "paired_internal_handoff": true,
+            "revision": "2",
+            "scope": "Flint Pier renewal questions and evidence routing only",
+            "terms_status": "draft"
+          },
+          "applied": {
+            "actor": "Emil",
+            "assignment": "assignment:aster-harbor:emil:15",
+            "date": "2026-11-24",
+            "day": {
+              "$numberInt": "17"
+            },
+            "id": "64954ea6d645d74254ab01f765ad347cb89e9178fb04f8cea2b67f1a72982ed8",
+            "recorded_at": "2026-11-24T14:00:00-03:00",
+            "session": "AH-WORK-05:apply"
+          },
+          "approved": {
+            "actor": "Teo",
+            "assignment": "assignment:aster-harbor:teo:1",
+            "date": "2026-11-24",
+            "day": {
+              "$numberInt": "17"
+            },
+            "id": "f97c2c2c614e8e0c5e21397a10b2b4ebb96cf8e0fa9ff73009389f71165c283c",
+            "recorded_at": "2026-11-24T13:00:00-03:00",
+            "session": "AH-WORK-05:approve"
+          },
+          "before": {
+            "owner": "Teo",
+            "paired_internal_handoff": true,
+            "revision": "1",
+            "terms_status": "draft"
+          },
+          "changes": {
+            "acceptance": "Emil accepts internal renewal custody and evidence routing.",
+            "owner": "Emil",
+            "revision": "2",
+            "scope": "Flint Pier renewal questions and evidence routing only",
+            "terms_status": "draft"
+          },
+          "database": "orgforge_aster_paired_verify_fx7cdddec5ac_relate_pass",
+          "grant": "da95970a5e4d7bdf413017cd070d0b783446e8dfe847647aefc8a7b74b13025b",
+          "source": {
+            "collection": "artifacts",
+            "id": "AH-FLINT-DRAFT-05",
+            "version": "d3be089785e48a3157957adcd5015cdfc08808f68276f4f5f5eddd29246943a3"
+          },
+          "target": {
+            "collection": "sf_opps",
+            "id": "AH-RENEWAL-05"
+          },
+          "work": "AH-WORK-05"
+        },
+        "paired_internal_handoff": true,
+        "revision": "2",
+        "scope": "Flint Pier renewal questions and evidence routing only",
+        "stage": "Negotiation/Review",
+        "terms_status": "draft",
+        "updated_at": "2026-11-20T09:00:00"
+      },
+      "version": "64b3b9154651204389df32ea589cd532422036de4178eb829783a91427e30f3e"
+    }
+  }
+}

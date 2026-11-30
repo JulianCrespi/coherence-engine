@@ -1,0 +1,18 @@
+{
+  "error": null,
+  "model": "gpt-6.2-sol",
+  "output_text": "Quality independently verified and accepted the executed HarborQueue control replay (AH-REPLAY-02). The buffered reading was measured at 08:20 and arrived at 09:08. The live reading was measured at 09:05 and arrived at 09:06. The replay matched the expected measurement order despite the reversed arrival order.\n\nThe field recovery check (AH-EXT-02) remains open pending an independent field rerun. Account freshness and connectivity recovery remain separate determinations.",
+  "reasoning_effort": "low",
+  "response_id": "01a228b9-853e-7ff0-a60b-34478c369ddc",
+  "scoped_tools_sha256": "d8ba6c17ef1e212647cca3df2d5c6baeb6cc0c340a948ea8c1ef395a366647d7",
+  "seconds": 17.778,
+  "session_id": "case-effect:5:15:45:00:AH-WORK-02:receiver",
+  "status": "completed",
+  "usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 71552,
+    "input_tokens": 80009,
+    "output_tokens": 487,
+    "reasoning_output_tokens": 42
+  }
+}

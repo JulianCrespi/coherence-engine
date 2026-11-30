@@ -1,0 +1,32 @@
+WARNING  2026-11-29 10:09:34 - WARNING - [patch] Could not patch crewAI Bedrock 
+         provider: AWS Bedrock native provider not available, to install: uv add
+         "crewai[bedrock]"                                                      
+INFO     2026-11-29 10:09:34 - INFO - [patch] crewAI Bedrock tool arguments     
+         patch applied                                                          
+INFO     2026-11-29 10:09:34 - INFO - [config] planner →                        
+         codex_account/gpt-6.2-sol                                              
+INFO     2026-11-29 10:09:34 - INFO - [config] worker →                         
+         codex_account/gpt-6.2-sol                                              
+INFO     2026-11-29 10:09:34 - INFO - [memory] Created search index             
+         confluence_search on confluence_pages.                                 
+INFO     2026-11-29 10:09:34 - INFO - [memory] Created search index             
+         event_text_search on events.                                           
+INFO     2026-11-29 10:09:34 - INFO - [memory] Created $text index on events    
+         collection.                                                            
+INFO     2026-11-29 10:09:34 - INFO - [crm] CRMSystem online — SF=on ZD=on      
+INFO     2026-11-29 10:09:34 - INFO - [registry] Seeded 0 CONF + 0 JIRA IDs.    
+INFO     2026-11-29 10:09:34 - INFO - [dim]Memory: artifacts=4 events=8         
+         MongoDB=✓[/dim]                                                        
+Traceback (most recent call last):
+  File "research/pilots/orgforge-paired/paired_live.py", line 283, in <module>
+    main()
+    ~~~~^^
+  File "research/pilots/orgforge-paired/paired_live.py", line 273, in main
+    result = execute(prepared, genesis, Path(manifest["original"]), output, manifest, account_transport)
+  File "research/pilots/orgforge-paired/paired_arm_runtime.py", line 257, in execute
+    require_search_ready(memory._db)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "research/pilots/orgforge-paired/native_world.py", line 130, in require_search_ready
+    sleep(1)
+    ~~~~~^^^
+KeyboardInterrupt

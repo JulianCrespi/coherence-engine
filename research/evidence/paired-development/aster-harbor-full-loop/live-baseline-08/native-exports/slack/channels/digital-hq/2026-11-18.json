@@ -1,0 +1,79 @@
+[
+  {
+    "user": "Talia",
+    "text": "When the field team hands off a replay that diverges, backend needs to know where to start looking. I\u2019d like the handoff to point to the first observable difference between the original run and the replay. The final error can come much later.",
+    "ts": "2026-11-18T17:30:00",
+    "date": "2026-11-18",
+    "thread_id": "slack_digital-hq_2026-11-18T17:30:00"
+  },
+  {
+    "user": "Talia",
+    "text": "I\u2019d start with the original run ID, the replay run ID if we have one, the client build, and a one-line expected versus observed result. For the divergence, use the last event we saw agree and the first one we saw differ. If all we have is a time window, record it with the time zone and say what we observed inside it.",
+    "ts": "2026-11-18T17:33:00",
+    "date": "2026-11-18",
+    "thread_id": "slack_digital-hq_2026-11-18T17:30:00"
+  },
+  {
+    "user": "Jules",
+    "text": "Give me an event ID or sequence number when the client exposes one. I can use a time window to start the search, but clock skew can make it ambiguous. I\u2019d also keep \u2018replay diverged\u2019 and \u2018replay never started\u2019 as separate statuses. One sends me to the event stream and the other sends me to replay intake.",
+    "ts": "2026-11-18T17:37:00",
+    "date": "2026-11-18",
+    "thread_id": "slack_digital-hq_2026-11-18T17:30:00"
+  },
+  {
+    "user": "Sora",
+    "text": "Keep the required fields to what someone can pull from the client at the site. If replay never starts, they should be able to send the original run ID, build, and what happened when they tried. If the device is offline and the capture is still local, mark it pending upload so the receiver knows what\u2019s missing.",
+    "ts": "2026-11-18T17:40:00",
+    "date": "2026-11-18",
+    "thread_id": "slack_digital-hq_2026-11-18T17:30:00"
+  },
+  {
+    "user": "Talia",
+    "text": "Let\u2019s try three statuses on the handoff: diverged, replay didn\u2019t start, and pending upload. For a divergence, give the best anchor we have and label it as an event ID, sequence number, or device time. Keep device times as displayed with their offset if available. That gives backend a way to tell how precisely we located the difference.",
+    "ts": "2026-11-18T17:43:00",
+    "date": "2026-11-18",
+    "thread_id": "slack_digital-hq_2026-11-18T17:30:00"
+  },
+  {
+    "user": "Jules",
+    "text": "I\u2019ll test the draft against a divergence and a failed start. For each, I\u2019ll see whether I can find the right run and make the first diagnostic check from the handoff alone. If I need a follow-up, I\u2019ll record the exact question so we can see whether the template needs another field.",
+    "ts": "2026-11-18T17:45:00",
+    "date": "2026-11-18",
+    "thread_id": "slack_digital-hq_2026-11-18T17:30:00"
+  },
+  {
+    "user": "Sora",
+    "text": "I\u2019ll do the same from the field side with a device that\u2019s offline. The handoff should still tell the next shift which run we captured, what\u2019s waiting to upload, and who\u2019s following up. Once we\u2019ve tried both sides, we can trim anything that didn\u2019t help the receiver take the next step.",
+    "ts": "2026-11-18T17:50:00",
+    "date": "2026-11-18",
+    "thread_id": "slack_digital-hq_2026-11-18T17:30:00"
+  },
+  {
+    "user": "Inez",
+    "text": "Who can cover escalations if the primary is unavailable, and during which hours? Sora, can you confirm the field backup? Imani, can you confirm the telemetry backup? I still need a name and coverage window for each.",
+    "ts": "2026-11-18T17:30:00",
+    "date": "2026-11-18",
+    "thread_id": "slack_digital-hq_2026-11-18T17:30:00"
+  },
+  {
+    "user": "Sora",
+    "text": "What hours do we need to cover? For field escalations, I\u2019ll check who can take the call and which contact method the field crew should use. I don\u2019t have a confirmed name yet.",
+    "ts": "2026-11-18T17:33:00",
+    "date": "2026-11-18",
+    "thread_id": "slack_digital-hq_2026-11-18T17:30:00"
+  },
+  {
+    "user": "Imani",
+    "text": "Telemetry coverage is still open. I\u2019ll confirm who can take the escalation, what hours they can cover, and whether they have the access they\u2019ll need to respond. Can we check back on November 19?",
+    "ts": "2026-11-18T17:35:00",
+    "date": "2026-11-18",
+    "thread_id": "slack_digital-hq_2026-11-18T17:30:00"
+  },
+  {
+    "user": "Inez",
+    "text": "Let\u2019s check back on November 19. Please bring the hours each team needs covered and any confirmed backup names, coverage windows, and contact methods. We\u2019ll keep any unconfirmed hours open.",
+    "ts": "2026-11-18T17:39:00",
+    "date": "2026-11-18",
+    "thread_id": "slack_digital-hq_2026-11-18T17:30:00"
+  }
+]

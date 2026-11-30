@@ -1,0 +1,150 @@
+{
+  "full_and_date_scope_counts": {
+    "full": [
+      40369,
+      73189
+    ],
+    "historical_first": [
+      2322,
+      3683
+    ],
+    "week": [
+      10857,
+      19811
+    ],
+    "month": [
+      40169,
+      72102
+    ]
+  },
+  "historical_business_projection": {
+    "1": {
+      "nodes": 33,
+      "edges": 24,
+      "unlinked": 41,
+      "new_source_links": []
+    },
+    "8": {
+      "nodes": 160,
+      "edges": 223,
+      "unlinked": 60,
+      "new_source_links": []
+    },
+    "9": {
+      "nodes": 176,
+      "edges": 251,
+      "unlinked": 61,
+      "new_source_links": []
+    },
+    "16": {
+      "nodes": 329,
+      "edges": 527,
+      "unlinked": 94,
+      "new_source_links": []
+    },
+    "17": {
+      "nodes": 342,
+      "edges": 554,
+      "unlinked": 99,
+      "new_source_links": [
+        "PROPOSES_VERIFYING"
+      ]
+    },
+    "18": {
+      "nodes": 368,
+      "edges": 601,
+      "unlinked": 105,
+      "new_source_links": [
+        "PROPOSES_VERIFYING"
+      ]
+    },
+    "19": {
+      "nodes": 386,
+      "edges": 630,
+      "unlinked": 107,
+      "new_source_links": [
+        "PROPOSES_VERIFYING",
+        "ACCEPTED_SUPPORT_ESCALATION_FOR",
+        "ACCEPTED_MAPPING_AND_TERMS_CHECK_FOR"
+      ]
+    },
+    "20": {
+      "nodes": 404,
+      "edges": 661,
+      "unlinked": 113,
+      "new_source_links": [
+        "PROPOSES_VERIFYING",
+        "PROPOSES_PUBLISHING_ROUTE_FOR",
+        "ACCEPTED_SUPPORT_ESCALATION_FOR",
+        "ACCEPTED_MAPPING_AND_TERMS_CHECK_FOR",
+        "ACCEPTED_TEMPORARY_OPERATOR_COVERAGE_FOR"
+      ]
+    }
+  },
+  "full_work_projection": {
+    "nodes": 489,
+    "relationships": 748,
+    "isolates": 0,
+    "unlinked_records_retained_in_archive": 35
+  },
+  "late_or_unversioned_witness_controls": [
+    [
+      "event:EVT-20-pr_review-466",
+      20,
+      false
+    ],
+    [
+      "record:confluence/retros/CONF-RETRO-001.md",
+      1,
+      false
+    ],
+    [
+      "record:confluence/retros/CONF-RETRO-001.md",
+      9,
+      true
+    ],
+    [
+      "record:confluence/retros/CONF-RETRO-002.md",
+      18,
+      false
+    ],
+    [
+      "record:confluence/retros/CONF-RETRO-002.md",
+      19,
+      true
+    ],
+    [
+      "source:corpus/jira/SALES-108.json#/description",
+      11,
+      false
+    ],
+    [
+      "source:corpus/jira/SALES-108.json#/description",
+      12,
+      false
+    ],
+    [
+      "source:corpus/jira/SALES-108.json#/description",
+      20,
+      false
+    ],
+    [
+      "observation:record:jira/SALES-108.json:000036d5b6094177",
+      11,
+      false
+    ],
+    [
+      "observation:record:jira/SALES-108.json:000036d5b6094177",
+      12,
+      false
+    ],
+    [
+      "observation:record:jira/SALES-108.json:000036d5b6094177",
+      20,
+      false
+    ]
+  ],
+  "corrected_witnesses": 19,
+  "sourced_business_relations": 86,
+  "native_archive_sha256_before_after": "5187685b576d598f29866f4de3a33492f2f4951c2e28a710464cfaeea00866a1"
+}

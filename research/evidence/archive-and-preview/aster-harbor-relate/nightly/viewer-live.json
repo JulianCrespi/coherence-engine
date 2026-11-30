@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "generation": "20261128T155850120956Z-df1fd136",
+  "port": 8768,
+  "routes": [
+    "relate-graph",
+    "relate-native",
+    "story",
+    "network"
+  ],
+  "recurrence_date_and_evaluator_boundary": "verified",
+  "future_tie": "excluded",
+  "pid": 10813,
+  "reloaded_previous_viewer": 48224
+}

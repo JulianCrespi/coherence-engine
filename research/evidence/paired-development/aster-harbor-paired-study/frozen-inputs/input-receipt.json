@@ -1,0 +1,13 @@
+{
+  "business_days": 20,
+  "common_inputs_sha256": "e3310827710cb980ac39ddd14e67186faf7e9fd7c3d015bf8197f69679a2b2dc",
+  "disruptions": 8,
+  "eligible_cases": 6,
+  "model_calls": 0,
+  "pair_id": "aster4w_v3",
+  "plan_sha256": "040a233692220910a47d993fe3931b7b94ff0c09eb661548772a05392d761ded",
+  "scoreable_runs": 0,
+  "source_files": 22,
+  "staffing_events": 4,
+  "status": "OFFLINE_INPUTS_FROZEN"
+}

@@ -1,0 +1,30 @@
+[
+  {
+    "user": "Ren",
+    "text": "Which source timestamp should we use for reporting, and can a retry move an event into a different reporting window or count it twice? I\u2019d like to check one event that arrives after a window closes and one event delivered twice. For each, I need the source timestamp, the reporting window it lands in, and the number of rows counted.",
+    "ts": "2026-11-20T17:30:00",
+    "date": "2026-11-20",
+    "thread_id": "slack_product_2026-11-20T17:30:00"
+  },
+  {
+    "user": "Lian",
+    "text": "Can Jules verify what the pipeline does today? Ren, can you give us the expected reporting window and count for each case? I\u2019ll own the reporting decision if the observed behavior differs from what we expect.",
+    "ts": "2026-11-20T17:33:00",
+    "date": "2026-11-20",
+    "thread_id": "slack_product_2026-11-20T17:30:00"
+  },
+  {
+    "user": "Jules",
+    "text": "I can verify the pipeline behavior. I\u2019d run the late arrival and the retry through the same path, record which timestamp the pipeline uses, and check the deduplication key and final row count. I\u2019d also include two distinct events with the same timestamp to check whether both survive.",
+    "ts": "2026-11-20T17:35:00",
+    "date": "2026-11-20",
+    "thread_id": "slack_product_2026-11-20T17:30:00"
+  },
+  {
+    "user": "Ren",
+    "text": "I\u2019ll write up the expected outcomes for all three cases before the run. Let\u2019s review expected versus observed on Nov 23 and keep the timestamp mapping and deduplication status open until we have the results.",
+    "ts": "2026-11-20T17:39:00",
+    "date": "2026-11-20",
+    "thread_id": "slack_product_2026-11-20T17:30:00"
+  }
+]

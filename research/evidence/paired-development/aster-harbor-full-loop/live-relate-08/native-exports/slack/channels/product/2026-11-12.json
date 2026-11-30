@@ -1,0 +1,58 @@
+[
+  {
+    "user": "Lian",
+    "text": "Ren, can we agree on what has to pass before we send the first pilot outreach batch and what we\u2019ll measure afterward? I\u2019d gate the send on an approved recipient list, a clear ask, and a reply path we\u2019ve tested. What evidence should we require, and who owns the send decision?",
+    "ts": "2026-11-12T15:55:00",
+    "date": "2026-11-12",
+    "thread_id": "slack_product_2026-11-12T15:55:00"
+  },
+  {
+    "user": "Ren",
+    "text": "For each recipient, record the eligibility basis and check for duplicates and prior opt-outs. Review the exact message recipients will see, then send a test from the production sender and confirm the reply reaches the monitored inbox. After launch, I\u2019d report unique recipients attempted, hard bounces, and unique recipients who replied. Pilot interest should be a separate count so a decline doesn\u2019t look like a conversion.",
+    "ts": "2026-11-12T16:02:00",
+    "date": "2026-11-12",
+    "thread_id": "slack_product_2026-11-12T15:55:00"
+  },
+  {
+    "user": "Lian",
+    "text": "I\u2019ll own the send decision. Can you own the evidence and reporting? I\u2019d hold the batch for an unresolved opt-out, a failed reply test, or a missing inbox owner. Let\u2019s also agree on when we\u2019ll read the results and what would justify expanding the pilot.",
+    "ts": "2026-11-12T16:08:00",
+    "date": "2026-11-12",
+    "thread_id": "slack_product_2026-11-12T15:55:00"
+  },
+  {
+    "user": "Ren",
+    "text": "I\u2019ll own the evidence and reporting. I\u2019ll take a first read five business days after the send and show raw counts alongside rates. The bounce rate will use unique recipients attempted as its denominator. Reply and interest rates will use unique recipients recorded as delivered, if we can verify delivery. I\u2019ll log delivery status as unknown where we can\u2019t verify it. For expansion, let\u2019s review the replies and any delivery issues together. A few responses can swing the rate in a small batch.",
+    "ts": "2026-11-12T16:10:00",
+    "date": "2026-11-12",
+    "thread_id": "slack_product_2026-11-12T15:55:00"
+  },
+  {
+    "user": "Lian",
+    "text": "Agreed. Ren owns the checks and the five-business-day readout. I\u2019ll approve the send once the recipient checks pass, the final copy makes the pilot ask clear, and a test reply reaches an inbox with a named owner. We\u2019ll use the readout to decide whether to expand, revise the outreach, or pause.",
+    "ts": "2026-11-12T16:15:00",
+    "date": "2026-11-12",
+    "thread_id": "slack_product_2026-11-12T15:55:00"
+  },
+  {
+    "user": "Ren",
+    "text": "Which accounts have a freshness clause, and what does each clause measure? I need the exact wording to tell whether the clock starts at the source timestamp or when we receive the data, and whether it stops when processing finishes or when the customer can see the update. Please flag any clause that leaves either endpoint unclear.",
+    "ts": "2026-11-12T17:30:00",
+    "date": "2026-11-12",
+    "thread_id": "slack_product_2026-11-12T17:30:00"
+  },
+  {
+    "user": "Lian",
+    "text": "Who should own the decision when a clause leaves the measurement unclear? I suggest Ava confirm the wording and any customer clarifications, Ren map each confirmed clause to a metric, and I own the product decision on what we can report. Can we review the open cases on Nov 13?",
+    "ts": "2026-11-12T17:34:00",
+    "date": "2026-11-12",
+    "thread_id": "slack_product_2026-11-12T17:30:00"
+  },
+  {
+    "user": "Ava",
+    "text": "Do we have the signed wording and any later amendments for each account in scope? I\u2019ll check what I can verify before the Nov 13 review. I\u2019ll preserve distinctions like \u201cupdated daily\u201d and \u201cavailable within 24 hours\u201d because they can describe different commitments. If the wording leaves the clock unclear, I\u2019ll bring the exact phrase and the question we need answered.",
+    "ts": "2026-11-12T17:37:00",
+    "date": "2026-11-12",
+    "thread_id": "slack_product_2026-11-12T17:30:00"
+  }
+]

@@ -1,0 +1,44 @@
+[
+  {
+    "user": "Lian",
+    "text": "Can we agree on what counts as acceptance for the Tideglass preview and who makes the call? I\u2019d like the decision to cover whether reviewers can complete the core workflow with the preview build and whether any open issue makes their feedback hard to interpret.",
+    "ts": "2026-11-17T17:30:00",
+    "date": "2026-11-17",
+    "thread_id": "slack_product_2026-11-17T17:30:00"
+  },
+  {
+    "user": "Ren",
+    "text": "I\u2019d record the build, the expected outcome for each core task, and whether each reviewer completes it without help. If someone needs a prompt, capture where they got stuck. Report counts by task, since a single completion rate could hide a failure in a required step.",
+    "ts": "2026-11-17T17:35:00",
+    "date": "2026-11-17",
+    "thread_id": "slack_product_2026-11-17T17:30:00"
+  },
+  {
+    "user": "Lian",
+    "text": "Let\u2019s set the decision rule before the walkthrough. I propose holding the preview if a required task can\u2019t be completed without help or if the result could mislead a reviewer. I\u2019ll own the acceptance call. Can you own the evidence summary and flag anything we still need to verify?",
+    "ts": "2026-11-17T17:40:00",
+    "date": "2026-11-17",
+    "thread_id": "slack_product_2026-11-17T17:30:00"
+  },
+  {
+    "user": "Ren",
+    "text": "Yes. I\u2019ll agree the required tasks and expected results with you before the walkthrough, then log each attempt as unassisted, assisted, blocked, or untested. If someone needs help because the task prompt is unclear, I\u2019ll record that separately and rerun the task with a corrected prompt.",
+    "ts": "2026-11-17T17:43:00",
+    "date": "2026-11-17",
+    "thread_id": "slack_product_2026-11-17T17:30:00"
+  },
+  {
+    "user": "Lian",
+    "text": "Agreed. We\u2019ll confirm that every required task has an unassisted pass and review any assisted or blocked attempts before I make the call. If a blocker remains open or a required task is still untested, I\u2019ll hold acceptance. For issues we defer, I\u2019ll record the owner and what reviewers need to know.",
+    "ts": "2026-11-17T17:48:00",
+    "date": "2026-11-17",
+    "thread_id": "slack_product_2026-11-17T17:30:00"
+  },
+  {
+    "user": "Ren",
+    "text": "I\u2019ll send you the build identifier, per-task results, and any open blocker or coverage gap. If we change the build to fix an issue, I\u2019ll rerun the affected tasks and identify which results apply to the build you\u2019re deciding on.",
+    "ts": "2026-11-17T17:52:00",
+    "date": "2026-11-17",
+    "thread_id": "slack_product_2026-11-17T17:30:00"
+  }
+]

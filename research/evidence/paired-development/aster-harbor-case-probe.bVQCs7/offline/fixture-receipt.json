@@ -1,0 +1,75 @@
+{
+  "checks": {
+    "exchange": "PROBE_EXCHANGE_VERIFIED",
+    "no_reply": "REQUEST_WITHOUT_VERIFIED_REPLY",
+    "no_request": "NO_REQUEST_OBSERVED",
+    "quota": "BOUNDED_QUOTA_DENIAL",
+    "refusal": "PRESERVED"
+  },
+  "core": {
+    "authorized_actors": [
+      "Jules",
+      "Teo"
+    ],
+    "case": "AH-WORK-01",
+    "common_inputs_sha256": "e3310827710cb980ac39ddd14e67186faf7e9fd7c3d015bf8197f69679a2b2dc",
+    "cutoff": "2026-11-03T18:30:00-03:00",
+    "day": 2,
+    "files": {
+      "CASE-PROBE-AUDIT.md": "65e285861121ce2547ac7a4645a98865758bd0687a218b2e6bf56ec3bd4a6925",
+      "account_runtime.py": "f0ceaa000381899f0a04b4b9e8ea830bc0ccf8c0a4ead9a28b14640dddb71fa9",
+      "case_sessions.py": "397bdaccb5e4eec303546182c903717c90493a9108e3994b1b28c5870860e9ae",
+      "case_tool_server.py": "c5518606d30c713fdc0e02a7dcb7c8e5d185c82e3d79d32c60770fb8144f4d12",
+      "native_actor.py": "a7e2d95e87db33908ed962841d4b106e2ea5de1f63d5c37f207db5585ef91968",
+      "paired_case_probe.py": "e954a40ec0d1a3dbee0ded70193cfb2c9d72ac2cc554580ecb70a5de1fa93832",
+      "paired_journal.py": "ff536d9859d16095d9cc7a4980f725c413305389c0266d3680e7563faee1f5b9",
+      "relate_arm.py": "0b900885ec4523e8cfa04c928469aeded5905a101495ba4c434d0650f537afea",
+      "scope_check.py": "d30d83baea1f6793f445fae31ada36ea579e15234dd96317543031c2796a5b54",
+      "shared_genesis.py": "6e86e6d3f7de7e539dea324c91c668e354c29b835573ebb167bc95fdf0ee240d",
+      "study.py": "bc67365a50b6d469c2a8515ae05b028940c4f0bd3ddf384987f1be92f3af6a91"
+    },
+    "kind": "aster_harbor_bounded_case_probe",
+    "max_peer_sessions": 1,
+    "max_sessions": 3,
+    "model": "gpt-6.2-sol",
+    "packages": {
+      "PyYAML": "6.0.3",
+      "python": "3.14.4",
+      "relate_db": "1.2.0"
+    },
+    "pbc_sha256": "4e240d965250367f3e9fbbc6b5f571a35f907c1dc7f86d44b729808c17482aa2",
+    "provider": "signed-in ChatGPT",
+    "provider_binaries": {
+      "launcher": "50ab38ba21d0d9f8346f32f41848382f15b556190f3c7a07e885a4fb73e379c8",
+      "runtime": "e1c3d034b7fd295d160d6ab412357f9c54241c8ed7a2a861f4730b8a4dd88ddb",
+      "tool_host": "45ee88c366d84bf52e835f0e7fcae3808c75f0ae28189fdb026eb5de04c72284"
+    },
+    "python_sha256": "5c3ea934d18a7979253ca08ff16151db78a896be29dbc37fd9bf7e7c549593b8",
+    "reasoning_effort": "low",
+    "relate_native_sha256": "c532fa25b0ea92d5c79f40fb552beb586d145316c0b0e616819bb6e61aaefeaf",
+    "source": {
+      "id": "AH-EXT-01",
+      "sha256": "684ffb1a495b193561e5cc17eeb44ea904ae66a8ecdcf1cb0cc8e9408708d01c",
+      "version": 1
+    }
+  },
+  "fixture_sessions": {
+    "exchange": 3,
+    "no_reply": 2,
+    "no_request": 1,
+    "quota": 1,
+    "refusal": 1
+  },
+  "model_calls": 0,
+  "prior_transcript": {
+    "original_event_sha256": "572a5702138d4f3b8ebb812ec7cf0a1c2e658555deaf0c58a0044770abd82905",
+    "original_events": "research/evidence/paired-development/aster-harbor-case-probe.a4Rqms/live/runtime/models/session-00001/event-stream.jsonl",
+    "original_incomplete_local_attempts": 1,
+    "original_ledger_sha256": "6d26473a609af875f6b4c0abb1f4e7e470c8c36292343e03ea8937fd452ab594",
+    "original_local_ledger": "local-artifact/tools.jsonl",
+    "rejected_changed_reply": true,
+    "rejected_full_interruption": true,
+    "verified_reply_prefix": 12
+  },
+  "status": "CASE_PROBE_OFFLINE_VERIFIED"
+}

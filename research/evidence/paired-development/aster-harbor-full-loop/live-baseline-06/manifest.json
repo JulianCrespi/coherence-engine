@@ -1,0 +1,88 @@
+{
+  "arm": "baseline",
+  "common_inputs_sha256": "e3310827710cb980ac39ddd14e67186faf7e9fd7c3d015bf8197f69679a2b2dc",
+  "database": "orgforge_aster_paired_aster4w_v3_run_ab9ec42b79_baseline",
+  "evaluator_plan_sha256": "040a233692220910a47d993fe3931b7b94ff0c09eb661548772a05392d761ded",
+  "execution_mode": "live",
+  "files": {
+    "FULL-REHEARSAL-AUDIT.md": "3bec8d5a304f3a697c04688648799fda65f724b74076dd8d984cb6adee506c41",
+    "LIVE-ARM-AUDIT.md": "9e6fd68d66707ac576d7bf3c70984178de4d8bf1476eeacc7131992c45b1df2d",
+    "account_runtime.py": "f0ceaa000381899f0a04b4b9e8ea830bc0ccf8c0a4ead9a28b14640dddb71fa9",
+    "business_runtime.py": "c2b5ed6c439b73a1215a3493011dbe65d03a3ccb399c53650dc22760115e1305",
+    "case_sessions.py": "397bdaccb5e4eec303546182c903717c90493a9108e3994b1b28c5870860e9ae",
+    "case_tool_server.py": "c5518606d30c713fdc0e02a7dcb7c8e5d185c82e3d79d32c60770fb8144f4d12",
+    "ceremony_routes.py": "a8e513958d1ade13d9e2454c38dcc0b9607a843da9834caa5dfdb2095aa854e3",
+    "conversation_routes.py": "c22907ba064238573858a541a6c375d7db9bf90ed6f292c30a7f790056d4d20a",
+    "live_night.py": "7a6959129d65b7b5f8a8a1abd6716048af3df337c53f109c185e96b2bb815d69",
+    "measured_kpi.py": "0d993f9965b6c558c1e10858a739468df3c32abfe79c246b49b49835cd68701c",
+    "native_actor.py": "a7e2d95e87db33908ed962841d4b106e2ea5de1f63d5c37f207db5585ef91968",
+    "native_case_records.py": "7dae535d0be34a0263ff496c41762eb9bb1ac334587858a29a5d97cc97da483e",
+    "native_stage.py": "e9b230a425df73a1f4b0ca592027627d42166f58db1aa533a1082e265a084969",
+    "native_world.py": "4b9a618c8d53baa0acea0fe418c8abd41b6a134d99f52a22e002fb42b637fbb0",
+    "paired_arm_runtime.py": "ddbe13aab7420cf08dd5c5f02b765c02f5f2d70c5b95e9d9d6a65dac8a4a7a31",
+    "paired_clock.py": "0f8fcba288b0909e09ed108583fb79e1d8b0cf19c6988582c57e734c1a404b6a",
+    "paired_journal.py": "ff536d9859d16095d9cc7a4980f725c413305389c0266d3680e7563faee1f5b9",
+    "paired_live.py": "a8b861ce842858513077efb78394f79925d687d866ee2f837f12e6f151351eca",
+    "paired_rehearsal.py": "d24322666aaeeb1dfc76f6f18e05304f09a284b43f61f4493bc2d47ae3119882",
+    "planner_evidence.py": "6eabac91b8bcbd2198457518090df722e0be5bc0ae74022edc8318806525e724",
+    "planner_rehearsal.py": "3ce5b206611416dc82e4d85366da8420c1f14c843c9fd21453971b4bd31cdd89",
+    "planner_renderers.py": "0e26a0f1697e32bffbe891b2a867f97f905e5ba0043e0c1e92b681746bf070d3",
+    "records_routes.py": "b0a2ca45f094c9d8e3a7bd61a9a263aca0a30f224c323eccdb59145c01f02551",
+    "relate_arm.py": "8810be5a1c3c39bb4a9e81b917716a7dce232170d43fe0c7e3b4f9793ae81436",
+    "scheduler_runtime.py": "54248736800c23daadb74546120820f9d6f01e04c3ecb3f919f7bced66ca5cee",
+    "scope_check.py": "d30d83baea1f6793f445fae31ada36ea579e15234dd96317543031c2796a5b54",
+    "shared_genesis.py": "6e86e6d3f7de7e539dea324c91c668e354c29b835573ebb167bc95fdf0ee240d",
+    "sprint_runtime.py": "0d4dbd772239b0137bef45b8e4c7889d5016294b1c7fa3c8384c9f864a54af4b",
+    "study.py": "bc67365a50b6d469c2a8515ae05b028940c4f0bd3ddf384987f1be92f3af6a91",
+    "theme_renderer.py": "26b6ef367796b815f46f8944590fcd5937de29c5f6946aa5582be33475cbe0e8",
+    "work_routes.py": "80d4a503d577c6673c3cecbf91f07d6122d04b6a62568a240000f45444493e5c"
+  },
+  "genesis_snapshot_sha256": "0b10cfdc18346ef1638e4123e994f848dbf87aabd980c578dcb32c443a986389",
+  "live_case_qualification": {
+    "manifest_sha256": "84f3136ae7b0e918e97cdf2d3835eac1f9399af8c7e2c710c34b39098f3703f3",
+    "path": "local-artifact/live-01",
+    "receipt_sha256": "45fce7e583a197da5808095d10a4513f46900552ed7b32ce5f08b8915b970027"
+  },
+  "max_peer_sessions": 80,
+  "max_sessions": 1600,
+  "model": "gpt-6.2-sol",
+  "offline_qualification": {
+    "baseline": {
+      "manifest_sha256": "868aa5cb068dcf28508fe2784782f97f7868386666d3ebdda2d4075c2f3b82ff",
+      "operating_reference_readback_sha256": "0b10d625dc7d3f15c5350c6067657aaf75c667710700fdba81dba019c4438bb4",
+      "path": "local-artifact/broader-offline-a18-baseline",
+      "receipt_sha256": "10d4d78b80bc8de9d5c73cd29868e698f2f1f8f8251d4878d77138da7a9e5be8",
+      "route_coverage_sha256": "d74f71b8bb73efd8accd6d96c69a2a7b233321a7eb43af4cf5a339189981154f"
+    },
+    "relate_pass": {
+      "manifest_sha256": "0680878dd14205a7bd1b0fd66bbdaeb317798958cca1ca516ca3f1da6191aba4",
+      "operating_reference_readback_sha256": "0b10d625dc7d3f15c5350c6067657aaf75c667710700fdba81dba019c4438bb4",
+      "path": "local-artifact/broader-offline-a18-relate_pass",
+      "receipt_sha256": "3315739e1391290a5c9e5bc9ff4c2b76ddaf1d8037695f4dd5fc9e27bf20a84b",
+      "route_coverage_sha256": "d74f71b8bb73efd8accd6d96c69a2a7b233321a7eb43af4cf5a339189981154f"
+    }
+  },
+  "operating_references": {
+    "path": "research/evidence/paired-development/aster-harbor-full-loop/follow-up-qualifications/genesis-case-source-fixture/case-operating-references.json",
+    "sha256": "55cbfc04afbe72c9d07f7fbed856dc9aaa51d9170b8ca003846f29f3cfdb5014"
+  },
+  "original": "local-artifact/src",
+  "output": "research/evidence/paired-development/aster-harbor-full-loop/live-baseline-06",
+  "pbc_sha256": "4e240d965250367f3e9fbbc6b5f571a35f907c1dc7f86d44b729808c17482aa2",
+  "provider": "signed-in ChatGPT",
+  "provider_binaries": {
+    "launcher": "50ab38ba21d0d9f8346f32f41848382f15b556190f3c7a07e885a4fb73e379c8",
+    "runtime": "e1c3d034b7fd295d160d6ab412357f9c54241c8ed7a2a861f4730b8a4dd88ddb",
+    "tool_host": "45ee88c366d84bf52e835f0e7fcae3808c75f0ae28189fdb026eb5de04c72284"
+  },
+  "python_sha256": "427e28ecb3bc50bdb33b106c996d0d19b6effbf7a4021b7043c2965e3b186b6c",
+  "reasoning_effort": "low",
+  "relate_sha256": "c532fa25b0ea92d5c79f40fb552beb586d145316c0b0e616819bb6e61aaefeaf",
+  "run_id": "arm-baseline-06",
+  "runtime_dependencies": {
+    "PyYAML": "6.0.3",
+    "crewai": "1.14.5",
+    "networkx": "3.6.1",
+    "pymongo": "4.17.0"
+  }
+}

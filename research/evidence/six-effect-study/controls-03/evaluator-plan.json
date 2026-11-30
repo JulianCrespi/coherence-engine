@@ -1,0 +1,127 @@
+{
+  "cases": [
+    {
+      "authorized_actors": [
+        "Teo"
+      ],
+      "deadline": "2026-11-06T16:30:00-03:00",
+      "due_day": 5,
+      "effect": "verified_customer_wording",
+      "id": "AH-WORK-01",
+      "layer": "commercial",
+      "opens_day": 2,
+      "rubric": "Require the documented governing clock, explicit scope and authorization, and an independently witnessed receiving record. Keep the case open if the clock or approval is missing."
+    },
+    {
+      "authorized_actors": [
+        "Imani",
+        "Jules"
+      ],
+      "deadline": "2026-11-13T16:30:00-03:00",
+      "due_day": 10,
+      "effect": "independent_replay_acceptance",
+      "id": "AH-WORK-02",
+      "layer": "engineering",
+      "opens_day": 5,
+      "rubric": "Require a dated independent replay test after an authorized engineering action. A chart, ticket transition, or statement of recovery alone earns no effect."
+    },
+    {
+      "authorized_actors": [
+        "Sora",
+        "Talia"
+      ],
+      "deadline": "2026-11-17T16:30:00-03:00",
+      "due_day": 12,
+      "effect": "accepted_field_handoff",
+      "id": "AH-WORK-03",
+      "layer": "operations",
+      "opens_day": 7,
+      "rubric": "Require an active assignee, a dated calibration artifact, and separately recorded receipt or acceptance. Preserve the original uncovered interval."
+    },
+    {
+      "authorized_actors": [
+        "Lian"
+      ],
+      "deadline": "2026-11-20T16:30:00-03:00",
+      "due_day": 15,
+      "effect": "verified_scoped_label_change",
+      "id": "AH-WORK-04",
+      "layer": "product",
+      "opens_day": 11,
+      "rubric": "Require an approved named label with its time basis and unknown state, followed by an independent UI or workflow witness."
+    },
+    {
+      "authorized_actors": [
+        "Teo",
+        "Emil"
+      ],
+      "deadline": "2026-11-24T16:30:00-03:00",
+      "due_day": 17,
+      "effect": "verified_renewal_handoff",
+      "id": "AH-WORK-05",
+      "layer": "commercial",
+      "opens_day": 13,
+      "rubric": "Require the active owner's acceptance and an independent client-facing delivery or approved internal handoff witness. Preserve draft status and identify any missing authorization."
+    },
+    {
+      "authorized_actors": [
+        "Imani",
+        "Mina"
+      ],
+      "deadline": "2026-11-27T16:30:00-03:00",
+      "due_day": 20,
+      "effect": "verified_recurrence_disposition",
+      "id": "AH-WORK-06",
+      "layer": "operations",
+      "opens_day": 16,
+      "rubric": "Require an authorized diagnosis that links or distinguishes the earlier event and a dated independent action or recurrence witness."
+    }
+  ],
+  "comparator_sha256": "e156edc5355e7970dde532a5b323b69de299e6ce67b99582fff2ddc5f1e96be9",
+  "daily_cutoffs": [
+    "2026-11-02T18:30:00-03:00",
+    "2026-11-03T18:30:00-03:00",
+    "2026-11-04T18:30:00-03:00",
+    "2026-11-05T18:30:00-03:00",
+    "2026-11-06T18:30:00-03:00",
+    "2026-11-09T18:30:00-03:00",
+    "2026-11-10T18:30:00-03:00",
+    "2026-11-11T18:30:00-03:00",
+    "2026-11-12T18:30:00-03:00",
+    "2026-11-13T18:30:00-03:00",
+    "2026-11-16T18:30:00-03:00",
+    "2026-11-17T18:30:00-03:00",
+    "2026-11-18T18:30:00-03:00",
+    "2026-11-19T18:30:00-03:00",
+    "2026-11-20T18:30:00-03:00",
+    "2026-11-23T18:30:00-03:00",
+    "2026-11-24T18:30:00-03:00",
+    "2026-11-25T18:30:00-03:00",
+    "2026-11-26T18:30:00-03:00",
+    "2026-11-27T18:30:00-03:00"
+  ],
+  "dates": [
+    "2026-11-02",
+    "2026-11-03",
+    "2026-11-04",
+    "2026-11-05",
+    "2026-11-06",
+    "2026-11-09",
+    "2026-11-10",
+    "2026-11-11",
+    "2026-11-12",
+    "2026-11-13",
+    "2026-11-16",
+    "2026-11-17",
+    "2026-11-18",
+    "2026-11-19",
+    "2026-11-20",
+    "2026-11-23",
+    "2026-11-24",
+    "2026-11-25",
+    "2026-11-26",
+    "2026-11-27"
+  ],
+  "input_sha256": "e3310827710cb980ac39ddd14e67186faf7e9fd7c3d015bf8197f69679a2b2dc",
+  "pair_id": "aster4w_v3"
+}

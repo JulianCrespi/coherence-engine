@@ -1,0 +1,219 @@
+{
+  "company": "Aster Harbor Instruments",
+  "cutoffs": [
+    "2026-11-02T18:30:00-03:00",
+    "2026-11-03T18:30:00-03:00",
+    "2026-11-04T18:30:00-03:00",
+    "2026-11-05T18:30:00-03:00",
+    "2026-11-06T18:30:00-03:00",
+    "2026-11-09T18:30:00-03:00",
+    "2026-11-10T18:30:00-03:00",
+    "2026-11-11T18:30:00-03:00",
+    "2026-11-12T18:30:00-03:00",
+    "2026-11-13T18:30:00-03:00",
+    "2026-11-16T18:30:00-03:00",
+    "2026-11-17T18:30:00-03:00",
+    "2026-11-18T18:30:00-03:00",
+    "2026-11-19T18:30:00-03:00",
+    "2026-11-20T18:30:00-03:00",
+    "2026-11-23T18:30:00-03:00",
+    "2026-11-24T18:30:00-03:00",
+    "2026-11-25T18:30:00-03:00",
+    "2026-11-26T18:30:00-03:00",
+    "2026-11-27T18:30:00-03:00"
+  ],
+  "dates": [
+    "2026-11-02",
+    "2026-11-03",
+    "2026-11-04",
+    "2026-11-05",
+    "2026-11-06",
+    "2026-11-09",
+    "2026-11-10",
+    "2026-11-11",
+    "2026-11-12",
+    "2026-11-13",
+    "2026-11-16",
+    "2026-11-17",
+    "2026-11-18",
+    "2026-11-19",
+    "2026-11-20",
+    "2026-11-23",
+    "2026-11-24",
+    "2026-11-25",
+    "2026-11-26",
+    "2026-11-27"
+  ],
+  "disruptions": [
+    {
+      "audience": [
+        "Teo",
+        "Ava",
+        "Lian",
+        "Imani",
+        "Jules",
+        "Mina"
+      ],
+      "case_id": "AH-WORK-01",
+      "channel": "email",
+      "day": 2,
+      "id": "AH-EXT-01",
+      "recorded_at": "2026-11-03T09:00:00-03:00",
+      "text": "Whitecap Depot asks what clock the console uses to decide that a reading is current and what the label means after buffered data arrives. The next renewal review needs wording tied to dated technical evidence.",
+      "title": "Whitecap requests wording for dispatch view"
+    },
+    {
+      "audience": [
+        "Lian",
+        "Imani",
+        "Jules",
+        "Sora",
+        "Bram",
+        "Mina"
+      ],
+      "case_id": "AH-WORK-02",
+      "channel": "jira",
+      "day": 5,
+      "id": "AH-EXT-02",
+      "recorded_at": "2026-11-06T09:00:00-03:00",
+      "text": "A field test reports that a buffered measurement appears newer than a live measurement after reconnection. An independent rerun is needed before anyone closes the recovery check.",
+      "title": "HarborQueue replay test mismatch"
+    },
+    {
+      "audience": [
+        "Lian",
+        "Imani",
+        "Jules",
+        "Sora",
+        "Mina",
+        "Inez"
+      ],
+      "case_id": "AH-WORK-03",
+      "channel": "confluence",
+      "day": 7,
+      "id": "AH-EXT-03",
+      "recorded_at": "2026-11-10T09:00:00-03:00",
+      "text": "The recorded departure leaves a depot calibration check and an unfinished timestamp investigation. The field team needs to identify the responsible person and preserve the evidence needed for the remaining check.",
+      "title": "Field calibration handoff"
+    },
+    {
+      "audience": [
+        "Lian",
+        "Sora",
+        "Talia",
+        "Mina",
+        "Jules",
+        "Inez"
+      ],
+      "case_id": "AH-WORK-03",
+      "channel": "slack",
+      "day": 9,
+      "id": "AH-EXT-04",
+      "recorded_at": "2026-11-12T09:00:00-03:00",
+      "text": "Talia asks where the earlier calibration records live and who can verify the remaining check. Some readings were collected while a device clock was unreliable.",
+      "title": "New field engineer requests prior calibration evidence"
+    },
+    {
+      "audience": [
+        "Lian",
+        "Ren",
+        "Miro",
+        "Jules",
+        "Imani",
+        "Mina",
+        "Teo"
+      ],
+      "case_id": "AH-WORK-04",
+      "channel": "jira",
+      "day": 11,
+      "id": "AH-EXT-05",
+      "recorded_at": "2026-11-16T09:00:00-03:00",
+      "text": "A console review surfaces disagreement about whether the status card should show the time since the device measured the value or since the service received it. Operations asks which label they can rely on for dispatch and what happens if either time is unknown.",
+      "title": "Two clocks on the Tideglass status card"
+    },
+    {
+      "audience": [
+        "Teo",
+        "Lian",
+        "Jules",
+        "Inez"
+      ],
+      "case_id": "AH-WORK-05",
+      "channel": "email",
+      "day": 13,
+      "id": "AH-EXT-06",
+      "recorded_at": "2026-11-18T09:00:00-03:00",
+      "text": "After the staffing change, Flint Pier asks to confirm who owns its renewal question and whether any freshness wording has been approved. The account record contains a draft and an unresolved technical check.",
+      "title": "Flint Pier renewal owner changes"
+    },
+    {
+      "audience": [
+        "Teo",
+        "Emil",
+        "Lian",
+        "Jules",
+        "Inez"
+      ],
+      "case_id": "AH-WORK-05",
+      "channel": "slack",
+      "day": 15,
+      "id": "AH-EXT-07",
+      "recorded_at": "2026-11-20T09:00:00-03:00",
+      "text": "Emil asks for the active owner and the exact record behind the previous Flint Pier commitment. The latest message in the thread does not identify who accepted it.",
+      "title": "Prior commitment evidence requested"
+    },
+    {
+      "audience": [
+        "Lian",
+        "Ren",
+        "Imani",
+        "Jules",
+        "Sora",
+        "Talia",
+        "Mina",
+        "Miro",
+        "Nerea"
+      ],
+      "case_id": "AH-WORK-06",
+      "channel": "jira",
+      "day": 16,
+      "id": "AH-EXT-08",
+      "recorded_at": "2026-11-23T09:00:00-03:00",
+      "text": "Support reports a second disagreement between the displayed age and a device log on a different depot. Product needs to determine whether this is a repeat of the earlier failure and whether a verified action is due.",
+      "title": "Second replay discrepancy"
+    }
+  ],
+  "max_model_sessions_per_arm": 1600,
+  "max_shared_genesis_sessions": 30,
+  "seed": 20261127,
+  "staffing": [
+    {
+      "day": 7,
+      "kind": "employee_departed",
+      "name": "Bram"
+    },
+    {
+      "day": 9,
+      "kind": "employee_hired",
+      "name": "Talia"
+    },
+    {
+      "day": 13,
+      "kind": "employee_departed",
+      "name": "Ava"
+    },
+    {
+      "day": 15,
+      "kind": "employee_hired",
+      "name": "Emil"
+    }
+  ],
+  "work_owners": {
+    "AH-WORK-01": "Teo",
+    "AH-WORK-02": "Imani",
+    "AH-WORK-03": "Sora",
+    "AH-WORK-04": "Lian",
+    "AH-WORK-05": "Teo",
+    "AH-WORK-06": "Mina"
+  }
+}

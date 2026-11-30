@@ -1,0 +1,36 @@
+{
+  "status": "PASS_BOUNDED_LIVE_QUALIFICATION",
+  "manifest_sha256": "20a3290513a26bb9e65a899247a8ade23cba30e10803a0c3d48cc17a6ffc4a6e",
+  "completed_independent_sessions": 4,
+  "model_pinned": "gpt-6.2-sol",
+  "effort_pinned": "low",
+  "serving_build_attested": false,
+  "tool_calls_success": 10,
+  "tool_calls_scoped_denial": 1,
+  "attributed_observations": 2,
+  "native_request_reply_paths": 1,
+  "retained_source_versions": [
+    "AHQ-101",
+    "AHQ-102",
+    "AHQ-103"
+  ],
+  "same_cutoff_night_readback": true,
+  "semantic_review": {
+    "source_anchors": "verified against all three frozen source versions",
+    "documented_badge_meaning": "most recently received packet",
+    "dispatch_meaning": "elapsed time since device sampling",
+    "unknowns": [
+      "exact implementation receipt clock",
+      "behavior with unreliable or missing sample time",
+      "authorized freshness threshold or customer commitment"
+    ],
+    "accepted_candidate": false
+  },
+  "follow_up": {
+    "owner": "Jules",
+    "next_check": "next engineering shift handoff",
+    "required_witness": "implementation reference or timestamped replay trace with an older sample arriving late"
+  },
+  "production_business_effect": "unverified",
+  "scored_arms": 0
+}

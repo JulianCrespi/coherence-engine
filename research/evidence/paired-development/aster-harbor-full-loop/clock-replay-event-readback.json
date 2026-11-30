@@ -1,0 +1,16 @@
+{
+  "baseline": {
+    "checked": 550,
+    "days": 20,
+    "capacity_deferred": 18,
+    "outside": [],
+    "mode": "offline replay of 18 saved live planning replies"
+  },
+  "relate_pass": {
+    "checked": 550,
+    "days": 20,
+    "capacity_deferred": 18,
+    "outside": [],
+    "mode": "offline replay of 18 saved live planning replies"
+  }
+}

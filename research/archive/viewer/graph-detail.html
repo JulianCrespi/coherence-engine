@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Archived graph detail · Aster Harbor</title>
+  <link rel="stylesheet" href="/graph-detail.css">
+  <script src="/graph-detail.js" defer></script>
+</head>
+<body>
+  <header class="heading">
+    <a href="/#relate">← Knowledge graph</a>
+    <h1>Archived graph detail</h1>
+    <p id="status" role="status">Reading archive…</p>
+  </header>
+  <main>
+    <section class="toolbar" aria-label="Graph views and time scope">
+      <nav aria-label="Graph views">
+        <button type="button" data-mode="graph" aria-pressed="true">Business detail</button>
+        <button type="button" data-mode="person" aria-pressed="false">Filter by person</button>
+        <button type="button" data-mode="passages" aria-pressed="false">Embedded passages</button>
+        <button type="button" data-mode="style" aria-pressed="false">Styling</button>
+      </nav>
+      <label>Day <input id="day" type="number" min="1" max="20" value="20"></label>
+      <label>Time scope <select id="scope">
+        <option value="archive">Entire archive</option><option value="all">Through this day</option>
+        <option value="month">This month</option><option value="week">Last week (7 days)</option>
+        <option value="new">Added this day</option>
+      </select></label>
+      <label id="people-label" hidden>Person <select id="people"></select></label>
+    </section>
+    <section id="styling" class="styling" aria-label="Graph styling" hidden>
+      <label>Node size <input id="size" type="range" min="5" max="18"><output id="size-value"></output></label>
+      <label>Color <select id="palette"><option value="types">By node type</option><option value="mono">Single color</option></select></label>
+      <label><input type="checkbox" id="edge-labels"> Show relationship names</label>
+      <button type="button" id="reset-style">Reset styling</button>
+      <div><h2>Node type order</h2><ol id="type-order"></ol></div>
+    </section>
+    <div class="workspace">
+      <section id="graph-panel" aria-label="Detailed graph">
+        <header class="graph-tools">
+          <button type="button" id="zoom-out" aria-label="Zoom out">−</button>
+          <button type="button" id="fit">Fit graph</button>
+          <button type="button" id="zoom-in" aria-label="Zoom in">+</button>
+          <label>Find visible node <input id="find" type="search" list="node-options" autocomplete="off"></label>
+          <datalist id="node-options"></datalist>
+        </header>
+        <div id="viewport" tabindex="0" aria-label="Scrollable graph">
+          <svg id="graph" role="group" aria-label="Named nodes and directed relationships"></svg>
+        </div>
+      </section>
+      <section id="passage-panel" aria-labelledby="passage-heading" hidden>
+        <h2 id="passage-heading">Embedded passages</h2>
+        <label>Find a passage <input id="find-passage" type="search" autocomplete="off"></label>
+        <p id="passage-count" role="status"></p>
+        <ul id="passages"></ul>
+      </section>
+      <aside id="inspector" aria-label="Selected record">
+        <h2 id="node-name">Select a node</h2>
+        <p id="node-meta"></p>
+        <a id="open-evidence" hidden>Open native neighborhood</a>
+        <button type="button" id="node-person" hidden>Show this person’s relationships</button>
+        <p id="embedding-note"></p>
+        <button type="button" id="read-vector" hidden>Read stored vector</button>
+        <pre id="vector" hidden tabindex="0"></pre>
+        <h3 id="relationship-heading" hidden>Relationships</h3>
+        <ul id="relationship-list"></ul>
+      </aside>
+    </div>
+    <details id="relationship-index">
+      <summary>All visible relationships</summary>
+      <table>
+        <thead><tr><th>Source</th><th>Relationship</th><th>Target</th><th>Visible from</th></tr></thead>
+        <tbody id="relationship-rows"></tbody>
+      </table>
+    </details>
+  </main>
+</body>
+</html>

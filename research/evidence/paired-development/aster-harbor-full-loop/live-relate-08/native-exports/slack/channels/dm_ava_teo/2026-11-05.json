@@ -1,0 +1,23 @@
+[
+  {
+    "user": "Teo",
+    "text": "I\u2019m an iced coffee guy, even when it\u2019s cold out. What\u2019s your go-to, Ava?",
+    "ts": "2026-11-05T14:05:00",
+    "date": "2026-11-05",
+    "thread_id": "slack_dm_ava_teo_2026-11-05T14:05:00"
+  },
+  {
+    "user": "Ava",
+    "text": "Peppermint tea if I\u2019m sleepy, apple slices with peanut butter if I\u2019m just snacky. I used to think those were the same feeling.",
+    "ts": "2026-11-05T14:07:00",
+    "date": "2026-11-05",
+    "thread_id": "slack_dm_ava_teo_2026-11-05T14:05:00"
+  },
+  {
+    "user": "Teo",
+    "text": "That explains why my iced coffee sometimes turns into an iced coffee and a cookie.",
+    "ts": "2026-11-05T14:08:00",
+    "date": "2026-11-05",
+    "thread_id": "slack_dm_ava_teo_2026-11-05T14:05:00"
+  }
+]

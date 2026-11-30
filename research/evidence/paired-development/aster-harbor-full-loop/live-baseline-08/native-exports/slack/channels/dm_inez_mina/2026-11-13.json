@@ -1,0 +1,23 @@
+[
+  {
+    "user": "Inez",
+    "text": "I usually take a hummus and cucumber sandwich to the park when I want a quiet lunch. What\u2019s your go-to, Mina?",
+    "ts": "2026-11-13T12:30:00",
+    "date": "2026-11-13",
+    "thread_id": "slack_dm_inez_mina_2026-11-13T12:30:00"
+  },
+  {
+    "user": "Mina",
+    "text": "A thermos of tomato soup and a piece of crusty bread. I like finding a bench in the sun and taking my time.",
+    "ts": "2026-11-13T12:34:00",
+    "date": "2026-11-13",
+    "thread_id": "slack_dm_inez_mina_2026-11-13T12:30:00"
+  },
+  {
+    "user": "Inez",
+    "text": "I always forget a thermos works for soup. Tomato soup on a sunny bench sounds pretty perfect.",
+    "ts": "2026-11-13T12:36:00",
+    "date": "2026-11-13",
+    "thread_id": "slack_dm_inez_mina_2026-11-13T12:30:00"
+  }
+]

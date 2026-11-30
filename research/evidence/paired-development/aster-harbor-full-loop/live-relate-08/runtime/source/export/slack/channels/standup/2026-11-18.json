@@ -1,0 +1,74 @@
+[
+  {
+    "user": "Ren",
+    "text": "PROD-104 is in progress. I\u2019m reviewing whether operators can use device time, delivery time, and data age to distinguish a buffered reading from a fresh measurement, and I\u2019ll log dated observations. PROD-107 is still to do, so HarborQueue replay behavior and the console values after reconnect remain unverified. PROD-110 is also still to do. Criteria for calling a replayed reading current are pending cross-team agreement under each account\u2019s freshness terms. Network uptime is tracked separately.",
+    "ts": "2026-11-18T09:15:00",
+    "thread_ts": "2026-11-18T09:15:00",
+    "day": 13,
+    "date": "2026-11-18",
+    "thread_id": "slack_standup_2026-11-18T09:15:00"
+  },
+  {
+    "user": "Mina",
+    "text": "Today I\u2019ll use QA-105 to walk through a HarborQueue replay case, compare device time, delivery time, and displayed data age against the account\u2019s signed freshness terms, and check whether freshness and connectivity need separate escalations. For QA-106, I\u2019ll test whether Support\u2019s wording makes clear that a reading delivered just after reconnect may have been measured during the outage. I don\u2019t yet have a verified freshness determination for the case.",
+    "ts": "2026-11-18T09:15:00",
+    "thread_ts": "2026-11-18T09:15:00",
+    "day": 13,
+    "date": "2026-11-18",
+    "thread_id": "slack_standup_2026-11-18T09:15:00"
+  },
+  {
+    "user": "Sora",
+    "text": "Today I\u2019ll pick up ENG-117 to verify HarborQueue replay order and offline receipts after a depot reconnect, then use ENG-115 to compare device time, delivery time, and displayed age. A buffered reading can arrive moments after reconnect, so for ENG-101 I\u2019ll check its age against the applicable account terms before calling it current. Replay behavior and freshness are still unverified. I\u2019ll track connectivity recovery separately.",
+    "ts": "2026-11-18T09:15:00",
+    "thread_ts": "2026-11-18T09:15:00",
+    "day": 13,
+    "date": "2026-11-18",
+    "thread_id": "slack_standup_2026-11-18T09:15:00"
+  },
+  {
+    "user": "Lian",
+    "text": "PROD-103 is in progress. I\u2019ll use a HarborQueue replay to check device time, delivery time, and displayed data age against the account\u2019s freshness terms. A reading can arrive just after reconnect and still be too old to act on. Whether the replayed reading qualifies as current remains open. For PROD-112, I\u2019ll seek agreement from Product, Field Engineering, Backend, and Support on the preview criteria before widening outreach.",
+    "ts": "2026-11-18T09:15:00",
+    "thread_ts": "2026-11-18T09:15:00",
+    "day": 13,
+    "date": "2026-11-18",
+    "thread_id": "slack_standup_2026-11-18T09:15:00"
+  },
+  {
+    "user": "Teo",
+    "text": "SALES-100 is in progress. I still need to confirm Flint Pier\u2019s signed freshness terms before renewal. Today I\u2019ll use the HarborQueue reconnect walkthrough (SALES-108) to check device time, delivery time, and data age for a buffered reading and a newly measured one. I\u2019ll review the demo and proposed wording with Product, Field Engineering, Backend, and Support (SALES-107). We still need agreement on when a replayed reading qualifies as current under each account\u2019s terms. I\u2019ll keep network uptime separate in the account discussion.",
+    "ts": "2026-11-18T09:15:00",
+    "thread_ts": "2026-11-18T09:15:00",
+    "day": 13,
+    "date": "2026-11-18",
+    "thread_id": "slack_standup_2026-11-18T09:15:00"
+  },
+  {
+    "user": "Nerea",
+    "text": "Today I\u2019ll work with Product, Field Engineering, Backend, and Support to agree on when we can call a replayed Tideglass reading current. A reading can arrive just after reconnect even if it was measured during the outage. We\u2019ll check device time, delivery time, and data age against each account\u2019s freshness terms, and track network uptime separately. We still need agreement on that wording before widening outreach.",
+    "ts": "2026-11-18T09:15:00",
+    "thread_ts": "2026-11-18T09:15:00",
+    "day": 13,
+    "date": "2026-11-18",
+    "thread_id": "slack_standup_2026-11-18T09:15:00"
+  },
+  {
+    "user": "Inez",
+    "text": "HR-100 is in progress. I\u2019m working toward publishing the reconnection checklist with device time, delivery time, and data age, plus guidance on routing freshness and connectivity issues. The cross-team agreement on when replayed readings count as current under each account\u2019s terms is still unconfirmed. HR-101 (rehearsal staffing and backups), HR-102 (preview console access and onboarding), and HR-103 (Sprint 2 handoff documentation) are still to do.",
+    "ts": "2026-11-18T09:15:00",
+    "thread_ts": "2026-11-18T09:15:00",
+    "day": 13,
+    "date": "2026-11-18",
+    "thread_id": "slack_standup_2026-11-18T09:15:00"
+  },
+  {
+    "user": "Jules",
+    "text": "ENG-104 and ENG-105 are in progress. I\u2019m checking whether HarborQueue replay preserves source timestamps and suppresses duplicates, then using device time, delivery time, and data age to validate freshness against each account\u2019s terms. Connectivity recovery is tracked separately, and I haven\u2019t confirmed which replayed readings qualify as current. ENG-113 is still to do. I\u2019ll review offline receipt ordering on a depot reconnect trace.",
+    "ts": "2026-11-18T09:15:00",
+    "thread_ts": "2026-11-18T09:15:00",
+    "day": 13,
+    "date": "2026-11-18",
+    "thread_id": "slack_standup_2026-11-18T09:15:00"
+  }
+]

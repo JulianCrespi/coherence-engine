@@ -1,0 +1,232 @@
+{
+  "common_inputs_sha256": "e3310827710cb980ac39ddd14e67186faf7e9fd7c3d015bf8197f69679a2b2dc",
+  "genesis_inventory_sha256": "0b10cfdc18346ef1638e4123e994f848dbf87aabd980c578dcb32c443a986389",
+  "scope": "shared native operating references, independent of evaluator",
+  "source_fingerprints": {
+    "CONF-ENG-001": "7382ec896ef896df72e31f172d58692ff24f6551519c5124a451b98d87cdbd40",
+    "CONF-ENG-002": "a1aa0ea49b154ef78e692cc5e062a11724b2ed4859c07019969e237ee389d530",
+    "CONF-MKT-001": "75e3d5de43a84f6923a42a52057e913bfb580213dd4ef8c8b610cf8c36ac54f4",
+    "CONF-MKT-002": "c6e1c4ab8fca33f47fc30fcfb30ee6e8d804ceb22921c6c9b49c3cc2d0522f35"
+  },
+  "sources": [
+    {
+      "audience": [
+        "Ava",
+        "Bram",
+        "Emil",
+        "Imani",
+        "Inez",
+        "Jules",
+        "Lian",
+        "Mina",
+        "Miro",
+        "Nerea",
+        "Ren",
+        "Sora",
+        "Talia",
+        "Teo"
+      ],
+      "channel": "confluence",
+      "effective_at": "2026-11-02T09:00:00-03:00",
+      "id": "CONF-ENG-001",
+      "recorded_at": "2026-11-02T09:00:00-03:00",
+      "source_locator": "native-genesis:confluence_pages/CONF-ENG-001",
+      "text": "Project Tideglass and HarborQueue\n# Project Tideglass and HarborQueue\n**ID:** CONF-ENG-001\n**Author:** Jules\n**Date:** 2026-11-02\n\n## Project Tideglass and HarborQueue\n\nWhen a depot or shipping terminal comes back online, HarborQueue can deliver a buffered reading within moments. The console can show a recent delivery time alongside an old device time. Use data age and the applicable account terms when deciding whether to call that reading current.\n\n| Console field | What to check |\n| --- | --- |\n| Delivery time | When the reading arrived. A recent arrival can be part of outage recovery. |\n| Device time | When the device recorded the reading. Backend ingestion maps the source timestamp to this field. |\n| Data age | How old the reading is. Check it against the account’s freshness clause. |\n\n## Responder hypotheses\n\n1. **HarborQueue is replaying buffered readings.** Evidence to check: recent delivery times paired with older device times after connectivity returns. Review replay ordering and offline receipt validation before interpreting the recovered stream.\n2. **Source timestamp mapping or duplicate suppression is affecting the recovered readings.** Evidence to check: device times that do not match the source timestamps, or repeated readings during replay. Ask backend to review both ingestion checks before relying on the displayed age.\n3. **Connectivity and freshness recovered at different times.** Evidence to check: connectivity has returned, but the displayed data age still exceeds the applicable account threshold. Use the freshness escalation route while that condition persists. Use the connectivity route for any ongoing connectivity issue.\n\n## Handoff and account wording\n\nSupport should include the account, device time, delivery time, and displayed data age in the escalation. Backend checks source timestamp mapping and duplicate suppression. Field engineering uses the relevant fleet procedures when the incident calls for checking depot equipment variants, depot calibration, or environmental calibration.\n\nProduct, field engineering, backend, and support use the applicable account terms to agree on which readings can be described as current. Keep data age and network uptime separate in incident updates and SLA discussions. Flint Pier renewal belongs in the contract workstream for its account-specific freshness clauses.",
+      "version": "99f436f49deac8735ed5d95fd55a07aaef649ef287c87c5688762318e84baba1"
+    },
+    {
+      "audience": [
+        "Ava",
+        "Bram",
+        "Emil",
+        "Imani",
+        "Inez",
+        "Jules",
+        "Lian",
+        "Mina",
+        "Miro",
+        "Nerea",
+        "Ren",
+        "Sora",
+        "Talia",
+        "Teo"
+      ],
+      "channel": "confluence",
+      "effective_at": "2026-11-02T09:00:00-03:00",
+      "id": "CONF-MKT-001",
+      "recorded_at": "2026-11-02T09:00:00-03:00",
+      "source_locator": "native-genesis:confluence_pages/CONF-MKT-001",
+      "text": "The next account conversation\n# The next account conversation\n**ID:** CONF-MKT-001\n**Author:** Teo\n**Date:** 2026-11-02\n\n## The next account conversation\n\nFor the next storage depot or shipping terminal account review, start with the operator’s question: “The connection is back. Is this reading current enough to act on?” Show how Tideglass lets them check the reading’s device time, delivery time, and data age before they decide. Then ask what decision they need to make and how old a reading can be for that decision. Capture their answer for the account team to check against the contract before the next conversation.\n\n## Campaign message\n\n**See when the temperature was measured, when it arrived, and how old it is.**\n\nLead with that line across the account deck, demo, and follow-up email. The most useful demo moment is when a device reconnects and sends a reading it buffered during the outage. Delivery time can be recent while the reading itself is older. Walk through all three fields in the console, then show a newly measured reading so the operator can see the difference in the same view.\n\nAvoid “real-time,” “always current,” and blanket freshness guarantees in campaign copy. Use “current” for a reading only once Product, Field Engineering, Backend, and Support agree on the conditions and the account team has checked any customer-facing commitment. If the customer asks for an SLA during the demo, acknowledge the request and follow up with the applicable contract terms. Review data-age and network uptime commitments separately, since they measure different things and terms may vary by account.\n\n## Rollout\n\n1. **Start with account-led previews.** Choose a small group of existing depot and terminal accounts where teams have asked about delayed readings or outage recovery. Invite an operator and, where possible, the person who owns the service terms. Use the same reconnect demo and record what each person understood from the three fields.\n2. **Equip the account teams.** Marketing owns a short deck, a demo script, and a follow-up template. Include a place to record the customer’s operating threshold, any freshness or uptime question, and who will confirm the applicable terms. Support should use the same field definitions in its explanation of readings delivered after an outage.\n3. **Broaden the campaign after the previews.** Use the language operators understood in the demo for the product page and outreach. Keep the public message focused on what the console shows. Handle account-specific commitments in account follow-up.\n\n## Before we broaden outreach\n\n- **Product** confirms what each field means and the conditions under which we can describe a reading as current.\n- **Field Engineering** validates the demo sequence against how devices buffer readings during an outage and send them after reconnecting.\n- **Backend** verifies that the device time, delivery time, and data age shown in the demo support the explanation we give customers.\n- **Support** reviews the answer to “Why did I just receive an old reading?” and flags any wording it couldn’t confidently use with an operator.\n- **Commercial** checks the deck and follow-up against the account’s data-age and network uptime terms before putting a commitment in writing.\n\nIn each preview, ask the operator to explain in their own words when the buffered reading was taken and whether they would use it for the decision they described. Track where delivery time gets mistaken for measurement time, which SLA questions need follow-up, and whether the account wants a second walkthrough. If the same confusion comes up in more than one preview, revise the demo and try it again before widening outreach. I’ll keep the deck and demo script in sync so the next account conversation uses the wording we’ve actually tested.",
+      "version": "0939fdecbee847f260967da6e450320e114db50d3c6e1cc2ec4ba95ad09f1e89"
+    },
+    {
+      "audience": [
+        "Ava",
+        "Bram",
+        "Emil",
+        "Imani",
+        "Inez",
+        "Jules",
+        "Lian",
+        "Mina",
+        "Miro",
+        "Nerea",
+        "Ren",
+        "Sora",
+        "Talia",
+        "Teo"
+      ],
+      "channel": "confluence",
+      "effective_at": "2026-11-02T09:00:00-03:00",
+      "id": "CONF-MKT-002",
+      "recorded_at": "2026-11-02T09:00:00-03:00",
+      "source_locator": "native-genesis:confluence_pages/CONF-MKT-002",
+      "text": "Who we start with\n# Who we start with\n**ID:** CONF-MKT-002\n**Author:** Teo\n**Date:** 2026-11-02\n\nThe next Tideglass account conversation should start with the depot supervisor’s first question after an outage: “Am I looking at the temperature now, or at a reading the sensor just caught up on?” We should answer that on screen before we talk about the SLA. This follows the account-first approach in CONF-MKT-001, *The next account conversation*.\n\n## Who we start with\n\nStart with existing depot and terminal accounts whose operators already reconcile readings after an outage. Invite the shift supervisor who makes the call on the floor and the account contact who owns the service terms. Their questions will tell us whether the demo works for both audiences. Account owners should check the applicable contract before the call and bring any account-specific wording into the conversation.\n\n## Campaign message and demo\n\n**See when a temperature was measured and when it reached the console.**\n\nUse one outage-and-recovery sequence in the account demo, the sales one-pager, and the support walkthrough:\n\n1. Show a reading arriving during normal operation. Point out device time, delivery time, and data age.\n2. Show a buffered reading arriving after the link recovers. Its delivery time is recent, while its device time and data age show that the measurement was taken earlier.\n3. Show a newly measured reading arriving after recovery. Ask the operator which reading they would use to assess conditions now, and what on the screen tells them that.\n\nUse “current” in campaign copy once Product, Field Engineering, Backend, and Support agree on when it applies and can explain the same recovery example. Keep data age and network uptime in separate sentences in the sales material. Any SLA language goes through the account owner against the signed terms for that customer.\n\n## Rollout and launch decision\n\n- **Rehearse internally.** Product checks that the demo matches the console. Field Engineering and Backend confirm the outage and replay sequence. Support runs through the questions it expects during a shift handover. I’ll pull those answers into the account brief and one-pager so sales and support work from the same example.\n- **Run a small set of account conversations.** Account owners lead with the live walkthrough and record where operators hesitate, which timestamp they reach for, and any SLA wording the buyer asks us to put in writing.\n- **Decide whether to widen the campaign.** Review whether operators can explain why a newly delivered reading may be old, whether Support can answer the replay question with the same wording, and whether the account owners can tie every proposed SLA claim to the applicable terms. If the distinction still takes coaching, revise the demo and try it in the next account conversation before sending a broader announcement.",
+      "version": "36c8edb198783342b598439063cf024696239f67dee7a8c05120de77e97c44cd"
+    },
+    {
+      "audience": [
+        "Ava",
+        "Bram",
+        "Emil",
+        "Imani",
+        "Inez",
+        "Jules",
+        "Lian",
+        "Mina",
+        "Miro",
+        "Nerea",
+        "Ren",
+        "Sora",
+        "Talia",
+        "Teo"
+      ],
+      "channel": "confluence",
+      "effective_at": "2026-11-02T09:00:00-03:00",
+      "id": "CONF-ENG-002",
+      "recorded_at": "2026-11-02T09:00:00-03:00",
+      "source_locator": "native-genesis:confluence_pages/CONF-ENG-002",
+      "text": "Project Tideglass and HarborQueue recovery\n# Project Tideglass and HarborQueue recovery\n**ID:** CONF-ENG-002\n**Author:** Jules\n**Date:** 2026-11-02\n\n## Project Tideglass and HarborQueue recovery\n\nHarborQueue can deliver a buffered temperature reading moments after connectivity returns. The delivery time records when the reading arrived. The device time records when the sensor took it. Use the data age shown in the operator console and the applicable account terms to decide whether the reading can be described as current. Track connectivity recovery separately from reading freshness.\n\n### Incident hypotheses\n\n1. **A recent delivery is a replay from the outage.** Evidence to check — Compare delivery time, device time, and data age in the console. If the device time falls within the outage, check HarborQueue replay ordering and offline receipt validation.\n2. **The recovered reading has an incorrect device time.** Evidence to check — Compare the source timestamp on the buffered reading with the device time retained at ingestion. If they differ, have backend trace the source timestamp mapping before support makes a freshness call.\n3. **Replay delivered a reading the backend had already ingested.** Evidence to check — Have backend verify duplicate suppression for the reading in question. A new delivery time by itself is insufficient evidence of a new measurement.\n\n### Freshness and escalation\n\n- **Support** records the console’s device time, delivery time, and data age. Use the freshness escalation route when the reading’s age is in question and the connectivity route when the network state is in question. An incident can need both routes.\n- **Field engineering** checks sensor buffering and offline receipts when the replay sequence is unclear. Use the fleet procedures for the affected equipment variant and the applicable depot or environmental calibration checks.\n- **Backend** verifies source timestamp mapping and duplicate suppression during ingestion when replay evidence and console values disagree.\n- **Product, field engineering, backend, and support** use the applicable account terms to agree which readings can be called current. Keep data age and network uptime separate in incident updates. Route account-specific freshness wording for the Flint Pier renewal through the contract workstream.\n\nRelated page — CONF-ENG-001",
+      "version": "de08f86f854377812ba0daf444a8829ccbfa781e525ea83bbf75feaa3aa71422"
+    }
+  ],
+  "work_anchors": {
+    "AH-WORK-01": [
+      {
+        "end": 452,
+        "id": "CONF-ENG-001",
+        "quote": "Use data age and the applicable account terms when deciding whether to call that reading current.",
+        "start": 355,
+        "version": "99f436f49deac8735ed5d95fd55a07aaef649ef287c87c5688762318e84baba1"
+      },
+      {
+        "end": 2563,
+        "id": "CONF-MKT-001",
+        "quote": "Handle account-specific commitments in account follow-up.",
+        "start": 2506,
+        "version": "0939fdecbee847f260967da6e450320e114db50d3c6e1cc2ec4ba95ad09f1e89"
+      },
+      {
+        "end": 1873,
+        "id": "CONF-MKT-002",
+        "quote": "Any SLA language goes through the account owner against the signed terms for that customer.",
+        "start": 1782,
+        "version": "36c8edb198783342b598439063cf024696239f67dee7a8c05120de77e97c44cd"
+      }
+    ],
+    "AH-WORK-02": [
+      {
+        "end": 1072,
+        "id": "CONF-ENG-001",
+        "quote": "Review replay ordering and offline receipt validation before interpreting the recovered stream.",
+        "start": 977,
+        "version": "99f436f49deac8735ed5d95fd55a07aaef649ef287c87c5688762318e84baba1"
+      },
+      {
+        "end": 1379,
+        "id": "CONF-ENG-002",
+        "quote": "A new delivery time by itself is insufficient evidence of a new measurement.",
+        "start": 1303,
+        "version": "de08f86f854377812ba0daf444a8829ccbfa781e525ea83bbf75feaa3aa71422"
+      }
+    ],
+    "AH-WORK-03": [
+      {
+        "end": 1991,
+        "id": "CONF-ENG-001",
+        "quote": "Field engineering uses the relevant fleet procedures when the incident calls for checking depot equipment variants",
+        "start": 1877,
+        "version": "99f436f49deac8735ed5d95fd55a07aaef649ef287c87c5688762318e84baba1"
+      },
+      {
+        "end": 1889,
+        "id": "CONF-ENG-002",
+        "quote": "Use the fleet procedures for the affected equipment variant and the applicable depot or environmental calibration checks.",
+        "start": 1768,
+        "version": "de08f86f854377812ba0daf444a8829ccbfa781e525ea83bbf75feaa3aa71422"
+      }
+    ],
+    "AH-WORK-04": [
+      {
+        "end": 354,
+        "id": "CONF-ENG-001",
+        "quote": "The console can show a recent delivery time alongside an old device time.",
+        "start": 281,
+        "version": "99f436f49deac8735ed5d95fd55a07aaef649ef287c87c5688762318e84baba1"
+      },
+      {
+        "end": 387,
+        "id": "CONF-ENG-002",
+        "quote": "The device time records when the sensor took it.",
+        "start": 339,
+        "version": "de08f86f854377812ba0daf444a8829ccbfa781e525ea83bbf75feaa3aa71422"
+      },
+      {
+        "end": 2709,
+        "id": "CONF-MKT-001",
+        "quote": "**Product** confirms what each field means and the conditions under which we can describe a reading as current.",
+        "start": 2598,
+        "version": "0939fdecbee847f260967da6e450320e114db50d3c6e1cc2ec4ba95ad09f1e89"
+      }
+    ],
+    "AH-WORK-05": [
+      {
+        "end": 2361,
+        "id": "CONF-ENG-001",
+        "quote": "Flint Pier renewal belongs in the contract workstream for its account-specific freshness clauses.",
+        "start": 2264,
+        "version": "99f436f49deac8735ed5d95fd55a07aaef649ef287c87c5688762318e84baba1"
+      },
+      {
+        "end": 2329,
+        "id": "CONF-ENG-002",
+        "quote": "Route account-specific freshness wording for the Flint Pier renewal through the contract workstream.",
+        "start": 2229,
+        "version": "de08f86f854377812ba0daf444a8829ccbfa781e525ea83bbf75feaa3aa71422"
+      },
+      {
+        "end": 1873,
+        "id": "CONF-MKT-002",
+        "quote": "Any SLA language goes through the account owner against the signed terms for that customer.",
+        "start": 1782,
+        "version": "36c8edb198783342b598439063cf024696239f67dee7a8c05120de77e97c44cd"
+      }
+    ],
+    "AH-WORK-06": [
+      {
+        "end": 1356,
+        "id": "CONF-ENG-001",
+        "quote": "Ask backend to review both ingestion checks before relying on the displayed age.",
+        "start": 1276,
+        "version": "99f436f49deac8735ed5d95fd55a07aaef649ef287c87c5688762318e84baba1"
+      },
+      {
+        "end": 1040,
+        "id": "CONF-ENG-002",
+        "quote": "Compare the source timestamp on the buffered reading with the device time retained at ingestion.",
+        "start": 944,
+        "version": "de08f86f854377812ba0daf444a8829ccbfa781e525ea83bbf75feaa3aa71422"
+      }
+    ]
+  }
+}

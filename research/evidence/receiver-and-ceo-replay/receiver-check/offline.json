@@ -1,0 +1,33 @@
+{
+  "model_calls": 0,
+  "plan_sha256": "5a0400bebc214f2ade54983c9e1e44af117a6bf4c322b1aa085d9f552b305c05",
+  "results": [
+    {
+      "arm": "baseline",
+      "isolated_write_verified": true,
+      "negative_controls": 4,
+      "original_cutoff": "2026-11-06T15:45:00-03:00",
+      "original_reads_matched": 3,
+      "readback_sha256": "f80cd660180d86c5f7dbd6e1bcb674ad7ab844a0885a99be8a1c749fe00eb828",
+      "work": "AH-WORK-02"
+    },
+    {
+      "arm": "relate_pass",
+      "isolated_write_verified": true,
+      "negative_controls": 4,
+      "original_cutoff": "2026-11-06T15:45:00-03:00",
+      "original_reads_matched": 3,
+      "readback_sha256": "f80cd660180d86c5f7dbd6e1bcb674ad7ab844a0885a99be8a1c749fe00eb828",
+      "work": "AH-WORK-02"
+    },
+    {
+      "arm": "relate_pass",
+      "isolated_write_verified": true,
+      "negative_controls": 4,
+      "original_cutoff": "2026-11-03T13:00:00-03:00",
+      "original_reads_matched": 3,
+      "readback_sha256": "fb175f998008bff40e9ed38dba763a3dca5058b7a53944075308048a1e051042",
+      "work": "AH-WORK-01"
+    }
+  ]
+}

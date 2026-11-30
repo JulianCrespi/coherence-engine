@@ -1,0 +1,62 @@
+{
+  "arms": {
+    "baseline": {
+      "corpus_sha256": "8fa0b2e68236cc053edffc0d4b64dc8b347acd26ac5166c94c6147d2137b0ff9",
+      "events": 976,
+      "native_receipt_sha256": "1d3b0638d6986ff08052a9969145d7a6a149a5b1d154e1433ace148a7b4e3e7c",
+      "sources": "All versioned events in the manifest-bound native evaluator corpus",
+      "structured_capture": {
+        "paired_authorized_action": 0,
+        "paired_incorrect_action": 0,
+        "paired_independent_effect": 0,
+        "paired_recurrence": 0,
+        "paired_review_effort": 0,
+        "paired_rework": 0
+      }
+    },
+    "relate_pass": {
+      "corpus_sha256": "b7ca1831ed570eaae48f1f1d439aae38a298066ece8b0f043f937dd0efc5da95",
+      "events": 1006,
+      "native_receipt_sha256": "fbaaf4b5382590927ac735cab64de454aa70957d3b61c24abef0d6a7c87f8dd3",
+      "sources": "All versioned events in the manifest-bound native evaluator corpus",
+      "structured_capture": {
+        "paired_authorized_action": 0,
+        "paired_incorrect_action": 0,
+        "paired_independent_effect": 0,
+        "paired_recurrence": 0,
+        "paired_review_effort": 0,
+        "paired_rework": 0
+      }
+    }
+  },
+  "cited_guard": {
+    "provider_response": "01a22518-3ad3-78c2-bf9f-0225ad2c1073",
+    "rejected": [
+      {
+        "name": "case_reply",
+        "number": 6,
+        "result": {
+          "error": "An existing journal action has different content, assignment, or evidence"
+        }
+      },
+      {
+        "name": "case_reply",
+        "number": 7,
+        "result": {
+          "error": "An existing journal action has different content, assignment, or evidence"
+        }
+      },
+      {
+        "name": "case_request",
+        "number": 8,
+        "result": {
+          "error": "A handoff requires a distinct owner"
+        }
+      }
+    ],
+    "session": "case-work:20:AH-WORK-06",
+    "tape": "runtime/case-sessions/session-0603eaf34ccc29f1e9d23e79df4cf22c8032d80c5a3199092f25d49904a1b5ea/tools.jsonl",
+    "tape_sha256": "bf31f957bf3948287660b98d4223a42f9ef986eb96f2ea9d37b49ace94d7d199"
+  },
+  "scope": "native outcome capture census across the full sealed pair"
+}

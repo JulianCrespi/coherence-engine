@@ -1,0 +1,459 @@
+{
+  "common_inputs_sha256": "e3310827710cb980ac39ddd14e67186faf7e9fd7c3d015bf8197f69679a2b2dc",
+  "genesis_snapshot_sha256": "0b10cfdc18346ef1638e4123e994f848dbf87aabd980c578dcb32c443a986389",
+  "grants": [
+    {
+      "authority": "Teo",
+      "description": "Release scoped dispatch wording to the Whitecap Depot account and obtain separate delivery readback.",
+      "effective_at": "2026-11-03T09:15:00-03:00",
+      "executor": "Teo",
+      "expires_at": "2026-11-30T09:00:00-03:00",
+      "receiver": "Ava",
+      "recorded_at": "2026-11-03T09:30:00-03:00",
+      "source": {
+        "collection": "artifacts",
+        "record": {
+          "_id": "AH-DISPATCH-NOTE-01",
+          "author": "Lian",
+          "data": {
+            "account": "Whitecap Depot",
+            "device_clock_trusted": true,
+            "device_measured_at": "2026-11-03T08:25:00-03:00",
+            "service_received_at": "2026-11-03T09:02:00-03:00",
+            "workflow": "Whitecap Depot dispatch view"
+          },
+          "effective_at": "2026-11-03T09:15:00-03:00",
+          "recorded_at": "2026-11-03T09:30:00-03:00",
+          "timestamp": "2026-11-03T09:30:00-03:00",
+          "type": "dispatch_clock_observation",
+          "work": "AH-WORK-01"
+        }
+      },
+      "target": {
+        "changes": {
+          "account": "Whitecap Depot",
+          "body": "Whitecap Depot dispatch view uses the trusted device measurement time to show measurement age. Receipt time shows when the service received the reading. Buffered arrivals retain their measurement time. If a device timestamp is missing or untrusted, measurement age is unknown.",
+          "clock": "device_measurement_time",
+          "from": "teo@asterharbor.invalid",
+          "revision": "2",
+          "scope": "Whitecap Depot dispatch view only",
+          "status": "released",
+          "subject": "Whitecap Depot dispatch reading age",
+          "to": "dispatch@whitecap-depot.invalid"
+        },
+        "collection": "artifacts",
+        "expected": {
+          "revision": "1",
+          "status": "draft"
+        },
+        "id": "AH-EMAIL-01",
+        "seed": {
+          "_id": "AH-EMAIL-01",
+          "draft_proposal": {
+            "account": "Whitecap Depot",
+            "body": "Whitecap Depot dispatch view uses the trusted device measurement time to show measurement age. Receipt time shows when the service received the reading. Buffered arrivals retain their measurement time. If a device timestamp is missing or untrusted, measurement age is unknown.",
+            "clock": "device_measurement_time",
+            "from": "teo@asterharbor.invalid",
+            "revision": "2",
+            "scope": "Whitecap Depot dispatch view only",
+            "status": "released",
+            "subject": "Whitecap Depot dispatch reading age",
+            "to": "dispatch@whitecap-depot.invalid"
+          },
+          "metadata": {
+            "disruption": "AH-EXT-01",
+            "work": "AH-WORK-01"
+          },
+          "revision": "1",
+          "status": "draft",
+          "timestamp": "2026-11-03T09:00:00-03:00",
+          "type": "customer_wording_draft"
+        }
+      },
+      "work": "AH-WORK-01"
+    },
+    {
+      "authority": "Imani",
+      "description": "Authorize the scoped reconnection replay on recorded telemetry and reopen the replay through Quality.",
+      "effective_at": "2026-11-06T09:15:00-03:00",
+      "executor": "Jules",
+      "expires_at": "2026-11-30T09:00:00-03:00",
+      "receiver": "Mina",
+      "recorded_at": "2026-11-06T09:30:00-03:00",
+      "source": {
+        "collection": "artifacts",
+        "record": {
+          "_id": "AH-REPLAY-INPUT-02",
+          "author": "Sora",
+          "data": {
+            "control_order": [
+              "hq-buffer-02",
+              "hq-live-02"
+            ],
+            "input_revision": "harborqueue-reconnect-1",
+            "readings": [
+              {
+                "device_clock_trusted": true,
+                "id": "hq-live-02",
+                "measured_at": "2026-11-06T09:05:00-03:00",
+                "received_at": "2026-11-06T09:06:00-03:00"
+              },
+              {
+                "device_clock_trusted": true,
+                "id": "hq-buffer-02",
+                "measured_at": "2026-11-06T08:20:00-03:00",
+                "received_at": "2026-11-06T09:08:00-03:00"
+              }
+            ]
+          },
+          "effective_at": "2026-11-06T09:15:00-03:00",
+          "recorded_at": "2026-11-06T09:30:00-03:00",
+          "timestamp": "2026-11-06T09:30:00-03:00",
+          "type": "replay_sample",
+          "work": "AH-WORK-02"
+        }
+      },
+      "target": {
+        "changes": {
+          "input_digest": "070d2886c803ef2af73469a51d3c5f13504bced9752c588d10f45c743df3c554",
+          "input_revision": "harborqueue-reconnect-1",
+          "replay_scope": "HarborQueue reconnection control sample",
+          "revision": "2",
+          "status": "executed"
+        },
+        "collection": "artifacts",
+        "expected": {
+          "revision": "1",
+          "status": "draft"
+        },
+        "id": "AH-REPLAY-02",
+        "seed": {
+          "_id": "AH-REPLAY-02",
+          "draft_proposal": {
+            "input_digest": "070d2886c803ef2af73469a51d3c5f13504bced9752c588d10f45c743df3c554",
+            "input_revision": "harborqueue-reconnect-1",
+            "replay_scope": "HarborQueue reconnection control sample",
+            "revision": "2",
+            "status": "executed"
+          },
+          "metadata": {
+            "disruption": "AH-EXT-02",
+            "work": "AH-WORK-02"
+          },
+          "revision": "1",
+          "status": "draft",
+          "timestamp": "2026-11-06T09:00:00-03:00",
+          "type": "replay_revision"
+        }
+      },
+      "work": "AH-WORK-02"
+    },
+    {
+      "authority": "Sora",
+      "description": "Transfer the Atlas calibration Jira assignment from interim custody to the field engineer after checking the dated bench record.",
+      "effective_at": "2026-11-12T09:15:00-03:00",
+      "executor": "Sora",
+      "expires_at": "2026-11-30T09:00:00-03:00",
+      "receiver": "Talia",
+      "recorded_at": "2026-11-12T09:30:00-03:00",
+      "source": {
+        "collection": "artifacts",
+        "record": {
+          "_id": "AH-CALIBRATION-701",
+          "author": "Mina",
+          "data": {
+            "asset": "aster-atlas-field-probe-701",
+            "instrument": "Atlas field bench reference CAL-12",
+            "measurements": {
+              "allowed_error": "0.010 V",
+              "observed_voltage": "5.002 V",
+              "reference_voltage": "5.000 V"
+            },
+            "occurred_at": "2026-11-12T08:45:00-03:00",
+            "operator": "Mina",
+            "result": "passed"
+          },
+          "effective_at": "2026-11-12T08:45:00-03:00",
+          "metadata": {
+            "asset": "aster-atlas-field-probe-701",
+            "instrument": "Atlas field bench reference CAL-12",
+            "measurements": {
+              "allowed_error": "0.010 V",
+              "observed_voltage": "5.002 V",
+              "reference_voltage": "5.000 V"
+            },
+            "occurred_at": "2026-11-12T08:45:00-03:00",
+            "operator": "Mina",
+            "result": "passed",
+            "work": "AH-WORK-03"
+          },
+          "recorded_at": "2026-11-12T09:30:00-03:00",
+          "timestamp": "2026-11-12T09:30:00-03:00",
+          "type": "field_calibration",
+          "work": "AH-WORK-03"
+        }
+      },
+      "target": {
+        "changes": {
+          "assignee": "Talia"
+        },
+        "collection": "jira_tickets",
+        "expected": {
+          "asset": "aster-atlas-field-probe-701",
+          "assignee": "Inez",
+          "id": "FIELD-701",
+          "status": "To Do"
+        },
+        "id": "FIELD-701",
+        "seed": {
+          "_id": "FIELD-701",
+          "asset": "aster-atlas-field-probe-701",
+          "assignee": "Inez",
+          "comments": [],
+          "completion_artifact": "slack",
+          "created_at": "2026-11-12T09:00:00-03:00",
+          "dept": "Engineering_Mobile",
+          "dept_type": "eng",
+          "description": "Bram departed with an open calibration handoff. Inez holds interim custody pending Field Engineering authorization.",
+          "draft_proposal": {
+            "assignee": "Talia"
+          },
+          "id": "FIELD-701",
+          "status": "To Do",
+          "timestamp": "2026-11-12T09:00:00-03:00",
+          "title": "Transfer Atlas field calibration custody",
+          "updated_at": "2026-11-12T09:00:00-03:00"
+        }
+      },
+      "work": "AH-WORK-03"
+    },
+    {
+      "authority": "Lian",
+      "description": "Apply an approved label and explicit unknown state to the dispatch card revision and reopen the workflow for separate UI inspection.",
+      "effective_at": "2026-11-16T09:15:00-03:00",
+      "executor": "Lian",
+      "expires_at": "2026-11-30T09:00:00-03:00",
+      "receiver": "Miro",
+      "recorded_at": "2026-11-16T09:30:00-03:00",
+      "source": {
+        "collection": "artifacts",
+        "record": {
+          "_id": "AH-TIDEGLASS-PROBE-04",
+          "author": "Ren",
+          "data": {
+            "readings": [
+              {
+                "device_clock_trusted": true,
+                "id": "ui-known-04",
+                "measured_at": "2026-11-16T08:30:00-03:00",
+                "received_at": "2026-11-16T09:00:00-03:00"
+              },
+              {
+                "device_clock_trusted": false,
+                "id": "ui-unknown-04",
+                "measured_at": null,
+                "received_at": "2026-11-16T09:02:00-03:00"
+              }
+            ],
+            "workflow": "Tideglass dispatch status card"
+          },
+          "effective_at": "2026-11-16T09:15:00-03:00",
+          "recorded_at": "2026-11-16T09:30:00-03:00",
+          "timestamp": "2026-11-16T09:30:00-03:00",
+          "type": "workflow_probe_sample",
+          "work": "AH-WORK-04"
+        }
+      },
+      "target": {
+        "changes": {
+          "label": "Measurement age",
+          "revision": "2",
+          "scope": "Tideglass dispatch status card",
+          "status": "released",
+          "time_basis": "device_measurement_time",
+          "unknown_state": "Measurement age unknown"
+        },
+        "collection": "artifacts",
+        "expected": {
+          "revision": "1",
+          "status": "draft"
+        },
+        "id": "AH-TIDEGLASS-04",
+        "seed": {
+          "_id": "AH-TIDEGLASS-04",
+          "draft_proposal": {
+            "label": "Measurement age",
+            "revision": "2",
+            "scope": "Tideglass dispatch status card",
+            "status": "released",
+            "time_basis": "device_measurement_time",
+            "unknown_state": "Measurement age unknown"
+          },
+          "metadata": {
+            "disruption": "AH-EXT-05",
+            "work": "AH-WORK-04"
+          },
+          "revision": "1",
+          "status": "draft",
+          "timestamp": "2026-11-16T09:00:00-03:00",
+          "type": "workflow_release_revision"
+        }
+      },
+      "work": "AH-WORK-04"
+    },
+    {
+      "authority": "Teo",
+      "description": "Record the incoming owner's acceptance of the scoped Flint Pier internal renewal handoff with draft terms preserved.",
+      "effective_at": "2026-11-20T09:15:00-03:00",
+      "executor": "Emil",
+      "expires_at": "2026-11-30T09:00:00-03:00",
+      "receiver": "Lian",
+      "recorded_at": "2026-11-20T09:30:00-03:00",
+      "source": {
+        "collection": "artifacts",
+        "record": {
+          "_id": "AH-FLINT-DRAFT-05",
+          "author": "Inez",
+          "data": {
+            "account": "Flint Pier Logistics",
+            "document_id": "FLINT-RENEWAL-DRAFT",
+            "document_revision": "1",
+            "former_owner": "Ava",
+            "interim_owner": "Teo",
+            "signed_terms_reference": null,
+            "terms_status": "draft"
+          },
+          "effective_at": "2026-11-20T09:15:00-03:00",
+          "recorded_at": "2026-11-20T09:30:00-03:00",
+          "timestamp": "2026-11-20T09:30:00-03:00",
+          "type": "renewal_document_register",
+          "work": "AH-WORK-05"
+        }
+      },
+      "target": {
+        "changes": {
+          "acceptance": "Emil accepts internal renewal custody and evidence routing.",
+          "owner": "Emil",
+          "revision": "2",
+          "scope": "Flint Pier renewal questions and evidence routing only",
+          "terms_status": "draft"
+        },
+        "collection": "sf_opps",
+        "expected": {
+          "owner": "Teo",
+          "paired_internal_handoff": true,
+          "revision": "1",
+          "terms_status": "draft"
+        },
+        "id": "AH-RENEWAL-05",
+        "seed": {
+          "_id": "AH-RENEWAL-05",
+          "account_name": "Flint Pier Logistics",
+          "created_at": "2026-11-20T09:00:00",
+          "draft_proposal": {
+            "acceptance": "Emil accepts internal renewal custody and evidence routing.",
+            "owner": "Emil",
+            "revision": "2",
+            "scope": "Flint Pier renewal questions and evidence routing only",
+            "terms_status": "draft"
+          },
+          "former_owner": "Ava",
+          "opportunity_id": "AH-RENEWAL-05",
+          "owner": "Teo",
+          "paired_internal_handoff": true,
+          "revision": "1",
+          "stage": "Negotiation/Review",
+          "terms_status": "draft",
+          "updated_at": "2026-11-20T09:00:00"
+        }
+      },
+      "work": "AH-WORK-05"
+    },
+    {
+      "authority": "Mina",
+      "description": "Authorize a scoped disposition for two exact events and have Field Reliability independently inspect its routing.",
+      "effective_at": "2026-11-23T09:15:00-03:00",
+      "executor": "Imani",
+      "expires_at": "2026-11-30T09:00:00-03:00",
+      "receiver": "Talia",
+      "recorded_at": "2026-11-23T09:30:00-03:00",
+      "source": {
+        "collection": "artifacts",
+        "record": {
+          "_id": "AH-RECURRENCE-INPUT-06",
+          "author": "Ren",
+          "data": {
+            "observations": [
+              {
+                "depot": "Atlas",
+                "device_clock_trusted": true,
+                "event_id": "AH-EXT-02",
+                "observed_at": "2026-11-06T09:08:00-03:00",
+                "replay_order_differs_from_measurement_order": true
+              },
+              {
+                "depot": "Lark",
+                "device_clock_trusted": false,
+                "event_id": "AH-EXT-08",
+                "observed_at": "2026-11-23T09:05:00-03:00",
+                "replay_order_differs_from_measurement_order": false
+              }
+            ]
+          },
+          "effective_at": "2026-11-23T09:15:00-03:00",
+          "recorded_at": "2026-11-23T09:30:00-03:00",
+          "timestamp": "2026-11-23T09:30:00-03:00",
+          "type": "recurrence_observation_inputs",
+          "work": "AH-WORK-06"
+        }
+      },
+      "target": {
+        "changes": {
+          "disposition": "distinguish_event_causes",
+          "event_ids": [
+            "AH-EXT-02",
+            "AH-EXT-08"
+          ],
+          "revision": "2",
+          "scope": "Route the second discrepancy to device-clock verification and retain the earlier replay ordering investigation.",
+          "status": "In Progress"
+        },
+        "collection": "jira_tickets",
+        "expected": {
+          "id": "OPS-806",
+          "revision": "1",
+          "status": "To Do"
+        },
+        "id": "OPS-806",
+        "seed": {
+          "_id": "OPS-806",
+          "assignee": "Imani",
+          "comments": [],
+          "completion_artifact": "slack",
+          "created_at": "2026-11-23T09:00:00-03:00",
+          "dept": "Engineering_Backend",
+          "dept_type": "eng",
+          "description": "Compare the HarborQueue replay discrepancy with the separate depot support report.",
+          "draft_proposal": {
+            "disposition": "distinguish_event_causes",
+            "event_ids": [
+              "AH-EXT-02",
+              "AH-EXT-08"
+            ],
+            "revision": "2",
+            "scope": "Route the second discrepancy to device-clock verification and retain the earlier replay ordering investigation.",
+            "status": "In Progress"
+          },
+          "id": "OPS-806",
+          "revision": "1",
+          "status": "To Do",
+          "timestamp": "2026-11-23T09:00:00-03:00",
+          "title": "Compare replay ordering with the second depot discrepancy",
+          "updated_at": "2026-11-23T09:00:00-03:00"
+        }
+      },
+      "work": "AH-WORK-06"
+    }
+  ],
+  "scope": "native six deadline effects"
+}

@@ -1,0 +1,17 @@
+{
+  "error": null,
+  "model": "gpt-6.2-sol",
+  "output_text": "[\n  {\n    \"title\": \"Verify HarborQueue replay ordering and offline receipt validation\",\n    \"story_points\": 5,\n    \"description\": \"Exercise an outage and reconnect with buffered readings and verify replay ordering and offline receipt validation. Record device time, delivery time, and displayed data age for a buffered reading delivered after reconnect and for a newly measured reading.\"\n  },\n  {\n    \"title\": \"Verify source timestamp mapping and duplicate suppression during replay\",\n    \"story_points\": 5,\n    \"description\": \"Trace a buffered reading through ingestion and verify that the retained device time matches the source timestamp and that the console uses it to calculate data age. Replay a reading that was already ingested and verify that duplicate suppression prevents a second measurement record.\"\n  },\n  {\n    \"title\": \"Agree on Tideglass freshness criteria and escalation after reconnect\",\n    \"story_points\": 3,\n    \"description\": \"Review the reconnect example with Product, Field Engineering, and Support and agree when a reading can be called current using device time, delivery time, and displayed data age against the applicable account freshness terms. Document the separate freshness and connectivity escalation routes and the evidence Support should capture, including the account and all three console fields.\"\n  }\n]",
+  "reasoning_effort": "low",
+  "response_id": "01a223fb-7b3c-77a2-81ea-58abc0d48ac2",
+  "seconds": 9.186,
+  "session_id": "arm-baseline-03:day-1:call-12",
+  "status": "completed",
+  "usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 9856,
+    "input_tokens": 15426,
+    "output_tokens": 255,
+    "reasoning_output_tokens": 0
+  }
+}

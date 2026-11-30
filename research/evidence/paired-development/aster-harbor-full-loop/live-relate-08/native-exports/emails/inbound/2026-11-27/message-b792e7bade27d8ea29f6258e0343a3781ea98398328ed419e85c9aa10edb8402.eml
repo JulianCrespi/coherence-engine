@@ -1,0 +1,25 @@
+Content-Type: multipart/alternative;
+ boundary="orgforge-b792e7bade27d8ea29f6258e0343a3781ea98398"
+MIME-Version: 1.0
+From: Elena Varela <elena.varela@flintpier.example>
+To: Teo <teo@asterharbor.example>
+Subject: Feature request for refrigerated terminal operations
+Date: 2026-11-27T09:41:35
+X-OrgForge-Direction: inbound
+
+--orgforge-b792e7bade27d8ea29f6258e0343a3781ea98398
+Content-Type: text/plain; charset="us-ascii"
+MIME-Version: 1.0
+Content-Transfer-Encoding: 7bit
+
+Dear Teo,
+
+I would like to explore how our team at Flint Pier could use Aster Harbor Instruments for shift handovers and temperature exception reviews. A shared view of unresolved excursions, with space for operators to record actions taken, would help incoming crews follow up. A timestamped export would also help supervisors review recurring issues.
+
+Could you advise whether these workflows are supported today and share any relevant examples?
+
+Regards,
+Elena Varela
+Director of Refrigerated Terminal Operations
+Flint Pier
+--orgforge-b792e7bade27d8ea29f6258e0343a3781ea98398--

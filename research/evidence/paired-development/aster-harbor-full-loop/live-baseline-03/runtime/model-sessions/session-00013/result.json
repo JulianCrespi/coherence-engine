@@ -1,0 +1,17 @@
+{
+  "error": null,
+  "model": "gpt-6.2-sol",
+  "output_text": "[\n  {\n    \"title\": \"Define Tideglass freshness labels for readings delivered after an outage\",\n    \"story_points\": 3,\n    \"description\": \"Specify the console labels for a buffered reading with a recent delivery time and an older device time, and for a newly measured reading shown in the same view. Review the labels with Product, Field Engineering, Backend, and Support, and use “Current” only when the displayed data age meets the applicable account freshness terms and the agreed conditions are satisfied.\"\n  },\n  {\n    \"title\": \"Prototype the Tideglass console workflow after reconnect\",\n    \"story_points\": 5,\n    \"description\": \"Prototype a recovery sequence that shows the link restored, a buffered reading arriving, and a newly measured reading following it, with device time, delivery time, and data age visible for both readings. Walk through the prototype with Support to verify that operators can distinguish connection recovery from reading freshness and that Support can capture the account and all three values for a freshness escalation.\"\n  },\n  {\n    \"title\": \"Verify accessible timestamps and freshness status in the recovery view\",\n    \"story_points\": 3,\n    \"description\": \"Check that the recovery view gives device time, delivery time, and data age distinct screen reader labels and conveys each reading’s freshness status in text. Test the buffered and newly measured states using keyboard navigation and a screen reader, and verify that reading freshness and connectivity status are announced separately.\"\n  }\n]",
+  "reasoning_effort": "low",
+  "response_id": "01a223fb-7c6a-7521-9382-9ed3d289798a",
+  "seconds": 9.319,
+  "session_id": "arm-baseline-03:day-1:call-13",
+  "status": "completed",
+  "usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 9856,
+    "input_tokens": 15404,
+    "output_tokens": 300,
+    "reasoning_output_tokens": 0
+  }
+}

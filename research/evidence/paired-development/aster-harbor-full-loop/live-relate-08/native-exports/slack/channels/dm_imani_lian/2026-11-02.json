@@ -1,0 +1,23 @@
+[
+  {
+    "user": "Imani",
+    "text": "Apple slices with peanut butter. Though if I open a bag of pretzels, all bets are off. What\u2019s yours?",
+    "ts": "2026-11-02T14:00:00",
+    "date": "2026-11-02",
+    "thread_id": "slack_dm_imani_lian_2026-11-02T14:00:00"
+  },
+  {
+    "user": "Lian",
+    "text": "Popcorn. Now I need a ruling on the apple, though. Granny Smith or Honeycrisp?",
+    "ts": "2026-11-02T14:03:00",
+    "date": "2026-11-02",
+    "thread_id": "slack_dm_imani_lian_2026-11-02T14:00:00"
+  },
+  {
+    "user": "Imani",
+    "text": "Granny Smith. The tartness is half the point. And I\u2019m stealing your popcorn idea for tomorrow.",
+    "ts": "2026-11-02T14:07:00",
+    "date": "2026-11-02",
+    "thread_id": "slack_dm_imani_lian_2026-11-02T14:00:00"
+  }
+]

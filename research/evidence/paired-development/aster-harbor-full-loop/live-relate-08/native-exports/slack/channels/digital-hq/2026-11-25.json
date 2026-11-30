@@ -1,0 +1,163 @@
+[
+  {
+    "user": "Imani",
+    "text": "Let\u2019s review what freshness and uptime each let us claim. If the ingest endpoint is reachable but the latest usable reading is old, we should be able to report both facts without implying that telemetry is current. I\u2019d like us to agree on what each signal measures and what we show when the evidence is missing.",
+    "ts": "2026-11-25T12:44:00",
+    "date": "2026-11-25",
+    "thread_id": "slack_digital-hq_2026-11-25T12:44:00"
+  },
+  {
+    "user": "Jules",
+    "text": "I\u2019d use an endpoint probe for service reachability and the last usable sample for freshness. If the probe passes and sample age crosses the threshold, we should show \u2018reachable\u2019 and \u2018stale\u2019 together. I\u2019d test that by stopping sample delivery in a test environment while leaving the endpoint up.",
+    "ts": "2026-11-25T12:50:00",
+    "date": "2026-11-25",
+    "thread_id": "slack_digital-hq_2026-11-25T12:44:00"
+  },
+  {
+    "user": "Sora",
+    "text": "Add a reconnect case. A device can come back online and upload a backlog of old readings. A fresh receipt timestamp would make that look like live data. Show the last reading time alongside the last contact time so the field team can tell whether the device has checked in and whether it\u2019s producing current readings.",
+    "ts": "2026-11-25T12:57:00",
+    "date": "2026-11-25",
+    "thread_id": "slack_digital-hq_2026-11-25T12:44:00"
+  },
+  {
+    "user": "Imani",
+    "text": "Agreed. Receipt time can tell us when the platform last heard from a device. Freshness should use the newest usable reading with a trustworthy capture time. If we can\u2019t establish capture time, show freshness as unknown and keep the last confirmed reading visible with its timestamp. Set the stale threshold against the stream\u2019s expected reporting interval.",
+    "ts": "2026-11-25T12:59:00",
+    "date": "2026-11-25",
+    "thread_id": "slack_digital-hq_2026-11-25T12:44:00"
+  },
+  {
+    "user": "Jules",
+    "text": "I\u2019ll put together a test matrix for a paused stream with a passing probe, a reconnect that sends only backlog, a reading with an unreliable clock, and a new valid reading after recovery. I\u2019ll also cover a missing probe result so we can check that reachability becomes unknown when the last result expires.",
+    "ts": "2026-11-25T13:04:00",
+    "date": "2026-11-25",
+    "thread_id": "slack_digital-hq_2026-11-25T12:44:00"
+  },
+  {
+    "user": "Sora",
+    "text": "For the field check, I\u2019ll walk through a reconnect on a device view. As the backlog comes in, last contact should advance while freshness stays stale. Once a current, valid reading arrives, freshness should recover. The screen should make both changes clear without someone having to open the logs.",
+    "ts": "2026-11-25T13:09:00",
+    "date": "2026-11-25",
+    "thread_id": "slack_digital-hq_2026-11-25T12:44:00"
+  },
+  {
+    "user": "Jules",
+    "text": "I'd like us to review what happens when a replay runs but the data we care about stays stale. A successful job can make the incident look resolved while customers still see old readings. What should page someone, and what evidence should let us close the escalation?",
+    "ts": "2026-11-25T16:52:00",
+    "date": "2026-11-25",
+    "thread_id": "slack_digital-hq_2026-11-25T16:52:00"
+  },
+  {
+    "user": "Jules",
+    "text": "My first pass would be to track how long the affected stream has missed its freshness target and whether its processed position is advancing toward a recorded catch-up point. If it stalls and freshness stays outside the target for a full observation window, page the on-call. If it's catching up, keep it visible and page if it runs past a bounded recovery window. I'd try both paths with a stalled replay and a slow one before setting the timers.",
+    "ts": "2026-11-25T16:53:00",
+    "date": "2026-11-25",
+    "thread_id": "slack_digital-hq_2026-11-25T16:52:00"
+  },
+  {
+    "user": "Mina",
+    "text": "For closure, I want a check from the surface where the stale data was reported. A replay can advance the processed position while a customer-facing view still serves old readings. I'd record an affected stream and an expected reading when we open the ticket, then verify that the view shows it and continues to update before we close.",
+    "ts": "2026-11-25T16:59:00",
+    "date": "2026-11-25",
+    "thread_id": "slack_digital-hq_2026-11-25T16:52:00"
+  },
+  {
+    "user": "Imani",
+    "text": "Advancing toward a catch-up point is useful if we know what was available upstream. A quiet stream can legitimately have no newer reading. Can the alert show when we last checked upstream and whether there was newer data? If that check is unavailable, the on-call needs to see that gap before declaring a replay stall.",
+    "ts": "2026-11-25T17:01:00",
+    "date": "2026-11-25",
+    "thread_id": "slack_digital-hq_2026-11-25T16:52:00"
+  },
+  {
+    "user": "Jules",
+    "text": "I'll include the last confirmed upstream position, when we checked it, the processed position, and the elapsed time outside the freshness target. If we can't confirm upstream state, the alert can say freshness is overdue and upstream state is unknown. I'll make that a third case in the test so we can see what the responder would actually get.",
+    "ts": "2026-11-25T17:04:00",
+    "date": "2026-11-25",
+    "thread_id": "slack_digital-hq_2026-11-25T16:52:00"
+  },
+  {
+    "user": "Mina",
+    "text": "I'll verify those three cases against the ticket history and add one where processing catches up but the customer view stays stale. That ticket should stay open. For a quiet stream, we can use a controlled test reading to exercise the view and record exactly which stream and surface it verified.",
+    "ts": "2026-11-25T17:12:00",
+    "date": "2026-11-25",
+    "thread_id": "slack_digital-hq_2026-11-25T16:52:00"
+  },
+  {
+    "user": "Imani",
+    "text": "I'm comfortable testing that in a dry run. Let's review whether each case gives the responder enough information to act, then agree on the observation and recovery windows before enabling paging. For closure, the ticket should include the timestamp and result of Mina's check on the affected surface.",
+    "ts": "2026-11-25T17:16:00",
+    "date": "2026-11-25",
+    "thread_id": "slack_digital-hq_2026-11-25T16:52:00"
+  },
+  {
+    "user": "Talia",
+    "text": "When I review a replay, I need to tell whether an event kept its original timestamp and when it actually reached us again. If the view shows only one time, a late replay and a rewritten event timestamp can look the same. Can we agree on what to compare before we call a replay verified?",
+    "ts": "2026-11-25T17:30:00",
+    "date": "2026-11-25",
+    "thread_id": "slack_digital-hq_2026-11-25T17:30:00"
+  },
+  {
+    "user": "Imani",
+    "text": "Use the original record as the reference and compare event timestamps at the precision the source records. Keep replay receipt time separate. If we can\u2019t pair a replayed record with its original unambiguously, leave that comparison unverified. I\u2019d want the report to show how many records we could pair before we make any claim about the run.",
+    "ts": "2026-11-25T17:34:00",
+    "date": "2026-11-25",
+    "thread_id": "slack_digital-hq_2026-11-25T17:30:00"
+  },
+  {
+    "user": "Emil",
+    "text": "For the field handoff, I\u2019d say \u2018original event time preserved\u2019 when the comparison passes. That phrase says exactly what we checked. We can report replay receipt time alongside it so someone investigating a delay still has the time they need.",
+    "ts": "2026-11-25T17:40:00",
+    "date": "2026-11-25",
+    "thread_id": "slack_digital-hq_2026-11-25T17:30:00"
+  },
+  {
+    "user": "Ren",
+    "text": "Can we report matched, changed, and unverified counts against the number of replayed records reviewed? I\u2019d split unverified into missing original, ambiguous match, and unusable timestamp. For changed records, include the signed time difference. A consistent offset across records would give us a different lead from scattered differences.",
+    "ts": "2026-11-25T17:48:00",
+    "date": "2026-11-25",
+    "thread_id": "slack_digital-hq_2026-11-25T17:30:00"
+  },
+  {
+    "user": "Talia",
+    "text": "I\u2019d start with a sample that includes records sharing the same event time and records received out of order. Let\u2019s pair them using a stable record ID where we have one. For each changed or unverified record, I want enough detail to pull the original and replay side by side.",
+    "ts": "2026-11-25T17:56:00",
+    "date": "2026-11-25",
+    "thread_id": "slack_digital-hq_2026-11-25T17:30:00"
+  },
+  {
+    "user": "Imani",
+    "text": "For the first pass, keep the report scoped to the records reviewed. Compare timestamps on a common time basis and retain both raw values so we can trace any difference. Mark an individual record as preserved only when its original is unambiguous and the values agree at source precision. Bring the counts and exceptions back before we decide what the sample supports.",
+    "ts": "2026-11-25T18:00:00",
+    "date": "2026-11-25",
+    "thread_id": "slack_digital-hq_2026-11-25T17:30:00"
+  },
+  {
+    "user": "Miro",
+    "text": "When an operator switches from account A to account B, what has to happen before B can show \u201cUp to date\u201d? If A synced a minute ago and B\u2019s last sync time is unknown, I\u2019d show \u201cFreshness unknown\u201d for B. What\u2019s the cutoff when we do have a sync time for B?",
+    "ts": "2026-11-25T17:30:00",
+    "date": "2026-11-25",
+    "thread_id": "slack_digital-hq_2026-11-25T17:30:00"
+  },
+  {
+    "user": "Lian",
+    "text": "Can we agree that only a successful sync for the selected account counts? I\u2019ll own the decision on the cutoff and the operator-facing wording. Sora, can Field Client confirm which sync state we can reliably use, including offline?",
+    "ts": "2026-11-25T17:32:00",
+    "date": "2026-11-25",
+    "thread_id": "slack_digital-hq_2026-11-25T17:30:00"
+  },
+  {
+    "user": "Sora",
+    "text": "Use B\u2019s last successful sync for B. If a refresh fails in the field, keep the last successful time visible so the operator can tell how old the data is. I\u2019ll check on Nov 26 whether the client keeps that time per account across an offline restart.",
+    "ts": "2026-11-25T17:35:00",
+    "date": "2026-11-25",
+    "thread_id": "slack_digital-hq_2026-11-25T17:30:00"
+  },
+  {
+    "user": "Miro",
+    "text": "I\u2019ll draft the account-switch example with \u201cFreshness unknown\u201d when B has no recorded successful sync. For a failed refresh with a known sync time, I\u2019ll show \u201cRefresh failed\u201d alongside \u201cLast synced at 14:05.\u201d Let\u2019s review both on Nov 26 and leave the \u201cUp to date\u201d cutoff open for Lian\u2019s decision.",
+    "ts": "2026-11-25T17:39:00",
+    "date": "2026-11-25",
+    "thread_id": "slack_digital-hq_2026-11-25T17:30:00"
+  }
+]

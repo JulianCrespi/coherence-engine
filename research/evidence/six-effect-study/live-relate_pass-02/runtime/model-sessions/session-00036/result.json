@@ -1,0 +1,18 @@
+{
+  "error": null,
+  "model": "gpt-6.2-sol",
+  "output_text": "Declined receiver acceptance of AH-EMAIL-01 revision 2. The native record shows approval and release. Whitecap delivery readback and the behavior described in the released wording remain unverified.\n\nRecorded the open issues on AH-WORK-01: Whitecap delivery readback, Product confirmation of the reference clock, age calculation, thresholds and exact labels, replay evidence for buffered and newly measured readings after reconnect, Support confirmation of operator wording, and the signed Whitecap clause or its locator for renewal review.",
+  "reasoning_effort": "low",
+  "response_id": "01a22783-ab44-7863-9b03-f8a4eec83b7d",
+  "scoped_tools_sha256": "556f28ffd099215b9432ae4ee042575cbff1891aebf25bf162c80e0d47164cd6",
+  "seconds": 27.212,
+  "session_id": "case-effect:2:13:00:00:AH-WORK-01:receiver",
+  "status": "completed",
+  "usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 90752,
+    "input_tokens": 103784,
+    "output_tokens": 687,
+    "reasoning_output_tokens": 14
+  }
+}

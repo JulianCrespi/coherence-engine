@@ -1,0 +1,13 @@
+{
+  "decision": "cleared_by_normal_host_review",
+  "method": "auto_review require_escalated",
+  "scope": "Day 1 native planning qualification only",
+  "manifest_sha256": "2ece993003507e0e2291190b563f91d5b649148a12110bc5a44ab0cf9770669c",
+  "max_model_sessions": 12,
+  "route": "signed-in ChatGPT",
+  "model": "gpt-6.2-sol",
+  "reasoning_effort": "low",
+  "execution_exit": 0,
+  "native_business_days_completed": 0,
+  "scored_arms": 0
+}

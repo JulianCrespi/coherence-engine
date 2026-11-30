@@ -1,0 +1,6 @@
+{
+  "arm": "baseline",
+  "manifest_sha256": "4d1bcb8c2fa98c184496000804ff4917dd70ea43e47e6fcddb0f1042b3147b3d",
+  "reason": "Native event exceeds its frozen cutoff",
+  "status": "invalid"
+}

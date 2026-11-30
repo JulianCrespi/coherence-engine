@@ -1,0 +1,13 @@
+{
+  "decision": "cleared_by_normal_host_review",
+  "method": "auto_review require_escalated",
+  "scope": "Day 1 native planner and sprint qualification only",
+  "manifest_sha256": "65bd6820486210aa6e594c8ea54cd45560fb4aa230c2d0304ef0137f479ec993",
+  "max_model_sessions": 22,
+  "execution_exit": 0,
+  "actual_live_model_sessions": 18,
+  "model": "gpt-6.2-sol",
+  "reasoning_effort": "low",
+  "native_business_days_completed": 0,
+  "scored_arms": 0
+}

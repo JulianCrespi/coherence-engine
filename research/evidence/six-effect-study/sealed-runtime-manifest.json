@@ -1,0 +1,9 @@
+{
+  "bundle_sha256": "34928aab5053159540c48d06869cb5f8381a78e4e4c4dd5a0422fee5c63a5c24",
+  "files": {
+    "live-baseline-02/runtime/baseline-journal.sqlite": "1b2349b77ba3363ead77f0a4f96ad0062b847333200109288d5a24affc4b1eb5",
+    "live-baseline-02/runtime/pbc.rl": "fa0c5704ccf0d6cfb07dc2ea0e90b14ab21d1a151994a0af4c009ce6b1cc06f1",
+    "live-relate_pass-02/runtime/pbc.rl": "3b6f6526dfaa8668ff9867b9d92d5cf48baea0911b4caa01d6f9580ad05b2e1a",
+    "live-relate_pass-02/runtime/treatment.rl": "c3c7072e17b5388a16c09d688061907cab45115e1a4982c357a9339efe886cc8"
+  }
+}

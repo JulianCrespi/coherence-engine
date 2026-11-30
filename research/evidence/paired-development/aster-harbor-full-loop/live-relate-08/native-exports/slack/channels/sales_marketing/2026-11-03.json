@@ -1,0 +1,51 @@
+[
+  {
+    "user": "Ava",
+    "text": "Can we confirm where freshness and uptime reports go? A customer saying \u201cthe dashboard opens, but the numbers are from yesterday\u201d is reporting stale data. \u201cThe dashboard won\u2019t load\u201d is an availability symptom. Those need different first checks, even if both keep the customer from doing the same work.",
+    "ts": "2026-11-03T17:05:04.153706",
+    "date": "2026-11-03",
+    "thread_id": "slack_sales_marketing_2026-11-03T17:05:04.153706"
+  },
+  {
+    "user": "Ava",
+    "text": "I\u2019d route stale data to the team responsible for data delivery and access failures to the service on-call. I\u2019ll keep the customer\u2019s wording in the handoff and ask when they last saw current data or could open the service.",
+    "ts": "2026-11-03T17:07:04.153706",
+    "date": "2026-11-03",
+    "thread_id": "slack_sales_marketing_2026-11-03T17:05:04.153706"
+  },
+  {
+    "user": "Teo",
+    "text": "Agreed. If both symptoms show up during a renewal review, who coordinates? I want one update I can use on the call, even if two teams are investigating.",
+    "ts": "2026-11-03T17:11:04.153706",
+    "date": "2026-11-03",
+    "thread_id": "slack_sales_marketing_2026-11-03T17:05:04.153706"
+  },
+  {
+    "user": "Ava",
+    "text": "I\u2019ll own the customer update. If they can\u2019t open the service, I\u2019ll start with service on-call. If they also say the data was already stale before access failed, I\u2019ll open a linked freshness report so that symptom gets checked too.",
+    "ts": "2026-11-03T17:16:04.153706",
+    "date": "2026-11-03",
+    "thread_id": "slack_sales_marketing_2026-11-03T17:05:04.153706"
+  },
+  {
+    "user": "Teo",
+    "text": "Works for me. Give me a next-update time I can relay. I\u2019ll keep the renewal conversation moving without guessing at when the service or data will recover.",
+    "ts": "2026-11-03T17:18:04.153706",
+    "date": "2026-11-03",
+    "thread_id": "slack_sales_marketing_2026-11-03T17:05:04.153706"
+  },
+  {
+    "user": "Ava",
+    "text": "I\u2019ll confirm the two separately in the update. Once access is back, I\u2019ll say whether we\u2019ve also verified that the latest data arrived. Until then, I\u2019ll tell the customer what\u2019s been confirmed and when they\u2019ll hear from me again.",
+    "ts": "2026-11-03T17:24:04.153706",
+    "date": "2026-11-03",
+    "thread_id": "slack_sales_marketing_2026-11-03T17:05:04.153706"
+  },
+  {
+    "user": "Teo",
+    "text": "Confirmed. Freshness goes to data delivery, access failures go to service on-call, and Ava coordinates the customer update when both are reported. I\u2019ll use her verified status and next-update time in renewal conversations.",
+    "ts": "2026-11-03T17:25:04.153706",
+    "date": "2026-11-03",
+    "thread_id": "slack_sales_marketing_2026-11-03T17:05:04.153706"
+  }
+]

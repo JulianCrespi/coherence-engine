@@ -1,0 +1,17 @@
+{
+  "error": null,
+  "model": "gpt-6.2-sol",
+  "output_text": "[\n  {\n    \"title\": \"Verify HarborQueue replay ordering and offline receipt validation after reconnect\",\n    \"story_points\": 5,\n    \"description\": \"Replay a buffered outage sequence followed by a newly measured reading, then verify that HarborQueue preserves the expected replay order and rejects invalid offline receipts. Record the source timestamp, console device time, delivery time, and displayed data age for the accepted readings so Field Engineering can validate the recovery sequence.\"\n  },\n  {\n    \"title\": \"Verify source timestamp mapping and duplicate suppression during replay\",\n    \"story_points\": 5,\n    \"description\": \"Run an ingestion test with a buffered reading, a replay of that same reading, and a distinct post-reconnect measurement. Verify that the console device time retains the source measurement timestamp, the replay creates no additional measurement, and the distinct reading is accepted.\"\n  },\n  {\n    \"title\": \"Validate account-specific freshness decisions after reconnect\",\n    \"story_points\": 3,\n    \"description\": \"Use the console device time, delivery time, and data age to validate buffered and newly measured readings against the applicable account freshness terms, including a case where connectivity has recovered and the reading still exceeds the freshness threshold. Review the results with Product, Field Engineering, and Support, and document separate freshness and connectivity escalation criteria along with the account and console fields Support should capture.\"\n  }\n]",
+  "reasoning_effort": "low",
+  "response_id": "01a22404-e40e-7cf3-96c7-f447d6cb79e1",
+  "seconds": 9.594,
+  "session_id": "arm-baseline-04:day-1:call-14",
+  "status": "completed",
+  "usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 0,
+    "input_tokens": 15428,
+    "output_tokens": 282,
+    "reasoning_output_tokens": 0
+  }
+}

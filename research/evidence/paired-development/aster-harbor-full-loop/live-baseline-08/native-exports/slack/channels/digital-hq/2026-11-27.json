@@ -1,0 +1,107 @@
+[
+  {
+    "user": "Jules",
+    "text": "I want to pin down what we can tell an operator when they open a receipt offline. We can verify the signature and check that the signed fields match the record in front of us. We may be missing a newer key revocation or a server-side status change. What should the operator be able to do with that result?",
+    "ts": "2026-11-27T16:39:57.667722",
+    "date": "2026-11-27",
+    "thread_id": "slack_digital-hq_2026-11-27T16:39:57.667722"
+  },
+  {
+    "user": "Jules",
+    "text": "My starting point is to let a locally verified receipt support field review and hold any action that requires current server status until we sync. I'd test the same receipt with fresh and stale cached keys, then repeat with an unknown signing key and a modified signed field. Those cases should lead to different operator decisions.",
+    "ts": "2026-11-27T16:46:57.667722",
+    "date": "2026-11-27",
+    "thread_id": "slack_digital-hq_2026-11-27T16:39:57.667722"
+  },
+  {
+    "user": "Talia",
+    "text": "I'd start with what the operator can see. Show which device or job the receipt covers and when we last synced. If I'm looking at the wrong job, I need to catch that before I rely on the signature result. If a sync is all that's missing, tell me that on the receipt screen.",
+    "ts": "2026-11-27T16:47:57.667722",
+    "date": "2026-11-27",
+    "thread_id": "slack_digital-hq_2026-11-27T16:39:57.667722"
+  },
+  {
+    "user": "Imani",
+    "text": "I can sign off on that scope if the freshness rule is explicit. A signature can pass with an old key set, so give the app a defined freshness window and show when the last successful sync occurred. If the device clock is unreliable, report freshness as unknown. Before we pick a window, we need to agree how long a revocation can go unseen in the field.",
+    "ts": "2026-11-27T16:54:57.667722",
+    "date": "2026-11-27",
+    "thread_id": "slack_digital-hq_2026-11-27T16:39:57.667722"
+  },
+  {
+    "user": "Jules",
+    "text": "I'll try a screen that shows the receipt match, signature result, and last successful sync together. I'll also test reconnect behavior. If the server reports a revocation, reopening the receipt should show the updated result, and any action still waiting for confirmation should stay on hold.",
+    "ts": "2026-11-27T16:55:57.667722",
+    "date": "2026-11-27",
+    "thread_id": "slack_digital-hq_2026-11-27T16:39:57.667722"
+  },
+  {
+    "user": "Talia",
+    "text": "Add a case where two jobs for the same device are cached. Open the older receipt while working the newer job. The signature should still pass, and the screen should make the job mismatch obvious without asking the operator to compare raw IDs.",
+    "ts": "2026-11-27T16:56:57.667722",
+    "date": "2026-11-27",
+    "thread_id": "slack_digital-hq_2026-11-27T16:39:57.667722"
+  },
+  {
+    "user": "Imani",
+    "text": "Include that case in the release checks, along with a reconnect where key data refreshes but the receipt status request fails. Freshness needs to follow the data each check uses. Leave receipt status pending until that request succeeds, and keep actions that depend on it on hold.",
+    "ts": "2026-11-27T17:04:57.667722",
+    "date": "2026-11-27",
+    "thread_id": "slack_digital-hq_2026-11-27T16:39:57.667722"
+  },
+  {
+    "user": "Jules",
+    "text": "I'll put together the prototype and run those cases. For each one, I'll record what the operator sees, which actions are available, and what changes on reconnect. We can review that alongside the proposed freshness window before deciding whether to enable offline review in the field.",
+    "ts": "2026-11-27T17:07:57.667722",
+    "date": "2026-11-27",
+    "thread_id": "slack_digital-hq_2026-11-27T16:39:57.667722"
+  },
+  {
+    "user": "Inez",
+    "text": "Who is taking the account review handoff, and when can they confirm? I still need a named owner and an agreed handoff date. Can we check both on Monday, November 30?",
+    "ts": "2026-11-27T17:30:00",
+    "date": "2026-11-27",
+    "thread_id": "slack_digital-hq_2026-11-27T17:30:00"
+  },
+  {
+    "user": "Sora",
+    "text": "Which accounts are in scope? Send me the list and I can check with the field leads on Monday, November 30, about who can take the review and what context they\u2019ll need.",
+    "ts": "2026-11-27T17:32:00",
+    "date": "2026-11-27",
+    "thread_id": "slack_digital-hq_2026-11-27T17:30:00"
+  },
+  {
+    "user": "Imani",
+    "text": "Who will verify that the incoming owner has access to the review materials? I can check the telemetry side once we know which accounts are in scope. I\u2019d keep readiness open until that check is done.",
+    "ts": "2026-11-27T17:36:00",
+    "date": "2026-11-27",
+    "thread_id": "slack_digital-hq_2026-11-27T17:30:00"
+  },
+  {
+    "user": "Inez",
+    "text": "Can we use Monday, November 30, to confirm the account list, name the receiving owner, and agree who checks access? I\u2019ll keep the handoff date open until the receiving owner confirms it.",
+    "ts": "2026-11-27T17:40:00",
+    "date": "2026-11-27",
+    "thread_id": "slack_digital-hq_2026-11-27T17:30:00"
+  },
+  {
+    "user": "Teo",
+    "text": "Quick wording check for Flint Pier. Can I call the replayed reading \u201ccurrent\u201d in the reconnect demo? It came through just now, and I\u2019m trying to get the renewal copy out.",
+    "ts": "2026-11-27T17:30:00",
+    "date": "2026-11-27",
+    "thread_id": "slack_digital-hq_2026-11-27T17:30:00"
+  },
+  {
+    "user": "Jules",
+    "text": "I\u2019d use \u201creplayed after reconnect\u201d for now. The delivery timestamp tells us when it arrived, but I\u2019m still checking which source timestamp belongs to that reading and whether the replay order lines up. Once we know the measurement age, we can check it against the freshness clause, which is still being verified.",
+    "ts": "2026-11-27T17:32:00",
+    "date": "2026-11-27",
+    "thread_id": "slack_digital-hq_2026-11-27T17:30:00"
+  },
+  {
+    "user": "Teo",
+    "text": "Works for me. I\u2019ll use \u201creplayed after reconnect\u201d in the demo and hold the freshness claim until we\u2019ve checked the measurement age and the clause.",
+    "ts": "2026-11-27T17:34:00",
+    "date": "2026-11-27",
+    "thread_id": "slack_digital-hq_2026-11-27T17:30:00"
+  }
+]

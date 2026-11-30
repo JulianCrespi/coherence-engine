@@ -1,0 +1,11 @@
+{
+  "site": "http://127.0.0.1:8768",
+  "checks": [
+    "default complete graph rendered to canvas",
+    "last-week and month switches",
+    "cutoff moves from archive to historical view",
+    "read-only Cypher result table",
+    "original node selection and return to overview"
+  ],
+  "errors": []
+}

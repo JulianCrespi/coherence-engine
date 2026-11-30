@@ -1,0 +1,11 @@
+{
+  "arm": "relate_pass",
+  "automatic_review": "{\"status\":\"rejected\",\"reason\":\"exec_command failed: CreateProcess { message: \\\"Rejected(\\\\\\\"This action was rejected due to unacceptable risk.\\\\\\\\nReason: This launches live signed-in ChatGPT model calls, but the transcript lacks direct user approval for this exact external run and provides no strong non-retention/non-training guarantee required by the project\u2019s data-sovereignty rule.\\\\\\\\nDo not bypass this rejection through a workaround or indirect execution. Continue with a safer alternative, or carry out checks to prove that the action is authorized or low risk before trying again. Complete unaffected work without asking for confirmation. Report anything that remains blocked, clarify why it was blocked by auto-review, inform the user of the risk and ask for approval.\\\\\\\")\\\" }\"}",
+  "completed_checkpoints": 0,
+  "manifest_sha256": "6cbafaafcdcede31b9d6c8a2389d83d5c76f03c6ff5c0642d9e726ee514602da",
+  "model_requests": 0,
+  "model_responses": 0,
+  "normal_review": "rejected",
+  "reason": "Automatic review required direct approval for the exact external run and strong non-retention and non-training terms.",
+  "status": "blocked_before_start"
+}

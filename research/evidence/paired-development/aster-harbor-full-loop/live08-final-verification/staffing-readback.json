@@ -1,0 +1,166 @@
+{
+  "arms": {
+    "baseline": {
+      "employee_requests": {
+        "Ava": 7,
+        "Bram": 3,
+        "Emil": 3,
+        "Imani": 54,
+        "Inez": 32,
+        "Jules": 8,
+        "Lian": 56,
+        "Mina": 37,
+        "Miro": 31,
+        "Nerea": 29,
+        "Ren": 13,
+        "Sora": 55,
+        "Talia": 10,
+        "Teo": 77
+      },
+      "events": [
+        {
+          "date": "2026-11-10",
+          "day": 7,
+          "first_request_at_or_after_change_day": null,
+          "from_day": 1,
+          "frozen_assignment": "assignment:aster-harbor:bram:1",
+          "id": "EVT-7-employee_departed-304",
+          "kind": "employee_departed",
+          "native_recorded_at": "2026-11-10T09:15:00-03:00",
+          "person": "Bram",
+          "request_cutoffs_earlier_than_native_record_time": [],
+          "requests_on_or_after_change_day": 0,
+          "until_day": 7
+        },
+        {
+          "date": "2026-11-12",
+          "day": 9,
+          "first_request_at_or_after_change_day": "2026-11-12T17:26:41.256810-03:00",
+          "from_day": 9,
+          "frozen_assignment": "assignment:aster-harbor:talia:9",
+          "id": "EVT-9-employee_hired-330",
+          "kind": "employee_hired",
+          "native_recorded_at": "2026-11-12T09:30:00-03:00",
+          "person": "Talia",
+          "request_cutoffs_earlier_than_native_record_time": [],
+          "requests_on_or_after_change_day": 10,
+          "until_day": 21
+        },
+        {
+          "date": "2026-11-18",
+          "day": 13,
+          "first_request_at_or_after_change_day": null,
+          "from_day": 1,
+          "frozen_assignment": "assignment:aster-harbor:ava:1",
+          "id": "EVT-13-employee_departed-454",
+          "kind": "employee_departed",
+          "native_recorded_at": "2026-11-18T09:15:00-03:00",
+          "person": "Ava",
+          "request_cutoffs_earlier_than_native_record_time": [],
+          "requests_on_or_after_change_day": 0,
+          "until_day": 13
+        },
+        {
+          "date": "2026-11-20",
+          "day": 15,
+          "first_request_at_or_after_change_day": "2026-11-20T09:00:00-03:00",
+          "from_day": 15,
+          "frozen_assignment": "assignment:aster-harbor:emil:15",
+          "id": "EVT-15-employee_hired-394",
+          "kind": "employee_hired",
+          "native_recorded_at": "2026-11-20T09:44:00-03:00",
+          "person": "Emil",
+          "request_cutoffs_earlier_than_native_record_time": [
+            "2026-11-20T09:00:00-03:00"
+          ],
+          "requests_on_or_after_change_day": 3,
+          "until_day": 21
+        }
+      ],
+      "manifest_sha256": "b446089c6f0f54428f56a57066d8f18dd4348d6cbf2922b2d7454694b6791aa0"
+    },
+    "relate": {
+      "employee_requests": {
+        "Ava": 8,
+        "Bram": 2,
+        "Emil": 5,
+        "Imani": 56,
+        "Inez": 35,
+        "Jules": 14,
+        "Lian": 66,
+        "Mina": 39,
+        "Miro": 36,
+        "Nerea": 28,
+        "Ren": 18,
+        "Sora": 51,
+        "Talia": 6,
+        "Teo": 71
+      },
+      "events": [
+        {
+          "date": "2026-11-10",
+          "day": 7,
+          "first_request_at_or_after_change_day": null,
+          "from_day": 1,
+          "frozen_assignment": "assignment:aster-harbor:bram:1",
+          "id": "EVT-7-employee_departed-318",
+          "kind": "employee_departed",
+          "native_recorded_at": "2026-11-10T09:45:00-03:00",
+          "person": "Bram",
+          "request_cutoffs_earlier_than_native_record_time": [],
+          "requests_on_or_after_change_day": 0,
+          "until_day": 7
+        },
+        {
+          "date": "2026-11-12",
+          "day": 9,
+          "first_request_at_or_after_change_day": "2026-11-20T09:45:00-03:00",
+          "from_day": 9,
+          "frozen_assignment": "assignment:aster-harbor:talia:9",
+          "id": "EVT-9-employee_hired-412",
+          "kind": "employee_hired",
+          "native_recorded_at": "2026-11-12T09:30:00-03:00",
+          "person": "Talia",
+          "request_cutoffs_earlier_than_native_record_time": [],
+          "requests_on_or_after_change_day": 6,
+          "until_day": 21
+        },
+        {
+          "date": "2026-11-18",
+          "day": 13,
+          "first_request_at_or_after_change_day": null,
+          "from_day": 1,
+          "frozen_assignment": "assignment:aster-harbor:ava:1",
+          "id": "EVT-13-employee_departed-458",
+          "kind": "employee_departed",
+          "native_recorded_at": "2026-11-18T09:45:00-03:00",
+          "person": "Ava",
+          "request_cutoffs_earlier_than_native_record_time": [],
+          "requests_on_or_after_change_day": 0,
+          "until_day": 13
+        },
+        {
+          "date": "2026-11-20",
+          "day": 15,
+          "first_request_at_or_after_change_day": "2026-11-20T09:00:00-03:00",
+          "from_day": 15,
+          "frozen_assignment": "assignment:aster-harbor:emil:15",
+          "id": "EVT-15-employee_hired-455",
+          "kind": "employee_hired",
+          "native_recorded_at": "2026-11-20T09:45:00-03:00",
+          "person": "Emil",
+          "request_cutoffs_earlier_than_native_record_time": [
+            "2026-11-20T09:00:00-03:00"
+          ],
+          "requests_on_or_after_change_day": 5,
+          "until_day": 21
+        }
+      ],
+      "manifest_sha256": "4664c101ef1fa2ac2e2e0a2020f984cbdc64644ddc0f9b54624596aad3b4356d"
+    }
+  },
+  "frozen_common_sha256": "e3310827710cb980ac39ddd14e67186faf7e9fd7c3d015bf8197f69679a2b2dc",
+  "roster_sha256": "eec15b5261ba76ead27264171ca82a4d4551deab473c5d40a44f083304952f9d",
+  "scope": "native staffing and employee assignment use",
+  "through_day": 20
+}

@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Aster Harbor · OrgForge story</title>
+  <link rel="stylesheet" href="/story.css">
+  <script src="/story.js" defer></script>
+  <script src="/network.js" defer></script>
+  <script src="/relate.js" defer></script>
+  <link rel="stylesheet" href="/relate.css">
+</head>
+<body>
+  <main class="reader">
+    <header class="intro">
+      <section>
+        <p class="overline">OrgForge simulation</p>
+        <h1>Aster Harbor Instruments</h1>
+        <p class="premise">When buffered sensor readings arrive out of order, Aster Harbor’s teams have to agree what counts as current before they promise it to customers.</p>
+      </section>
+      <section class="progress-block" aria-label="Run progress">
+        <p id="run-state" class="run-state" data-state="loading" role="status">Connecting…</p>
+        <p class="count" id="checkpoint-count">—</p>
+        <progress id="run-progress" value="0" max="20" aria-label="Verified daily checkpoints"></progress>
+      </section>
+    </header>
+    <nav class="view-nav" aria-label="Run views">
+      <a href="#story" id="story-link" aria-current="page">Story</a>
+      <a href="#graph" id="graph-link">Graph</a>
+      <a href="#relate" id="relate-link">Knowledge graph</a>
+    </nav>
+    <p id="connection" class="connection" role="status" hidden></p>
+    <div id="story-view" class="reading-layout">
+      <aside>
+        <div class="rail-heading">
+          <h2>Simulation days</h2>
+          <button type="button" id="follow" aria-pressed="true">Follow latest</button>
+        </div>
+        <nav id="days" aria-label="Simulation days"></nav>
+      </aside>
+      <article class="chapter" aria-labelledby="chapter-title">
+        <header class="chapter-heading">
+          <p id="chapter-date" class="overline">Day-by-day story</p>
+          <h2 id="chapter-title">Waiting for the timeline</h2>
+          <p id="chapter-theme" class="theme"></p>
+          <p id="chapter-meta" class="chapter-meta"></p>
+        </header>
+        <section aria-labelledby="events-title">
+          <h3 id="events-title">What happened</h3>
+          <ol id="events" class="timeline"></ol>
+          <p id="empty" class="empty">Available events will appear here.</p>
+        </section>
+      </article>
+    </div>
+    <section id="graph-view" class="graph-view" aria-labelledby="graph-title" hidden>
+      <header class="graph-heading">
+        <div>
+          <p id="graph-date" class="overline">Saved checkpoints</p>
+          <h2 id="graph-title">Relationship graph</h2>
+        </div>
+        <div class="graph-slider">
+          <label for="graph-day">Simulation day</label>
+          <output id="graph-day-output" for="graph-day">Waiting for a checkpoint</output>
+          <input id="graph-day" type="range" min="1" max="20" value="1" step="1" disabled>
+        </div>
+      </header>
+      <p id="graph-error" class="connection" role="status" hidden></p>
+      <div class="graph-layout">
+        <section class="graph-canvas" aria-label="Relationship graph at the selected checkpoint">
+          <div id="network-drawing" class="network-drawing">
+            <svg id="network-svg" aria-label="People, outside contacts, and their modeled ties"></svg>
+          </div>
+          <ul class="graph-legend" aria-label="Relationship changes">
+            <li data-kind="added">New</li>
+            <li data-kind="stronger">Strengthened</li>
+            <li data-kind="weaker">Weakened</li>
+            <li data-kind="removed">Removed</li>
+            <li data-kind="steady">Unchanged</li>
+          </ul>
+        </section>
+        <section class="network-inspector" aria-labelledby="network-inspector-title">
+          <h3 id="network-inspector-title">What changed</h3>
+          <p id="graph-metrics" class="graph-metrics"></p>
+          <p id="graph-roster" class="graph-roster"></p>
+          <div id="network-changes"></div>
+        </section>
+      </div>
+      <p class="graph-footnote">Weights rise with modeled interactions and decay over time. Cross-team ties show who became more connected. The Story tab shows what those teams agreed on.</p>
+    </section>
+    <section id="relate-view" class="relate-view" hidden aria-labelledby="relate-heading">
+      <header class="relate-head">
+        <div><h2 id="relate-heading">Knowledge graph</h2><p id="relate-day-count" role="status"></p></div>
+        <label class="relate-timeline">Day <output id="relate-day">20</output>
+          <input id="relate-slider" type="range" min="1" max="20" value="20" aria-label="Knowledge graph simulation day">
+        </label>
+      </header>
+      <div class="relate-filters">
+        <label>Perspective<select id="relate-perspective"><option value="archive">Full archive</option>
+          <option value="work">Business work</option></select></label>
+        <label>Find a record or person<input id="relate-query" type="search" placeholder="ENG-124, Teo, Flint Pier"></label>
+        <label>Node type<select id="relate-kind"><option value="">All types</option></select></label>
+        <label>Time scope<select id="relate-change">
+          <option value="archive">Entire archive</option><option value="all">Through this day</option>
+          <option value="month">This month</option><option value="week">Last week (7 days)</option>
+          <option value="new">Added this day</option>
+        </select></label>
+      </div>
+      <div class="relate-overview-actions" id="relate-detail-links">
+        <a href="/graph-detail" data-mode="graph">Open detailed graph</a>
+        <a href="/graph-detail?mode=person" data-mode="person">Filter by person</a>
+        <a href="/graph-detail?mode=passages" data-mode="passages">Embedded passages</a>
+      </div>
+      <details class="relate-console">
+        <summary>Cypher query</summary>
+        <form id="relate-cypher-form">
+          <label>Read-only Cypher<textarea id="relate-cypher" rows="4" spellcheck="false" maxlength="12000" required>MATCH (n)
+RETURN n.kind AS kind, count(n) AS nodes
+ORDER BY nodes DESC
+LIMIT 12</textarea></label>
+          <p class="relate-query-help">Use <code>$from_day</code> and <code>$through_day</code> to apply the selected dates to a query.</p>
+          <button type="submit">Run query</button>
+          <p id="relate-cypher-status" role="status"></p>
+          <div id="relate-cypher-results" class="relate-query-results"></div>
+        </form>
+      </details>
+      <div class="relate-layout">
+        <aside><h3>Results</h3><p id="relate-total"></p><div id="relate-list"></div></aside>
+        <div class="relate-canvas">
+          <div class="relate-overview-actions"><button type="button" id="relate-show-all" hidden>Return to overview</button>
+            <button type="button" id="relate-reset">Reset view</button><span id="relate-overview-count" role="status"></span></div>
+          <canvas id="relate-overview-canvas" tabindex="0" aria-label="Archived nodes and relationships. Use the results list to select a node."></canvas>
+          <iframe id="relate-drawing" title="Interactive native Relate neighborhood" sandbox="allow-scripts" height="475" hidden></iframe>
+          <a id="relate-open" target="_blank" rel="noopener" hidden>Open neighborhood in a new tab</a>
+          <div id="relate-details" aria-live="polite"></div>
+        </div>
+        <aside><h3>Connected records</h3><label>Traverse<select id="relate-depth"><option value="1">1 hop</option><option value="2">2 hops</option></select></label><div id="relate-neighbors"></div></aside>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

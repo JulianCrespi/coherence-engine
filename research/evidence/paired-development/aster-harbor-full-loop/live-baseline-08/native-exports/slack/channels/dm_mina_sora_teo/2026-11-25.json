@@ -1,0 +1,30 @@
+[
+  {
+    "user": "Teo",
+    "text": "I\u2019m picking up empanadas on the way home. What\u2019s everyone else looking forward to?",
+    "ts": "2026-11-25T17:19:00",
+    "date": "2026-11-25",
+    "thread_id": "slack_dm_mina_sora_teo_2026-11-25T17:19:00"
+  },
+  {
+    "user": "Mina",
+    "text": "A movie and the last slice of cake, assuming my brother actually saved it for me.",
+    "ts": "2026-11-25T17:20:00",
+    "date": "2026-11-25",
+    "thread_id": "slack_dm_mina_sora_teo_2026-11-25T17:19:00"
+  },
+  {
+    "user": "Sora",
+    "text": "A bike ride before dark. Then a shower and absolutely nothing.",
+    "ts": "2026-11-25T17:24:00",
+    "date": "2026-11-25",
+    "thread_id": "slack_dm_mina_sora_teo_2026-11-25T17:19:00"
+  },
+  {
+    "user": "Teo",
+    "text": "Honestly, the absolutely nothing part sounds even better than empanadas.",
+    "ts": "2026-11-25T17:27:00",
+    "date": "2026-11-25",
+    "thread_id": "slack_dm_mina_sora_teo_2026-11-25T17:19:00"
+  }
+]

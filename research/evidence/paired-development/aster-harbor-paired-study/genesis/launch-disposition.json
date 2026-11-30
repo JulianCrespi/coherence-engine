@@ -1,0 +1,9 @@
+{
+  "mode": "normal automatic execution review",
+  "result": "allowed",
+  "manifest_sha256": "bf39d21646d0e104e5b77e290749bd2b8d9ab36631e0eec732b7449c7c741a5c",
+  "model_calls_completed": 7,
+  "scored_arms": 0,
+  "request_locator": "local-artifact/rollout-2026-11-28T15-40-08-01a22375-1ef5-74b3-a981-2f9573811131.jsonl:1167",
+  "execution_locator": "local-artifact/rollout-2026-11-28T15-40-08-01a22375-1ef5-74b3-a981-2f9573811131.jsonl:1169"
+}

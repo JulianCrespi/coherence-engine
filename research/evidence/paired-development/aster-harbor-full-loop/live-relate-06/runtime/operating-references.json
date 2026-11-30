@@ -1,0 +1,10 @@
+{
+  "admission_sha256": "55cbfc04afbe72c9d07f7fbed856dc9aaa51d9170b8ca003846f29f3cfdb5014",
+  "genesis_snapshot_sha256": "0b10cfdc18346ef1638e4123e994f848dbf87aabd980c578dcb32c443a986389",
+  "source_versions": {
+    "CONF-ENG-001": "7382ec896ef896df72e31f172d58692ff24f6551519c5124a451b98d87cdbd40",
+    "CONF-ENG-002": "a1aa0ea49b154ef78e692cc5e062a11724b2ed4859c07019969e237ee389d530",
+    "CONF-MKT-001": "75e3d5de43a84f6923a42a52057e913bfb580213dd4ef8c8b610cf8c36ac54f4",
+    "CONF-MKT-002": "c6e1c4ab8fca33f47fc30fcfb30ee6e8d804ceb22921c6c9b49c3cc2d0522f35"
+  }
+}

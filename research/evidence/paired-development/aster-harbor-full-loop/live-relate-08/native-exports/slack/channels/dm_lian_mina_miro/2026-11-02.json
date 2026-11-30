@@ -1,0 +1,30 @@
+[
+  {
+    "user": "Lian",
+    "text": "I\u2019m going with apple slices and peanut butter. What\u2019s your go-to when it hits three?",
+    "ts": "2026-11-02T14:47:00",
+    "date": "2026-11-02",
+    "thread_id": "slack_dm_lian_mina_miro_2026-11-02T14:47:00"
+  },
+  {
+    "user": "Miro",
+    "text": "Popcorn. Especially the handful at the bottom of the bowl where all the salty little bits end up.",
+    "ts": "2026-11-02T14:48:00",
+    "date": "2026-11-02",
+    "thread_id": "slack_dm_lian_mina_miro_2026-11-02T14:47:00"
+  },
+  {
+    "user": "Mina",
+    "text": "Greek yogurt with honey. I always think one drizzle will do it, then I take a bite and add another.",
+    "ts": "2026-11-02T14:50:00",
+    "date": "2026-11-02",
+    "thread_id": "slack_dm_lian_mina_miro_2026-11-02T14:47:00"
+  },
+  {
+    "user": "Lian",
+    "text": "Okay, popcorn tomorrow. Miro, I\u2019m holding you responsible when I eat the whole bowl.",
+    "ts": "2026-11-02T14:53:00",
+    "date": "2026-11-02",
+    "thread_id": "slack_dm_lian_mina_miro_2026-11-02T14:47:00"
+  }
+]

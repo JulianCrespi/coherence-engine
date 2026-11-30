@@ -1,0 +1,23 @@
+[
+  {
+    "user": "Inez",
+    "text": "Tonight I\u2019m looking forward to a cup of tea on the balcony. Ten minutes out there usually does it for me. How about you?",
+    "ts": "2026-11-24T17:30:00",
+    "date": "2026-11-24",
+    "thread_id": "slack_dm_inez_jules_2026-11-24T17:30:00"
+  },
+  {
+    "user": "Jules",
+    "text": "I\u2019m making popcorn. Going to try a little smoked paprika on one bowl and see if it beats plain butter.",
+    "ts": "2026-11-24T17:31:00",
+    "date": "2026-11-24",
+    "thread_id": "slack_dm_inez_jules_2026-11-24T17:30:00"
+  },
+  {
+    "user": "Inez",
+    "text": "I\u2019d start with a pinch. Then again, if you go overboard, you get to make a second bowl.",
+    "ts": "2026-11-24T17:32:00",
+    "date": "2026-11-24",
+    "thread_id": "slack_dm_inez_jules_2026-11-24T17:30:00"
+  }
+]

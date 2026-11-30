@@ -1,0 +1,53 @@
+{
+  "scope": "Frozen fictional Aster Harbor run, completed GPT-6.2 Sol Low, source commit 32d793fca",
+  "local_receipt_directory": "research/evidence/archive-and-preview/aster-harbor-relate",
+  "site_url": "http://127.0.0.1:8768/#relate",
+  "native_readback": "PASS",
+  "replay_mcp": "PASS",
+  "evidence_manifest": [
+    {
+      "artifact": "build-receipt.json",
+      "sha256": "b768d05c466fa05eb53612bc8c0bcf8ae686a9ed95747f892cfe3fd95297f7ae"
+    },
+    {
+      "artifact": "verification.json",
+      "sha256": "b005668b2035510382615769c0eb505d121cf6ade993c4164afb65dc9158a46d"
+    },
+    {
+      "artifact": "mcp-verification.json",
+      "sha256": "a77e0567e049067c5c7d7b28c3cb36443c2a956a55a4701448a8c043832dab5d"
+    },
+    {
+      "artifact": "viewer-verification.json",
+      "sha256": "867c66dacf194a4a436e88e318110837b401d9e3a5654d4a749e185f3d42a598"
+    },
+    {
+      "artifact": "daydreamer-inventory.json",
+      "sha256": "b210bad39a9851df8f30c427699a285e20421882de2bfc6856ad90c6b2fb0275"
+    },
+    {
+      "artifact": "daydreamer-live-comparison.json",
+      "sha256": "ce7875fd2de41dfb94f285e1dbfdc758b1bc502f054d1802064d857cba20ce22"
+    },
+    {
+      "artifact": "comparison-verification.json",
+      "sha256": "e6dcf4a62148f8d0989080263c683be053c6e5966f863d105b638c144570e330"
+    },
+    {
+      "artifact": "embedding-receipt.json",
+      "sha256": "c2fc059aa97aae1b26776d4de008a3b5a86baa1a0f2f3bb819d4a3022c14dd94"
+    },
+    {
+      "artifact": "relate-search-receipt.json",
+      "sha256": "c38732e412b52102f5cd37017b7b3c3c348c2fc920e2d2563c6e5456d50fec1b"
+    },
+    {
+      "artifact": "pulse-replay.json",
+      "sha256": "a5a25d4fad129e419327a3d621c0d5c87de914260ad5b7cbe71ca602f8ee969c"
+    },
+    {
+      "artifact": "aster-harbor-search.rl",
+      "sha256": "eda739bfc683f43b78340ed26eca2f440d92197a7f1f293f4d7ef41d308a7b51"
+    }
+  ]
+}

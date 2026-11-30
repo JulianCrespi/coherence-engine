@@ -1,0 +1,21 @@
+{
+  "accepted_at": "2026-11-29T10:28:23.022029-03:00",
+  "account_route": "signed-in ChatGPT",
+  "arms": {
+    "baseline": {
+      "manifest": "research/evidence/six-effect-study/live-baseline-02/manifest.json",
+      "sha256": "c5e812278d7942487e2dc30fd3646043c68c80df5441b93e549ab68be0e6d154"
+    },
+    "relate_pass": {
+      "manifest": "research/evidence/six-effect-study/live-relate_pass-02/manifest.json",
+      "sha256": "0fa2b7310906942db85aaf3ff089a7287da09951c7c232ba05369fce4969a0f5"
+    }
+  },
+  "authorization": "The user explicitly authorizes an exception to their project non-retention rule for these exact two manifests and their fictional inputs only.",
+  "evidence": "The normal paired execution call returned a running process after review.",
+  "model": "gpt-6.2-sol",
+  "reasoning_effort": "low",
+  "retention": "No server-side non-retention guarantee for this account route; the exception does not change provider terms.",
+  "status": "cleared_as_one_pair",
+  "training_preference": "off, verified against the launcher account"
+}

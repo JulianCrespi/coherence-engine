@@ -1,0 +1,13 @@
+{
+  "status": "unpaired_stop",
+  "arm": "baseline",
+  "manifest_sha256": "642bae90ab247e13c9e033ea03a29ab9023d42aa3f9b8eb3952c15dd3309f86c",
+  "error_type": "MatchedArmInvalid",
+  "reason": "Paired treatment stopped at the Day 9 close",
+  "peer_stop_sha256": "e85b8cf47f0b4f0263bd40d932b265725f41d15b0c93b708177691c7ceb045b4",
+  "closed_days": 10,
+  "scored_arms": 0,
+  "operator_stop_requested_at": "2026-11-28T22:31:30.722447+00:00",
+  "operator_stop_observed_at": "2026-11-28T22:31:30.728792+00:00",
+  "completed_provider_results": 348
+}

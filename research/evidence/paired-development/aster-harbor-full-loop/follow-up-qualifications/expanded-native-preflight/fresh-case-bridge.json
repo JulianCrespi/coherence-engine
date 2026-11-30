@@ -1,0 +1,15 @@
+{
+  "status": "PROBE_EXCHANGE_VERIFIED",
+  "manifest": {
+    "path": "local-artifact/manifest.json",
+    "sha256": "84f3136ae7b0e918e97cdf2d3835eac1f9399af8c7e2c710c34b39098f3703f3"
+  },
+  "qualification": {
+    "path": "local-artifact/qualification.json",
+    "sha256": "45fce7e583a197da5808095d10a4513f46900552ed7b32ce5f08b8915b970027"
+  },
+  "launch": {
+    "path": "local-artifact/launch-disposition.json",
+    "sha256": "709247e7b109350b18096af8b3f74fb9312d4acafe5344ad1ed175d4ea7c3545"
+  }
+}

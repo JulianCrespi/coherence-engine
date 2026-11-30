@@ -1,0 +1,58 @@
+[
+  {
+    "user": "Ren",
+    "text": "The operator preview needs to tell us whether someone can use the information on screen to choose their next step. If we ask whether the preview is clear, we\u2019ll get opinions we can\u2019t tie to a specific decision. I\u2019d give operators a realistic scenario, ask what they\u2019d do next, and have them point to what informed their choice.",
+    "ts": "2026-11-02T17:00:00",
+    "date": "2026-11-02",
+    "thread_id": "slack_digital-hq_2026-11-02T17:00:00"
+  },
+  {
+    "user": "Ren",
+    "text": "I\u2019d use three prompts in order. \u201cWhat is happening here?\u201d \u201cWhat would you do next?\u201d \u201cWhat on the screen led you to that choice?\u201d We can record the first action, the cue they used, and whether they needed help. Let\u2019s agree on acceptable actions for the scenario before the first session.",
+    "ts": "2026-11-02T17:05:00",
+    "date": "2026-11-02",
+    "thread_id": "slack_digital-hq_2026-11-02T17:00:00"
+  },
+  {
+    "user": "Teo",
+    "text": "Can we fit that into ten minutes? I need something concrete for the renewal conversation. One scenario that shows where an operator can proceed on their own and where they need help would give me something specific to discuss.",
+    "ts": "2026-11-02T17:08:00",
+    "date": "2026-11-02",
+    "thread_id": "slack_digital-hq_2026-11-02T17:00:00"
+  },
+  {
+    "user": "Ren",
+    "text": "Ten minutes works for one scenario. I\u2019d start with \u201cYou\u2019ve just opened this during your shift. Show me what you\u2019d do next.\u201d Then ask what led them there. If they stall, the moderator can repeat the prompt once and record any additional help so we can distinguish independent decisions from assisted ones.",
+    "ts": "2026-11-02T17:15:00",
+    "date": "2026-11-02",
+    "thread_id": "slack_digital-hq_2026-11-02T17:00:00"
+  },
+  {
+    "user": "Teo",
+    "text": "Keep one closing question about handoff. \u201cWhat, if anything, would you need to confirm with someone else before acting?\u201d If that comes up in the renewal conversation, I want to be able to name the missing information.",
+    "ts": "2026-11-02T17:19:00",
+    "date": "2026-11-02",
+    "thread_id": "slack_digital-hq_2026-11-02T17:00:00"
+  },
+  {
+    "user": "Ren",
+    "text": "Let\u2019s ask that after the action so we don\u2019t prime people to look for something missing. I\u2019ll capture what they\u2019d verify and who they\u2019d ask. If that check is part of their usual workflow, we\u2019ll record that context when we interpret the result.",
+    "ts": "2026-11-02T17:24:00",
+    "date": "2026-11-02",
+    "thread_id": "slack_digital-hq_2026-11-02T17:00:00"
+  },
+  {
+    "user": "Teo",
+    "text": "For renewal, give me the session count, how many reached an acceptable action without help, and one concrete example of a cue that helped or caused confusion. Keep the claim tied to the scenario we actually ran.",
+    "ts": "2026-11-02T17:26:00",
+    "date": "2026-11-02",
+    "thread_id": "slack_digital-hq_2026-11-02T17:00:00"
+  },
+  {
+    "user": "Ren",
+    "text": "I\u2019ll draft the ten-minute guide around one scenario, with the acceptable actions and moderator prompts written out in advance. The session notes will capture each operator\u2019s first action, the cue they cited, any help they received, and what they\u2019d verify before acting. I\u2019ll report independent success as a count out of total sessions and include one example from the preview.",
+    "ts": "2026-11-02T17:28:00",
+    "date": "2026-11-02",
+    "thread_id": "slack_digital-hq_2026-11-02T17:00:00"
+  }
+]

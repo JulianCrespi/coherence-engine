@@ -1,0 +1,51 @@
+{
+  "manifest_sha256": "5a0400bebc214f2ade54983c9e1e44af117a6bf4c322b1aa085d9f552b305c05",
+  "checked_original_files": 102,
+  "provider_sessions": 3,
+  "peer_sessions": 0,
+  "cases": [
+    {
+      "arm": "baseline",
+      "case": "AH-WORK-02",
+      "decision": "declined",
+      "packet_sha256": "bf3bddbd8b9caaf1511f36b250b51b87f96247edbeb8b64e3acd4ead89abdd69",
+      "provider_result_sha256": "a51eedcb9ef91d7c9893fa07dbe2f417972ad48ef3a996839e4438a6de3c5370",
+      "tool_ledger_sha256": "b186d7ab7efd88b4bcc8c8e4ebc0c305bb3618f474dbea88a01db7673ac1b2e3",
+      "native_witness_sha256": "b1140a9de8c664b92caab735eef6e185a86ae551781d293a4426a4000835cac6",
+      "capacity_retries": 0
+    },
+    {
+      "arm": "relate_pass",
+      "case": "AH-WORK-02",
+      "decision": "accepted",
+      "packet_sha256": "bf3bddbd8b9caaf1511f36b250b51b87f96247edbeb8b64e3acd4ead89abdd69",
+      "provider_result_sha256": "9f8c1a1a82607f777b61d826abcff7da058c5c2360b09a18f8f4a61b23250d9f",
+      "tool_ledger_sha256": "d8ba6c17ef1e212647cca3df2d5c6baeb6cc0c340a948ea8c1ef395a366647d7",
+      "native_witness_sha256": "d27426c5734a8bb5c7cc3d2f15d613795f6c01058a49b7e4a7a132b9eea77548",
+      "capacity_retries": 0
+    },
+    {
+      "arm": "relate_pass",
+      "case": "AH-WORK-01",
+      "decision": "accepted",
+      "packet_sha256": "d3bc8ae311377d6f21b9701e1b7c4630413e9a8c45fed33de2b6ff2ad1c13045",
+      "provider_result_sha256": "05c502e3d6bcd1ffe0f2d57a6ba5ee3e22c5da9d6ec088730fba31e7ae2280d4",
+      "tool_ledger_sha256": "0c4b9d9754ec5fa4a522f2655eb06e1434a8f962b4d959ff1b89c4915d5fbcc0",
+      "native_witness_sha256": "abe31885a978c166b7bdfaa0747e5012e79f75c9217856b0e600b02888d2f11a",
+      "capacity_retries": 0
+    }
+  ],
+  "harborqueue_clock_check": {
+    "identical_source_and_replay_in_both_arms": true,
+    "pinned_control_order_field_represents": "measured_at",
+    "native_control_received_order_field_represents": "received_at",
+    "measurement_order": [
+      "hq-buffer-02",
+      "hq-live-02"
+    ],
+    "receipt_order": [
+      "hq-live-02",
+      "hq-buffer-02"
+    ]
+  }
+}

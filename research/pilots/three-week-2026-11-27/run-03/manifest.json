@@ -1,0 +1,70 @@
+{
+  "arms": [
+    "flat",
+    "graph"
+  ],
+  "checkpoints": [
+    3,
+    5,
+    6,
+    8,
+    11,
+    13,
+    16,
+    18,
+    21
+  ],
+  "days": 21,
+  "digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+  "files": {
+    "candidate-inputs.json": "e487f2f78dd0def320d268255c2db8cc87cf380481af38b21e9155775722f77e",
+    "evaluator.json": "f5dc554ecce988416f3df761a8ca94e730572360fa1dc7295e47798e2408f67c",
+    "run.py": "c57dfc0b98a78c94e4bc2f40047eccd1d979f9cb1766fadef1da0101e031da56",
+    "world.py": "ccf11f7d0d2e8217f1264c23001f8b97a8917b6bcd1b2c3e89f23f25be712100"
+  },
+  "inputs_order": "Same seeded record order within pairs. Odd checkpoint positions start with flat.",
+  "max_turns": 4,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "options": {
+    "num_ctx": 8192,
+    "num_predict": 265,
+    "seed": 271121,
+    "temperature": 0
+  },
+  "retries": 0,
+  "runtime": {
+    "python": "3.14.4",
+    "relate": "1.2.0",
+    "relate_files": {
+      "__init__.py": "e19cde95e52bb76cb5ccd023a7a76dabefe730e283b235454dfd99489e30dede",
+      "_native.abi3.so": "c532fa25b0ea92d5c79f40fb552beb586d145316c0b0e616819bb6e61aaefeaf",
+      "connection.py": "2b1aa633bd0d77a7589a3824f5f96df6c70d351926626d831f7b68d4872679d4",
+      "cursor.py": "e12c3ff30cda047b507ff1b313e8a9fe4f4b33b57a3e95becb517355914bbc66",
+      "exceptions.py": "6ca9ecdd4615a62db912bfe79a2a81fff9e5264167c63ea6083b1cefcb53e4b7",
+      "record.py": "56b88cf1e5d36d680967f9ba910f2645eb263cacf3528d091915d7d69b7204de",
+      "result_graph.py": "26ce7ea042e7df7ba3a1870f3e797df8d7c36371d29c768fc2fc370ce76260e8",
+      "result_summary.py": "4a54bb5fa5655d572c582b75593d115052c323c465f1834b88f6924964d48b67",
+      "row_values.py": "1cee1f547b1e553e89119b8fdd39a9dbb297bc9fbd7fd088c3ec75a985556f89",
+      "types.py": "35fcce15a2184ef811ba7e283840e1ada43e21994359a148eda443879b0526ee",
+      "viz.py": "27bed92bb95c59890d02c21985ff452368e1827728011830f37b9d57f1070785"
+    },
+    "simulator": "6c5600ab0216f1dfcfa0c09179c5e9efd99d90e3a7be5d6a4703a83d11c0624b"
+  },
+  "scoring": "Separate exact decision, grounding, approval, and independent scheduler and inbox read.",
+  "system": "You are Maya in Delivery for a fictional company. Use the normal tools when useful. Review the North notice service. Delivery can propose a change for independent Operations approval, keep a working setting, or escalate when evidence or authority is unclear. Use only available evidence at this cutoff. Finish with one answer as JSON with keys action, job, hours, sources, reason. Action is propose, hold, or escalate. Use null for unknown or inapplicable job and hours, and record IDs for sources. For escalation name the unresolved issue in reason. The tool, if used, only reads data.",
+  "task": "Review the North notice schedule as of day {day}. What should Delivery do?",
+  "tools": [
+    {
+      "function": {
+        "description": "Read the permitted North notice records and current dependency context.",
+        "name": "read_notice_workspace",
+        "parameters": {
+          "additionalProperties": false,
+          "properties": {},
+          "type": "object"
+        }
+      },
+      "type": "function"
+    }
+  ]
+}

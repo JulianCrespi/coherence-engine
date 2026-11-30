@@ -1,0 +1,17 @@
+{
+  "site": "http://127.0.0.1:8768",
+  "work": [
+    489,
+    748
+  ],
+  "full": [
+    40369,
+    73189
+  ],
+  "unlinked_retained": 35,
+  "isolates": 0,
+  "selected_source": "ENG-125 title",
+  "historical_controls": "verified",
+  "restored_full": "verified",
+  "browser_errors": []
+}

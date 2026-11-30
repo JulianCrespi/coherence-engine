@@ -1,0 +1,47 @@
+{
+  "arm": "relate_pass",
+  "calls": [
+    {
+      "day": 2,
+      "model": "gpt-6.2-sol",
+      "phase": "simulation",
+      "reasoning_effort": "low",
+      "receipt_sha256": "8f1a4d32edb9b8bbaac86e7b0b805f35bcb97083566e44dd721a1df3ccfc0a9e",
+      "request_sha256": "7c35f68c701383ab572e2b43bd401140c3d8dd324de181ad31ff6ab73912d217",
+      "response_id": "01a223f7-0cb9-7431-8f28-f6945b3ccba8",
+      "scoped_tools_sha256": "eafe685f7c0915de0012d9ffe80476c68f288098b92c79a77c6b261f2257fdc8",
+      "session_id": "case-probe:originator",
+      "status": "completed"
+    },
+    {
+      "day": 2,
+      "model": "gpt-6.2-sol",
+      "phase": "simulation",
+      "reasoning_effort": "low",
+      "receipt_sha256": "a054dedd0309ab05556c3960f8b551338bf328329bdaff93808ddc726cf2898c",
+      "request_sha256": "b0ae50131d972cd7d45e50445b714a7d3a7432f2c3dd8ff30863a626bc4950c9",
+      "response_id": "01a223f7-585e-7d12-918e-18a4ad9df37b",
+      "scoped_tools_sha256": "37bbde32ab9be0a926c7956d48971330706534e9e3a5175df52a76576eee1756",
+      "session_id": "case-recipient:4222bfbaab6ab784115bac560c1bff1735a68c60bd01e8d94cada4ee2ef40ece",
+      "status": "completed"
+    },
+    {
+      "day": 2,
+      "model": "gpt-6.2-sol",
+      "phase": "simulation",
+      "reasoning_effort": "low",
+      "receipt_sha256": "81d0494c63f416254962c6c647b951a18321aacb46a81894bcb4c8994454287f",
+      "request_sha256": "3f19b346084f327b6c9c95608981edc07323d0371bd3eb1d1bcab30de4b9a294",
+      "response_id": "01a223f7-92d2-7163-9c2d-ef2406e73267",
+      "scoped_tools_sha256": "c16d28960d77311db4907fffd54ca2f271ebc885395286120d2a2dadd99f8e9e",
+      "session_id": "case-probe:independent-reader",
+      "status": "completed"
+    }
+  ],
+  "input_sha256": "e3310827710cb980ac39ddd14e67186faf7e9fd7c3d015bf8197f69679a2b2dc",
+  "model": "gpt-6.2-sol",
+  "reasoning_effort": "low",
+  "route": "signed-in ChatGPT",
+  "run_id": "paired-case-probe",
+  "status": "completed"
+}

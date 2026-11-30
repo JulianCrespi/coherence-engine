@@ -1,0 +1,23 @@
+[
+  {
+    "user": "Imani",
+    "text": "A hummus wrap with cucumber and a ridiculous amount of pickled onions. Five minutes if I remember to buy tortillas.",
+    "ts": "2026-11-10T12:30:00",
+    "date": "2026-11-10",
+    "thread_id": "slack_dm_imani_lian_2026-11-10T12:30:00"
+  },
+  {
+    "user": "Lian",
+    "text": "I\u2019m a fried egg on leftover rice person. But I need a ruling on the wrap. Hot sauce or no hot sauce?",
+    "ts": "2026-11-10T12:33:00",
+    "date": "2026-11-10",
+    "thread_id": "slack_dm_imani_lian_2026-11-10T12:30:00"
+  },
+  {
+    "user": "Imani",
+    "text": "Hot sauce, every time. And now I want a fried egg on rice tomorrow.",
+    "ts": "2026-11-10T12:37:00",
+    "date": "2026-11-10",
+    "thread_id": "slack_dm_imani_lian_2026-11-10T12:30:00"
+  }
+]

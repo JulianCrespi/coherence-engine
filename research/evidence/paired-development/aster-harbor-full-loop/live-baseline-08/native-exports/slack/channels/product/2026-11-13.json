@@ -1,0 +1,58 @@
+[
+  {
+    "user": "Lian",
+    "text": "We need to decide when a freshness issue leaves routine monitoring and who owns it from that point. If a feed misses its expected update, who checks whether the data is late, and who decides what to tell downstream teams?",
+    "ts": "2026-11-13T17:30:00",
+    "date": "2026-11-13",
+    "thread_id": "slack_product_2026-11-13T17:30:00"
+  },
+  {
+    "user": "Lian",
+    "text": "My proposal is for the data owner to investigate the missed update and for Product to own downstream communication. Can we agree on what the alert needs to show before we page the data owner?",
+    "ts": "2026-11-13T17:33:00",
+    "date": "2026-11-13",
+    "thread_id": "slack_product_2026-11-13T17:30:00"
+  },
+  {
+    "user": "Ren",
+    "text": "I\u2019d compare the latest published data timestamp with the feed\u2019s expected update time, including its agreed grace period. A successful job run alone can still leave consumers looking at old data. The alert should show the feed, the expected update time, the latest published timestamp, and how far overdue it is.",
+    "ts": "2026-11-13T17:36:00",
+    "date": "2026-11-13",
+    "thread_id": "slack_product_2026-11-13T17:30:00"
+  },
+  {
+    "user": "Lian",
+    "text": "Let\u2019s use the grace period for the first page. Who takes the alert if the data owner is unavailable, and when should Product get involved?",
+    "ts": "2026-11-13T17:42:00",
+    "date": "2026-11-13",
+    "thread_id": "slack_product_2026-11-13T17:30:00"
+  },
+  {
+    "user": "Ren",
+    "text": "Route it to the named backup if the primary misses the acknowledgment deadline. Bring Product in when the delay threatens a known downstream deadline or when the data owner can\u2019t give a recovery estimate at the first update. Track time to acknowledgment and time until fresh data is visible.",
+    "ts": "2026-11-13T17:47:00",
+    "date": "2026-11-13",
+    "thread_id": "slack_product_2026-11-13T17:30:00"
+  },
+  {
+    "user": "Lian",
+    "text": "I\u2019ll own the downstream update when either of those conditions is met. The data owner or backup should keep the incident until recovery is verified. Ren, what should they check before we tell downstream teams they can use the data again?",
+    "ts": "2026-11-13T17:50:00",
+    "date": "2026-11-13",
+    "thread_id": "slack_product_2026-11-13T17:30:00"
+  },
+  {
+    "user": "Ren",
+    "text": "Check that the consumer-facing dataset contains the expected update and that any missed interval is accounted for. Record when the data became visible and flag any remaining gap in the recovery update.",
+    "ts": "2026-11-13T17:57:00",
+    "date": "2026-11-13",
+    "thread_id": "slack_product_2026-11-13T17:30:00"
+  },
+  {
+    "user": "Lian",
+    "text": "Agreed. The alert goes to the data owner when the feed exceeds its grace period, and to the named backup if acknowledgment is overdue. The responding owner verifies recovery. I\u2019ll handle downstream updates when a deadline is at risk or the first update has no recovery estimate. I\u2019ll coordinate with each feed owner to record the grace period, acknowledgment deadline, and backup in the runbook.",
+    "ts": "2026-11-13T18:00:00",
+    "date": "2026-11-13",
+    "thread_id": "slack_product_2026-11-13T17:30:00"
+  }
+]

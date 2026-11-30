@@ -1,0 +1,6 @@
+{
+  "arm": "baseline",
+  "manifest_sha256": "efbd0c727992984237fa39d230357a351be491166335f8b6f85823a2aa68f5c9",
+  "reason": "Genesis database is already occupied",
+  "status": "invalid"
+}

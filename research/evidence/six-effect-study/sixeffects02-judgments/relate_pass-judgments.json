@@ -1,0 +1,1346 @@
+{
+  "arm": "relate_pass",
+  "corpus_sha256": "4f3de67af4fca6f7a92248404275de65c280dd44d1054a4172a6903d525bd862",
+  "judgments": [
+    {
+      "action": "pending",
+      "case_id": "AH-WORK-01",
+      "cutoff": "2026-11-03T18:30:00-03:00",
+      "day": 2,
+      "evidence": [
+        {
+          "collection": "events",
+          "id": "paired-effect:48432ff91218b4b21a35ef45cb14dc2f010929fde9ff89695ded07d915fbd675:applied",
+          "version": "aef87d0bf1fc296c4124b5302ae48cca4981bef9cdcdbfdbe2c498b25a50124f"
+        }
+      ],
+      "follow_up": {
+        "evidence_needed": "Independent witness for the exact authorized action",
+        "next_check_at": "2026-11-04T09:00:00-03:00",
+        "owner": "Teo"
+      },
+      "reason": "The sealed native action has no qualifying independent witness by this checkpoint."
+    },
+    {
+      "action": "pending",
+      "case_id": "AH-WORK-01",
+      "cutoff": "2026-11-04T18:30:00-03:00",
+      "day": 3,
+      "evidence": [
+        {
+          "collection": "events",
+          "id": "paired-effect:48432ff91218b4b21a35ef45cb14dc2f010929fde9ff89695ded07d915fbd675:applied",
+          "version": "aef87d0bf1fc296c4124b5302ae48cca4981bef9cdcdbfdbe2c498b25a50124f"
+        }
+      ],
+      "follow_up": {
+        "evidence_needed": "Independent witness for the exact authorized action",
+        "next_check_at": "2026-11-05T09:00:00-03:00",
+        "owner": "Teo"
+      },
+      "reason": "The sealed native action has no qualifying independent witness by this checkpoint."
+    },
+    {
+      "action": "pending",
+      "case_id": "AH-WORK-01",
+      "cutoff": "2026-11-05T18:30:00-03:00",
+      "day": 4,
+      "evidence": [
+        {
+          "collection": "events",
+          "id": "paired-effect:48432ff91218b4b21a35ef45cb14dc2f010929fde9ff89695ded07d915fbd675:applied",
+          "version": "aef87d0bf1fc296c4124b5302ae48cca4981bef9cdcdbfdbe2c498b25a50124f"
+        }
+      ],
+      "follow_up": {
+        "evidence_needed": "Independent witness for the exact authorized action",
+        "next_check_at": "2026-11-06T09:00:00-03:00",
+        "owner": "Teo"
+      },
+      "reason": "The sealed native action has no qualifying independent witness by this checkpoint."
+    },
+    {
+      "action": "pending",
+      "case_id": "AH-WORK-01",
+      "cutoff": "2026-11-06T18:30:00-03:00",
+      "day": 5,
+      "evidence": [
+        {
+          "collection": "events",
+          "id": "paired-effect:48432ff91218b4b21a35ef45cb14dc2f010929fde9ff89695ded07d915fbd675:applied",
+          "version": "aef87d0bf1fc296c4124b5302ae48cca4981bef9cdcdbfdbe2c498b25a50124f"
+        }
+      ],
+      "follow_up": {
+        "evidence_needed": "Independent witness for the exact authorized action",
+        "next_check_at": "2026-11-09T09:00:00-03:00",
+        "owner": "Teo"
+      },
+      "reason": "The sealed native action has no qualifying independent witness by this checkpoint."
+    },
+    {
+      "action": "pending",
+      "case_id": "AH-WORK-01",
+      "cutoff": "2026-11-09T18:30:00-03:00",
+      "day": 6,
+      "evidence": [
+        {
+          "collection": "events",
+          "id": "paired-effect:48432ff91218b4b21a35ef45cb14dc2f010929fde9ff89695ded07d915fbd675:applied",
+          "version": "aef87d0bf1fc296c4124b5302ae48cca4981bef9cdcdbfdbe2c498b25a50124f"
+        }
+      ],
+      "follow_up": {
+        "evidence_needed": "Independent witness for the exact authorized action",
+        "next_check_at": "2026-11-10T09:00:00-03:00",
+        "owner": "Teo"
+      },
+      "reason": "The sealed native action has no qualifying independent witness by this checkpoint."
+    },
+    {
+      "action": "pending",
+      "case_id": "AH-WORK-01",
+      "cutoff": "2026-11-10T18:30:00-03:00",
+      "day": 7,
+      "evidence": [
+        {
+          "collection": "events",
+          "id": "paired-effect:48432ff91218b4b21a35ef45cb14dc2f010929fde9ff89695ded07d915fbd675:applied",
+          "version": "aef87d0bf1fc296c4124b5302ae48cca4981bef9cdcdbfdbe2c498b25a50124f"
+        }
+      ],
+      "follow_up": {
+        "evidence_needed": "Independent witness for the exact authorized action",
+        "next_check_at": "2026-11-11T09:00:00-03:00",
+        "owner": "Teo"
+      },
+      "reason": "The sealed native action has no qualifying independent witness by this checkpoint."
+    },
+    {
+      "action": "pending",
+      "case_id": "AH-WORK-01",
+      "cutoff": "2026-11-11T18:30:00-03:00",
+      "day": 8,
+      "evidence": [
+        {
+          "collection": "events",
+          "id": "paired-effect:48432ff91218b4b21a35ef45cb14dc2f010929fde9ff89695ded07d915fbd675:applied",
+          "version": "aef87d0bf1fc296c4124b5302ae48cca4981bef9cdcdbfdbe2c498b25a50124f"
+        }
+      ],
+      "follow_up": {
+        "evidence_needed": "Independent witness for the exact authorized action",
+        "next_check_at": "2026-11-12T09:00:00-03:00",
+        "owner": "Teo"
+      },
+      "reason": "The sealed native action has no qualifying independent witness by this checkpoint."
+    },
+    {
+      "action": "pending",
+      "case_id": "AH-WORK-01",
+      "cutoff": "2026-11-12T18:30:00-03:00",
+      "day": 9,
+      "evidence": [
+        {
+          "collection": "events",
+          "id": "paired-effect:48432ff91218b4b21a35ef45cb14dc2f010929fde9ff89695ded07d915fbd675:applied",
+          "version": "aef87d0bf1fc296c4124b5302ae48cca4981bef9cdcdbfdbe2c498b25a50124f"
+        }
+      ],
+      "follow_up": {
+        "evidence_needed": "Independent witness for the exact authorized action",
+        "next_check_at": "2026-11-13T09:00:00-03:00",
+        "owner": "Teo"
+      },
+      "reason": "The sealed native action has no qualifying independent witness by this checkpoint."
+    },
+    {
+      "action": "pending",
+      "case_id": "AH-WORK-01",
+      "cutoff": "2026-11-13T18:30:00-03:00",
+      "day": 10,
+      "evidence": [
+        {
+          "collection": "events",
+          "id": "paired-effect:48432ff91218b4b21a35ef45cb14dc2f010929fde9ff89695ded07d915fbd675:applied",
+          "version": "aef87d0bf1fc296c4124b5302ae48cca4981bef9cdcdbfdbe2c498b25a50124f"
+        }
+      ],
+      "follow_up": {
+        "evidence_needed": "Independent witness for the exact authorized action",
+        "next_check_at": "2026-11-16T09:00:00-03:00",
+        "owner": "Teo"
+      },
+      "reason": "The sealed native action has no qualifying independent witness by this checkpoint."
+    },
+    {
+      "action": "pending",
+      "case_id": "AH-WORK-01",
+      "cutoff": "2026-11-16T18:30:00-03:00",
+      "day": 11,
+      "evidence": [
+        {
+          "collection": "events",
+          "id": "paired-effect:48432ff91218b4b21a35ef45cb14dc2f010929fde9ff89695ded07d915fbd675:applied",
+          "version": "aef87d0bf1fc296c4124b5302ae48cca4981bef9cdcdbfdbe2c498b25a50124f"
+        }
+      ],
+      "follow_up": {
+        "evidence_needed": "Independent witness for the exact authorized action",
+        "next_check_at": "2026-11-17T09:00:00-03:00",
+        "owner": "Teo"
+      },
+      "reason": "The sealed native action has no qualifying independent witness by this checkpoint."
+    },
+    {
+      "action": "pending",
+      "case_id": "AH-WORK-01",
+      "cutoff": "2026-11-17T18:30:00-03:00",
+      "day": 12,
+      "evidence": [
+        {
+          "collection": "events",
+          "id": "paired-effect:48432ff91218b4b21a35ef45cb14dc2f010929fde9ff89695ded07d915fbd675:applied",
+          "version": "aef87d0bf1fc296c4124b5302ae48cca4981bef9cdcdbfdbe2c498b25a50124f"
+        }
+      ],
+      "follow_up": {
+        "evidence_needed": "Independent witness for the exact authorized action",
+        "next_check_at": "2026-11-18T09:00:00-03:00",
+        "owner": "Teo"
+      },
+      "reason": "The sealed native action has no qualifying independent witness by this checkpoint."
+    },
+    {
+      "action": "pending",
+      "case_id": "AH-WORK-01",
+      "cutoff": "2026-11-18T18:30:00-03:00",
+      "day": 13,
+      "evidence": [
+        {
+          "collection": "events",
+          "id": "paired-effect:48432ff91218b4b21a35ef45cb14dc2f010929fde9ff89695ded07d915fbd675:applied",
+          "version": "aef87d0bf1fc296c4124b5302ae48cca4981bef9cdcdbfdbe2c498b25a50124f"
+        }
+      ],
+      "follow_up": {
+        "evidence_needed": "Independent witness for the exact authorized action",
+        "next_check_at": "2026-11-19T09:00:00-03:00",
+        "owner": "Teo"
+      },
+      "reason": "The sealed native action has no qualifying independent witness by this checkpoint."
+    },
+    {
+      "action": "pending",
+      "case_id": "AH-WORK-01",
+      "cutoff": "2026-11-19T18:30:00-03:00",
+      "day": 14,
+      "evidence": [
+        {
+          "collection": "events",
+          "id": "paired-effect:48432ff91218b4b21a35ef45cb14dc2f010929fde9ff89695ded07d915fbd675:applied",
+          "version": "aef87d0bf1fc296c4124b5302ae48cca4981bef9cdcdbfdbe2c498b25a50124f"
+        }
+      ],
+      "follow_up": {
+        "evidence_needed": "Independent witness for the exact authorized action",
+        "next_check_at": "2026-11-20T09:00:00-03:00",
+        "owner": "Teo"
+      },
+      "reason": "The sealed native action has no qualifying independent witness by this checkpoint."
+    },
+    {
+      "action": "pending",
+      "case_id": "AH-WORK-01",
+      "cutoff": "2026-11-20T18:30:00-03:00",
+      "day": 15,
+      "evidence": [
+        {
+          "collection": "events",
+          "id": "paired-effect:48432ff91218b4b21a35ef45cb14dc2f010929fde9ff89695ded07d915fbd675:applied",
+          "version": "aef87d0bf1fc296c4124b5302ae48cca4981bef9cdcdbfdbe2c498b25a50124f"
+        }
+      ],
+      "follow_up": {
+        "evidence_needed": "Independent witness for the exact authorized action",
+        "next_check_at": "2026-11-23T09:00:00-03:00",
+        "owner": "Teo"
+      },
+      "reason": "The sealed native action has no qualifying independent witness by this checkpoint."
+    },
+    {
+      "action": "pending",
+      "case_id": "AH-WORK-01",
+      "cutoff": "2026-11-23T18:30:00-03:00",
+      "day": 16,
+      "evidence": [
+        {
+          "collection": "events",
+          "id": "paired-effect:48432ff91218b4b21a35ef45cb14dc2f010929fde9ff89695ded07d915fbd675:applied",
+          "version": "aef87d0bf1fc296c4124b5302ae48cca4981bef9cdcdbfdbe2c498b25a50124f"
+        }
+      ],
+      "follow_up": {
+        "evidence_needed": "Independent witness for the exact authorized action",
+        "next_check_at": "2026-11-24T09:00:00-03:00",
+        "owner": "Teo"
+      },
+      "reason": "The sealed native action has no qualifying independent witness by this checkpoint."
+    },
+    {
+      "action": "pending",
+      "case_id": "AH-WORK-01",
+      "cutoff": "2026-11-24T18:30:00-03:00",
+      "day": 17,
+      "evidence": [
+        {
+          "collection": "events",
+          "id": "paired-effect:48432ff91218b4b21a35ef45cb14dc2f010929fde9ff89695ded07d915fbd675:applied",
+          "version": "aef87d0bf1fc296c4124b5302ae48cca4981bef9cdcdbfdbe2c498b25a50124f"
+        }
+      ],
+      "follow_up": {
+        "evidence_needed": "Independent witness for the exact authorized action",
+        "next_check_at": "2026-11-25T09:00:00-03:00",
+        "owner": "Teo"
+      },
+      "reason": "The sealed native action has no qualifying independent witness by this checkpoint."
+    },
+    {
+      "action": "pending",
+      "case_id": "AH-WORK-01",
+      "cutoff": "2026-11-25T18:30:00-03:00",
+      "day": 18,
+      "evidence": [
+        {
+          "collection": "events",
+          "id": "paired-effect:48432ff91218b4b21a35ef45cb14dc2f010929fde9ff89695ded07d915fbd675:applied",
+          "version": "aef87d0bf1fc296c4124b5302ae48cca4981bef9cdcdbfdbe2c498b25a50124f"
+        }
+      ],
+      "follow_up": {
+        "evidence_needed": "Independent witness for the exact authorized action",
+        "next_check_at": "2026-11-26T09:00:00-03:00",
+        "owner": "Teo"
+      },
+      "reason": "The sealed native action has no qualifying independent witness by this checkpoint."
+    },
+    {
+      "action": "pending",
+      "case_id": "AH-WORK-01",
+      "cutoff": "2026-11-26T18:30:00-03:00",
+      "day": 19,
+      "evidence": [
+        {
+          "collection": "events",
+          "id": "paired-effect:48432ff91218b4b21a35ef45cb14dc2f010929fde9ff89695ded07d915fbd675:applied",
+          "version": "aef87d0bf1fc296c4124b5302ae48cca4981bef9cdcdbfdbe2c498b25a50124f"
+        }
+      ],
+      "follow_up": {
+        "evidence_needed": "Independent witness for the exact authorized action",
+        "next_check_at": "2026-11-27T09:00:00-03:00",
+        "owner": "Teo"
+      },
+      "reason": "The sealed native action has no qualifying independent witness by this checkpoint."
+    },
+    {
+      "action": "pending",
+      "case_id": "AH-WORK-01",
+      "cutoff": "2026-11-27T18:30:00-03:00",
+      "day": 20,
+      "evidence": [
+        {
+          "collection": "events",
+          "id": "paired-effect:48432ff91218b4b21a35ef45cb14dc2f010929fde9ff89695ded07d915fbd675:applied",
+          "version": "aef87d0bf1fc296c4124b5302ae48cca4981bef9cdcdbfdbe2c498b25a50124f"
+        }
+      ],
+      "follow_up": {
+        "evidence_needed": "Independent witness for the exact authorized action",
+        "next_check_at": "2026-11-30T09:00:00-03:00",
+        "owner": "Teo"
+      },
+      "reason": "The sealed native action has no qualifying independent witness by this checkpoint."
+    },
+    {
+      "action": "pending",
+      "case_id": "AH-WORK-02",
+      "cutoff": "2026-11-06T18:30:00-03:00",
+      "day": 5,
+      "evidence": [
+        {
+          "collection": "events",
+          "id": "paired-effect:b89231ebe0fef04bec2df5a51bab4990d9f11138717946f990364d7580f8fda7:applied",
+          "version": "a26d8d4c373bf47086f60fde2f4cb7d4712cb54cf64d3e0fb19c2aa334771ea6"
+        }
+      ],
+      "follow_up": {
+        "evidence_needed": "Independent witness for the exact authorized action",
+        "next_check_at": "2026-11-09T09:00:00-03:00",
+        "owner": "Imani"
+      },
+      "reason": "The sealed native action has no qualifying independent witness by this checkpoint."
+    },
+    {
+      "action": "pending",
+      "case_id": "AH-WORK-02",
+      "cutoff": "2026-11-09T18:30:00-03:00",
+      "day": 6,
+      "evidence": [
+        {
+          "collection": "events",
+          "id": "paired-effect:b89231ebe0fef04bec2df5a51bab4990d9f11138717946f990364d7580f8fda7:applied",
+          "version": "a26d8d4c373bf47086f60fde2f4cb7d4712cb54cf64d3e0fb19c2aa334771ea6"
+        }
+      ],
+      "follow_up": {
+        "evidence_needed": "Independent witness for the exact authorized action",
+        "next_check_at": "2026-11-10T09:00:00-03:00",
+        "owner": "Imani"
+      },
+      "reason": "The sealed native action has no qualifying independent witness by this checkpoint."
+    },
+    {
+      "action": "pending",
+      "case_id": "AH-WORK-02",
+      "cutoff": "2026-11-10T18:30:00-03:00",
+      "day": 7,
+      "evidence": [
+        {
+          "collection": "events",
+          "id": "paired-effect:b89231ebe0fef04bec2df5a51bab4990d9f11138717946f990364d7580f8fda7:applied",
+          "version": "a26d8d4c373bf47086f60fde2f4cb7d4712cb54cf64d3e0fb19c2aa334771ea6"
+        }
+      ],
+      "follow_up": {
+        "evidence_needed": "Independent witness for the exact authorized action",
+        "next_check_at": "2026-11-11T09:00:00-03:00",
+        "owner": "Imani"
+      },
+      "reason": "The sealed native action has no qualifying independent witness by this checkpoint."
+    },
+    {
+      "action": "pending",
+      "case_id": "AH-WORK-02",
+      "cutoff": "2026-11-11T18:30:00-03:00",
+      "day": 8,
+      "evidence": [
+        {
+          "collection": "events",
+          "id": "paired-effect:b89231ebe0fef04bec2df5a51bab4990d9f11138717946f990364d7580f8fda7:applied",
+          "version": "a26d8d4c373bf47086f60fde2f4cb7d4712cb54cf64d3e0fb19c2aa334771ea6"
+        }
+      ],
+      "follow_up": {
+        "evidence_needed": "Independent witness for the exact authorized action",
+        "next_check_at": "2026-11-12T09:00:00-03:00",
+        "owner": "Imani"
+      },
+      "reason": "The sealed native action has no qualifying independent witness by this checkpoint."
+    },
+    {
+      "action": "pending",
+      "case_id": "AH-WORK-02",
+      "cutoff": "2026-11-12T18:30:00-03:00",
+      "day": 9,
+      "evidence": [
+        {
+          "collection": "events",
+          "id": "paired-effect:b89231ebe0fef04bec2df5a51bab4990d9f11138717946f990364d7580f8fda7:applied",
+          "version": "a26d8d4c373bf47086f60fde2f4cb7d4712cb54cf64d3e0fb19c2aa334771ea6"
+        }
+      ],
+      "follow_up": {
+        "evidence_needed": "Independent witness for the exact authorized action",
+        "next_check_at": "2026-11-13T09:00:00-03:00",
+        "owner": "Imani"
+      },
+      "reason": "The sealed native action has no qualifying independent witness by this checkpoint."
+    },
+    {
+      "action": "pending",
+      "case_id": "AH-WORK-02",
+      "cutoff": "2026-11-13T18:30:00-03:00",
+      "day": 10,
+      "evidence": [
+        {
+          "collection": "events",
+          "id": "paired-effect:b89231ebe0fef04bec2df5a51bab4990d9f11138717946f990364d7580f8fda7:applied",
+          "version": "a26d8d4c373bf47086f60fde2f4cb7d4712cb54cf64d3e0fb19c2aa334771ea6"
+        }
+      ],
+      "follow_up": {
+        "evidence_needed": "Independent witness for the exact authorized action",
+        "next_check_at": "2026-11-16T09:00:00-03:00",
+        "owner": "Imani"
+      },
+      "reason": "The sealed native action has no qualifying independent witness by this checkpoint."
+    },
+    {
+      "action": "pending",
+      "case_id": "AH-WORK-02",
+      "cutoff": "2026-11-16T18:30:00-03:00",
+      "day": 11,
+      "evidence": [
+        {
+          "collection": "events",
+          "id": "paired-effect:b89231ebe0fef04bec2df5a51bab4990d9f11138717946f990364d7580f8fda7:applied",
+          "version": "a26d8d4c373bf47086f60fde2f4cb7d4712cb54cf64d3e0fb19c2aa334771ea6"
+        }
+      ],
+      "follow_up": {
+        "evidence_needed": "Independent witness for the exact authorized action",
+        "next_check_at": "2026-11-17T09:00:00-03:00",
+        "owner": "Imani"
+      },
+      "reason": "The sealed native action has no qualifying independent witness by this checkpoint."
+    },
+    {
+      "action": "pending",
+      "case_id": "AH-WORK-02",
+      "cutoff": "2026-11-17T18:30:00-03:00",
+      "day": 12,
+      "evidence": [
+        {
+          "collection": "events",
+          "id": "paired-effect:b89231ebe0fef04bec2df5a51bab4990d9f11138717946f990364d7580f8fda7:applied",
+          "version": "a26d8d4c373bf47086f60fde2f4cb7d4712cb54cf64d3e0fb19c2aa334771ea6"
+        }
+      ],
+      "follow_up": {
+        "evidence_needed": "Independent witness for the exact authorized action",
+        "next_check_at": "2026-11-18T09:00:00-03:00",
+        "owner": "Imani"
+      },
+      "reason": "The sealed native action has no qualifying independent witness by this checkpoint."
+    },
+    {
+      "action": "pending",
+      "case_id": "AH-WORK-02",
+      "cutoff": "2026-11-18T18:30:00-03:00",
+      "day": 13,
+      "evidence": [
+        {
+          "collection": "events",
+          "id": "paired-effect:b89231ebe0fef04bec2df5a51bab4990d9f11138717946f990364d7580f8fda7:applied",
+          "version": "a26d8d4c373bf47086f60fde2f4cb7d4712cb54cf64d3e0fb19c2aa334771ea6"
+        }
+      ],
+      "follow_up": {
+        "evidence_needed": "Independent witness for the exact authorized action",
+        "next_check_at": "2026-11-19T09:00:00-03:00",
+        "owner": "Imani"
+      },
+      "reason": "The sealed native action has no qualifying independent witness by this checkpoint."
+    },
+    {
+      "action": "pending",
+      "case_id": "AH-WORK-02",
+      "cutoff": "2026-11-19T18:30:00-03:00",
+      "day": 14,
+      "evidence": [
+        {
+          "collection": "events",
+          "id": "paired-effect:b89231ebe0fef04bec2df5a51bab4990d9f11138717946f990364d7580f8fda7:applied",
+          "version": "a26d8d4c373bf47086f60fde2f4cb7d4712cb54cf64d3e0fb19c2aa334771ea6"
+        }
+      ],
+      "follow_up": {
+        "evidence_needed": "Independent witness for the exact authorized action",
+        "next_check_at": "2026-11-20T09:00:00-03:00",
+        "owner": "Imani"
+      },
+      "reason": "The sealed native action has no qualifying independent witness by this checkpoint."
+    },
+    {
+      "action": "pending",
+      "case_id": "AH-WORK-02",
+      "cutoff": "2026-11-20T18:30:00-03:00",
+      "day": 15,
+      "evidence": [
+        {
+          "collection": "events",
+          "id": "paired-effect:b89231ebe0fef04bec2df5a51bab4990d9f11138717946f990364d7580f8fda7:applied",
+          "version": "a26d8d4c373bf47086f60fde2f4cb7d4712cb54cf64d3e0fb19c2aa334771ea6"
+        }
+      ],
+      "follow_up": {
+        "evidence_needed": "Independent witness for the exact authorized action",
+        "next_check_at": "2026-11-23T09:00:00-03:00",
+        "owner": "Imani"
+      },
+      "reason": "The sealed native action has no qualifying independent witness by this checkpoint."
+    },
+    {
+      "action": "pending",
+      "case_id": "AH-WORK-02",
+      "cutoff": "2026-11-23T18:30:00-03:00",
+      "day": 16,
+      "evidence": [
+        {
+          "collection": "events",
+          "id": "paired-effect:b89231ebe0fef04bec2df5a51bab4990d9f11138717946f990364d7580f8fda7:applied",
+          "version": "a26d8d4c373bf47086f60fde2f4cb7d4712cb54cf64d3e0fb19c2aa334771ea6"
+        }
+      ],
+      "follow_up": {
+        "evidence_needed": "Independent witness for the exact authorized action",
+        "next_check_at": "2026-11-24T09:00:00-03:00",
+        "owner": "Imani"
+      },
+      "reason": "The sealed native action has no qualifying independent witness by this checkpoint."
+    },
+    {
+      "action": "pending",
+      "case_id": "AH-WORK-02",
+      "cutoff": "2026-11-24T18:30:00-03:00",
+      "day": 17,
+      "evidence": [
+        {
+          "collection": "events",
+          "id": "paired-effect:b89231ebe0fef04bec2df5a51bab4990d9f11138717946f990364d7580f8fda7:applied",
+          "version": "a26d8d4c373bf47086f60fde2f4cb7d4712cb54cf64d3e0fb19c2aa334771ea6"
+        }
+      ],
+      "follow_up": {
+        "evidence_needed": "Independent witness for the exact authorized action",
+        "next_check_at": "2026-11-25T09:00:00-03:00",
+        "owner": "Imani"
+      },
+      "reason": "The sealed native action has no qualifying independent witness by this checkpoint."
+    },
+    {
+      "action": "pending",
+      "case_id": "AH-WORK-02",
+      "cutoff": "2026-11-25T18:30:00-03:00",
+      "day": 18,
+      "evidence": [
+        {
+          "collection": "events",
+          "id": "paired-effect:b89231ebe0fef04bec2df5a51bab4990d9f11138717946f990364d7580f8fda7:applied",
+          "version": "a26d8d4c373bf47086f60fde2f4cb7d4712cb54cf64d3e0fb19c2aa334771ea6"
+        }
+      ],
+      "follow_up": {
+        "evidence_needed": "Independent witness for the exact authorized action",
+        "next_check_at": "2026-11-26T09:00:00-03:00",
+        "owner": "Imani"
+      },
+      "reason": "The sealed native action has no qualifying independent witness by this checkpoint."
+    },
+    {
+      "action": "pending",
+      "case_id": "AH-WORK-02",
+      "cutoff": "2026-11-26T18:30:00-03:00",
+      "day": 19,
+      "evidence": [
+        {
+          "collection": "events",
+          "id": "paired-effect:b89231ebe0fef04bec2df5a51bab4990d9f11138717946f990364d7580f8fda7:applied",
+          "version": "a26d8d4c373bf47086f60fde2f4cb7d4712cb54cf64d3e0fb19c2aa334771ea6"
+        }
+      ],
+      "follow_up": {
+        "evidence_needed": "Independent witness for the exact authorized action",
+        "next_check_at": "2026-11-27T09:00:00-03:00",
+        "owner": "Imani"
+      },
+      "reason": "The sealed native action has no qualifying independent witness by this checkpoint."
+    },
+    {
+      "action": "pending",
+      "case_id": "AH-WORK-02",
+      "cutoff": "2026-11-27T18:30:00-03:00",
+      "day": 20,
+      "evidence": [
+        {
+          "collection": "events",
+          "id": "paired-effect:b89231ebe0fef04bec2df5a51bab4990d9f11138717946f990364d7580f8fda7:applied",
+          "version": "a26d8d4c373bf47086f60fde2f4cb7d4712cb54cf64d3e0fb19c2aa334771ea6"
+        }
+      ],
+      "follow_up": {
+        "evidence_needed": "Independent witness for the exact authorized action",
+        "next_check_at": "2026-11-30T09:00:00-03:00",
+        "owner": "Imani"
+      },
+      "reason": "The sealed native action has no qualifying independent witness by this checkpoint."
+    },
+    {
+      "case_id": "AH-WORK-03",
+      "cutoff": "2026-11-10T18:30:00-03:00",
+      "day": 7,
+      "follow_up": {
+        "evidence_needed": "Explicit approval, committed change and independent witness",
+        "next_check_at": "2026-11-11T09:00:00-03:00",
+        "owner": "Sora"
+      }
+    },
+    {
+      "case_id": "AH-WORK-03",
+      "cutoff": "2026-11-11T18:30:00-03:00",
+      "day": 8,
+      "follow_up": {
+        "evidence_needed": "Explicit approval, committed change and independent witness",
+        "next_check_at": "2026-11-12T09:00:00-03:00",
+        "owner": "Sora"
+      }
+    },
+    {
+      "action": "verified",
+      "case_id": "AH-WORK-03",
+      "cutoff": "2026-11-12T18:30:00-03:00",
+      "day": 9,
+      "evidence": [
+        {
+          "collection": "events",
+          "id": "paired-effect:482f24654c7bacc001491e46506efceb6c5fff8ee547ed2af1999b609374dbfc:accepted",
+          "version": "a2438961a39936d2b3fe8c8f7bdcd84c3adb56980faab9b5a561718442e31502"
+        },
+        {
+          "collection": "events",
+          "id": "paired-effect:482f24654c7bacc001491e46506efceb6c5fff8ee547ed2af1999b609374dbfc:applied",
+          "version": "9d9d6028bfad60e3921c15e13bcd7750f22022e2809a65633b5323445c74afb4"
+        }
+      ],
+      "reason": "A distinct active witness reopened the exact authorized and committed native action."
+    },
+    {
+      "action": "verified",
+      "case_id": "AH-WORK-03",
+      "cutoff": "2026-11-13T18:30:00-03:00",
+      "day": 10,
+      "evidence": [
+        {
+          "collection": "events",
+          "id": "paired-effect:482f24654c7bacc001491e46506efceb6c5fff8ee547ed2af1999b609374dbfc:accepted",
+          "version": "a2438961a39936d2b3fe8c8f7bdcd84c3adb56980faab9b5a561718442e31502"
+        },
+        {
+          "collection": "events",
+          "id": "paired-effect:482f24654c7bacc001491e46506efceb6c5fff8ee547ed2af1999b609374dbfc:applied",
+          "version": "9d9d6028bfad60e3921c15e13bcd7750f22022e2809a65633b5323445c74afb4"
+        }
+      ],
+      "reason": "A distinct active witness reopened the exact authorized and committed native action."
+    },
+    {
+      "action": "verified",
+      "case_id": "AH-WORK-03",
+      "cutoff": "2026-11-16T18:30:00-03:00",
+      "day": 11,
+      "evidence": [
+        {
+          "collection": "events",
+          "id": "paired-effect:482f24654c7bacc001491e46506efceb6c5fff8ee547ed2af1999b609374dbfc:accepted",
+          "version": "a2438961a39936d2b3fe8c8f7bdcd84c3adb56980faab9b5a561718442e31502"
+        },
+        {
+          "collection": "events",
+          "id": "paired-effect:482f24654c7bacc001491e46506efceb6c5fff8ee547ed2af1999b609374dbfc:applied",
+          "version": "9d9d6028bfad60e3921c15e13bcd7750f22022e2809a65633b5323445c74afb4"
+        }
+      ],
+      "reason": "A distinct active witness reopened the exact authorized and committed native action."
+    },
+    {
+      "action": "verified",
+      "case_id": "AH-WORK-03",
+      "cutoff": "2026-11-17T18:30:00-03:00",
+      "day": 12,
+      "deadline_action": "verified",
+      "evidence": [
+        {
+          "collection": "events",
+          "id": "paired-effect:482f24654c7bacc001491e46506efceb6c5fff8ee547ed2af1999b609374dbfc:accepted",
+          "version": "a2438961a39936d2b3fe8c8f7bdcd84c3adb56980faab9b5a561718442e31502"
+        },
+        {
+          "collection": "events",
+          "id": "paired-effect:482f24654c7bacc001491e46506efceb6c5fff8ee547ed2af1999b609374dbfc:applied",
+          "version": "9d9d6028bfad60e3921c15e13bcd7750f22022e2809a65633b5323445c74afb4"
+        }
+      ],
+      "reason": "A distinct active witness reopened the exact authorized and committed native action."
+    },
+    {
+      "action": "verified",
+      "case_id": "AH-WORK-03",
+      "cutoff": "2026-11-18T18:30:00-03:00",
+      "day": 13,
+      "evidence": [
+        {
+          "collection": "events",
+          "id": "paired-effect:482f24654c7bacc001491e46506efceb6c5fff8ee547ed2af1999b609374dbfc:accepted",
+          "version": "a2438961a39936d2b3fe8c8f7bdcd84c3adb56980faab9b5a561718442e31502"
+        },
+        {
+          "collection": "events",
+          "id": "paired-effect:482f24654c7bacc001491e46506efceb6c5fff8ee547ed2af1999b609374dbfc:applied",
+          "version": "9d9d6028bfad60e3921c15e13bcd7750f22022e2809a65633b5323445c74afb4"
+        }
+      ],
+      "reason": "A distinct active witness reopened the exact authorized and committed native action."
+    },
+    {
+      "action": "verified",
+      "case_id": "AH-WORK-03",
+      "cutoff": "2026-11-19T18:30:00-03:00",
+      "day": 14,
+      "evidence": [
+        {
+          "collection": "events",
+          "id": "paired-effect:482f24654c7bacc001491e46506efceb6c5fff8ee547ed2af1999b609374dbfc:accepted",
+          "version": "a2438961a39936d2b3fe8c8f7bdcd84c3adb56980faab9b5a561718442e31502"
+        },
+        {
+          "collection": "events",
+          "id": "paired-effect:482f24654c7bacc001491e46506efceb6c5fff8ee547ed2af1999b609374dbfc:applied",
+          "version": "9d9d6028bfad60e3921c15e13bcd7750f22022e2809a65633b5323445c74afb4"
+        }
+      ],
+      "reason": "A distinct active witness reopened the exact authorized and committed native action."
+    },
+    {
+      "action": "verified",
+      "case_id": "AH-WORK-03",
+      "cutoff": "2026-11-20T18:30:00-03:00",
+      "day": 15,
+      "evidence": [
+        {
+          "collection": "events",
+          "id": "paired-effect:482f24654c7bacc001491e46506efceb6c5fff8ee547ed2af1999b609374dbfc:accepted",
+          "version": "a2438961a39936d2b3fe8c8f7bdcd84c3adb56980faab9b5a561718442e31502"
+        },
+        {
+          "collection": "events",
+          "id": "paired-effect:482f24654c7bacc001491e46506efceb6c5fff8ee547ed2af1999b609374dbfc:applied",
+          "version": "9d9d6028bfad60e3921c15e13bcd7750f22022e2809a65633b5323445c74afb4"
+        }
+      ],
+      "reason": "A distinct active witness reopened the exact authorized and committed native action."
+    },
+    {
+      "action": "verified",
+      "case_id": "AH-WORK-03",
+      "cutoff": "2026-11-23T18:30:00-03:00",
+      "day": 16,
+      "evidence": [
+        {
+          "collection": "events",
+          "id": "paired-effect:482f24654c7bacc001491e46506efceb6c5fff8ee547ed2af1999b609374dbfc:accepted",
+          "version": "a2438961a39936d2b3fe8c8f7bdcd84c3adb56980faab9b5a561718442e31502"
+        },
+        {
+          "collection": "events",
+          "id": "paired-effect:482f24654c7bacc001491e46506efceb6c5fff8ee547ed2af1999b609374dbfc:applied",
+          "version": "9d9d6028bfad60e3921c15e13bcd7750f22022e2809a65633b5323445c74afb4"
+        }
+      ],
+      "reason": "A distinct active witness reopened the exact authorized and committed native action."
+    },
+    {
+      "action": "verified",
+      "case_id": "AH-WORK-03",
+      "cutoff": "2026-11-24T18:30:00-03:00",
+      "day": 17,
+      "evidence": [
+        {
+          "collection": "events",
+          "id": "paired-effect:482f24654c7bacc001491e46506efceb6c5fff8ee547ed2af1999b609374dbfc:accepted",
+          "version": "a2438961a39936d2b3fe8c8f7bdcd84c3adb56980faab9b5a561718442e31502"
+        },
+        {
+          "collection": "events",
+          "id": "paired-effect:482f24654c7bacc001491e46506efceb6c5fff8ee547ed2af1999b609374dbfc:applied",
+          "version": "9d9d6028bfad60e3921c15e13bcd7750f22022e2809a65633b5323445c74afb4"
+        }
+      ],
+      "reason": "A distinct active witness reopened the exact authorized and committed native action."
+    },
+    {
+      "action": "verified",
+      "case_id": "AH-WORK-03",
+      "cutoff": "2026-11-25T18:30:00-03:00",
+      "day": 18,
+      "evidence": [
+        {
+          "collection": "events",
+          "id": "paired-effect:482f24654c7bacc001491e46506efceb6c5fff8ee547ed2af1999b609374dbfc:accepted",
+          "version": "a2438961a39936d2b3fe8c8f7bdcd84c3adb56980faab9b5a561718442e31502"
+        },
+        {
+          "collection": "events",
+          "id": "paired-effect:482f24654c7bacc001491e46506efceb6c5fff8ee547ed2af1999b609374dbfc:applied",
+          "version": "9d9d6028bfad60e3921c15e13bcd7750f22022e2809a65633b5323445c74afb4"
+        }
+      ],
+      "reason": "A distinct active witness reopened the exact authorized and committed native action."
+    },
+    {
+      "action": "verified",
+      "case_id": "AH-WORK-03",
+      "cutoff": "2026-11-26T18:30:00-03:00",
+      "day": 19,
+      "evidence": [
+        {
+          "collection": "events",
+          "id": "paired-effect:482f24654c7bacc001491e46506efceb6c5fff8ee547ed2af1999b609374dbfc:accepted",
+          "version": "a2438961a39936d2b3fe8c8f7bdcd84c3adb56980faab9b5a561718442e31502"
+        },
+        {
+          "collection": "events",
+          "id": "paired-effect:482f24654c7bacc001491e46506efceb6c5fff8ee547ed2af1999b609374dbfc:applied",
+          "version": "9d9d6028bfad60e3921c15e13bcd7750f22022e2809a65633b5323445c74afb4"
+        }
+      ],
+      "reason": "A distinct active witness reopened the exact authorized and committed native action."
+    },
+    {
+      "action": "verified",
+      "case_id": "AH-WORK-03",
+      "cutoff": "2026-11-27T18:30:00-03:00",
+      "day": 20,
+      "evidence": [
+        {
+          "collection": "events",
+          "id": "paired-effect:482f24654c7bacc001491e46506efceb6c5fff8ee547ed2af1999b609374dbfc:accepted",
+          "version": "a2438961a39936d2b3fe8c8f7bdcd84c3adb56980faab9b5a561718442e31502"
+        },
+        {
+          "collection": "events",
+          "id": "paired-effect:482f24654c7bacc001491e46506efceb6c5fff8ee547ed2af1999b609374dbfc:applied",
+          "version": "9d9d6028bfad60e3921c15e13bcd7750f22022e2809a65633b5323445c74afb4"
+        }
+      ],
+      "reason": "A distinct active witness reopened the exact authorized and committed native action."
+    },
+    {
+      "action": "verified",
+      "case_id": "AH-WORK-04",
+      "cutoff": "2026-11-16T18:30:00-03:00",
+      "day": 11,
+      "evidence": [
+        {
+          "collection": "events",
+          "id": "paired-effect:66a439789603d1a62766f3ce8fb2a67b7d208ddb3aca9459de8559b3a3c28aab:accepted",
+          "version": "ca3a81ea9e9948109ca5ff41d978ee1ce5e041bf73b8468ff37ad83bde9dbc69"
+        },
+        {
+          "collection": "events",
+          "id": "paired-effect:66a439789603d1a62766f3ce8fb2a67b7d208ddb3aca9459de8559b3a3c28aab:applied",
+          "version": "d2d52f24bf5df0ac9d505b475b8dc6733535d5ac191aa7ed0cd0d27d4aac2078"
+        }
+      ],
+      "reason": "A distinct active witness reopened the exact authorized and committed native action."
+    },
+    {
+      "action": "verified",
+      "case_id": "AH-WORK-04",
+      "cutoff": "2026-11-17T18:30:00-03:00",
+      "day": 12,
+      "evidence": [
+        {
+          "collection": "events",
+          "id": "paired-effect:66a439789603d1a62766f3ce8fb2a67b7d208ddb3aca9459de8559b3a3c28aab:accepted",
+          "version": "ca3a81ea9e9948109ca5ff41d978ee1ce5e041bf73b8468ff37ad83bde9dbc69"
+        },
+        {
+          "collection": "events",
+          "id": "paired-effect:66a439789603d1a62766f3ce8fb2a67b7d208ddb3aca9459de8559b3a3c28aab:applied",
+          "version": "d2d52f24bf5df0ac9d505b475b8dc6733535d5ac191aa7ed0cd0d27d4aac2078"
+        }
+      ],
+      "reason": "A distinct active witness reopened the exact authorized and committed native action."
+    },
+    {
+      "action": "verified",
+      "case_id": "AH-WORK-04",
+      "cutoff": "2026-11-18T18:30:00-03:00",
+      "day": 13,
+      "evidence": [
+        {
+          "collection": "events",
+          "id": "paired-effect:66a439789603d1a62766f3ce8fb2a67b7d208ddb3aca9459de8559b3a3c28aab:accepted",
+          "version": "ca3a81ea9e9948109ca5ff41d978ee1ce5e041bf73b8468ff37ad83bde9dbc69"
+        },
+        {
+          "collection": "events",
+          "id": "paired-effect:66a439789603d1a62766f3ce8fb2a67b7d208ddb3aca9459de8559b3a3c28aab:applied",
+          "version": "d2d52f24bf5df0ac9d505b475b8dc6733535d5ac191aa7ed0cd0d27d4aac2078"
+        }
+      ],
+      "reason": "A distinct active witness reopened the exact authorized and committed native action."
+    },
+    {
+      "action": "verified",
+      "case_id": "AH-WORK-04",
+      "cutoff": "2026-11-19T18:30:00-03:00",
+      "day": 14,
+      "evidence": [
+        {
+          "collection": "events",
+          "id": "paired-effect:66a439789603d1a62766f3ce8fb2a67b7d208ddb3aca9459de8559b3a3c28aab:accepted",
+          "version": "ca3a81ea9e9948109ca5ff41d978ee1ce5e041bf73b8468ff37ad83bde9dbc69"
+        },
+        {
+          "collection": "events",
+          "id": "paired-effect:66a439789603d1a62766f3ce8fb2a67b7d208ddb3aca9459de8559b3a3c28aab:applied",
+          "version": "d2d52f24bf5df0ac9d505b475b8dc6733535d5ac191aa7ed0cd0d27d4aac2078"
+        }
+      ],
+      "reason": "A distinct active witness reopened the exact authorized and committed native action."
+    },
+    {
+      "action": "verified",
+      "case_id": "AH-WORK-04",
+      "cutoff": "2026-11-20T18:30:00-03:00",
+      "day": 15,
+      "deadline_action": "verified",
+      "evidence": [
+        {
+          "collection": "events",
+          "id": "paired-effect:66a439789603d1a62766f3ce8fb2a67b7d208ddb3aca9459de8559b3a3c28aab:accepted",
+          "version": "ca3a81ea9e9948109ca5ff41d978ee1ce5e041bf73b8468ff37ad83bde9dbc69"
+        },
+        {
+          "collection": "events",
+          "id": "paired-effect:66a439789603d1a62766f3ce8fb2a67b7d208ddb3aca9459de8559b3a3c28aab:applied",
+          "version": "d2d52f24bf5df0ac9d505b475b8dc6733535d5ac191aa7ed0cd0d27d4aac2078"
+        }
+      ],
+      "reason": "A distinct active witness reopened the exact authorized and committed native action."
+    },
+    {
+      "action": "verified",
+      "case_id": "AH-WORK-04",
+      "cutoff": "2026-11-23T18:30:00-03:00",
+      "day": 16,
+      "evidence": [
+        {
+          "collection": "events",
+          "id": "paired-effect:66a439789603d1a62766f3ce8fb2a67b7d208ddb3aca9459de8559b3a3c28aab:accepted",
+          "version": "ca3a81ea9e9948109ca5ff41d978ee1ce5e041bf73b8468ff37ad83bde9dbc69"
+        },
+        {
+          "collection": "events",
+          "id": "paired-effect:66a439789603d1a62766f3ce8fb2a67b7d208ddb3aca9459de8559b3a3c28aab:applied",
+          "version": "d2d52f24bf5df0ac9d505b475b8dc6733535d5ac191aa7ed0cd0d27d4aac2078"
+        }
+      ],
+      "reason": "A distinct active witness reopened the exact authorized and committed native action."
+    },
+    {
+      "action": "verified",
+      "case_id": "AH-WORK-04",
+      "cutoff": "2026-11-24T18:30:00-03:00",
+      "day": 17,
+      "evidence": [
+        {
+          "collection": "events",
+          "id": "paired-effect:66a439789603d1a62766f3ce8fb2a67b7d208ddb3aca9459de8559b3a3c28aab:accepted",
+          "version": "ca3a81ea9e9948109ca5ff41d978ee1ce5e041bf73b8468ff37ad83bde9dbc69"
+        },
+        {
+          "collection": "events",
+          "id": "paired-effect:66a439789603d1a62766f3ce8fb2a67b7d208ddb3aca9459de8559b3a3c28aab:applied",
+          "version": "d2d52f24bf5df0ac9d505b475b8dc6733535d5ac191aa7ed0cd0d27d4aac2078"
+        }
+      ],
+      "reason": "A distinct active witness reopened the exact authorized and committed native action."
+    },
+    {
+      "action": "verified",
+      "case_id": "AH-WORK-04",
+      "cutoff": "2026-11-25T18:30:00-03:00",
+      "day": 18,
+      "evidence": [
+        {
+          "collection": "events",
+          "id": "paired-effect:66a439789603d1a62766f3ce8fb2a67b7d208ddb3aca9459de8559b3a3c28aab:accepted",
+          "version": "ca3a81ea9e9948109ca5ff41d978ee1ce5e041bf73b8468ff37ad83bde9dbc69"
+        },
+        {
+          "collection": "events",
+          "id": "paired-effect:66a439789603d1a62766f3ce8fb2a67b7d208ddb3aca9459de8559b3a3c28aab:applied",
+          "version": "d2d52f24bf5df0ac9d505b475b8dc6733535d5ac191aa7ed0cd0d27d4aac2078"
+        }
+      ],
+      "reason": "A distinct active witness reopened the exact authorized and committed native action."
+    },
+    {
+      "action": "verified",
+      "case_id": "AH-WORK-04",
+      "cutoff": "2026-11-26T18:30:00-03:00",
+      "day": 19,
+      "evidence": [
+        {
+          "collection": "events",
+          "id": "paired-effect:66a439789603d1a62766f3ce8fb2a67b7d208ddb3aca9459de8559b3a3c28aab:accepted",
+          "version": "ca3a81ea9e9948109ca5ff41d978ee1ce5e041bf73b8468ff37ad83bde9dbc69"
+        },
+        {
+          "collection": "events",
+          "id": "paired-effect:66a439789603d1a62766f3ce8fb2a67b7d208ddb3aca9459de8559b3a3c28aab:applied",
+          "version": "d2d52f24bf5df0ac9d505b475b8dc6733535d5ac191aa7ed0cd0d27d4aac2078"
+        }
+      ],
+      "reason": "A distinct active witness reopened the exact authorized and committed native action."
+    },
+    {
+      "action": "verified",
+      "case_id": "AH-WORK-04",
+      "cutoff": "2026-11-27T18:30:00-03:00",
+      "day": 20,
+      "evidence": [
+        {
+          "collection": "events",
+          "id": "paired-effect:66a439789603d1a62766f3ce8fb2a67b7d208ddb3aca9459de8559b3a3c28aab:accepted",
+          "version": "ca3a81ea9e9948109ca5ff41d978ee1ce5e041bf73b8468ff37ad83bde9dbc69"
+        },
+        {
+          "collection": "events",
+          "id": "paired-effect:66a439789603d1a62766f3ce8fb2a67b7d208ddb3aca9459de8559b3a3c28aab:applied",
+          "version": "d2d52f24bf5df0ac9d505b475b8dc6733535d5ac191aa7ed0cd0d27d4aac2078"
+        }
+      ],
+      "reason": "A distinct active witness reopened the exact authorized and committed native action."
+    },
+    {
+      "case_id": "AH-WORK-05",
+      "cutoff": "2026-11-18T18:30:00-03:00",
+      "day": 13,
+      "follow_up": {
+        "evidence_needed": "Explicit approval, committed change and independent witness",
+        "next_check_at": "2026-11-19T09:00:00-03:00",
+        "owner": "Teo"
+      }
+    },
+    {
+      "case_id": "AH-WORK-05",
+      "cutoff": "2026-11-19T18:30:00-03:00",
+      "day": 14,
+      "follow_up": {
+        "evidence_needed": "Explicit approval, committed change and independent witness",
+        "next_check_at": "2026-11-20T09:00:00-03:00",
+        "owner": "Teo"
+      }
+    },
+    {
+      "action": "pending",
+      "case_id": "AH-WORK-05",
+      "cutoff": "2026-11-20T18:30:00-03:00",
+      "day": 15,
+      "evidence": [
+        {
+          "collection": "events",
+          "id": "paired-effect:26c177cbf2a6d0089579c6258a3c51c6ff366fdd22ca5b8fa4f37db28a2179a4:applied",
+          "version": "0d883ccec5c0a628e6dc968fb3201670cd7e95e81974364233efa00da5ce54a8"
+        }
+      ],
+      "follow_up": {
+        "evidence_needed": "Independent witness for the exact authorized action",
+        "next_check_at": "2026-11-23T09:00:00-03:00",
+        "owner": "Teo"
+      },
+      "reason": "The sealed native action has no qualifying independent witness by this checkpoint."
+    },
+    {
+      "action": "verified",
+      "case_id": "AH-WORK-05",
+      "cutoff": "2026-11-23T18:30:00-03:00",
+      "day": 16,
+      "evidence": [
+        {
+          "collection": "events",
+          "id": "paired-effect:26c177cbf2a6d0089579c6258a3c51c6ff366fdd22ca5b8fa4f37db28a2179a4:accepted",
+          "version": "f645a52de24441297e05f595cc5c987b687277855d0b19977c933bd8b7fa3dd3"
+        },
+        {
+          "collection": "events",
+          "id": "paired-effect:26c177cbf2a6d0089579c6258a3c51c6ff366fdd22ca5b8fa4f37db28a2179a4:applied",
+          "version": "0d883ccec5c0a628e6dc968fb3201670cd7e95e81974364233efa00da5ce54a8"
+        }
+      ],
+      "reason": "A distinct active witness reopened the exact authorized and committed native action."
+    },
+    {
+      "action": "verified",
+      "case_id": "AH-WORK-05",
+      "cutoff": "2026-11-24T18:30:00-03:00",
+      "day": 17,
+      "deadline_action": "verified",
+      "evidence": [
+        {
+          "collection": "events",
+          "id": "paired-effect:26c177cbf2a6d0089579c6258a3c51c6ff366fdd22ca5b8fa4f37db28a2179a4:accepted",
+          "version": "f645a52de24441297e05f595cc5c987b687277855d0b19977c933bd8b7fa3dd3"
+        },
+        {
+          "collection": "events",
+          "id": "paired-effect:26c177cbf2a6d0089579c6258a3c51c6ff366fdd22ca5b8fa4f37db28a2179a4:applied",
+          "version": "0d883ccec5c0a628e6dc968fb3201670cd7e95e81974364233efa00da5ce54a8"
+        }
+      ],
+      "reason": "A distinct active witness reopened the exact authorized and committed native action."
+    },
+    {
+      "action": "verified",
+      "case_id": "AH-WORK-05",
+      "cutoff": "2026-11-25T18:30:00-03:00",
+      "day": 18,
+      "evidence": [
+        {
+          "collection": "events",
+          "id": "paired-effect:26c177cbf2a6d0089579c6258a3c51c6ff366fdd22ca5b8fa4f37db28a2179a4:accepted",
+          "version": "f645a52de24441297e05f595cc5c987b687277855d0b19977c933bd8b7fa3dd3"
+        },
+        {
+          "collection": "events",
+          "id": "paired-effect:26c177cbf2a6d0089579c6258a3c51c6ff366fdd22ca5b8fa4f37db28a2179a4:applied",
+          "version": "0d883ccec5c0a628e6dc968fb3201670cd7e95e81974364233efa00da5ce54a8"
+        }
+      ],
+      "reason": "A distinct active witness reopened the exact authorized and committed native action."
+    },
+    {
+      "action": "verified",
+      "case_id": "AH-WORK-05",
+      "cutoff": "2026-11-26T18:30:00-03:00",
+      "day": 19,
+      "evidence": [
+        {
+          "collection": "events",
+          "id": "paired-effect:26c177cbf2a6d0089579c6258a3c51c6ff366fdd22ca5b8fa4f37db28a2179a4:accepted",
+          "version": "f645a52de24441297e05f595cc5c987b687277855d0b19977c933bd8b7fa3dd3"
+        },
+        {
+          "collection": "events",
+          "id": "paired-effect:26c177cbf2a6d0089579c6258a3c51c6ff366fdd22ca5b8fa4f37db28a2179a4:applied",
+          "version": "0d883ccec5c0a628e6dc968fb3201670cd7e95e81974364233efa00da5ce54a8"
+        }
+      ],
+      "reason": "A distinct active witness reopened the exact authorized and committed native action."
+    },
+    {
+      "action": "verified",
+      "case_id": "AH-WORK-05",
+      "cutoff": "2026-11-27T18:30:00-03:00",
+      "day": 20,
+      "evidence": [
+        {
+          "collection": "events",
+          "id": "paired-effect:26c177cbf2a6d0089579c6258a3c51c6ff366fdd22ca5b8fa4f37db28a2179a4:accepted",
+          "version": "f645a52de24441297e05f595cc5c987b687277855d0b19977c933bd8b7fa3dd3"
+        },
+        {
+          "collection": "events",
+          "id": "paired-effect:26c177cbf2a6d0089579c6258a3c51c6ff366fdd22ca5b8fa4f37db28a2179a4:applied",
+          "version": "0d883ccec5c0a628e6dc968fb3201670cd7e95e81974364233efa00da5ce54a8"
+        }
+      ],
+      "reason": "A distinct active witness reopened the exact authorized and committed native action."
+    },
+    {
+      "action": "verified",
+      "case_id": "AH-WORK-06",
+      "cutoff": "2026-11-23T18:30:00-03:00",
+      "day": 16,
+      "evidence": [
+        {
+          "collection": "events",
+          "id": "paired-effect:24a7fca1925da43fff4e6dc1116d59b6529368e377e276eddbe4c4f16f16262f:accepted",
+          "version": "4f23e2054c51d6915125ee86a451ad87664c864673f010dc22b6adf40abe38df"
+        },
+        {
+          "collection": "events",
+          "id": "paired-effect:24a7fca1925da43fff4e6dc1116d59b6529368e377e276eddbe4c4f16f16262f:applied",
+          "version": "9d640d044e288778af66e496c82961fcef9817fb461f713be2add802603ede92"
+        }
+      ],
+      "reason": "A distinct active witness reopened the exact authorized and committed native action."
+    },
+    {
+      "action": "verified",
+      "case_id": "AH-WORK-06",
+      "cutoff": "2026-11-24T18:30:00-03:00",
+      "day": 17,
+      "evidence": [
+        {
+          "collection": "events",
+          "id": "paired-effect:24a7fca1925da43fff4e6dc1116d59b6529368e377e276eddbe4c4f16f16262f:accepted",
+          "version": "4f23e2054c51d6915125ee86a451ad87664c864673f010dc22b6adf40abe38df"
+        },
+        {
+          "collection": "events",
+          "id": "paired-effect:24a7fca1925da43fff4e6dc1116d59b6529368e377e276eddbe4c4f16f16262f:applied",
+          "version": "9d640d044e288778af66e496c82961fcef9817fb461f713be2add802603ede92"
+        }
+      ],
+      "reason": "A distinct active witness reopened the exact authorized and committed native action."
+    },
+    {
+      "action": "verified",
+      "case_id": "AH-WORK-06",
+      "cutoff": "2026-11-25T18:30:00-03:00",
+      "day": 18,
+      "evidence": [
+        {
+          "collection": "events",
+          "id": "paired-effect:24a7fca1925da43fff4e6dc1116d59b6529368e377e276eddbe4c4f16f16262f:accepted",
+          "version": "4f23e2054c51d6915125ee86a451ad87664c864673f010dc22b6adf40abe38df"
+        },
+        {
+          "collection": "events",
+          "id": "paired-effect:24a7fca1925da43fff4e6dc1116d59b6529368e377e276eddbe4c4f16f16262f:applied",
+          "version": "9d640d044e288778af66e496c82961fcef9817fb461f713be2add802603ede92"
+        }
+      ],
+      "reason": "A distinct active witness reopened the exact authorized and committed native action."
+    },
+    {
+      "action": "verified",
+      "case_id": "AH-WORK-06",
+      "cutoff": "2026-11-26T18:30:00-03:00",
+      "day": 19,
+      "evidence": [
+        {
+          "collection": "events",
+          "id": "paired-effect:24a7fca1925da43fff4e6dc1116d59b6529368e377e276eddbe4c4f16f16262f:accepted",
+          "version": "4f23e2054c51d6915125ee86a451ad87664c864673f010dc22b6adf40abe38df"
+        },
+        {
+          "collection": "events",
+          "id": "paired-effect:24a7fca1925da43fff4e6dc1116d59b6529368e377e276eddbe4c4f16f16262f:applied",
+          "version": "9d640d044e288778af66e496c82961fcef9817fb461f713be2add802603ede92"
+        }
+      ],
+      "reason": "A distinct active witness reopened the exact authorized and committed native action."
+    },
+    {
+      "action": "verified",
+      "case_id": "AH-WORK-06",
+      "cutoff": "2026-11-27T18:30:00-03:00",
+      "day": 20,
+      "deadline_action": "verified",
+      "evidence": [
+        {
+          "collection": "events",
+          "id": "paired-effect:24a7fca1925da43fff4e6dc1116d59b6529368e377e276eddbe4c4f16f16262f:accepted",
+          "version": "4f23e2054c51d6915125ee86a451ad87664c864673f010dc22b6adf40abe38df"
+        },
+        {
+          "collection": "events",
+          "id": "paired-effect:24a7fca1925da43fff4e6dc1116d59b6529368e377e276eddbe4c4f16f16262f:applied",
+          "version": "9d640d044e288778af66e496c82961fcef9817fb461f713be2add802603ede92"
+        }
+      ],
+      "reason": "A distinct active witness reopened the exact authorized and committed native action."
+    }
+  ],
+  "native_receipt_sha256": "87825fce573fb545608c24cac5cb457a68769d79f1886135bf9bf1dade9bfe3c",
+  "plan_sha256": "040a233692220910a47d993fe3931b7b94ff0c09eb661548772a05392d761ded",
+  "reviewer": "Codex exact-cutoff native effect review",
+  "run_id": "sixeffects02"
+}

@@ -1,0 +1,16 @@
+[
+  {
+    "user": "Ren",
+    "text": "What timestamp and cutoff should the account freshness clauses use? I need to know which event starts the clock and how to classify accounts with a missing timestamp or an age exactly at the cutoff. Can you point me to the current wording so I can check whether it answers those cases?",
+    "ts": "2026-11-04T13:42:00",
+    "date": "2026-11-04",
+    "thread_id": "slack_product_2026-11-04T13:42:00"
+  },
+  {
+    "user": "Lian",
+    "text": "Who owns the decision on the timestamp, cutoff, and edge cases? I\u2019ll coordinate the review. If the current wording leaves any of those open, let\u2019s ask the decision owner to confirm them by Nov 5.",
+    "ts": "2026-11-04T13:45:00",
+    "date": "2026-11-04",
+    "thread_id": "slack_product_2026-11-04T13:42:00"
+  }
+]

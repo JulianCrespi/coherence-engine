@@ -1,0 +1,17 @@
+{
+  "error": null,
+  "model": "gpt-6.2-sol",
+  "output_text": "[\n  {\n    \"title\": \"Verify HarborQueue replay ordering and offline receipts after reconnect\",\n    \"story_points\": 5,\n    \"description\": \"Interrupt and restore connectivity on a supported depot device to capture the buffered readings, offline receipts, and replay sequence. Compare source timestamps with console device times, record delivery times and displayed data ages, and hand any timestamp mismatch or repeated reading to Backend to check source timestamp mapping and duplicate suppression.\"\n  },\n  {\n    \"title\": \"Verify that buffered and new readings are distinguishable after terminal reconnect\",\n    \"story_points\": 3,\n    \"description\": \"Run a terminal reconnect walkthrough that shows a normal reading, a buffered reading delivered after reconnect, and a newly measured reading in the same console view. With Product, Backend, and Support, verify that device time, delivery time, and displayed data age distinguish the two post-reconnect readings and agree when each can be called current under the applicable account terms.\"\n  },\n  {\n    \"title\": \"Validate freshness and connectivity escalation in a depot recovery drill\",\n    \"story_points\": 3,\n    \"description\": \"Run a depot recovery drill where connectivity returns while the displayed data age still exceeds the applicable account freshness threshold. Verify with Support that the freshness route stays active while the reading exceeds the threshold, that any ongoing network issue uses the connectivity route, and that the freshness handoff includes the account, device time, delivery time, and displayed data age.\"\n  }\n]",
+  "reasoning_effort": "low",
+  "response_id": "01a223fb-6e5d-7b41-b3e7-77e890c77032",
+  "seconds": 9.581,
+  "session_id": "arm-relate-03:day-1:call-18",
+  "status": "completed",
+  "usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 9856,
+    "input_tokens": 15417,
+    "output_tokens": 302,
+    "reasoning_output_tokens": 0
+  }
+}

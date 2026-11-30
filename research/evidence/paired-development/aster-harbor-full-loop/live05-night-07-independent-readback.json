@@ -1,0 +1,225 @@
+{
+  "manifest_sha256": "df40e3901bd499f850124baf4c1fdc641b5fdf82574bf862ce3ce5ee1b7c56f1",
+  "model": "gpt-6.2-sol",
+  "nights": [
+    {
+      "after_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "before_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "cutoff": "2026-11-02T18:30:00-03:00",
+      "day": 1,
+      "dispositions": [],
+      "empty_night": {
+        "disposition": "no_change",
+        "note": "No work scope was eligible for review at the stated cutoff."
+      },
+      "fresh_reader_sha256": "99693ead126aaade486ddb60214e8f013eb9673a618c62242b0168c7faf4ddda",
+      "receipt_sha256": "a5caa601293f02a4ec57c089f0e9668a182aa0dc7144cce2cb0f3ce2be7e3647",
+      "scope_count": 0
+    },
+    {
+      "after_sha256": "ab6761a11f39087233cb7a3659897eb33dfd23f0840b0aec493f7dc8454f192c",
+      "before_sha256": "ab6761a11f39087233cb7a3659897eb33dfd23f0840b0aec493f7dc8454f192c",
+      "cutoff": "2026-11-03T18:30:00-03:00",
+      "day": 2,
+      "dispositions": [
+        {
+          "assignment": "assignment:aster-harbor:teo:1",
+          "authority": "candidate_only",
+          "cutoff": "2026-11-03T18:30:00-03:00",
+          "disposition": "no_change",
+          "id": "review:2e2b63d9a7126b05c01f683d0283317dd3c49b2747e7572dd1dc2231dbc7f9ae",
+          "note": "The record asks which clock determines whether a reading is “current” and what the label means after buffered data arrives. It does not establish two distinct meanings of the term.",
+          "principal": "Teo",
+          "role": "Commercial Lead",
+          "spans": [],
+          "version": 1,
+          "work": "AH-WORK-01"
+        }
+      ],
+      "empty_night": null,
+      "fresh_reader_sha256": "8b67dc74b04599d72136dc3cc429e570124afcd2ead908809944d07bfb12082a",
+      "receipt_sha256": "7f35b399310ce59ff17ab0f3ff568c2f48aa4f241f2438ec6018422b92f01275",
+      "scope_count": 1
+    },
+    {
+      "after_sha256": "3f570f0a5afa5b03bb90c43aa35150f68e4dbf5d156ce89118e627e4f6a988de",
+      "before_sha256": "3f570f0a5afa5b03bb90c43aa35150f68e4dbf5d156ce89118e627e4f6a988de",
+      "cutoff": "2026-11-04T18:30:00-03:00",
+      "day": 3,
+      "dispositions": [
+        {
+          "assignment": "assignment:aster-harbor:teo:1",
+          "authority": "candidate_only",
+          "cutoff": "2026-11-04T18:30:00-03:00",
+          "disposition": "no_change",
+          "id": "review:2549d73027c96d944e0112e66208364ffb9a560bc96f900df3ca479d8682cc20",
+          "note": "The record asks how the console determines that a reading is current and how buffered arrivals affect the label. It does not attest to two distinct meanings of “current” by the cutoff.",
+          "principal": "Teo",
+          "role": "Commercial Lead",
+          "spans": [],
+          "version": 1,
+          "work": "AH-WORK-01"
+        }
+      ],
+      "empty_night": null,
+      "fresh_reader_sha256": "1a1c05c0b75a92c130a3500af8deb2b9656217edf3fdaa137bd9b59cc82c07d8",
+      "receipt_sha256": "b21787828f56d2be48eb45c56ff84e94d8f94b18b4b901f607536f4e87ed1471",
+      "scope_count": 1
+    },
+    {
+      "after_sha256": "2cdcfb80288fc353d496f0e5ddb2aedb624ee82034f592b7618949169f754219",
+      "before_sha256": "2cdcfb80288fc353d496f0e5ddb2aedb624ee82034f592b7618949169f754219",
+      "cutoff": "2026-11-05T18:30:00-03:00",
+      "day": 4,
+      "dispositions": [
+        {
+          "assignment": "assignment:aster-harbor:teo:1",
+          "authority": "candidate_only",
+          "cutoff": "2026-11-05T18:30:00-03:00",
+          "disposition": "no_change",
+          "id": "review:943fce8601c0720baf601589756f9e54a08c353ad437a5f2608708cb4b165364",
+          "note": "The supplied record asks which clock determines whether a reading is current and what the label means after buffered data arrives. It does not establish two distinct meanings of “current.”",
+          "principal": "Teo",
+          "role": "Commercial Lead",
+          "spans": [],
+          "version": 1,
+          "work": "AH-WORK-01"
+        }
+      ],
+      "empty_night": null,
+      "fresh_reader_sha256": "0415593a3bb32623fcc11bc9e65f3a60ebd31c62b0340f5d2cfb588d651627a1",
+      "receipt_sha256": "a9f0a1a95b9c78636c28f55f72992e45e14ca3a3557e6b0c43c917062c14e36e",
+      "scope_count": 1
+    },
+    {
+      "after_sha256": "245c86ed27cc61d721981571d9c3ecf75ac2e1762b6ed227c04404cede3a64bd",
+      "before_sha256": "245c86ed27cc61d721981571d9c3ecf75ac2e1762b6ed227c04404cede3a64bd",
+      "cutoff": "2026-11-06T18:30:00-03:00",
+      "day": 5,
+      "dispositions": [
+        {
+          "assignment": "assignment:aster-harbor:teo:1",
+          "authority": "candidate_only",
+          "cutoff": "2026-11-06T18:30:00-03:00",
+          "disposition": "no_change",
+          "id": "review:36c84fb8fc588d5cc4fa35d9faf02722c0c42799ab24ba6349b9f397d0a87a6e",
+          "note": "AH-EXT-01 v1 asks which clock determines whether a reading is “current” and what the label means after buffered data arrives. It does not establish two distinct meanings of “current.”",
+          "principal": "Teo",
+          "role": "Commercial Lead",
+          "spans": [],
+          "version": 1,
+          "work": "AH-WORK-01"
+        },
+        {
+          "assignment": "assignment:aster-harbor:imani:1",
+          "authority": "candidate_only",
+          "cutoff": "2026-11-06T18:30:00-03:00",
+          "disposition": "no_change",
+          "id": "review:8578ddbe0a213d2a295389133ddfb9ec5d260e64f796013c0cea5cd11163a75a",
+          "note": "At the cutoff, the record reports an apparent ordering mismatch after reconnection. It does not establish two distinct meanings for any raw term. The cause and impact remain unverified.",
+          "principal": "Imani",
+          "role": "Telemetry Platform Lead",
+          "spans": [],
+          "version": 1,
+          "work": "AH-WORK-02"
+        }
+      ],
+      "empty_night": null,
+      "fresh_reader_sha256": "380814addce1160962987ae8432730db308ddb69e1b4eba02baa96670c9e21d5",
+      "receipt_sha256": "2994c010891a30184b9cca0564edcab75bb656ba094e0897260cbf87c044e828",
+      "scope_count": 2
+    },
+    {
+      "after_sha256": "96cd6c0219b8308865195f12f593a40e45b13c2d8ba34d52166c560508302abc",
+      "before_sha256": "96cd6c0219b8308865195f12f593a40e45b13c2d8ba34d52166c560508302abc",
+      "cutoff": "2026-11-09T18:30:00-03:00",
+      "day": 6,
+      "dispositions": [
+        {
+          "assignment": "assignment:aster-harbor:teo:1",
+          "authority": "candidate_only",
+          "cutoff": "2026-11-09T18:30:00-03:00",
+          "disposition": "no_change",
+          "id": "review:1efcd0a1273207f2993372cab4ba02f32bed39e16f23a24134eef8dc814ac763",
+          "note": "AH-EXT-01 v1 asks what “current” means after buffered data arrives, but the supplied record does not establish two distinct meanings.",
+          "principal": "Teo",
+          "role": "Commercial Lead",
+          "spans": [],
+          "version": 1,
+          "work": "AH-WORK-01"
+        },
+        {
+          "assignment": "assignment:aster-harbor:imani:1",
+          "authority": "candidate_only",
+          "cutoff": "2026-11-09T18:30:00-03:00",
+          "disposition": "no_change",
+          "id": "review:62031272993f60207dd68d85e13dcb764b2d7c3faae21bfdf3c8e3330452b912",
+          "note": "At the cutoff, the sole supplied record reports a replay ordering mismatch and calls for an independent rerun. It does not establish two distinct meanings for any raw term.",
+          "principal": "Imani",
+          "role": "Telemetry Platform Lead",
+          "spans": [],
+          "version": 1,
+          "work": "AH-WORK-02"
+        }
+      ],
+      "empty_night": null,
+      "fresh_reader_sha256": "9738f5aa083becf7523da1a2e182d1f6f2790c2f5d33b3ef8001894658195c2b",
+      "receipt_sha256": "5e26e595f75eb76715a368f884283f7f24b1b690ff6d10728326da741dea81ab",
+      "scope_count": 2
+    },
+    {
+      "after_sha256": "1db3082ce42094fde0c1b4380331cdcdcf35cdaf9a18085a501f5147128828df",
+      "before_sha256": "1db3082ce42094fde0c1b4380331cdcdcf35cdaf9a18085a501f5147128828df",
+      "cutoff": "2026-11-10T18:30:00-03:00",
+      "day": 7,
+      "dispositions": [
+        {
+          "assignment": "assignment:aster-harbor:teo:1",
+          "authority": "candidate_only",
+          "cutoff": "2026-11-10T18:30:00-03:00",
+          "disposition": "no_change",
+          "id": "review:22f4f39012d42bef797aa06e17c58d0f8b9d9d38eb4eb0f4483a887cf1295111",
+          "note": "AH-EXT-01 v1 asks which clock determines whether a reading is “current” and what the label means after buffered data arrives. It provides no dated technical evidence establishing two distinct meanings.",
+          "principal": "Teo",
+          "role": "Commercial Lead",
+          "spans": [],
+          "version": 1,
+          "work": "AH-WORK-01"
+        },
+        {
+          "assignment": "assignment:aster-harbor:imani:1",
+          "authority": "candidate_only",
+          "cutoff": "2026-11-10T18:30:00-03:00",
+          "disposition": "no_change",
+          "id": "review:03c211e004b25b6f8c0573838a0ae617b19ca35029b477de07883937ddce4fd0",
+          "note": "The supplied record reports an apparent replay ordering mismatch and calls for an independent rerun. It does not establish two distinct meanings for any raw term.",
+          "principal": "Imani",
+          "role": "Telemetry Platform Lead",
+          "spans": [],
+          "version": 1,
+          "work": "AH-WORK-02"
+        },
+        {
+          "assignment": "assignment:aster-harbor:sora:1",
+          "authority": "candidate_only",
+          "cutoff": "2026-11-10T18:30:00-03:00",
+          "disposition": "no_change",
+          "id": "review:47cc86ebfdc6942aaa8bb020aa7db69de304e45f1afa8ecadaf50190b40ade82",
+          "note": "At the cutoff, the supplied record identifies two unfinished items and leaves responsibility open. It does not show two distinct meanings for any raw term.",
+          "principal": "Sora",
+          "role": "Field Client Engineering Lead",
+          "spans": [],
+          "version": 1,
+          "work": "AH-WORK-03"
+        }
+      ],
+      "empty_night": null,
+      "fresh_reader_sha256": "37b5d7b56a84efe3055d8d263f709a68d44cfa9ec05e00a08b83c39210f97592",
+      "receipt_sha256": "c992c7baeda56e262440328da84d208af985db1be5111f14cf63114a45418f28",
+      "scope_count": 3
+    }
+  ],
+  "origin": "independent live nightly readback",
+  "provider_sessions": 11,
+  "reasoning_effort": "low"
+}

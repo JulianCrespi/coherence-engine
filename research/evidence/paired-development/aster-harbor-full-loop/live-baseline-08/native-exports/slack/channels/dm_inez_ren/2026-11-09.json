@@ -1,0 +1,23 @@
+[
+  {
+    "user": "Ren",
+    "text": "My vote is a small almond croissant. Half with the first few sips, half for when the coffee cools down a bit.",
+    "ts": "2026-11-09T11:30:00",
+    "date": "2026-11-09",
+    "thread_id": "slack_dm_inez_ren_2026-11-09T11:30:00"
+  },
+  {
+    "user": "Inez",
+    "text": "I would've agreed until Saturday. I had a slice of banana bread with my coffee around eleven, and the toasted edge won me over.",
+    "ts": "2026-11-09T11:34:00",
+    "date": "2026-11-09",
+    "thread_id": "slack_dm_inez_ren_2026-11-09T11:30:00"
+  },
+  {
+    "user": "Ren",
+    "text": "Okay, toasted edge changes things. I'm giving banana bread a one-slice trial tomorrow.",
+    "ts": "2026-11-09T11:35:00",
+    "date": "2026-11-09",
+    "thread_id": "slack_dm_inez_ren_2026-11-09T11:30:00"
+  }
+]

@@ -1,0 +1,209 @@
+{
+  "arm": "baseline",
+  "calls": [
+    {
+      "day": 1,
+      "model": "gpt-6.2-sol",
+      "phase": "simulation",
+      "reasoning_effort": "low",
+      "receipt_sha256": "ee54e3504f279af509e42ed84e6eeb4da78edee4ce9041fa9af4e1048f5e8954",
+      "request_sha256": "cf5a23d6ade8bbd0833fc236fc9f1f41667a28f37100e2e7297227f102809f2d",
+      "response_id": "01a223c6-16f3-7542-a556-8045f801c695",
+      "session_id": "sprtlv2:day-1:call-1",
+      "status": "completed"
+    },
+    {
+      "day": 1,
+      "model": "gpt-6.2-sol",
+      "phase": "simulation",
+      "reasoning_effort": "low",
+      "receipt_sha256": "2bf6f8f17df9b74e15e6709d9ccaf947d464d4278b84a84cf0153f0c3908c62b",
+      "request_sha256": "94ffb023c248ec9a62873288a31eedc05f1c3d82824ff6288d0eecf62f84e038",
+      "response_id": "01a223c6-2a4b-7080-ab3d-284629cf9c4a",
+      "session_id": "sprtlv2:day-1:call-2",
+      "status": "completed"
+    },
+    {
+      "day": 1,
+      "model": "gpt-6.2-sol",
+      "phase": "simulation",
+      "reasoning_effort": "low",
+      "receipt_sha256": "4f4a6ea40d1289fc2944fb2276f1abd9fcca77bc6c051f6d49ade64571a51562",
+      "request_sha256": "8ad6baad762db950826e87ed01eba4ed319f9f6c29090998bf772fc661c8e779",
+      "response_id": "01a223c6-5c97-7223-8e8a-8c3ec1131d7d",
+      "session_id": "sprtlv2:day-1:call-3",
+      "status": "completed"
+    },
+    {
+      "day": 1,
+      "model": "gpt-6.2-sol",
+      "phase": "simulation",
+      "reasoning_effort": "low",
+      "receipt_sha256": "da384a928bccac874f88713782b65751a6424eae40f0567fcbf555ba2a68357d",
+      "request_sha256": "9999554b6d6ffc5c9bbc19347c9ee143f9016922b36971a64f52a6694ae5e874",
+      "response_id": "01a223c6-8fbd-7353-acfc-1a57a15f9b05",
+      "session_id": "sprtlv2:day-1:call-4",
+      "status": "completed"
+    },
+    {
+      "day": 1,
+      "model": "gpt-6.2-sol",
+      "phase": "simulation",
+      "reasoning_effort": "low",
+      "receipt_sha256": "1c286a95478f7df328788a0e221f7ffa8b524930d79c595e1ccb1c0eaad68fd9",
+      "request_sha256": "e3f07fb9af8a6320d7d9dcc09d2136143d032ac68f3dac571d2ba526766f64d5",
+      "response_id": "01a223c6-bd74-72b1-8e90-47e452f6d331",
+      "session_id": "sprtlv2:day-1:call-5",
+      "status": "completed"
+    },
+    {
+      "day": 1,
+      "model": "gpt-6.2-sol",
+      "phase": "simulation",
+      "reasoning_effort": "low",
+      "receipt_sha256": "58a3543c206b763f5f0023dd45446d84379a6d36d72cb789aacd8244ae3fb3d5",
+      "request_sha256": "30fd63ff028934a243a993e03899702249b07f7555e9118e7f9aa78e95233961",
+      "response_id": "01a223c6-e40f-77d2-8a41-edc350ceae7c",
+      "session_id": "sprtlv2:day-1:call-6",
+      "status": "completed"
+    },
+    {
+      "day": 1,
+      "model": "gpt-6.2-sol",
+      "phase": "simulation",
+      "reasoning_effort": "low",
+      "receipt_sha256": "a8a87b299f1c457942d6c21dfc3619729d9a5836aba793136314899ca71bb6d2",
+      "request_sha256": "a5a932f3c6e71bae8bcb7660c7d8ea731a3154e9221e0f0a863ad4445a937513",
+      "response_id": "01a223c7-1a8f-7610-abd8-d7ab11cf7062",
+      "session_id": "sprtlv2:day-1:call-7",
+      "status": "completed"
+    },
+    {
+      "day": 1,
+      "model": "gpt-6.2-sol",
+      "phase": "simulation",
+      "reasoning_effort": "low",
+      "receipt_sha256": "411e5566867ac7e5786e323284adaee165a5cd60ba185c83050670b5a77904d4",
+      "request_sha256": "d7b6dc83a260676200fcfb07489bc552aed415d4b5c7205981bdfe2527232abd",
+      "response_id": "01a223c7-4162-7482-b5ac-0a6952289867",
+      "session_id": "sprtlv2:day-1:call-8",
+      "status": "completed"
+    },
+    {
+      "day": 1,
+      "model": "gpt-6.2-sol",
+      "phase": "simulation",
+      "reasoning_effort": "low",
+      "receipt_sha256": "ac4f660860dcf3271314ca8e75ee576776f67c7a6abb053680a8fdf0d89a5c06",
+      "request_sha256": "3edb18df03bd51e255b55878d7d41a9d9428a24523f2a64326e5e5fcf91aff53",
+      "response_id": "01a223c7-6a31-7b41-89ab-74110adf3e87",
+      "session_id": "sprtlv2:day-1:call-9",
+      "status": "completed"
+    },
+    {
+      "day": 1,
+      "model": "gpt-6.2-sol",
+      "phase": "simulation",
+      "reasoning_effort": "low",
+      "receipt_sha256": "a4538721352b5a9ffc371cc218a5d5ebd987b0a9bb20b110b90cf6e73a431c49",
+      "request_sha256": "5eaf7085210f6bd514783812de8a0935268ab283d5dd82a9fea0c9920a5075c4",
+      "response_id": "01a223c7-7956-7ef1-8f46-c96dc769887a",
+      "session_id": "sprtlv2:day-1:call-10",
+      "status": "completed"
+    },
+    {
+      "day": 1,
+      "model": "gpt-6.2-sol",
+      "phase": "simulation",
+      "reasoning_effort": "low",
+      "receipt_sha256": "ca903a320bebe9e316b6b928beeaf3f38754e6b430673461c4a6b381eef2cacb",
+      "request_sha256": "9dbc624d5b7ac2b52a97753dd179842eddd5eec29d7946b1713410c04ad0a597",
+      "response_id": "01a223c7-8b6b-7c12-8b93-3de15f67d401",
+      "session_id": "sprtlv2:day-1:call-11",
+      "status": "completed"
+    },
+    {
+      "day": 1,
+      "model": "gpt-6.2-sol",
+      "phase": "simulation",
+      "reasoning_effort": "low",
+      "receipt_sha256": "a36459d36fa584d72a5d2e7bdc410ff71774705984074604190d7c14f105c451",
+      "request_sha256": "b80833b376a993f45df9925894ac9f4716f08c5ab0879970d77b512523dec4f5",
+      "response_id": "01a223c7-9ee0-75d2-9482-52ef40c99977",
+      "session_id": "sprtlv2:day-1:call-12",
+      "status": "completed"
+    },
+    {
+      "day": 1,
+      "model": "gpt-6.2-sol",
+      "phase": "simulation",
+      "reasoning_effort": "low",
+      "receipt_sha256": "3498e22c1d5f40db40a6b6c2fd9e94bef543ec13c19c6fe1266757d8bae4b675",
+      "request_sha256": "2c51e586f6bcff59446d756f03db7f16748ad39e83483e60ad951a073b6bb249",
+      "response_id": "01a223c7-9edc-7343-94e3-a6362dbecb87",
+      "session_id": "sprtlv2:day-1:call-13",
+      "status": "completed"
+    },
+    {
+      "day": 1,
+      "model": "gpt-6.2-sol",
+      "phase": "simulation",
+      "reasoning_effort": "low",
+      "receipt_sha256": "a7301c9bc24ac8b1bdab5a676597467474e68ce0af8f9286b8edaba1bf80d30a",
+      "request_sha256": "f8a750a4500d5fb759c00ee9ebe63985efd06a2b6194aa6fec904fbd03702159",
+      "response_id": "01a223c7-9ff8-76c1-921b-334aaee03502",
+      "session_id": "sprtlv2:day-1:call-14",
+      "status": "completed"
+    },
+    {
+      "day": 1,
+      "model": "gpt-6.2-sol",
+      "phase": "simulation",
+      "reasoning_effort": "low",
+      "receipt_sha256": "8f9834dbf96d7f2f27073c4c69857d8e1b604ab32ba51e7e2260a3b18cc5f896",
+      "request_sha256": "90d1ca07159e732ec8097cb585d4aa86935b35e70785e02574c9c817e3bf7bfa",
+      "response_id": "01a223c7-a009-72e3-885c-d5e296552903",
+      "session_id": "sprtlv2:day-1:call-15",
+      "status": "completed"
+    },
+    {
+      "day": 1,
+      "model": "gpt-6.2-sol",
+      "phase": "simulation",
+      "reasoning_effort": "low",
+      "receipt_sha256": "c8bfdec3a24333b46dfe81f1e6e9bb33fc5730d8b0fa69eadc16b8b1e48f120c",
+      "request_sha256": "4a8ce557ca1af5287d15b9624acbd04adc8314e692a2ee610e5c37842a463be4",
+      "response_id": "01a223c7-a10f-73a3-b1c9-07724350ef66",
+      "session_id": "sprtlv2:day-1:call-16",
+      "status": "completed"
+    },
+    {
+      "day": 1,
+      "model": "gpt-6.2-sol",
+      "phase": "simulation",
+      "reasoning_effort": "low",
+      "receipt_sha256": "55eb8a368ad97dca6e623ac492123e9d7f78a51cf80631380ddef3c04fb6337b",
+      "request_sha256": "89db01f7446e12c5c973855acd28b9565e34d21ea2d5cee4a8606e48ef3102b4",
+      "response_id": "01a223c7-a10f-7b21-9cb4-26a445d06952",
+      "session_id": "sprtlv2:day-1:call-17",
+      "status": "completed"
+    },
+    {
+      "day": 1,
+      "model": "gpt-6.2-sol",
+      "phase": "simulation",
+      "reasoning_effort": "low",
+      "receipt_sha256": "d94e1c6bd676ffc2ae6607a14f86513113a668dca2e1e429345aee901aa5c6b6",
+      "request_sha256": "72f9eb4c084b3c67b3d11a6d7931d80a0100bf2b457c9466be8a25857be95224",
+      "response_id": "01a223c7-a1dd-75b2-b83a-a0e99874610a",
+      "session_id": "sprtlv2:day-1:call-18",
+      "status": "completed"
+    }
+  ],
+  "input_sha256": "e3310827710cb980ac39ddd14e67186faf7e9fd7c3d015bf8197f69679a2b2dc",
+  "model": "gpt-6.2-sol",
+  "reasoning_effort": "low",
+  "route": "signed-in ChatGPT",
+  "run_id": "sprtlv2",
+  "status": "completed"
+}

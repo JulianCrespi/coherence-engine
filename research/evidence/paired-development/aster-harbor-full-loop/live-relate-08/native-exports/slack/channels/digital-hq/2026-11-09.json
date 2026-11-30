@@ -1,0 +1,149 @@
+[
+  {
+    "user": "Jules",
+    "text": "Let\u2019s pin down what receipt order is supposed to tell us. Say a client records A, then B, while offline. B reaches us first, its acknowledgment gets lost, and the client retries it after A arrives. In an incident, I need to tell what the client recorded, what the server received, and which request was a retry.",
+    "ts": "2026-11-09T16:03:00",
+    "date": "2026-11-09",
+    "thread_id": "slack_digital-hq_2026-11-09T16:03:00"
+  },
+  {
+    "user": "Jules",
+    "text": "I\u2019d give each receipt a stable ID and a sequence number when it\u2019s written to the local queue. The server can deduplicate by ID and keep its own arrival timestamp. I\u2019d start by replaying B, A, B and checking that we end up with two receipts, with A before B in the device timeline.",
+    "ts": "2026-11-09T16:06:00",
+    "date": "2026-11-09",
+    "thread_id": "slack_digital-hq_2026-11-09T16:03:00"
+  },
+  {
+    "user": "Sora",
+    "text": "Make the ID and sequence part of the same durable write as the receipt. The field case I care about is an app restart between sending and getting the acknowledgment. If the local store is reset, give the new queue a fresh stream ID so sequence 1 has a clear scope.",
+    "ts": "2026-11-09T16:09:00",
+    "date": "2026-11-09",
+    "thread_id": "slack_digital-hq_2026-11-09T16:03:00"
+  },
+  {
+    "user": "Imani",
+    "text": "Sequence can establish order within one stream. Two devices offline at the same time give us two independently ordered streams, and their clocks may disagree. What do we show when B is visible and A is still missing?",
+    "ts": "2026-11-09T16:17:00",
+    "date": "2026-11-09",
+    "thread_id": "slack_digital-hq_2026-11-09T16:03:00"
+  },
+  {
+    "user": "Jules",
+    "text": "Show B as received and flag the gap in that stream. When A arrives, put it before B in the device timeline and keep both server arrival times available for debugging. If a consumer needs every preceding receipt before acting, it needs an explicit way to tell how far the stream is contiguous.",
+    "ts": "2026-11-09T16:25:00",
+    "date": "2026-11-09",
+    "thread_id": "slack_digital-hq_2026-11-09T16:03:00"
+  },
+  {
+    "user": "Sora",
+    "text": "Keep the upload acknowledgment per receipt. If B has been durably accepted, the client should be able to clear B from its queue even if A is still pending. Otherwise one stuck receipt can make the field client keep resending a backlog over a weak connection.",
+    "ts": "2026-11-09T16:27:00",
+    "date": "2026-11-09",
+    "thread_id": "slack_digital-hq_2026-11-09T16:03:00"
+  },
+  {
+    "user": "Imani",
+    "text": "I\u2019d check one more case before we rely on the gap indicator. If the same stream and sequence arrive with a different receipt ID or payload, surface a conflict and preserve the accepted record. A gap can stay unresolved after a device reset, so the operator view should make clear which stream it belongs to.",
+    "ts": "2026-11-09T16:35:00",
+    "date": "2026-11-09",
+    "thread_id": "slack_digital-hq_2026-11-09T16:03:00"
+  },
+  {
+    "user": "Jules",
+    "text": "I\u2019ll prototype per-receipt acknowledgment after durable acceptance, with sequence scoped to the stream. I\u2019ll replay out-of-order delivery, a lost acknowledgment across restart, a queue reset, and a conflicting sequence. For each run I\u2019ll check the pending client queue and the operator timeline so we can see exactly what each side believes happened.",
+    "ts": "2026-11-09T16:42:00",
+    "date": "2026-11-09",
+    "thread_id": "slack_digital-hq_2026-11-09T16:03:00"
+  },
+  {
+    "user": "Bram",
+    "text": "I\u2019d like to walk through what happens when replay drops halfway through a batch. The platform may have accepted the last few readings even though the device never got the reply. If the device skips ahead, we can lose readings. If it starts the batch over, we can count some twice. Which side owns the resume point?",
+    "ts": "2026-11-09T16:41:00",
+    "date": "2026-11-09",
+    "thread_id": "slack_digital-hq_2026-11-09T16:41:00"
+  },
+  {
+    "user": "Bram",
+    "text": "My proposal is for the device to keep readings until the platform confirms the highest consecutive sequence it has durably accepted. After a timeout, the device resends from its last confirmed point. We\u2019ll need to check whether older firmware keeps the same reading IDs across a reboot. A reading that comes back with a new ID will look like a new sample.",
+    "ts": "2026-11-09T16:44:00",
+    "date": "2026-11-09",
+    "thread_id": "slack_digital-hq_2026-11-09T16:41:00"
+  },
+  {
+    "user": "Imani",
+    "text": "I can work with a platform-owned resume point if the acknowledgment comes after durable storage and retries with the same ID resolve to the same stored reading. If sequence 42 is missing and 43 arrives, the resume point stays at 41. Before we call the handoff ready, I want to see that behavior with a sequence gap and with a reply lost after storage.",
+    "ts": "2026-11-09T16:50:00",
+    "date": "2026-11-09",
+    "thread_id": "slack_digital-hq_2026-11-09T16:41:00"
+  },
+  {
+    "user": "Sora",
+    "text": "Give the crew three states they can act on: replaying, caught up, and needs attention. If the link drops, show how many readings are still queued on the device so the tech can tell whether to wait or escalate. Let\u2019s put an older unit on a weak link and reboot it mid-replay. The tech should be able to tell from the field client whether it picked back up.",
+    "ts": "2026-11-09T16:57:00",
+    "date": "2026-11-09",
+    "thread_id": "slack_digital-hq_2026-11-09T16:41:00"
+  },
+  {
+    "user": "Bram",
+    "text": "I\u2019ll check which firmware versions preserve reading IDs and the last confirmed point through a reboot. For the bench run, I\u2019ll capture what stayed queued, what got resent, and what landed on the platform. If a version can\u2019t preserve IDs, I\u2019ll flag it for assisted recovery so a tech knows when to intervene.",
+    "ts": "2026-11-09T16:58:00",
+    "date": "2026-11-09",
+    "thread_id": "slack_digital-hq_2026-11-09T16:41:00"
+  },
+  {
+    "user": "Imani",
+    "text": "Let\u2019s review the bench results by firmware version before enabling unattended replay. I\u2019ll verify that the acknowledgment follows durable storage, retries leave one stored record per reading, and the resume point stops at a gap. For the field client, \u2018caught up\u2019 should mean the platform has confirmed every reading in the replay batch. If a unit can\u2019t safely resume, it should show \u2018needs attention.\u2019",
+    "ts": "2026-11-09T17:05:00",
+    "date": "2026-11-09",
+    "thread_id": "slack_digital-hq_2026-11-09T16:41:00"
+  },
+  {
+    "user": "Inez",
+    "text": "Imani, can you confirm who\u2019s covering the next Support backup rotation and when the handoff takes effect? I need the coverage dates and the incoming backup\u2019s acknowledgment before I mark it confirmed.",
+    "ts": "2026-11-09T16:52:00",
+    "date": "2026-11-09",
+    "thread_id": "slack_digital-hq_2026-11-09T16:52:00"
+  },
+  {
+    "user": "Imani",
+    "text": "I can\u2019t confirm the rotation yet. Which coverage window are you tracking? Once we have the dates, I can check the handoff time and whether the incoming backup has accepted.",
+    "ts": "2026-11-09T16:55:00",
+    "date": "2026-11-09",
+    "thread_id": "slack_digital-hq_2026-11-09T16:52:00"
+  },
+  {
+    "user": "Inez",
+    "text": "The coverage window is still open on my side. Let\u2019s check in on Tuesday, November 10, to pin down the start and end dates, then verify the handoff time and the incoming backup\u2019s acknowledgment. I\u2019ll keep the rotation pending until we have those details.",
+    "ts": "2026-11-09T16:59:00",
+    "date": "2026-11-09",
+    "thread_id": "slack_digital-hq_2026-11-09T16:52:00"
+  },
+  {
+    "user": "Teo",
+    "text": "Quick Flint Pier wording check. Can I call a reading current if it\u2019s just arrived in the console? I\u2019m trying to get the preview guidance ready for the renewal conversation.",
+    "ts": "2026-11-09T16:52:00",
+    "date": "2026-11-09",
+    "thread_id": "slack_digital-hq_2026-11-09T16:52:00"
+  },
+  {
+    "user": "Imani",
+    "text": "Hold off on \u201ccurrent\u201d for now. I\u2019m still checking whether the console shows the age of the original device reading after replay. A reading can arrive just now and still be old. Product needs the original age to apply Flint Pier\u2019s freshness terms regardless of network uptime.",
+    "ts": "2026-11-09T16:55:00",
+    "date": "2026-11-09",
+    "thread_id": "slack_digital-hq_2026-11-09T16:52:00"
+  },
+  {
+    "user": "Teo",
+    "text": "Got it. I\u2019ll use \u201crecently received\u201d where we\u2019re talking about delivery and leave the freshness claim out of the preview draft. Can you ping me when you\u2019ve confirmed what the console shows?",
+    "ts": "2026-11-09T16:57:00",
+    "date": "2026-11-09",
+    "thread_id": "slack_digital-hq_2026-11-09T16:52:00"
+  },
+  {
+    "user": "Imani",
+    "text": "Yes. I\u2019ll finish the replay check and tell you whether Product can see the original reading age in the console. Until then, \u201crecently received\u201d works when we know the delivery time.",
+    "ts": "2026-11-09T17:01:00",
+    "date": "2026-11-09",
+    "thread_id": "slack_digital-hq_2026-11-09T16:52:00"
+  }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "user": "Ren",
+    "text": "I\u2019d like to review whether operators can use what they saw in the demo. At the point where the demo leaves them with a choice, can they explain what the display is telling them and choose the appropriate next action without a hint?",
+    "ts": "2026-11-06T17:30:00",
+    "date": "2026-11-06",
+    "thread_id": "slack_product_2026-11-06T17:30:00"
+  },
+  {
+    "user": "Ren",
+    "text": "I\u2019d pause at that point, ask each operator what they think is happening, then have them show what they\u2019d do. We can score the explanation and the action separately against criteria we agree on in advance, and record whether either answer needed a prompt. I\u2019d report the counts with the number of participants so a small group doesn\u2019t look more conclusive than it is.",
+    "ts": "2026-11-06T17:34:00",
+    "date": "2026-11-06",
+    "thread_id": "slack_product_2026-11-06T17:30:00"
+  },
+  {
+    "user": "Lian",
+    "text": "Can we agree what would make us revise the demo before the next session? I\u2019d treat an incorrect next action as a reason to review the demo immediately. If someone takes the right action but explains it poorly, I\u2019d first check whether our question was ambiguous. Ren, can you own the scoring and bring me a recommendation?",
+    "ts": "2026-11-06T17:36:00",
+    "date": "2026-11-06",
+    "thread_id": "slack_product_2026-11-06T17:30:00"
+  },
+  {
+    "user": "Ren",
+    "text": "Yes. I\u2019ll own the scoring and recommendation. I\u2019ll capture what the operator says and does before any follow-up, then ask what on the display led them to that choice. That gives us something concrete to review if the wording, the demo, or the interface may have contributed to a miss.",
+    "ts": "2026-11-06T17:37:00",
+    "date": "2026-11-06",
+    "thread_id": "slack_product_2026-11-06T17:30:00"
+  },
+  {
+    "user": "Lian",
+    "text": "Let\u2019s use the unprompted next action as the primary measure and the explanation to diagnose misses. Ren owns the assessment. I\u2019ll own the decision on demo changes and coordinate any interface follow-up if the observations point there.",
+    "ts": "2026-11-06T17:40:00",
+    "date": "2026-11-06",
+    "thread_id": "slack_product_2026-11-06T17:30:00"
+  }
+]

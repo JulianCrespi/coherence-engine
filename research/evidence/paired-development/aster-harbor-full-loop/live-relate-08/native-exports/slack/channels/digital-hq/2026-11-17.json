@@ -1,0 +1,107 @@
+[
+  {
+    "user": "Jules",
+    "text": "We need to decide what the field client can tell an operator about a receipt while it\u2019s offline. The client can check the signature against cached trust data, but it can\u2019t tell whether that data has changed since the last sync. What should the operator see when those local checks pass?",
+    "ts": "2026-11-17T15:45:00",
+    "date": "2026-11-17",
+    "thread_id": "slack_digital-hq_2026-11-17T15:45:00"
+  },
+  {
+    "user": "Jules",
+    "text": "I\u2019d keep three outcomes in the client. If the signature fails against a known key or the receipt belongs to a different job, show the specific failure. If we\u2019re missing the key or the cache is too old, show that the check couldn\u2019t finish. If everything passes locally, save the result with the cache version so we can reproduce the decision after reconnect.",
+    "ts": "2026-11-17T15:50:00",
+    "date": "2026-11-17",
+    "thread_id": "slack_digital-hq_2026-11-17T15:45:00"
+  },
+  {
+    "user": "Sora",
+    "text": "The crew needs to know whether they can move on. If the checks pass, show \u2018Receipt saved. Confirmation pending\u2019 once it\u2019s durably stored. If the client can\u2019t finish the check, keep the receipt and give the operator a next step. Asking them to scan it again won\u2019t help if we\u2019re waiting for a key.",
+    "ts": "2026-11-17T15:56:00",
+    "date": "2026-11-17",
+    "thread_id": "slack_digital-hq_2026-11-17T15:45:00"
+  },
+  {
+    "user": "Imani",
+    "text": "I\u2019m comfortable with \u2018confirmation pending.\u2019 I\u2019d reserve \u2018confirmed\u2019 for a server decision and record local checks separately in telemetry. Otherwise our acceptance rate can rise during an outage while the receipts that need review are still sitting on devices.",
+    "ts": "2026-11-17T15:59:00",
+    "date": "2026-11-17",
+    "thread_id": "slack_digital-hq_2026-11-17T15:45:00"
+  },
+  {
+    "user": "Jules",
+    "text": "I\u2019ll test a receipt signed with a key the device still trusts after the server revokes it. Offline, the receipt should stay pending. On reconnect, the server should return its decision, and retrying the upload should leave us with one receipt record. I\u2019ll also check what happens if the app restarts before it gets the reply.",
+    "ts": "2026-11-17T16:04:00",
+    "date": "2026-11-17",
+    "thread_id": "slack_digital-hq_2026-11-17T15:45:00"
+  },
+  {
+    "user": "Sora",
+    "text": "Add a case where the crew is offline past the cache limit. They should still be able to save the receipt and find it after restarting the app. When sync does come back, put any receipt that needs action in the job view. The person who scanned it may have handed off the job by then.",
+    "ts": "2026-11-17T16:09:00",
+    "date": "2026-11-17",
+    "thread_id": "slack_digital-hq_2026-11-17T15:45:00"
+  },
+  {
+    "user": "Imani",
+    "text": "Before we call this ready, I want to see that a saved receipt survives restart, reconnect retries converge on one server decision, and that decision reaches the job view. Let\u2019s also check that pending receipts and server rejections are visible as separate counts. We can set the cache age limit once we\u2019ve checked how long crews typically go between syncs.",
+    "ts": "2026-11-17T16:13:00",
+    "date": "2026-11-17",
+    "thread_id": "slack_digital-hq_2026-11-17T15:45:00"
+  },
+  {
+    "user": "Talia",
+    "text": "I\u2019d start by pulling paired timestamps for the same events. For each pair, what did the device record, and where did the source timestamp get assigned? If the source stamps an event on receipt, the difference can include time in transit as well as a clock offset.",
+    "ts": "2026-11-17T17:02:00",
+    "date": "2026-11-17",
+    "thread_id": "slack_digital-hq_2026-11-17T17:02:00"
+  },
+  {
+    "user": "Imani",
+    "text": "Let\u2019s trace both fields to where they\u2019re written before choosing one for event ordering. If the source assigns its timestamp after a queue or on retry, that changes what the comparison can tell us. I\u2019d keep both fields in the sample.",
+    "ts": "2026-11-17T17:07:00",
+    "date": "2026-11-17",
+    "thread_id": "slack_digital-hq_2026-11-17T17:02:00"
+  },
+  {
+    "user": "Ren",
+    "text": "I\u2019d match on event ID, convert both timestamps to UTC, and compute source time minus device time in milliseconds. I\u2019ll count unmatched events and duplicate IDs separately, then show the median and the 5th and 95th percentiles of the signed difference by device.",
+    "ts": "2026-11-17T17:08:00",
+    "date": "2026-11-17",
+    "thread_id": "slack_digital-hq_2026-11-17T17:02:00"
+  },
+  {
+    "user": "Talia",
+    "text": "Can we include a device that uploaded after reconnecting, if we have one? I\u2019d like to see the pairs in event sequence around the reconnect. A difference that grows across a queued batch would tell us where to look next.",
+    "ts": "2026-11-17T17:14:00",
+    "date": "2026-11-17",
+    "thread_id": "slack_digital-hq_2026-11-17T17:02:00"
+  },
+  {
+    "user": "Imani",
+    "text": "Yes. Let\u2019s verify the device sequence survives a reconnect and retain the raw timestamp values alongside the UTC conversion so we can check parsing and precision. For any pattern that looks like clock drift, I\u2019d want a clock-sync record or another independent time reference before attributing it to the device clock.",
+    "ts": "2026-11-17T17:17:00",
+    "date": "2026-11-17",
+    "thread_id": "slack_digital-hq_2026-11-17T17:02:00"
+  },
+  {
+    "user": "Ren",
+    "text": "I\u2019ll split the summary into steady connections and reconnect windows wherever connection state is available. For the reconnect sample, I\u2019ll show each pair in device sequence with the signed difference and any receive or retry markers we have. I\u2019ll include event and device counts for each group.",
+    "ts": "2026-11-17T17:21:00",
+    "date": "2026-11-17",
+    "thread_id": "slack_digital-hq_2026-11-17T17:02:00"
+  },
+  {
+    "user": "Talia",
+    "text": "Let\u2019s also flag pairs where source time runs backward in device sequence. I can trace a few of those alongside the largest gaps to see whether retries, delayed delivery, or a clock adjustment show up in the records.",
+    "ts": "2026-11-17T17:26:00",
+    "date": "2026-11-17",
+    "thread_id": "slack_digital-hq_2026-11-17T17:02:00"
+  },
+  {
+    "user": "Imani",
+    "text": "That gives us a way to review both uses. For event ordering, check which timestamp tracks device sequence through reconnects and clock adjustments. For delivery monitoring, confirm exactly where the source timestamp is written and use an independently validated clock reference before treating the timestamp difference as delay. Let\u2019s review the paired sample before changing either use.",
+    "ts": "2026-11-17T17:29:00",
+    "date": "2026-11-17",
+    "thread_id": "slack_digital-hq_2026-11-17T17:02:00"
+  }
+]

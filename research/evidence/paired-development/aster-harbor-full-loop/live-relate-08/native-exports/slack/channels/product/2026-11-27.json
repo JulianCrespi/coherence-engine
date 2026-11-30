@@ -1,0 +1,30 @@
+[
+  {
+    "user": "Ren",
+    "text": "Which timestamp starts the account freshness clock, and how old can it be before we call the account stale? I need both decisions to write a clause we can measure consistently.",
+    "ts": "2026-11-27T17:30:00",
+    "date": "2026-11-27",
+    "thread_id": "slack_product_2026-11-27T17:30:00"
+  },
+  {
+    "user": "Lian",
+    "text": "Who owns the call on which timestamp to use and where to set the cutoff? Ren, can you lay out what we can measure today so the owner can make that decision?",
+    "ts": "2026-11-27T17:32:00",
+    "date": "2026-11-27",
+    "thread_id": "slack_product_2026-11-27T17:30:00"
+  },
+  {
+    "user": "Sora",
+    "text": "What should the field team tell a customer if the last successful sync is outside the cutoff, or if we can\u2019t see a sync time at all? I can check what the client actually shows for both cases on Monday, Nov 30.",
+    "ts": "2026-11-27T17:34:00",
+    "date": "2026-11-27",
+    "thread_id": "slack_product_2026-11-27T17:30:00"
+  },
+  {
+    "user": "Ren",
+    "text": "Let\u2019s use the Nov 30 check to see whether the last successful sync is a timestamp we can rely on. I\u2019ll bring the candidate measurements. The timestamp, cutoff, decision owner, and wording for a missing timestamp are still open.",
+    "ts": "2026-11-27T17:37:00",
+    "date": "2026-11-27",
+    "thread_id": "slack_product_2026-11-27T17:30:00"
+  }
+]

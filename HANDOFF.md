@@ -33,7 +33,7 @@ declines, and 32 negative controls without model calls.
 - Run separate comparisons for graph retrieval and the Coherence Pass.
   Hold the other mechanism fixed in each comparison.
 
-The research workspace provides the active evaluator, CEO reader, local
-fixtures, and selected receipts. Earlier run bundles and the archive
-viewer still need portable packaging. Preserve their frozen inputs
-and original results when moving them.
+The public repository also contains the graph archive, viewer, design
+records, and documented run evidence. The CEO reader opens the bundled
+archive at the recorded cutoffs. [Documentation index](docs/README.md) ·
+[Archive and viewer](research/archive/README.md) · [Evidence index](research/evidence/README.md)

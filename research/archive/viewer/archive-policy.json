@@ -1,0 +1,1661 @@
+{
+  "format": "aster-archived-work-policy-v1",
+  "generation": "20261129T011504494908Z-bf225526",
+  "native_sha256": "5187685b576d598f29866f4de3a33492f2f4951c2e28a710464cfaeea00866a1",
+  "repairs_scope": "derived business operator read model",
+  "node_visibility": {
+    "record:confluence/retros/CONF-RETRO-001.md": {
+      "known_day": 9,
+      "recorded_at": "2026-11-12T15:15:00",
+      "status": "dated retrospectively from native event",
+      "witness": {
+        "source": "evaluator/events.json",
+        "selector": "/497",
+        "file_sha256": "1812d76fa2a60999a6bc036227bcb8cb2f4dd7a0f5957a966bc642286e49ee63"
+      }
+    },
+    "source:corpus/confluence/retros/CONF-RETRO-001.md": {
+      "known_day": 9,
+      "recorded_at": "2026-11-12T15:15:00",
+      "status": "dated retrospectively from native event",
+      "witness": {
+        "source": "evaluator/events.json",
+        "selector": "/497",
+        "file_sha256": "1812d76fa2a60999a6bc036227bcb8cb2f4dd7a0f5957a966bc642286e49ee63"
+      }
+    },
+    "source:corpus/confluence/retros/CONF-RETRO-001.md#L5": {
+      "known_day": 9,
+      "recorded_at": "2026-11-12T15:15:00",
+      "status": "dated retrospectively from native event",
+      "witness": {
+        "source": "evaluator/events.json",
+        "selector": "/497",
+        "file_sha256": "1812d76fa2a60999a6bc036227bcb8cb2f4dd7a0f5957a966bc642286e49ee63"
+      }
+    },
+    "observation:record:confluence/retros/CONF-RETRO-001.md:41e376cb59711308": {
+      "known_day": 9,
+      "recorded_at": "2026-11-12T15:15:00",
+      "status": "dated retrospectively from native event",
+      "witness": {
+        "source": "evaluator/events.json",
+        "selector": "/497",
+        "file_sha256": "1812d76fa2a60999a6bc036227bcb8cb2f4dd7a0f5957a966bc642286e49ee63"
+      }
+    },
+    "source:corpus/confluence/retros/CONF-RETRO-001.md#L10": {
+      "known_day": 9,
+      "recorded_at": "2026-11-12T15:15:00",
+      "status": "dated retrospectively from native event",
+      "witness": {
+        "source": "evaluator/events.json",
+        "selector": "/497",
+        "file_sha256": "1812d76fa2a60999a6bc036227bcb8cb2f4dd7a0f5957a966bc642286e49ee63"
+      }
+    },
+    "observation:record:confluence/retros/CONF-RETRO-001.md:a2cacae1cd147143": {
+      "known_day": 9,
+      "recorded_at": "2026-11-12T15:15:00",
+      "status": "dated retrospectively from native event",
+      "witness": {
+        "source": "evaluator/events.json",
+        "selector": "/497",
+        "file_sha256": "1812d76fa2a60999a6bc036227bcb8cb2f4dd7a0f5957a966bc642286e49ee63"
+      }
+    },
+    "source:corpus/confluence/retros/CONF-RETRO-001.md#L16": {
+      "known_day": 9,
+      "recorded_at": "2026-11-12T15:15:00",
+      "status": "dated retrospectively from native event",
+      "witness": {
+        "source": "evaluator/events.json",
+        "selector": "/497",
+        "file_sha256": "1812d76fa2a60999a6bc036227bcb8cb2f4dd7a0f5957a966bc642286e49ee63"
+      }
+    },
+    "observation:record:confluence/retros/CONF-RETRO-001.md:b7767e5facae390f": {
+      "known_day": 9,
+      "recorded_at": "2026-11-12T15:15:00",
+      "status": "dated retrospectively from native event",
+      "witness": {
+        "source": "evaluator/events.json",
+        "selector": "/497",
+        "file_sha256": "1812d76fa2a60999a6bc036227bcb8cb2f4dd7a0f5957a966bc642286e49ee63"
+      }
+    },
+    "record:confluence/retros/CONF-RETRO-002.md": {
+      "known_day": 19,
+      "recorded_at": "2026-11-26T14:45:00",
+      "status": "dated retrospectively from native event",
+      "witness": {
+        "source": "evaluator/events.json",
+        "selector": "/1089",
+        "file_sha256": "1812d76fa2a60999a6bc036227bcb8cb2f4dd7a0f5957a966bc642286e49ee63"
+      }
+    },
+    "source:corpus/confluence/retros/CONF-RETRO-002.md": {
+      "known_day": 19,
+      "recorded_at": "2026-11-26T14:45:00",
+      "status": "dated retrospectively from native event",
+      "witness": {
+        "source": "evaluator/events.json",
+        "selector": "/1089",
+        "file_sha256": "1812d76fa2a60999a6bc036227bcb8cb2f4dd7a0f5957a966bc642286e49ee63"
+      }
+    },
+    "source:corpus/confluence/retros/CONF-RETRO-002.md#L5": {
+      "known_day": 19,
+      "recorded_at": "2026-11-26T14:45:00",
+      "status": "dated retrospectively from native event",
+      "witness": {
+        "source": "evaluator/events.json",
+        "selector": "/1089",
+        "file_sha256": "1812d76fa2a60999a6bc036227bcb8cb2f4dd7a0f5957a966bc642286e49ee63"
+      }
+    },
+    "observation:record:confluence/retros/CONF-RETRO-002.md:d4d06b9495a972f1": {
+      "known_day": 19,
+      "recorded_at": "2026-11-26T14:45:00",
+      "status": "dated retrospectively from native event",
+      "witness": {
+        "source": "evaluator/events.json",
+        "selector": "/1089",
+        "file_sha256": "1812d76fa2a60999a6bc036227bcb8cb2f4dd7a0f5957a966bc642286e49ee63"
+      }
+    },
+    "source:corpus/confluence/retros/CONF-RETRO-002.md#L11": {
+      "known_day": 19,
+      "recorded_at": "2026-11-26T14:45:00",
+      "status": "dated retrospectively from native event",
+      "witness": {
+        "source": "evaluator/events.json",
+        "selector": "/1089",
+        "file_sha256": "1812d76fa2a60999a6bc036227bcb8cb2f4dd7a0f5957a966bc642286e49ee63"
+      }
+    },
+    "observation:record:confluence/retros/CONF-RETRO-002.md:d3ac63d82aef6f87": {
+      "known_day": 19,
+      "recorded_at": "2026-11-26T14:45:00",
+      "status": "dated retrospectively from native event",
+      "witness": {
+        "source": "evaluator/events.json",
+        "selector": "/1089",
+        "file_sha256": "1812d76fa2a60999a6bc036227bcb8cb2f4dd7a0f5957a966bc642286e49ee63"
+      }
+    },
+    "source:corpus/confluence/retros/CONF-RETRO-002.md#L17": {
+      "known_day": 19,
+      "recorded_at": "2026-11-26T14:45:00",
+      "status": "dated retrospectively from native event",
+      "witness": {
+        "source": "evaluator/events.json",
+        "selector": "/1089",
+        "file_sha256": "1812d76fa2a60999a6bc036227bcb8cb2f4dd7a0f5957a966bc642286e49ee63"
+      }
+    },
+    "observation:record:confluence/retros/CONF-RETRO-002.md:5b8a18887e9bd843": {
+      "known_day": 19,
+      "recorded_at": "2026-11-26T14:45:00",
+      "status": "dated retrospectively from native event",
+      "witness": {
+        "source": "evaluator/events.json",
+        "selector": "/1089",
+        "file_sha256": "1812d76fa2a60999a6bc036227bcb8cb2f4dd7a0f5957a966bc642286e49ee63"
+      }
+    },
+    "event:EVT-20-pr_review-466": {
+      "known_day": 21,
+      "recorded_at": "2026-11-30T11:04:57.383915",
+      "status": "schedule attribution with later record time",
+      "witness": {
+        "source": "evaluator/events.json",
+        "selector": "/1179",
+        "file_sha256": "1812d76fa2a60999a6bc036227bcb8cb2f4dd7a0f5957a966bc642286e49ee63"
+      }
+    },
+    "source:corpus/jira/SALES-108.json#/description": {
+      "known_day": 21,
+      "recorded_at": null,
+      "status": "terminal body with no field-level historical witness",
+      "witness": {
+        "source": "corpus/jira/SALES-108.json",
+        "selector": "/description",
+        "file_sha256": "fe065113c7e04aeb24af4e851660c3734db9a760fc039d58b60348e8ade3384b"
+      }
+    },
+    "observation:record:jira/SALES-108.json:000036d5b6094177": {
+      "known_day": 21,
+      "recorded_at": null,
+      "status": "terminal body with no field-level historical witness",
+      "witness": {
+        "source": "corpus/jira/SALES-108.json",
+        "selector": "/description",
+        "file_sha256": "fe065113c7e04aeb24af4e851660c3734db9a760fc039d58b60348e8ade3384b"
+      }
+    }
+  },
+  "business_links": [
+    {
+      "source": "record:jira/ENG-125.json",
+      "target": "record:jira/ENG-124.json",
+      "kind": "PROPOSES_VERIFYING",
+      "day": 17,
+      "meaning": "Imani has open work to attach a paired replay receipt. This records the assigned test.",
+      "support": [
+        {
+          "source": "corpus/jira/ENG-125.json",
+          "selector": "/title",
+          "file_sha256": "818692fe1dec9f77d621dc8d03a98daffe806076743deaa923f8205e67cb6b4c",
+          "literal": "Replay a buffered Tideglass reading through HarborQueue and attach the timestamp mapping, freshness, and telemetry receipt to ENG-124"
+        }
+      ],
+      "authority": "witnessed source statement or open work"
+    },
+    {
+      "source": "record:jira/PROD-116.json",
+      "target": "record:salesforce/accounts/ACC-FLINTPIERTERMINAL.json",
+      "kind": "PROPOSES_PUBLISHING_ROUTE_FOR",
+      "day": 20,
+      "meaning": "Lian has open work to publish the accepted Flint Pier route.",
+      "support": [
+        {
+          "source": "corpus/jira/PROD-116.json",
+          "selector": "/title",
+          "file_sha256": "08a278f0b7df2236c628ac3e76cdaa313088bc68d9faf8a2d6c604dccd2fb98c",
+          "literal": "Confirm the Flint Pier freshness escalation owner and record the agreed route on the pilot acceptance page"
+        }
+      ],
+      "authority": "witnessed source statement or open work"
+    },
+    {
+      "source": "person:Jules",
+      "target": "record:salesforce/accounts/ACC-FLINTPIERTERMINAL.json",
+      "kind": "ACCEPTED_SUPPORT_ESCALATION_FOR",
+      "day": 19,
+      "meaning": "Jules accepted Support-to-resolution freshness escalation responsibility in the meeting.",
+      "support": [
+        {
+          "source": "corpus/zoom/2026-11-26/zoom_2026-11-26_187708b0.md",
+          "selector": "L18–L20",
+          "file_sha256": "f2fe1e23e341c3fa4921ad3c9c6cc75a577f5f67398b78b3870cc3a90c77aeec",
+          "literal": "Yeah, I'll own it."
+        },
+        {
+          "source": "corpus/zoom/2026-11-26/zoom_2026-11-26_187708b0.md",
+          "selector": "L26",
+          "file_sha256": "f2fe1e23e341c3fa4921ad3c9c6cc75a577f5f67398b78b3870cc3a90c77aeec",
+          "literal": "Jules owns Flint Pier freshness escalations from Support through resolution"
+        }
+      ],
+      "authority": "witnessed source statement or open work"
+    },
+    {
+      "source": "person:Imani",
+      "target": "record:salesforce/accounts/ACC-FLINTPIERTERMINAL.json",
+      "kind": "ACCEPTED_MAPPING_AND_TERMS_CHECK_FOR",
+      "day": 19,
+      "meaning": "Imani took the timestamp mapping and renewal wording checks. Signed terms stay open.",
+      "support": [
+        {
+          "source": "corpus/zoom/2026-11-26/zoom_2026-11-26_187708b0.md",
+          "selector": "L24",
+          "file_sha256": "f2fe1e23e341c3fa4921ad3c9c6cc75a577f5f67398b78b3870cc3a90c77aeec",
+          "literal": "I'll verify the Flint Pier timestamp mapping"
+        },
+        {
+          "source": "corpus/zoom/2026-11-26/zoom_2026-11-26_187708b0.md",
+          "selector": "L26",
+          "file_sha256": "f2fe1e23e341c3fa4921ad3c9c6cc75a577f5f67398b78b3870cc3a90c77aeec",
+          "literal": "Imani owns the timestamp and renewal clause checks"
+        }
+      ],
+      "authority": "witnessed source statement or open work"
+    },
+    {
+      "source": "person:Inez",
+      "target": "record:salesforce/accounts/ACC-FLINTPIERTERMINAL.json",
+      "kind": "ACCEPTED_TEMPORARY_OPERATOR_COVERAGE_FOR",
+      "day": 20,
+      "meaning": "Temporary operator escalation coverage while effective handoff and freshness evidence are pending.",
+      "support": [
+        {
+          "source": "corpus/slack/channels/dm_inez_talia/2026-11-27.json",
+          "selector": "/2/text",
+          "file_sha256": "2a532da57010759706ceb9368fa25a735458ee1cb7e7e05a6bba38f5ea753c83",
+          "literal": "I’ll coordinate Flint Pier operator escalations starting today, Day 20, until the Day 10 freshness check is complete and the incoming owner’s effective date is confirmed. I’ll record the temporary coverage in Confluence alongside the outgoing owner, incoming owner, and effective date. The check stays pending, and we’ll add the contract revision and replay IDs once the revision is confirmed."
+        },
+        {
+          "source": "corpus/slack/channels/dm_inez_talia/2026-11-27.json",
+          "selector": "/3/text",
+          "file_sha256": "2a532da57010759706ceb9368fa25a735458ee1cb7e7e05a6bba38f5ea753c83",
+          "literal": "Thanks, Inez. I’ll route Flint Pier operator escalations to you starting Day 20. If an alert comes in before the freshness check is complete, which contract revision should support use to assess it?"
+        }
+      ],
+      "authority": "witnessed source statement or open work"
+    },
+    {
+      "source": "record:jira/DES-100.json",
+      "target": "person:Miro",
+      "kind": "RECORDED_ASSIGNEE_AT_FINAL_EXPORT",
+      "day": 21,
+      "meaning": "Miro is the assignee recorded in the final DES-100 snapshot. This is a final-export record.",
+      "authority": "recorded final-export assignment only",
+      "support": [
+        {
+          "source": "corpus/jira/DES-100.json",
+          "selector": "/assignee",
+          "file_sha256": "ee311cfa7da8885eb609e3737b3d41cac7edfbd4fe077f46691031aed433703e",
+          "literal": "Miro"
+        }
+      ]
+    },
+    {
+      "source": "record:jira/DES-101.json",
+      "target": "person:Miro",
+      "kind": "RECORDED_ASSIGNEE_AT_FINAL_EXPORT",
+      "day": 21,
+      "meaning": "Miro is the assignee recorded in the final DES-101 snapshot. This is a final-export record.",
+      "authority": "recorded final-export assignment only",
+      "support": [
+        {
+          "source": "corpus/jira/DES-101.json",
+          "selector": "/assignee",
+          "file_sha256": "17b083fa789113b18bd45357f8c8a499c7bf666b62e747627bd9847a38319a96",
+          "literal": "Miro"
+        }
+      ]
+    },
+    {
+      "source": "record:jira/DES-102.json",
+      "target": "person:Miro",
+      "kind": "RECORDED_ASSIGNEE_AT_FINAL_EXPORT",
+      "day": 21,
+      "meaning": "Miro is the assignee recorded in the final DES-102 snapshot. This is a final-export record.",
+      "authority": "recorded final-export assignment only",
+      "support": [
+        {
+          "source": "corpus/jira/DES-102.json",
+          "selector": "/assignee",
+          "file_sha256": "def291f4c61f6cf493ed055bd180299d7337cc7442edbe4fde52895baef92c28",
+          "literal": "Miro"
+        }
+      ]
+    },
+    {
+      "source": "record:jira/DES-103.json",
+      "target": "person:Miro",
+      "kind": "RECORDED_ASSIGNEE_AT_FINAL_EXPORT",
+      "day": 21,
+      "meaning": "Miro is the assignee recorded in the final DES-103 snapshot. This is a final-export record.",
+      "authority": "recorded final-export assignment only",
+      "support": [
+        {
+          "source": "corpus/jira/DES-103.json",
+          "selector": "/assignee",
+          "file_sha256": "f2b64967f9107ea19880b1545255ad5bcd7b22b618f99346d5991efd95a1d90a",
+          "literal": "Miro"
+        }
+      ]
+    },
+    {
+      "source": "record:jira/DES-104.json",
+      "target": "person:Miro",
+      "kind": "RECORDED_ASSIGNEE_AT_FINAL_EXPORT",
+      "day": 21,
+      "meaning": "Miro is the assignee recorded in the final DES-104 snapshot. This is a final-export record.",
+      "authority": "recorded final-export assignment only",
+      "support": [
+        {
+          "source": "corpus/jira/DES-104.json",
+          "selector": "/assignee",
+          "file_sha256": "ee9010586c6b766ec68f4be5d963a5b035f5e173dcfce2e016df2f2c54757e3a",
+          "literal": "Miro"
+        }
+      ]
+    },
+    {
+      "source": "record:jira/DES-105.json",
+      "target": "person:Miro",
+      "kind": "RECORDED_ASSIGNEE_AT_FINAL_EXPORT",
+      "day": 21,
+      "meaning": "Miro is the assignee recorded in the final DES-105 snapshot. This is a final-export record.",
+      "authority": "recorded final-export assignment only",
+      "support": [
+        {
+          "source": "corpus/jira/DES-105.json",
+          "selector": "/assignee",
+          "file_sha256": "ef617ac875080f84d79381abab58d95201578ad1a588613feaea0fb4cfd2604d",
+          "literal": "Miro"
+        }
+      ]
+    },
+    {
+      "source": "record:jira/DES-106.json",
+      "target": "person:Miro",
+      "kind": "RECORDED_ASSIGNEE_AT_FINAL_EXPORT",
+      "day": 21,
+      "meaning": "Miro is the assignee recorded in the final DES-106 snapshot. This is a final-export record.",
+      "authority": "recorded final-export assignment only",
+      "support": [
+        {
+          "source": "corpus/jira/DES-106.json",
+          "selector": "/assignee",
+          "file_sha256": "a1719ce46d5c6a7a39fcfe8bd50b332da9a6e442bc730b184435d9f26e73646d",
+          "literal": "Miro"
+        }
+      ]
+    },
+    {
+      "source": "record:jira/DES-107.json",
+      "target": "person:Miro",
+      "kind": "RECORDED_ASSIGNEE_AT_FINAL_EXPORT",
+      "day": 21,
+      "meaning": "Miro is the assignee recorded in the final DES-107 snapshot. This is a final-export record.",
+      "authority": "recorded final-export assignment only",
+      "support": [
+        {
+          "source": "corpus/jira/DES-107.json",
+          "selector": "/assignee",
+          "file_sha256": "d4fe35780b9f03cbe991f93f3204d54303fbc70e5107e870ecc8456a62c0fcd5",
+          "literal": "Miro"
+        }
+      ]
+    },
+    {
+      "source": "record:jira/DES-108.json",
+      "target": "person:Miro",
+      "kind": "RECORDED_ASSIGNEE_AT_FINAL_EXPORT",
+      "day": 21,
+      "meaning": "Miro is the assignee recorded in the final DES-108 snapshot. This is a final-export record.",
+      "authority": "recorded final-export assignment only",
+      "support": [
+        {
+          "source": "corpus/jira/DES-108.json",
+          "selector": "/assignee",
+          "file_sha256": "72d02142ce5a7ffd1d96f9744a1895bca776910adc8e3dea343785d6dcc0cd72",
+          "literal": "Miro"
+        }
+      ]
+    },
+    {
+      "source": "record:jira/DES-109.json",
+      "target": "person:Miro",
+      "kind": "RECORDED_ASSIGNEE_AT_FINAL_EXPORT",
+      "day": 21,
+      "meaning": "Miro is the assignee recorded in the final DES-109 snapshot. This is a final-export record.",
+      "authority": "recorded final-export assignment only",
+      "support": [
+        {
+          "source": "corpus/jira/DES-109.json",
+          "selector": "/assignee",
+          "file_sha256": "2a63f99d6a5ed59bfa66ee213ac8eae76a8804a6f65c248eb5bf3d3d95a3111a",
+          "literal": "Miro"
+        }
+      ]
+    },
+    {
+      "source": "record:jira/ENG-100.json",
+      "target": "person:Imani",
+      "kind": "RECORDED_ASSIGNEE_AT_FINAL_EXPORT",
+      "day": 21,
+      "meaning": "Imani is the assignee recorded in the final ENG-100 snapshot. This is a final-export record.",
+      "authority": "recorded final-export assignment only",
+      "support": [
+        {
+          "source": "corpus/jira/ENG-100.json",
+          "selector": "/assignee",
+          "file_sha256": "6ce35409e6404db8cc66dc59f972206e130b4563ee0db00b4ca7fdfa9c7151b4",
+          "literal": "Imani"
+        }
+      ]
+    },
+    {
+      "source": "record:jira/ENG-101.json",
+      "target": "person:Jules",
+      "kind": "RECORDED_ASSIGNEE_AT_FINAL_EXPORT",
+      "day": 21,
+      "meaning": "Jules is the assignee recorded in the final ENG-101 snapshot. This is a final-export record.",
+      "authority": "recorded final-export assignment only",
+      "support": [
+        {
+          "source": "corpus/jira/ENG-101.json",
+          "selector": "/assignee",
+          "file_sha256": "4b38a9b378fb7fc5c0e2efdbbb8c071fb40bcb689ab1e9ff8609920cf0a6a5e6",
+          "literal": "Jules"
+        }
+      ]
+    },
+    {
+      "source": "record:jira/ENG-102.json",
+      "target": "person:Jules",
+      "kind": "RECORDED_ASSIGNEE_AT_FINAL_EXPORT",
+      "day": 21,
+      "meaning": "Jules is the assignee recorded in the final ENG-102 snapshot. This is a final-export record.",
+      "authority": "recorded final-export assignment only",
+      "support": [
+        {
+          "source": "corpus/jira/ENG-102.json",
+          "selector": "/assignee",
+          "file_sha256": "b91df54e9d817687c1ca458b783418d2a2cbbb150af51ca22696f19fc1536436",
+          "literal": "Jules"
+        }
+      ]
+    },
+    {
+      "source": "record:jira/ENG-103.json",
+      "target": "person:Sora",
+      "kind": "RECORDED_ASSIGNEE_AT_FINAL_EXPORT",
+      "day": 21,
+      "meaning": "Sora is the assignee recorded in the final ENG-103 snapshot. This is a final-export record.",
+      "authority": "recorded final-export assignment only",
+      "support": [
+        {
+          "source": "corpus/jira/ENG-103.json",
+          "selector": "/assignee",
+          "file_sha256": "fc49c49716e91a6aa46c152d7cf23f05b60042b729e4de8bb95860f6156be5ad",
+          "literal": "Sora"
+        }
+      ]
+    },
+    {
+      "source": "record:jira/ENG-106.json",
+      "target": "person:Imani",
+      "kind": "RECORDED_ASSIGNEE_AT_FINAL_EXPORT",
+      "day": 21,
+      "meaning": "Imani is the assignee recorded in the final ENG-106 snapshot. This is a final-export record.",
+      "authority": "recorded final-export assignment only",
+      "support": [
+        {
+          "source": "corpus/jira/ENG-106.json",
+          "selector": "/assignee",
+          "file_sha256": "db8e1038ffac4702458b667092c62c549e892f711aa3605f35221f2d8c01ffd3",
+          "literal": "Imani"
+        }
+      ]
+    },
+    {
+      "source": "record:jira/ENG-107.json",
+      "target": "person:Imani",
+      "kind": "RECORDED_ASSIGNEE_AT_FINAL_EXPORT",
+      "day": 21,
+      "meaning": "Imani is the assignee recorded in the final ENG-107 snapshot. This is a final-export record.",
+      "authority": "recorded final-export assignment only",
+      "support": [
+        {
+          "source": "corpus/jira/ENG-107.json",
+          "selector": "/assignee",
+          "file_sha256": "a92844ec2cdfbe380591538ba5688d2df40b3b6779b14628b6fbb40bd5a1c066",
+          "literal": "Imani"
+        }
+      ]
+    },
+    {
+      "source": "record:jira/ENG-111.json",
+      "target": "person:Imani",
+      "kind": "RECORDED_ASSIGNEE_AT_FINAL_EXPORT",
+      "day": 21,
+      "meaning": "Imani is the assignee recorded in the final ENG-111 snapshot. This is a final-export record.",
+      "authority": "recorded final-export assignment only",
+      "support": [
+        {
+          "source": "corpus/jira/ENG-111.json",
+          "selector": "/assignee",
+          "file_sha256": "6f5235cb232cba294a7d500c04dd1c3bc7817fc203e6a01b696d0e301644e4e1",
+          "literal": "Imani"
+        }
+      ]
+    },
+    {
+      "source": "record:jira/ENG-112.json",
+      "target": "person:Imani",
+      "kind": "RECORDED_ASSIGNEE_AT_FINAL_EXPORT",
+      "day": 21,
+      "meaning": "Imani is the assignee recorded in the final ENG-112 snapshot. This is a final-export record.",
+      "authority": "recorded final-export assignment only",
+      "support": [
+        {
+          "source": "corpus/jira/ENG-112.json",
+          "selector": "/assignee",
+          "file_sha256": "fd4f793a10b30f1a3a0455eefe7496661454e65a51995203d836c52e423df234",
+          "literal": "Imani"
+        }
+      ]
+    },
+    {
+      "source": "record:jira/ENG-113.json",
+      "target": "person:Talia",
+      "kind": "RECORDED_ASSIGNEE_AT_FINAL_EXPORT",
+      "day": 21,
+      "meaning": "Talia is the assignee recorded in the final ENG-113 snapshot. This is a final-export record.",
+      "authority": "recorded final-export assignment only",
+      "support": [
+        {
+          "source": "corpus/jira/ENG-113.json",
+          "selector": "/assignee",
+          "file_sha256": "3915aefe302b76d0e240ab7073f6ce54953466f28046f317f19171d9e621cf81",
+          "literal": "Talia"
+        }
+      ]
+    },
+    {
+      "source": "record:jira/ENG-114.json",
+      "target": "person:Sora",
+      "kind": "RECORDED_ASSIGNEE_AT_FINAL_EXPORT",
+      "day": 21,
+      "meaning": "Sora is the assignee recorded in the final ENG-114 snapshot. This is a final-export record.",
+      "authority": "recorded final-export assignment only",
+      "support": [
+        {
+          "source": "corpus/jira/ENG-114.json",
+          "selector": "/assignee",
+          "file_sha256": "a0e0eacddce5ff8bfa2ea8150aca2d0fb507b02be1bc26ba5325e8fff634db31",
+          "literal": "Sora"
+        }
+      ]
+    },
+    {
+      "source": "record:jira/ENG-115.json",
+      "target": "person:Sora",
+      "kind": "RECORDED_ASSIGNEE_AT_FINAL_EXPORT",
+      "day": 21,
+      "meaning": "Sora is the assignee recorded in the final ENG-115 snapshot. This is a final-export record.",
+      "authority": "recorded final-export assignment only",
+      "support": [
+        {
+          "source": "corpus/jira/ENG-115.json",
+          "selector": "/assignee",
+          "file_sha256": "255a75494adc60d109b12f6e5c078f45751ad578e9e39a0630ac882c0cb99cc2",
+          "literal": "Sora"
+        }
+      ]
+    },
+    {
+      "source": "record:jira/ENG-116.json",
+      "target": "person:Jules",
+      "kind": "RECORDED_ASSIGNEE_AT_FINAL_EXPORT",
+      "day": 21,
+      "meaning": "Jules is the assignee recorded in the final ENG-116 snapshot. This is a final-export record.",
+      "authority": "recorded final-export assignment only",
+      "support": [
+        {
+          "source": "corpus/jira/ENG-116.json",
+          "selector": "/assignee",
+          "file_sha256": "ece169a011887e1b712eb473ec5899dea20ff4930138b6b9b64023f066a8633e",
+          "literal": "Jules"
+        }
+      ]
+    },
+    {
+      "source": "record:jira/ENG-118.json",
+      "target": "person:Sora",
+      "kind": "RECORDED_ASSIGNEE_AT_FINAL_EXPORT",
+      "day": 21,
+      "meaning": "Sora is the assignee recorded in the final ENG-118 snapshot. This is a final-export record.",
+      "authority": "recorded final-export assignment only",
+      "support": [
+        {
+          "source": "corpus/jira/ENG-118.json",
+          "selector": "/assignee",
+          "file_sha256": "34beec263ee8ffabe78ebd5fc520f11e9c84ea21214aa45c65068d7325865163",
+          "literal": "Sora"
+        }
+      ]
+    },
+    {
+      "source": "record:jira/ENG-119.json",
+      "target": "person:Jules",
+      "kind": "RECORDED_ASSIGNEE_AT_FINAL_EXPORT",
+      "day": 21,
+      "meaning": "Jules is the assignee recorded in the final ENG-119 snapshot. This is a final-export record.",
+      "authority": "recorded final-export assignment only",
+      "support": [
+        {
+          "source": "corpus/jira/ENG-119.json",
+          "selector": "/assignee",
+          "file_sha256": "542b7abdd23463345914a181fc6a03a251a423cddc47ca3b19f683f1facc082d",
+          "literal": "Jules"
+        }
+      ]
+    },
+    {
+      "source": "record:jira/ENG-120.json",
+      "target": "person:Imani",
+      "kind": "RECORDED_ASSIGNEE_AT_FINAL_EXPORT",
+      "day": 21,
+      "meaning": "Imani is the assignee recorded in the final ENG-120 snapshot. This is a final-export record.",
+      "authority": "recorded final-export assignment only",
+      "support": [
+        {
+          "source": "corpus/jira/ENG-120.json",
+          "selector": "/assignee",
+          "file_sha256": "00fc2cf07f6d7b645d24aa53eba460548ab56eee540b31d09020cfb0b69033cd",
+          "literal": "Imani"
+        }
+      ]
+    },
+    {
+      "source": "record:jira/ENG-121.json",
+      "target": "person:Jules",
+      "kind": "RECORDED_ASSIGNEE_AT_FINAL_EXPORT",
+      "day": 21,
+      "meaning": "Jules is the assignee recorded in the final ENG-121 snapshot. This is a final-export record.",
+      "authority": "recorded final-export assignment only",
+      "support": [
+        {
+          "source": "corpus/jira/ENG-121.json",
+          "selector": "/assignee",
+          "file_sha256": "bad5105c672a892b293a0cdd32f572f4b9bc244ef4250ac2d125b5001de8c512",
+          "literal": "Jules"
+        }
+      ]
+    },
+    {
+      "source": "record:jira/ENG-122.json",
+      "target": "person:Jules",
+      "kind": "RECORDED_ASSIGNEE_AT_FINAL_EXPORT",
+      "day": 21,
+      "meaning": "Jules is the assignee recorded in the final ENG-122 snapshot. This is a final-export record.",
+      "authority": "recorded final-export assignment only",
+      "support": [
+        {
+          "source": "corpus/jira/ENG-122.json",
+          "selector": "/assignee",
+          "file_sha256": "2edf84bd8cf8cdf84b939d7d0d6c031160bb80c1e816696d9dead9534fd7e73f",
+          "literal": "Jules"
+        }
+      ]
+    },
+    {
+      "source": "record:jira/ENG-123.json",
+      "target": "person:Jules",
+      "kind": "RECORDED_ASSIGNEE_AT_FINAL_EXPORT",
+      "day": 21,
+      "meaning": "Jules is the assignee recorded in the final ENG-123 snapshot. This is a final-export record.",
+      "authority": "recorded final-export assignment only",
+      "support": [
+        {
+          "source": "corpus/jira/ENG-123.json",
+          "selector": "/assignee",
+          "file_sha256": "f90eaa32bc1210a3122783f08606c04d72438130b29f172a90bc86133f96f578",
+          "literal": "Jules"
+        }
+      ]
+    },
+    {
+      "source": "record:jira/ENG-126.json",
+      "target": "person:Jules",
+      "kind": "RECORDED_ASSIGNEE_AT_FINAL_EXPORT",
+      "day": 21,
+      "meaning": "Jules is the assignee recorded in the final ENG-126 snapshot. This is a final-export record.",
+      "authority": "recorded final-export assignment only",
+      "support": [
+        {
+          "source": "corpus/jira/ENG-126.json",
+          "selector": "/assignee",
+          "file_sha256": "e016b81799b7e67fb37f2eaa56868265f49cc696f03adc49986218c5f2787c42",
+          "literal": "Jules"
+        }
+      ]
+    },
+    {
+      "source": "record:jira/ENG-127.json",
+      "target": "person:Imani",
+      "kind": "RECORDED_ASSIGNEE_AT_FINAL_EXPORT",
+      "day": 21,
+      "meaning": "Imani is the assignee recorded in the final ENG-127 snapshot. This is a final-export record.",
+      "authority": "recorded final-export assignment only",
+      "support": [
+        {
+          "source": "corpus/jira/ENG-127.json",
+          "selector": "/assignee",
+          "file_sha256": "1f8482d43cfcb89bd4944f3864a76a68589d05ec89a349ba517afd10517e2912",
+          "literal": "Imani"
+        }
+      ]
+    },
+    {
+      "source": "record:jira/ENG-128.json",
+      "target": "person:Imani",
+      "kind": "RECORDED_ASSIGNEE_AT_FINAL_EXPORT",
+      "day": 21,
+      "meaning": "Imani is the assignee recorded in the final ENG-128 snapshot. This is a final-export record.",
+      "authority": "recorded final-export assignment only",
+      "support": [
+        {
+          "source": "corpus/jira/ENG-128.json",
+          "selector": "/assignee",
+          "file_sha256": "314aedef9c0ee5bcfcf35a391e1fe89d4ece8bc9efff764b786252a71feb2343",
+          "literal": "Imani"
+        }
+      ]
+    },
+    {
+      "source": "record:jira/ENG-129.json",
+      "target": "person:Imani",
+      "kind": "RECORDED_ASSIGNEE_AT_FINAL_EXPORT",
+      "day": 21,
+      "meaning": "Imani is the assignee recorded in the final ENG-129 snapshot. This is a final-export record.",
+      "authority": "recorded final-export assignment only",
+      "support": [
+        {
+          "source": "corpus/jira/ENG-129.json",
+          "selector": "/assignee",
+          "file_sha256": "8864a3e97ee7f4e0fa882a2681df05403cef46b76bb8b02c9a0f70ba701db533",
+          "literal": "Imani"
+        }
+      ]
+    },
+    {
+      "source": "record:jira/ENG-130.json",
+      "target": "person:Imani",
+      "kind": "RECORDED_ASSIGNEE_AT_FINAL_EXPORT",
+      "day": 21,
+      "meaning": "Imani is the assignee recorded in the final ENG-130 snapshot. This is a final-export record.",
+      "authority": "recorded final-export assignment only",
+      "support": [
+        {
+          "source": "corpus/jira/ENG-130.json",
+          "selector": "/assignee",
+          "file_sha256": "70de2c4abf10e51af42bf1a7a9fb83183d755a58a4d8351bf17dc1cedfa97b9d",
+          "literal": "Imani"
+        }
+      ]
+    },
+    {
+      "source": "record:jira/HR-100.json",
+      "target": "person:Inez",
+      "kind": "RECORDED_ASSIGNEE_AT_FINAL_EXPORT",
+      "day": 21,
+      "meaning": "Inez is the assignee recorded in the final HR-100 snapshot. This is a final-export record.",
+      "authority": "recorded final-export assignment only",
+      "support": [
+        {
+          "source": "corpus/jira/HR-100.json",
+          "selector": "/assignee",
+          "file_sha256": "c4466257f3bf59cdf91ea4e6ed2e24abbfd84c4bdd34206dfe41337992d83328",
+          "literal": "Inez"
+        }
+      ]
+    },
+    {
+      "source": "record:jira/HR-101.json",
+      "target": "person:Inez",
+      "kind": "RECORDED_ASSIGNEE_AT_FINAL_EXPORT",
+      "day": 21,
+      "meaning": "Inez is the assignee recorded in the final HR-101 snapshot. This is a final-export record.",
+      "authority": "recorded final-export assignment only",
+      "support": [
+        {
+          "source": "corpus/jira/HR-101.json",
+          "selector": "/assignee",
+          "file_sha256": "4660aec793e60b537d7d7c3de3c5cd7da33d299b7b4fb1579bea3f31aa6c16d1",
+          "literal": "Inez"
+        }
+      ]
+    },
+    {
+      "source": "record:jira/HR-102.json",
+      "target": "person:Inez",
+      "kind": "RECORDED_ASSIGNEE_AT_FINAL_EXPORT",
+      "day": 21,
+      "meaning": "Inez is the assignee recorded in the final HR-102 snapshot. This is a final-export record.",
+      "authority": "recorded final-export assignment only",
+      "support": [
+        {
+          "source": "corpus/jira/HR-102.json",
+          "selector": "/assignee",
+          "file_sha256": "10589aeeeffee3013374e7cfb854d8257b9ac7c06e0666fcf49f9c0ff3e49feb",
+          "literal": "Inez"
+        }
+      ]
+    },
+    {
+      "source": "record:jira/HR-103.json",
+      "target": "person:Inez",
+      "kind": "RECORDED_ASSIGNEE_AT_FINAL_EXPORT",
+      "day": 21,
+      "meaning": "Inez is the assignee recorded in the final HR-103 snapshot. This is a final-export record.",
+      "authority": "recorded final-export assignment only",
+      "support": [
+        {
+          "source": "corpus/jira/HR-103.json",
+          "selector": "/assignee",
+          "file_sha256": "d4d97a4f54bdfa675f385212454df96cd57bd3989c8de4fedb38b22b09092e5c",
+          "literal": "Inez"
+        }
+      ]
+    },
+    {
+      "source": "record:jira/HR-104.json",
+      "target": "person:Inez",
+      "kind": "RECORDED_ASSIGNEE_AT_FINAL_EXPORT",
+      "day": 21,
+      "meaning": "Inez is the assignee recorded in the final HR-104 snapshot. This is a final-export record.",
+      "authority": "recorded final-export assignment only",
+      "support": [
+        {
+          "source": "corpus/jira/HR-104.json",
+          "selector": "/assignee",
+          "file_sha256": "85521302745a655ff976398e61ca44c019bfb86f87551a902727f4db0f89e888",
+          "literal": "Inez"
+        }
+      ]
+    },
+    {
+      "source": "record:jira/ORG-100.json",
+      "target": "person:Jules",
+      "kind": "RECORDED_ASSIGNEE_AT_FINAL_EXPORT",
+      "day": 21,
+      "meaning": "Jules is the assignee recorded in the final ORG-100 snapshot. This is a final-export record.",
+      "authority": "recorded final-export assignment only",
+      "support": [
+        {
+          "source": "corpus/jira/ORG-100.json",
+          "selector": "/assignee",
+          "file_sha256": "d7582e878659d70244498196c6919d887d39f8e2aeebf375ba07f0c8321778f8",
+          "literal": "Jules"
+        }
+      ]
+    },
+    {
+      "source": "record:jira/ORG-101.json",
+      "target": "person:Jules",
+      "kind": "RECORDED_ASSIGNEE_AT_FINAL_EXPORT",
+      "day": 21,
+      "meaning": "Jules is the assignee recorded in the final ORG-101 snapshot. This is a final-export record.",
+      "authority": "recorded final-export assignment only",
+      "support": [
+        {
+          "source": "corpus/jira/ORG-101.json",
+          "selector": "/assignee",
+          "file_sha256": "1963789bb9577f534066f968a93131f7b2beee0e8385e54ca1bb31e2bd824946",
+          "literal": "Jules"
+        }
+      ]
+    },
+    {
+      "source": "record:jira/ORG-102.json",
+      "target": "person:Imani",
+      "kind": "RECORDED_ASSIGNEE_AT_FINAL_EXPORT",
+      "day": 21,
+      "meaning": "Imani is the assignee recorded in the final ORG-102 snapshot. This is a final-export record.",
+      "authority": "recorded final-export assignment only",
+      "support": [
+        {
+          "source": "corpus/jira/ORG-102.json",
+          "selector": "/assignee",
+          "file_sha256": "29156ae3bf420b520170b91cf55abbc23045a1807a20294c32853e6d70f55ba2",
+          "literal": "Imani"
+        }
+      ]
+    },
+    {
+      "source": "record:jira/ORG-103.json",
+      "target": "person:Imani",
+      "kind": "RECORDED_ASSIGNEE_AT_FINAL_EXPORT",
+      "day": 21,
+      "meaning": "Imani is the assignee recorded in the final ORG-103 snapshot. This is a final-export record.",
+      "authority": "recorded final-export assignment only",
+      "support": [
+        {
+          "source": "corpus/jira/ORG-103.json",
+          "selector": "/assignee",
+          "file_sha256": "4d587d518b08f6df0cc711f19b912e89f1e929380f800e9deb230a007d39190c",
+          "literal": "Imani"
+        }
+      ]
+    },
+    {
+      "source": "record:jira/ORG-104.json",
+      "target": "person:Talia",
+      "kind": "RECORDED_ASSIGNEE_AT_FINAL_EXPORT",
+      "day": 21,
+      "meaning": "Talia is the assignee recorded in the final ORG-104 snapshot. This is a final-export record.",
+      "authority": "recorded final-export assignment only",
+      "support": [
+        {
+          "source": "corpus/jira/ORG-104.json",
+          "selector": "/assignee",
+          "file_sha256": "acd96bc1934c9392f415e5b306bf3bb7dab566d5d7707e1bc2bdfacfc49f6e3b",
+          "literal": "Talia"
+        }
+      ]
+    },
+    {
+      "source": "record:jira/ORG-105.json",
+      "target": "person:Imani",
+      "kind": "RECORDED_ASSIGNEE_AT_FINAL_EXPORT",
+      "day": 21,
+      "meaning": "Imani is the assignee recorded in the final ORG-105 snapshot. This is a final-export record.",
+      "authority": "recorded final-export assignment only",
+      "support": [
+        {
+          "source": "corpus/jira/ORG-105.json",
+          "selector": "/assignee",
+          "file_sha256": "c595cab885731021187e9d2ef297a6edfeae250c5dc501a33477c91f71e1b2eb",
+          "literal": "Imani"
+        }
+      ]
+    },
+    {
+      "source": "record:jira/ORG-106.json",
+      "target": "person:Imani",
+      "kind": "RECORDED_ASSIGNEE_AT_FINAL_EXPORT",
+      "day": 21,
+      "meaning": "Imani is the assignee recorded in the final ORG-106 snapshot. This is a final-export record.",
+      "authority": "recorded final-export assignment only",
+      "support": [
+        {
+          "source": "corpus/jira/ORG-106.json",
+          "selector": "/assignee",
+          "file_sha256": "80beb44152a192850e1ea4ec2666f59eb7e15ecd7e38c12673482cba6bc4e422",
+          "literal": "Imani"
+        }
+      ]
+    },
+    {
+      "source": "record:jira/ORG-107.json",
+      "target": "person:Imani",
+      "kind": "RECORDED_ASSIGNEE_AT_FINAL_EXPORT",
+      "day": 21,
+      "meaning": "Imani is the assignee recorded in the final ORG-107 snapshot. This is a final-export record.",
+      "authority": "recorded final-export assignment only",
+      "support": [
+        {
+          "source": "corpus/jira/ORG-107.json",
+          "selector": "/assignee",
+          "file_sha256": "f5bb42ab9540b4f3eeb72d3fee332f4b79533c2006b1bd0945ac657066b40e3c",
+          "literal": "Imani"
+        }
+      ]
+    },
+    {
+      "source": "record:jira/PROD-100.json",
+      "target": "person:Ren",
+      "kind": "RECORDED_ASSIGNEE_AT_FINAL_EXPORT",
+      "day": 21,
+      "meaning": "Ren is the assignee recorded in the final PROD-100 snapshot. This is a final-export record.",
+      "authority": "recorded final-export assignment only",
+      "support": [
+        {
+          "source": "corpus/jira/PROD-100.json",
+          "selector": "/assignee",
+          "file_sha256": "6051ca0385578e0f681288d0692e5a5554cd7bfbc65d960269521fe8b27ae21e",
+          "literal": "Ren"
+        }
+      ]
+    },
+    {
+      "source": "record:jira/PROD-101.json",
+      "target": "person:Lian",
+      "kind": "RECORDED_ASSIGNEE_AT_FINAL_EXPORT",
+      "day": 21,
+      "meaning": "Lian is the assignee recorded in the final PROD-101 snapshot. This is a final-export record.",
+      "authority": "recorded final-export assignment only",
+      "support": [
+        {
+          "source": "corpus/jira/PROD-101.json",
+          "selector": "/assignee",
+          "file_sha256": "c7f1bf7b862a9af28941bbfd3ac26e7797e6efefd6a5342329bc14599a20ef58",
+          "literal": "Lian"
+        }
+      ]
+    },
+    {
+      "source": "record:jira/PROD-102.json",
+      "target": "person:Ren",
+      "kind": "RECORDED_ASSIGNEE_AT_FINAL_EXPORT",
+      "day": 21,
+      "meaning": "Ren is the assignee recorded in the final PROD-102 snapshot. This is a final-export record.",
+      "authority": "recorded final-export assignment only",
+      "support": [
+        {
+          "source": "corpus/jira/PROD-102.json",
+          "selector": "/assignee",
+          "file_sha256": "4bd6a1f4981f741fd9ee60e18ba5bac0380130ecbad60338b86b8c3fa8205eac",
+          "literal": "Ren"
+        }
+      ]
+    },
+    {
+      "source": "record:jira/PROD-103.json",
+      "target": "person:Lian",
+      "kind": "RECORDED_ASSIGNEE_AT_FINAL_EXPORT",
+      "day": 21,
+      "meaning": "Lian is the assignee recorded in the final PROD-103 snapshot. This is a final-export record.",
+      "authority": "recorded final-export assignment only",
+      "support": [
+        {
+          "source": "corpus/jira/PROD-103.json",
+          "selector": "/assignee",
+          "file_sha256": "a6c3ea503f00bf5f45d2c2b0c2b5739ceb2d97376e732c0f0c4a46a37c9e7e53",
+          "literal": "Lian"
+        }
+      ]
+    },
+    {
+      "source": "record:jira/PROD-105.json",
+      "target": "person:Lian",
+      "kind": "RECORDED_ASSIGNEE_AT_FINAL_EXPORT",
+      "day": 21,
+      "meaning": "Lian is the assignee recorded in the final PROD-105 snapshot. This is a final-export record.",
+      "authority": "recorded final-export assignment only",
+      "support": [
+        {
+          "source": "corpus/jira/PROD-105.json",
+          "selector": "/assignee",
+          "file_sha256": "ca25ac7f4eb8c756ef6ba96212ce1eddd12276ca42d30d7d91ace8a062f6bfd9",
+          "literal": "Lian"
+        }
+      ]
+    },
+    {
+      "source": "record:jira/PROD-106.json",
+      "target": "person:Lian",
+      "kind": "RECORDED_ASSIGNEE_AT_FINAL_EXPORT",
+      "day": 21,
+      "meaning": "Lian is the assignee recorded in the final PROD-106 snapshot. This is a final-export record.",
+      "authority": "recorded final-export assignment only",
+      "support": [
+        {
+          "source": "corpus/jira/PROD-106.json",
+          "selector": "/assignee",
+          "file_sha256": "f57556b9ad206548df2afecff9b10b694bf9701edff6656261f9284b7a465c92",
+          "literal": "Lian"
+        }
+      ]
+    },
+    {
+      "source": "record:jira/PROD-107.json",
+      "target": "person:Ren",
+      "kind": "RECORDED_ASSIGNEE_AT_FINAL_EXPORT",
+      "day": 21,
+      "meaning": "Ren is the assignee recorded in the final PROD-107 snapshot. This is a final-export record.",
+      "authority": "recorded final-export assignment only",
+      "support": [
+        {
+          "source": "corpus/jira/PROD-107.json",
+          "selector": "/assignee",
+          "file_sha256": "dc39541b3cb990b2e1a8460c9c633d5d43985d64a18bc985a165f70f66efdade",
+          "literal": "Ren"
+        }
+      ]
+    },
+    {
+      "source": "record:jira/PROD-108.json",
+      "target": "person:Lian",
+      "kind": "RECORDED_ASSIGNEE_AT_FINAL_EXPORT",
+      "day": 21,
+      "meaning": "Lian is the assignee recorded in the final PROD-108 snapshot. This is a final-export record.",
+      "authority": "recorded final-export assignment only",
+      "support": [
+        {
+          "source": "corpus/jira/PROD-108.json",
+          "selector": "/assignee",
+          "file_sha256": "877ad85e4c50e82955e1819b1dfa0de6daba4b97998f6bdf4df3ea485bd289e5",
+          "literal": "Lian"
+        }
+      ]
+    },
+    {
+      "source": "record:jira/PROD-109.json",
+      "target": "person:Lian",
+      "kind": "RECORDED_ASSIGNEE_AT_FINAL_EXPORT",
+      "day": 21,
+      "meaning": "Lian is the assignee recorded in the final PROD-109 snapshot. This is a final-export record.",
+      "authority": "recorded final-export assignment only",
+      "support": [
+        {
+          "source": "corpus/jira/PROD-109.json",
+          "selector": "/assignee",
+          "file_sha256": "bf990d184384ac6c730731543b5c7ca2938ae6cdfad33c69a520a2057d9354e2",
+          "literal": "Lian"
+        }
+      ]
+    },
+    {
+      "source": "record:jira/PROD-110.json",
+      "target": "person:Ren",
+      "kind": "RECORDED_ASSIGNEE_AT_FINAL_EXPORT",
+      "day": 21,
+      "meaning": "Ren is the assignee recorded in the final PROD-110 snapshot. This is a final-export record.",
+      "authority": "recorded final-export assignment only",
+      "support": [
+        {
+          "source": "corpus/jira/PROD-110.json",
+          "selector": "/assignee",
+          "file_sha256": "1dc2b554a22f0835f8a66a6789414c60de94e12c288719e524548538f6c5b9ad",
+          "literal": "Ren"
+        }
+      ]
+    },
+    {
+      "source": "record:jira/PROD-111.json",
+      "target": "person:Lian",
+      "kind": "RECORDED_ASSIGNEE_AT_FINAL_EXPORT",
+      "day": 21,
+      "meaning": "Lian is the assignee recorded in the final PROD-111 snapshot. This is a final-export record.",
+      "authority": "recorded final-export assignment only",
+      "support": [
+        {
+          "source": "corpus/jira/PROD-111.json",
+          "selector": "/assignee",
+          "file_sha256": "b6a2febf02d4545813214778d1c8b2375a4731fad2a07f641f995a47443d9f7d",
+          "literal": "Lian"
+        }
+      ]
+    },
+    {
+      "source": "record:jira/PROD-112.json",
+      "target": "person:Ren",
+      "kind": "RECORDED_ASSIGNEE_AT_FINAL_EXPORT",
+      "day": 21,
+      "meaning": "Ren is the assignee recorded in the final PROD-112 snapshot. This is a final-export record.",
+      "authority": "recorded final-export assignment only",
+      "support": [
+        {
+          "source": "corpus/jira/PROD-112.json",
+          "selector": "/assignee",
+          "file_sha256": "e7780c34100780604df3c1f2fefda95934c2d373bd43528c5471cd64e133ecae",
+          "literal": "Ren"
+        }
+      ]
+    },
+    {
+      "source": "record:jira/PROD-113.json",
+      "target": "person:Lian",
+      "kind": "RECORDED_ASSIGNEE_AT_FINAL_EXPORT",
+      "day": 21,
+      "meaning": "Lian is the assignee recorded in the final PROD-113 snapshot. This is a final-export record.",
+      "authority": "recorded final-export assignment only",
+      "support": [
+        {
+          "source": "corpus/jira/PROD-113.json",
+          "selector": "/assignee",
+          "file_sha256": "25b96c8e49ed9b6d1f70f962f4d764affbe8c930f3ed626264e233fa7c9084f8",
+          "literal": "Lian"
+        }
+      ]
+    },
+    {
+      "source": "record:jira/PROD-114.json",
+      "target": "person:Lian",
+      "kind": "RECORDED_ASSIGNEE_AT_FINAL_EXPORT",
+      "day": 21,
+      "meaning": "Lian is the assignee recorded in the final PROD-114 snapshot. This is a final-export record.",
+      "authority": "recorded final-export assignment only",
+      "support": [
+        {
+          "source": "corpus/jira/PROD-114.json",
+          "selector": "/assignee",
+          "file_sha256": "1d23d4d41a20d346f6bfbf9c04def9fd08a30b9a98e473146e347094eaec71d3",
+          "literal": "Lian"
+        }
+      ]
+    },
+    {
+      "source": "record:jira/PROD-115.json",
+      "target": "person:Lian",
+      "kind": "RECORDED_ASSIGNEE_AT_FINAL_EXPORT",
+      "day": 21,
+      "meaning": "Lian is the assignee recorded in the final PROD-115 snapshot. This is a final-export record.",
+      "authority": "recorded final-export assignment only",
+      "support": [
+        {
+          "source": "corpus/jira/PROD-115.json",
+          "selector": "/assignee",
+          "file_sha256": "f712dcce21fe90612491a12c280804aa50edc06e40dde9048777e93f58f42b29",
+          "literal": "Lian"
+        }
+      ]
+    },
+    {
+      "source": "record:jira/PROD-117.json",
+      "target": "person:Ren",
+      "kind": "RECORDED_ASSIGNEE_AT_FINAL_EXPORT",
+      "day": 21,
+      "meaning": "Ren is the assignee recorded in the final PROD-117 snapshot. This is a final-export record.",
+      "authority": "recorded final-export assignment only",
+      "support": [
+        {
+          "source": "corpus/jira/PROD-117.json",
+          "selector": "/assignee",
+          "file_sha256": "ed89e3fd396adb52abd2913bf386316b54eefed6c894ec4dd1c5617c79b73e9c",
+          "literal": "Ren"
+        }
+      ]
+    },
+    {
+      "source": "record:jira/QA-100.json",
+      "target": "person:Mina",
+      "kind": "RECORDED_ASSIGNEE_AT_FINAL_EXPORT",
+      "day": 21,
+      "meaning": "Mina is the assignee recorded in the final QA-100 snapshot. This is a final-export record.",
+      "authority": "recorded final-export assignment only",
+      "support": [
+        {
+          "source": "corpus/jira/QA-100.json",
+          "selector": "/assignee",
+          "file_sha256": "5dd11be3b0a45a06d63236db5b7deed2e7f17791b6d8d7b3ec97c92beac6e6f2",
+          "literal": "Mina"
+        }
+      ]
+    },
+    {
+      "source": "record:jira/QA-101.json",
+      "target": "person:Mina",
+      "kind": "RECORDED_ASSIGNEE_AT_FINAL_EXPORT",
+      "day": 21,
+      "meaning": "Mina is the assignee recorded in the final QA-101 snapshot. This is a final-export record.",
+      "authority": "recorded final-export assignment only",
+      "support": [
+        {
+          "source": "corpus/jira/QA-101.json",
+          "selector": "/assignee",
+          "file_sha256": "66777938b85d45e0f73c718546f70b06944374d437cda824068c51b1f6d64f8a",
+          "literal": "Mina"
+        }
+      ]
+    },
+    {
+      "source": "record:jira/QA-102.json",
+      "target": "person:Mina",
+      "kind": "RECORDED_ASSIGNEE_AT_FINAL_EXPORT",
+      "day": 21,
+      "meaning": "Mina is the assignee recorded in the final QA-102 snapshot. This is a final-export record.",
+      "authority": "recorded final-export assignment only",
+      "support": [
+        {
+          "source": "corpus/jira/QA-102.json",
+          "selector": "/assignee",
+          "file_sha256": "0f231c8a32207ed262fbd5dc4d24ab520638476c40abaabf356af2199eb8de9f",
+          "literal": "Mina"
+        }
+      ]
+    },
+    {
+      "source": "record:jira/QA-103.json",
+      "target": "person:Mina",
+      "kind": "RECORDED_ASSIGNEE_AT_FINAL_EXPORT",
+      "day": 21,
+      "meaning": "Mina is the assignee recorded in the final QA-103 snapshot. This is a final-export record.",
+      "authority": "recorded final-export assignment only",
+      "support": [
+        {
+          "source": "corpus/jira/QA-103.json",
+          "selector": "/assignee",
+          "file_sha256": "19854b2baced8f74a49f58ea8583c60229ef229162a2d9e62c9b8b44e1f40d1c",
+          "literal": "Mina"
+        }
+      ]
+    },
+    {
+      "source": "record:jira/QA-104.json",
+      "target": "person:Mina",
+      "kind": "RECORDED_ASSIGNEE_AT_FINAL_EXPORT",
+      "day": 21,
+      "meaning": "Mina is the assignee recorded in the final QA-104 snapshot. This is a final-export record.",
+      "authority": "recorded final-export assignment only",
+      "support": [
+        {
+          "source": "corpus/jira/QA-104.json",
+          "selector": "/assignee",
+          "file_sha256": "18a3422bd70e8ef8c9b6001806ff403bda9de44490d4aaede44d3b7bc5de0029",
+          "literal": "Mina"
+        }
+      ]
+    },
+    {
+      "source": "record:jira/QA-105.json",
+      "target": "person:Mina",
+      "kind": "RECORDED_ASSIGNEE_AT_FINAL_EXPORT",
+      "day": 21,
+      "meaning": "Mina is the assignee recorded in the final QA-105 snapshot. This is a final-export record.",
+      "authority": "recorded final-export assignment only",
+      "support": [
+        {
+          "source": "corpus/jira/QA-105.json",
+          "selector": "/assignee",
+          "file_sha256": "d6bf3456b3876a0c2d4701a6854db22413bc191812e9d6e3dc2a57cf5c2aa081",
+          "literal": "Mina"
+        }
+      ]
+    },
+    {
+      "source": "record:jira/QA-106.json",
+      "target": "person:Mina",
+      "kind": "RECORDED_ASSIGNEE_AT_FINAL_EXPORT",
+      "day": 21,
+      "meaning": "Mina is the assignee recorded in the final QA-106 snapshot. This is a final-export record.",
+      "authority": "recorded final-export assignment only",
+      "support": [
+        {
+          "source": "corpus/jira/QA-106.json",
+          "selector": "/assignee",
+          "file_sha256": "60675d8758d418bab144ae46caa426bdfe3d161ba40c14a3cf512879cb1a0324",
+          "literal": "Mina"
+        }
+      ]
+    },
+    {
+      "source": "record:jira/SALES-100.json",
+      "target": "person:Teo",
+      "kind": "RECORDED_ASSIGNEE_AT_FINAL_EXPORT",
+      "day": 21,
+      "meaning": "Teo is the assignee recorded in the final SALES-100 snapshot. This is a final-export record.",
+      "authority": "recorded final-export assignment only",
+      "support": [
+        {
+          "source": "corpus/jira/SALES-100.json",
+          "selector": "/assignee",
+          "file_sha256": "2971b2ceaf9dfcec502909c225c78c0af75800538b4f8cf32fa519d9c89a3b7a",
+          "literal": "Teo"
+        }
+      ]
+    },
+    {
+      "source": "record:jira/SALES-101.json",
+      "target": "person:Ava",
+      "kind": "RECORDED_ASSIGNEE_AT_FINAL_EXPORT",
+      "day": 21,
+      "meaning": "Ava is the assignee recorded in the final SALES-101 snapshot. This is a final-export record.",
+      "authority": "recorded final-export assignment only",
+      "support": [
+        {
+          "source": "corpus/jira/SALES-101.json",
+          "selector": "/assignee",
+          "file_sha256": "8a8d2d8586f43553b6b8abb3e7b3440fa959fb0c7b0e61ca4aed4cc1990a5ff2",
+          "literal": "Ava"
+        }
+      ]
+    },
+    {
+      "source": "record:jira/SALES-102.json",
+      "target": "person:Ava",
+      "kind": "RECORDED_ASSIGNEE_AT_FINAL_EXPORT",
+      "day": 21,
+      "meaning": "Ava is the assignee recorded in the final SALES-102 snapshot. This is a final-export record.",
+      "authority": "recorded final-export assignment only",
+      "support": [
+        {
+          "source": "corpus/jira/SALES-102.json",
+          "selector": "/assignee",
+          "file_sha256": "2523080a24e6da35d953a00da7b2fcc17c0dc45256a791e815ad252ad57ee625",
+          "literal": "Ava"
+        }
+      ]
+    },
+    {
+      "source": "record:jira/SALES-103.json",
+      "target": "person:Ava",
+      "kind": "RECORDED_ASSIGNEE_AT_FINAL_EXPORT",
+      "day": 21,
+      "meaning": "Ava is the assignee recorded in the final SALES-103 snapshot. This is a final-export record.",
+      "authority": "recorded final-export assignment only",
+      "support": [
+        {
+          "source": "corpus/jira/SALES-103.json",
+          "selector": "/assignee",
+          "file_sha256": "0ba193d3a073689533afd0e2012371d574dae8f2ca04660749c85c9d16feb1b5",
+          "literal": "Ava"
+        }
+      ]
+    },
+    {
+      "source": "record:jira/SALES-104.json",
+      "target": "person:Teo",
+      "kind": "RECORDED_ASSIGNEE_AT_FINAL_EXPORT",
+      "day": 21,
+      "meaning": "Teo is the assignee recorded in the final SALES-104 snapshot. This is a final-export record.",
+      "authority": "recorded final-export assignment only",
+      "support": [
+        {
+          "source": "corpus/jira/SALES-104.json",
+          "selector": "/assignee",
+          "file_sha256": "3468e71fd3dd898f37f0416c9a060d28f5710431bc3fe102fe1a5c4482397790",
+          "literal": "Teo"
+        }
+      ]
+    },
+    {
+      "source": "record:jira/SALES-105.json",
+      "target": "person:Teo",
+      "kind": "RECORDED_ASSIGNEE_AT_FINAL_EXPORT",
+      "day": 21,
+      "meaning": "Teo is the assignee recorded in the final SALES-105 snapshot. This is a final-export record.",
+      "authority": "recorded final-export assignment only",
+      "support": [
+        {
+          "source": "corpus/jira/SALES-105.json",
+          "selector": "/assignee",
+          "file_sha256": "be33d171421c710290e5e34b0c059b955dad2ef7b475448ce7282db17e39d3b3",
+          "literal": "Teo"
+        }
+      ]
+    },
+    {
+      "source": "record:jira/SALES-106.json",
+      "target": "person:Teo",
+      "kind": "RECORDED_ASSIGNEE_AT_FINAL_EXPORT",
+      "day": 21,
+      "meaning": "Teo is the assignee recorded in the final SALES-106 snapshot. This is a final-export record.",
+      "authority": "recorded final-export assignment only",
+      "support": [
+        {
+          "source": "corpus/jira/SALES-106.json",
+          "selector": "/assignee",
+          "file_sha256": "46f02b44395696e49d2ced53522ec82006d0de2bda6b0218edfba1bbe1e906d8",
+          "literal": "Teo"
+        }
+      ]
+    },
+    {
+      "source": "record:jira/SALES-107.json",
+      "target": "person:Teo",
+      "kind": "RECORDED_ASSIGNEE_AT_FINAL_EXPORT",
+      "day": 21,
+      "meaning": "Teo is the assignee recorded in the final SALES-107 snapshot. This is a final-export record.",
+      "authority": "recorded final-export assignment only",
+      "support": [
+        {
+          "source": "corpus/jira/SALES-107.json",
+          "selector": "/assignee",
+          "file_sha256": "b0b358b45def153096d5684f48d9f1a913eddcd218a6f5bb2f3bf01f990355a2",
+          "literal": "Teo"
+        }
+      ]
+    },
+    {
+      "source": "record:jira/SALES-109.json",
+      "target": "person:Teo",
+      "kind": "RECORDED_ASSIGNEE_AT_FINAL_EXPORT",
+      "day": 21,
+      "meaning": "Teo is the assignee recorded in the final SALES-109 snapshot. This is a final-export record.",
+      "authority": "recorded final-export assignment only",
+      "support": [
+        {
+          "source": "corpus/jira/SALES-109.json",
+          "selector": "/assignee",
+          "file_sha256": "b3c56d60815ad9ff7f426cbbf1ab91d51efb2f19f81c130ed69dcf4a64ecf546",
+          "literal": "Teo"
+        }
+      ]
+    },
+    {
+      "source": "record:jira/SALES-110.json",
+      "target": "person:Teo",
+      "kind": "RECORDED_ASSIGNEE_AT_FINAL_EXPORT",
+      "day": 21,
+      "meaning": "Teo is the assignee recorded in the final SALES-110 snapshot. This is a final-export record.",
+      "authority": "recorded final-export assignment only",
+      "support": [
+        {
+          "source": "corpus/jira/SALES-110.json",
+          "selector": "/assignee",
+          "file_sha256": "7b350e6af619d1dd340cc9577ceb3dc218f65b661536d35231831427fc8b3894",
+          "literal": "Teo"
+        }
+      ]
+    },
+    {
+      "source": "record:jira/SALES-111.json",
+      "target": "person:Teo",
+      "kind": "RECORDED_ASSIGNEE_AT_FINAL_EXPORT",
+      "day": 21,
+      "meaning": "Teo is the assignee recorded in the final SALES-111 snapshot. This is a final-export record.",
+      "authority": "recorded final-export assignment only",
+      "support": [
+        {
+          "source": "corpus/jira/SALES-111.json",
+          "selector": "/assignee",
+          "file_sha256": "b1d1c2711ea3419312e4dfd7e232fd8189fffef91f64fd8a15f1a97f27b774aa",
+          "literal": "Teo"
+        }
+      ]
+    },
+    {
+      "source": "record:jira/SALES-112.json",
+      "target": "person:Teo",
+      "kind": "RECORDED_ASSIGNEE_AT_FINAL_EXPORT",
+      "day": 21,
+      "meaning": "Teo is the assignee recorded in the final SALES-112 snapshot. This is a final-export record.",
+      "authority": "recorded final-export assignment only",
+      "support": [
+        {
+          "source": "corpus/jira/SALES-112.json",
+          "selector": "/assignee",
+          "file_sha256": "02fd1946119b999ff02ba215a4732498377e87b5431ce23d7d8226cd4db6cb15",
+          "literal": "Teo"
+        }
+      ]
+    }
+  ],
+  "guard_example_early_refs": [
+    {
+      "kind": "REFERS_TO_RECORD",
+      "target": "record:git/prs/PR-104.json",
+      "day": 17
+    },
+    {
+      "kind": "REFERS_TO_RECORD",
+      "target": "record:git/prs/PR-103.json",
+      "day": 17
+    }
+  ],
+  "work_types": [
+    "ActionReceipt",
+    "CRMAccount",
+    "CRMOpportunity",
+    "CRMTouchpoint",
+    "Commitment",
+    "ConfluencePage",
+    "DatabaseEmailRecord",
+    "Decision",
+    "DecisionEvent",
+    "Department",
+    "Email",
+    "ExternalParty",
+    "Handoff",
+    "IncidentEvent",
+    "JiraIssue",
+    "KnowledgeGap",
+    "LearningCandidate",
+    "Meeting",
+    "Organization",
+    "Person",
+    "Propagation",
+    "PullRequest",
+    "Pulse",
+    "StaffingEvent",
+    "Transcript"
+  ],
+  "work_links": [
+    "ATTESTED_BY",
+    "AUTHORED",
+    "CLAIMED_BY",
+    "DECLARED_RECURRENCE_OF",
+    "FLAGS_FOR_REVIEW",
+    "HAS_EFFECT_RECEIPT",
+    "HAS_EXPORTED_REPRESENTATION",
+    "HAS_RECORDED_WITNESS",
+    "LISTED_AS_ACTOR",
+    "LISTED_AS_ATTENDEE",
+    "MEMBER_OF",
+    "MENTIONS_ACCOUNT",
+    "MOTIVATES_CANDIDATE",
+    "NAMED_AS_RECIPIENT",
+    "REFERENCES_ARTIFACT",
+    "REFERENCES_PRIOR_POSTMORTEM",
+    "REFERS_TO_RECORD",
+    "REPORTED_FOLLOW_UP_BY",
+    "ROUTED_AS",
+    "ROUTED_TO",
+    "SENT",
+    "TARGETS_RECORD",
+    "TRANSCRIBED_AS",
+    "TRANSFERRED_FROM",
+    "TRANSFERRED_TO"
+  ],
+  "snapshot_assignee_links": 81
+}

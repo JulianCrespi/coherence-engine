@@ -1,0 +1,17 @@
+{
+  "error": null,
+  "model": "gpt-6.2-sol",
+  "output_text": "{\"collision\":null}",
+  "reasoning_effort": "low",
+  "response_id": "01a22404-ab94-75a3-9cf6-a85a288f0bec",
+  "seconds": 3.993,
+  "session_id": "arm-baseline-04:day-1:call-9",
+  "status": "completed",
+  "usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 9856,
+    "input_tokens": 17184,
+    "output_tokens": 9,
+    "reasoning_output_tokens": 0
+  }
+}

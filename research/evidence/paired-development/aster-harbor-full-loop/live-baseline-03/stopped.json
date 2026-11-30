@@ -1,0 +1,7 @@
+{
+  "arm": "baseline",
+  "error_type": "RunAborted",
+  "manifest_sha256": "1d4f46fdf746fa5fdf2f1efdaada8e76fbda12b96d783fae293e1d53767ccd0b",
+  "reason": "normal_day.py:3425: Synthetic conversation changed participants or required turn order",
+  "status": "invalid"
+}

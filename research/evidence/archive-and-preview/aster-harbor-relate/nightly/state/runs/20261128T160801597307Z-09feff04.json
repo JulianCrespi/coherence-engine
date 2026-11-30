@@ -1,0 +1,76 @@
+{
+  "finished_at": "2026-11-28T16:08:01.874441+00:00",
+  "fix": [],
+  "maintenance_slot": "2026-11-27",
+  "pitstop": {
+    "after": {
+      "checks": {
+        "active_generation": {
+          "generation": "20261128T155850120956Z-df1fd136",
+          "native_sha256": "0aeffa76fd82e9b8c43575907bd26af2fd557382edbbfe3546498723065477ff",
+          "patch_sha256": "ec6078632f517bacb26b526d5c18e98bb8745c8cc2913d205cc254a7adc324bc",
+          "state": "PASS"
+        },
+        "launchd": {
+          "last_exit_code": 0,
+          "state": "PASS"
+        },
+        "operator_viewer": {
+          "day_cutoff_probe": "verified",
+          "generation": "20261128T155850120956Z-df1fd136",
+          "state": "PASS"
+        },
+        "slot_receipt": {
+          "run": "20261128T155850120956Z-df1fd136",
+          "state": "PASS",
+          "witness": "completed_run_receipt"
+        }
+      },
+      "ended_at": "2026-11-28T16:08:01.874402+00:00",
+      "health": "HEALTHY",
+      "mode": "diagnose-only",
+      "model_calls": 0,
+      "operational_effects": [],
+      "outcome": "completed",
+      "scope": "com.daydreamer.aster-harbor-gitkg",
+      "slot": "2026-11-27",
+      "started_at": "2026-11-28T16:08:01.755270+00:00"
+    },
+    "before": {
+      "checks": {
+        "active_generation": {
+          "generation": "20261128T155850120956Z-df1fd136",
+          "native_sha256": "0aeffa76fd82e9b8c43575907bd26af2fd557382edbbfe3546498723065477ff",
+          "patch_sha256": "ec6078632f517bacb26b526d5c18e98bb8745c8cc2913d205cc254a7adc324bc",
+          "state": "PASS"
+        },
+        "launchd": {
+          "last_exit_code": 0,
+          "state": "PASS"
+        },
+        "operator_viewer": {
+          "day_cutoff_probe": "verified",
+          "generation": "20261128T155850120956Z-df1fd136",
+          "state": "PASS"
+        },
+        "slot_receipt": {
+          "run": "20261128T155850120956Z-df1fd136",
+          "state": "PASS",
+          "witness": "completed_run_receipt"
+        }
+      },
+      "ended_at": "2026-11-28T16:08:01.755238+00:00",
+      "health": "HEALTHY",
+      "mode": "diagnose-only",
+      "model_calls": 0,
+      "operational_effects": [],
+      "outcome": "completed",
+      "scope": "com.daydreamer.aster-harbor-gitkg",
+      "slot": "2026-11-27",
+      "started_at": "2026-11-28T16:08:01.599083+00:00"
+    }
+  },
+  "run": "20261128T160801597307Z-09feff04",
+  "started_at": "2026-11-28T16:08:01.597307+00:00",
+  "status": "already_checked"
+}

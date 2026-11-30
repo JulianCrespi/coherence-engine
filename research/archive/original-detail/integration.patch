@@ -1,0 +1,119 @@
+--- a/archive_graph.py
++++ b/archive_graph.py
+@@ -73 +73 @@
+-def atlas_view(path, archive, day, scope, kind="", query="", perspective="archive"):
++def atlas_view(path, archive, day, scope, kind="", query="", perspective="archive", *, detail=False, person=""):
+@@ -80,0 +81,2 @@
++    if person and (person not in eligible or dated[person][0]["kind"] != "Person"):
++        raise LookupError("This person is unavailable at the selected cutoff.")
+@@ -85 +87 @@
+-    visible = set() if business else direct.copy()
++    visible = {person} if person else (set() if business else direct.copy())
+@@ -90,0 +93,2 @@
++        if person and person not in (source_id, target_id):
++            continue
+@@ -105 +109 @@
+-        edges.append((source_id, target_id))
++        edges.append((source_id, target_id, row["kind"], edge_day))
+@@ -116 +120 @@
+-              "nodes": nodes, "edges": [[index[a], index[b]] for a, b in edges],
++              "nodes": nodes, "edges": [[index[a], index[b]] for a, b, _, _ in edges],
+@@ -121 +125,21 @@
+-    if scope == "archive" and not business and not kind and not term:
++    if detail:
++        result["nodes"] = [
++            {"id": key, "kind": dated[key][0]["kind"], "name": dated[key][0]["name"] or key,
++             "day": dated[key][1], "dimensions": dated[key][0]["embedding_dimensions"]}
++            for key in visible
++        ]
++        result["edges"] = [
++            {"source": a, "target": b, "kind": relationship, "day": edge_day}
++            for a, b, relationship, edge_day in edges
++        ]
++        result["people"] = sorted(
++            ({"id": key, "name": node["name"] or key} for key, (node, known) in dated.items()
++             if known <= end and node["kind"] == "Person"), key=lambda row: (row["name"], row["id"])
++        )
++        result["passages"] = sorted(
++            ({"id": key, "name": node["name"] or key, "kind": node["kind"],
++              "dimensions": node["embedding_dimensions"]}
++             for key, (node, known) in dated.items() if begin <= known <= end and node["embedding_dimensions"]),
++            key=lambda row: (row["kind"], row["name"], row["id"])
++        )
++    if scope == "archive" and not business and not kind and not term and not person:
+--- a/archive_worker.py
++++ b/archive_worker.py
+@@ -51 +51 @@
+-        "n.day AS day, n.recorded_at AS recorded_at"
++        "n.day AS day, n.recorded_at AS recorded_at, size(n.jina_vec_v3) AS embedding_dimensions"
+@@ -77,0 +78,6 @@
++    if payload["mode"] == "vector":
++        with closing(connection.execute(
++            "MATCH (n {id: $id}) RETURN n.jina_vec_v3 AS vector", {"id": payload["id"]}
++        )) as result:
++            rows = result.fetchall()
++        return {"vector": rows[0]["vector"] if len(rows) == 1 else None}
+--- a/index.html
++++ b/index.html
+@@ -108,0 +109,5 @@
++      <div class="relate-overview-actions" id="relate-detail-links">
++        <a href="/graph-detail" data-mode="graph">Open detailed graph</a>
++        <a href="/graph-detail?mode=person" data-mode="person">Filter by person</a>
++        <a href="/graph-detail?mode=passages" data-mode="passages">Embedded passages</a>
++      </div>
+--- a/relate.js
++++ b/relate.js
+@@ -307,0 +308,5 @@
++    for (const link of get("detail-links").querySelectorAll("a")) {
++      link.href = "/graph-detail?" + new URLSearchParams({
++        day: get("slider").value, scope: get("change").value, mode: link.dataset.mode,
++      });
++    }
+--- a/serve.py
++++ b/serve.py
+@@ -4,0 +5 @@
++from html import escape
+@@ -14 +15,2 @@
+-from archive_graph import archive_query, atlas_view, verified_neighborhood
++from archive_detail import read_detail
++from archive_graph import archive_query, atlas_view, native_graph, verified_neighborhood
+@@ -59,0 +62,3 @@
++    "/graph-detail": ("graph-detail.html", "text/html; charset=utf-8"),
++    "/graph-detail.js": ("graph-detail.js", "text/javascript; charset=utf-8"),
++    "/graph-detail.css": ("graph-detail.css", "text/css; charset=utf-8"),
+@@ -252,0 +258,14 @@
++        elif route.path in {"/graph-detail-data", "/graph-detail-vector"}:
++            from memory import operator_instance
++            from publication import database_path
++            args = parse_qs(route.query)
++            option = lambda name, default="": args.get(name, [default])[0]
++            try:
++                view = operator_instance()
++                result = read_detail(database_path(view.generation), view, option,
++                                     vector=route.path == "/graph-detail-vector")
++                self.send_body(json.dumps(result, separators=(",", ":"), allow_nan=False).encode(), "application/json")
++            except LookupError as error:
++                self.send_body(json.dumps({"error": str(error)}).encode(), "application/json", 404)
++            except (ValueError, OSError, subprocess.SubprocessError) as error:
++                self.send_body(json.dumps({"error": str(error)[:250]}).encode(), "application/json", 400)
+@@ -262 +281,2 @@
+-                panel = verified_neighborhood(database_path(view.generation), view, get("id"), day, depth,
++                active_path = database_path(view.generation)
++                panel = verified_neighborhood(active_path, view, get("id"), day, depth,
+@@ -276,0 +297,13 @@
++                params = escape(urlencode({"day": day, "scope": get("scope", "all"), "node": get("id")}), quote=True)
++                dimensions = next((n["embedding_dimensions"] for n in native_graph(active_path)["nodes"]
++                                   if n["id"] == get("id")), None)
++                embedding = f"Jina v3 · {dimensions} dimensions" if dimensions else "Selected node has no stored Jina vector"
++                tools = (
++                    "<nav id='archive-detail-links' hidden style='font:14px system-ui;padding:10px'>"
++                    f"<a href='/graph-detail?{params}'>Open detailed graph</a> · "
++                    f"<a href='/graph-detail?{params}&amp;mode=person'>Filter by person</a> · "
++                    f"<a href='/graph-detail?{params}&amp;mode=passages'>Embedded passages</a>"
++                    f"<p>{embedding}</p></nav>"
++                    "<script>if (window === window.top) document.getElementById('archive-detail-links').hidden = false;</script>"
++                )
++                html = output.stdout.replace("<body>", "<body>" + tools, 1)
+@@ -278 +311 @@
+-                    output.stdout.encode(), "text/html; charset=utf-8",
++                    html.encode(), "text/html; charset=utf-8",

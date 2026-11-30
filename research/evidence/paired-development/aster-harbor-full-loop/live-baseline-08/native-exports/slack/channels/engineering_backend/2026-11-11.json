@@ -1,0 +1,79 @@
+[
+  {
+    "user": "Imani",
+    "text": "I want to clarify what the uptime dashboard is claiming. A successful probe tells us that a particular check passed at a particular time. During an incident, a broad label like \u201cOperational\u201d can make that sound like a verdict on the whole service. We also need a clear way to show when we\u2019ve stopped getting results. Can we agree on labels for the current probe result and the historical percentage?",
+    "ts": "2026-11-11T13:31:39.793946",
+    "date": "2026-11-11",
+    "thread_id": "slack_engineering_backend_2026-11-11T13:31:39.793946"
+  },
+  {
+    "user": "Jules",
+    "text": "On call, I\u2019d want \u201cChecks passing,\u201d \u201cChecks failing,\u201d and \u201cNo recent data,\u201d with the age of the latest result visible. I\u2019d call the percentage \u201cCheck success rate\u201d and show the window next to it. If the collector goes quiet, the current tile should switch to \u201cNo recent data\u201d after the freshness threshold, even if its last result was a pass.",
+    "ts": "2026-11-11T13:38:39.793946",
+    "date": "2026-11-11",
+    "thread_id": "slack_engineering_backend_2026-11-11T13:31:39.793946"
+  },
+  {
+    "user": "Imani",
+    "text": "That works for a single check. If the tile summarizes several checks, \u201cChecks passing\u201d should require fresh passes from every check in scope. Suppose one check has a fresh failure and another has gone silent. I want both facts visible. For the percentage, we also need to show how much of the window we actually observed.",
+    "ts": "2026-11-11T13:40:39.793946",
+    "date": "2026-11-11",
+    "thread_id": "slack_engineering_backend_2026-11-11T13:31:39.793946"
+  },
+  {
+    "user": "Jules",
+    "text": "I\u2019d put the counts on the tile. Something like \u201c1 failing \u00b7 2 passing \u00b7 1 missing\u201d lets me see the failure and the gap at a glance. For the history, we can show \u201c100% check success \u00b7 12 of 60 expected results received\u201d when all 12 received results passed. If we received zero, show \u201cNo data\u201d in place of the percentage.",
+    "ts": "2026-11-11T13:45:39.793946",
+    "date": "2026-11-11",
+    "thread_id": "slack_engineering_backend_2026-11-11T13:31:39.793946"
+  },
+  {
+    "user": "Imani",
+    "text": "Use \u201c1 without recent data\u201d for the current count. \u201cMissing\u201d sounds like we know a specific run was skipped. For history, let\u2019s use \u201cexpected results\u201d only where the check schedule gives us a reliable denominator. Otherwise, show the received count and window. Keep the check scope visible on the tile so readers can tell what the result covers.",
+    "ts": "2026-11-11T13:47:39.793946",
+    "date": "2026-11-11",
+    "thread_id": "slack_engineering_backend_2026-11-11T13:31:39.793946"
+  },
+  {
+    "user": "Jules",
+    "text": "I\u2019ll mock up the tile and history view with a fresh failure alongside a stale check, a sparse window where every received result passed, and an empty window. I\u2019ll also check the transition when the final result ages out. That\u2019s the case where I\u2019d want \u201cNo recent data\u201d to take over without a refresh.",
+    "ts": "2026-11-11T13:52:39.793946",
+    "date": "2026-11-11",
+    "thread_id": "slack_engineering_backend_2026-11-11T13:31:39.793946"
+  },
+  {
+    "user": "Jules",
+    "text": "When a freshness check fires, the receiving responder needs to know whether the feed is behind or the check has lost visibility. I'd like the handoff to show which feed is affected, how late it is, when we last verified progress, and who owns the next check.",
+    "ts": "2026-11-11T16:23:12.815140",
+    "date": "2026-11-11",
+    "thread_id": "slack_engineering_backend_2026-11-11T16:23:12.815140"
+  },
+  {
+    "user": "Jules",
+    "text": "I'd start with a short template the on-call can fill from the alert and dashboard. Include the expected update interval, the timestamp of the last record we verified downstream, and a link to the evidence. If a timestamp is missing, mark it unknown and name the next check so the receiver can pick up from there.",
+    "ts": "2026-11-11T16:31:12.815140",
+    "date": "2026-11-11",
+    "thread_id": "slack_engineering_backend_2026-11-11T16:23:12.815140"
+  },
+  {
+    "user": "Imani",
+    "text": "Let's distinguish a missed freshness target from confirmed impact in the handoff. If all we have is a stale dashboard, the receiver should check whether new records are reaching downstream consumers. If that check confirms a delay, include the affected consumers we can verify and keep the scope open where we lack evidence.",
+    "ts": "2026-11-11T16:36:12.815140",
+    "date": "2026-11-11",
+    "thread_id": "slack_engineering_backend_2026-11-11T16:23:12.815140"
+  },
+  {
+    "user": "Jules",
+    "text": "I'll put the next check and its due time at the top so they're visible in the page preview. The sending on-call keeps ownership until the receiver acknowledges. If the agreed acknowledgment window passes, the sender follows the existing backup route and records who was paged.",
+    "ts": "2026-11-11T16:42:12.815140",
+    "date": "2026-11-11",
+    "thread_id": "slack_engineering_backend_2026-11-11T16:23:12.815140"
+  },
+  {
+    "user": "Imani",
+    "text": "Let's rehearse two cases before updating the runbook. Use one confirmed downstream delay and one missing freshness signal. In each, the receiver should be able to say what we know, what they'll verify next, and when they'll report back. If either handoff leaves ownership or impact ambiguous, we'll revise the template before rollout.",
+    "ts": "2026-11-11T16:46:12.815140",
+    "date": "2026-11-11",
+    "thread_id": "slack_engineering_backend_2026-11-11T16:23:12.815140"
+  }
+]

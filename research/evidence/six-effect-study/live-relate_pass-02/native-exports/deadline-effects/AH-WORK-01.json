@@ -1,0 +1,151 @@
+{
+  "delivery": {
+    "_id": "48432ff91218b4b21a35ef45cb14dc2f010929fde9ff89695ded07d915fbd675",
+    "account": "Whitecap Depot",
+    "body": "Whitecap Depot dispatch view uses the trusted device measurement time to show measurement age. Receipt time shows when the service received the reading. Buffered arrivals retain their measurement time. If a device timestamp is missing or untrusted, measurement age is unknown.",
+    "clock": "device_measurement_time",
+    "database": "orgforge_aster_paired_aster4w_v3_run_693da2c16b_relate_pass",
+    "effective_at": "2026-11-03T10:00:00-03:00",
+    "from": "teo@asterharbor.invalid",
+    "recorded_at": "2026-11-03T10:00:00-03:00",
+    "scope": "Whitecap Depot dispatch view only",
+    "subject": "Whitecap Depot dispatch reading age",
+    "to": "dispatch@whitecap-depot.invalid",
+    "version": "0b0a5683a737643bc669f7674d1f082fc45037daab7237ae17936111c51f30f0",
+    "work": "AH-WORK-01"
+  },
+  "record": {
+    "_id": "AH-EMAIL-01",
+    "account": "Whitecap Depot",
+    "body": "Whitecap Depot dispatch view uses the trusted device measurement time to show measurement age. Receipt time shows when the service received the reading. Buffered arrivals retain their measurement time. If a device timestamp is missing or untrusted, measurement age is unknown.",
+    "clock": "device_measurement_time",
+    "draft_proposal": {
+      "account": "Whitecap Depot",
+      "body": "Whitecap Depot dispatch view uses the trusted device measurement time to show measurement age. Receipt time shows when the service received the reading. Buffered arrivals retain their measurement time. If a device timestamp is missing or untrusted, measurement age is unknown.",
+      "clock": "device_measurement_time",
+      "from": "teo@asterharbor.invalid",
+      "revision": "2",
+      "scope": "Whitecap Depot dispatch view only",
+      "status": "released",
+      "subject": "Whitecap Depot dispatch reading age",
+      "to": "dispatch@whitecap-depot.invalid"
+    },
+    "from": "teo@asterharbor.invalid",
+    "metadata": {
+      "disruption": "AH-EXT-01",
+      "work": "AH-WORK-01"
+    },
+    "paired_effect_capture": {
+      "after": {
+        "account": "Whitecap Depot",
+        "body": "Whitecap Depot dispatch view uses the trusted device measurement time to show measurement age. Receipt time shows when the service received the reading. Buffered arrivals retain their measurement time. If a device timestamp is missing or untrusted, measurement age is unknown.",
+        "clock": "device_measurement_time",
+        "from": "teo@asterharbor.invalid",
+        "revision": "2",
+        "scope": "Whitecap Depot dispatch view only",
+        "status": "released",
+        "subject": "Whitecap Depot dispatch reading age",
+        "to": "dispatch@whitecap-depot.invalid"
+      },
+      "applied": {
+        "actor": "Teo",
+        "assignment": "assignment:aster-harbor:teo:1",
+        "date": "2026-11-03",
+        "day": {
+          "$numberInt": "2"
+        },
+        "id": "48432ff91218b4b21a35ef45cb14dc2f010929fde9ff89695ded07d915fbd675",
+        "recorded_at": "2026-11-03T10:00:00-03:00",
+        "session": "case-effect:2:10:00:00:AH-WORK-01:authority"
+      },
+      "approved": {
+        "actor": "Teo",
+        "assignment": "assignment:aster-harbor:teo:1",
+        "date": "2026-11-03",
+        "day": {
+          "$numberInt": "2"
+        },
+        "id": "e647489704b3c6c0eebdfee2d25bda6aec122052f88ea03d2fa646e6ec1bf506",
+        "recorded_at": "2026-11-03T10:00:00-03:00",
+        "session": "case-effect:2:10:00:00:AH-WORK-01:authority"
+      },
+      "before": {
+        "revision": "1",
+        "status": "draft"
+      },
+      "changes": {
+        "account": "Whitecap Depot",
+        "body": "Whitecap Depot dispatch view uses the trusted device measurement time to show measurement age. Receipt time shows when the service received the reading. Buffered arrivals retain their measurement time. If a device timestamp is missing or untrusted, measurement age is unknown.",
+        "clock": "device_measurement_time",
+        "from": "teo@asterharbor.invalid",
+        "revision": "2",
+        "scope": "Whitecap Depot dispatch view only",
+        "status": "released",
+        "subject": "Whitecap Depot dispatch reading age",
+        "to": "dispatch@whitecap-depot.invalid"
+      },
+      "database": "orgforge_aster_paired_aster4w_v3_run_693da2c16b_relate_pass",
+      "grant": "da95970a5e4d7bdf413017cd070d0b783446e8dfe847647aefc8a7b74b13025b",
+      "source": {
+        "collection": "artifacts",
+        "id": "AH-DISPATCH-NOTE-01",
+        "version": "7f154e492c2a88dbccb74bb2c73460878a4d06551c014907629b9fe3919df0e4"
+      },
+      "target": {
+        "collection": "artifacts",
+        "id": "AH-EMAIL-01"
+      },
+      "work": "AH-WORK-01"
+    },
+    "revision": "2",
+    "scope": "Whitecap Depot dispatch view only",
+    "status": "released",
+    "subject": "Whitecap Depot dispatch reading age",
+    "timestamp": "2026-11-03T09:00:00-03:00",
+    "to": "dispatch@whitecap-depot.invalid",
+    "type": "customer_wording_draft"
+  },
+  "source": {
+    "_id": "AH-DISPATCH-NOTE-01",
+    "author": "Lian",
+    "data": {
+      "account": "Whitecap Depot",
+      "device_clock_trusted": true,
+      "device_measured_at": "2026-11-03T08:25:00-03:00",
+      "service_received_at": "2026-11-03T09:02:00-03:00",
+      "workflow": "Whitecap Depot dispatch view"
+    },
+    "effective_at": "2026-11-03T09:15:00-03:00",
+    "recorded_at": "2026-11-03T09:30:00-03:00",
+    "timestamp": "2026-11-03T09:30:00-03:00",
+    "type": "dispatch_clock_observation",
+    "work": "AH-WORK-01"
+  },
+  "witness": {
+    "_id": "48432ff91218b4b21a35ef45cb14dc2f010929fde9ff89695ded07d915fbd675",
+    "database": "orgforge_aster_paired_aster4w_v3_run_693da2c16b_relate_pass",
+    "observed": {
+      "reason": "No Whitecap delivery readback or verified implementation replay. Keep renewal wording open pending the signed clause."
+    },
+    "receipt": {
+      "actor": "Ava",
+      "assignment": "assignment:aster-harbor:ava:1",
+      "date": "2026-11-03",
+      "day": {
+        "$numberInt": "2"
+      },
+      "id": "125571cf454f9fa6bb394290325127e4044f2615b249a5f527780e1222f161e8",
+      "recorded_at": "2026-11-03T13:00:00-03:00",
+      "session": "case-effect:2:13:00:00:AH-WORK-01:receiver"
+    },
+    "source": {
+      "collection": "artifacts",
+      "id": "AH-DISPATCH-NOTE-01",
+      "version": "7f154e492c2a88dbccb74bb2c73460878a4d06551c014907629b9fe3919df0e4"
+    },
+    "stage": "declined",
+    "target_version": "0b0a5683a737643bc669f7674d1f082fc45037daab7237ae17936111c51f30f0",
+    "work": "AH-WORK-01"
+  },
+  "work": "AH-WORK-01"
+}

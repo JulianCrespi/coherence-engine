@@ -1,0 +1,22 @@
+Content-Type: multipart/alternative;
+ boundary="orgforge-0613fb78ffe49bdc87e35055661fa68adb0fd43e"
+MIME-Version: 1.0
+From: Elena Varela <elena.varela@flintpier.example>
+To: Teo <teo@asterharbor.example>
+Subject: Feature request for refrigerated terminal operations
+Date: 2026-11-13T16:42:43
+X-OrgForge-Direction: inbound
+
+--orgforge-0613fb78ffe49bdc87e35055661fa68adb0fd43e
+Content-Type: text/plain; charset="us-ascii"
+MIME-Version: 1.0
+Content-Transfer-Encoding: 7bit
+
+Dear Teo,
+
+Our team at Flint Pier is exploring additional ways to use Aster Harbor Instruments' tools in our refrigerated terminal operations. We would be interested in configurable alerts for temperature excursions and a shift handover report that summarizes open alerts and recent readings. Could you share which of these capabilities are available today and whether we can submit any gaps for feature consideration?
+
+Regards,
+Elena Varela
+Director of Refrigerated Terminal Operations, Flint Pier
+--orgforge-0613fb78ffe49bdc87e35055661fa68adb0fd43e--

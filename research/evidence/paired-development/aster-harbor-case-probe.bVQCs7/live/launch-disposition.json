@@ -1,0 +1,10 @@
+{
+  "review": "normal automatic host review approved the scoped command",
+  "manifest_sha256": "2ff9800b4108e7f6ce9fac357e78c5057de9bdcb9f07e37b7b0a1ae036658257",
+  "execution_disposition": "completed_live_qualification",
+  "model_calls": 3,
+  "scope": "one fictional Day 2 case",
+  "native_read_and_reply": true,
+  "fresh_originator_read": true,
+  "scored_arms": 0
+}

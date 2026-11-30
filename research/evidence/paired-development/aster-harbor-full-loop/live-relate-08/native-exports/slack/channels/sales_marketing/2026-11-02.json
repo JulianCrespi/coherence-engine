@@ -1,0 +1,51 @@
+[
+  {
+    "user": "Ava",
+    "text": "We need to confirm who takes a Flint Pier escalation, how we reach them, and who picks it up if they don\u2019t acknowledge it. I\u2019d distinguish three things in the handoff: a site issue that needs technical action, a request for a customer update, and an explicit concern about renewal. One message can contain all three.",
+    "ts": "2026-11-02T17:30:00",
+    "date": "2026-11-02",
+    "thread_id": "slack_sales_marketing_2026-11-02T17:30:00"
+  },
+  {
+    "user": "Ava",
+    "text": "I can own the customer reply. For a technical issue, I\u2019d route the report to the confirmed technical contact and ask them to acknowledge ownership and give me a time for the next update. If Flint Pier says, \u2018We need an answer before our review,\u2019 I\u2019ll carry that wording through and ask what decision the review needs to make.",
+    "ts": "2026-11-02T17:36:00",
+    "date": "2026-11-02",
+    "thread_id": "slack_sales_marketing_2026-11-02T17:30:00"
+  },
+  {
+    "user": "Teo",
+    "text": "Send me anything tied to a renewal decision, a commercial commitment, or a deadline that could affect either. If there\u2019s also a site issue, send both handoffs in parallel. I can handle the commercial timing while the technical owner investigates.",
+    "ts": "2026-11-02T17:43:00",
+    "date": "2026-11-02",
+    "thread_id": "slack_sales_marketing_2026-11-02T17:30:00"
+  },
+  {
+    "user": "Ava",
+    "text": "Agreed. If they say the issue is \u2018blocking sign-off,\u2019 I\u2019ll ask which sign-off and what\u2019s due when. If the site needs help now, I\u2019ll route that immediately. I\u2019ll also give the customer a time for their next update while we confirm who has the issue.",
+    "ts": "2026-11-02T17:44:00",
+    "date": "2026-11-02",
+    "thread_id": "slack_sales_marketing_2026-11-02T17:30:00"
+  },
+  {
+    "user": "Teo",
+    "text": "Let\u2019s agree on an acknowledgment window and a backup for each route. If the primary misses that window, the backup gets the same customer wording and deadline. For anything renewal-related, include the decision date so I can act before it passes.",
+    "ts": "2026-11-02T17:47:00",
+    "date": "2026-11-02",
+    "thread_id": "slack_sales_marketing_2026-11-02T17:30:00"
+  },
+  {
+    "user": "Ava",
+    "text": "I\u2019ll own customer updates and keep the handoffs in one record. I\u2019ll capture the customer\u2019s wording, the impact they describe, any deadline, who accepted each handoff, and when we owe the next update. We still need to verify the technical primary, backup, contact channel, and acknowledgment window before calling that route confirmed.",
+    "ts": "2026-11-02T17:49:00",
+    "date": "2026-11-02",
+    "thread_id": "slack_sales_marketing_2026-11-02T17:30:00"
+  },
+  {
+    "user": "Teo",
+    "text": "Confirmed on my side: send the commercial escalation to me and keep Ava as the customer contact. I\u2019ll confirm my backup and the acknowledgment window for the commercial route. If renewal timing is already in play, flag it in the first handoff so I can pick it up immediately.",
+    "ts": "2026-11-02T17:53:00",
+    "date": "2026-11-02",
+    "thread_id": "slack_sales_marketing_2026-11-02T17:30:00"
+  }
+]

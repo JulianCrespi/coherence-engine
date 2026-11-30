@@ -1,0 +1,37 @@
+[
+  {
+    "user": "Lian",
+    "text": "Can we settle the pilot preview wording today? The phrase \u201cavailable in the pilot\u201d could read as a promise of access. I\u2019d like us to distinguish what customers can preview from what we\u2019ve confirmed they can use. Who should own the final wording?",
+    "ts": "2026-11-06T10:16:00",
+    "date": "2026-11-06",
+    "thread_id": "slack_digital-hq_2026-11-06T10:16:00"
+  },
+  {
+    "user": "Lian",
+    "text": "My proposed line is \u201cWe can walk you through the pilot preview and confirm separately what\u2019s available for your account.\u201d Can we use that in renewal conversations, with Product owning the wording and Commercial owning the follow-up?",
+    "ts": "2026-11-06T10:21:00",
+    "date": "2026-11-06",
+    "thread_id": "slack_digital-hq_2026-11-06T10:16:00"
+  },
+  {
+    "user": "Teo",
+    "text": "Yes. I\u2019d add a next step so the conversation keeps moving. We can offer to book a walkthrough during the renewal call when we have a slot to offer. Any access date needs separate confirmation.",
+    "ts": "2026-11-06T10:28:00",
+    "date": "2026-11-06",
+    "thread_id": "slack_digital-hq_2026-11-06T10:16:00"
+  },
+  {
+    "user": "Lian",
+    "text": "Agreed. I\u2019ll own the approved line and any changes to it. Teo, can you own the renewal follow-up and bring account-specific access questions back to Product before anyone quotes a date?",
+    "ts": "2026-11-06T10:36:00",
+    "date": "2026-11-06",
+    "thread_id": "slack_digital-hq_2026-11-06T10:16:00"
+  },
+  {
+    "user": "Teo",
+    "text": "Yes. I\u2019ll use that line in renewal conversations, offer a walkthrough when we have a slot, and check with Product before quoting an access date.",
+    "ts": "2026-11-06T10:42:00",
+    "date": "2026-11-06",
+    "thread_id": "slack_digital-hq_2026-11-06T10:16:00"
+  }
+]

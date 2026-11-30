@@ -1,0 +1,151 @@
+{
+  "actual_provider_calls": 0,
+  "common_inputs_sha256": "e3310827710cb980ac39ddd14e67186faf7e9fd7c3d015bf8197f69679a2b2dc",
+  "days": [
+    {
+      "candidates": 0,
+      "cutoff": "2026-11-02T18:30:00-03:00",
+      "day": 1,
+      "fresh_reader_sha256": "c3222a57541d3cc697d8ce951965e4ace85072859aa287789138cf2f705e23f9",
+      "transport_calls": 1
+    },
+    {
+      "candidates": 0,
+      "cutoff": "2026-11-03T18:30:00-03:00",
+      "day": 2,
+      "fresh_reader_sha256": "d63e2f70e4673286c02ce1d19d89626000a9e5a641d237234fc3042c8469cdbf",
+      "transport_calls": 1
+    },
+    {
+      "candidates": 0,
+      "cutoff": "2026-11-04T18:30:00-03:00",
+      "day": 3,
+      "fresh_reader_sha256": "335288e638fc51014f8ef99d27804c3520b7d5cbf1eab3fcc864cd952e81d05a",
+      "transport_calls": 1
+    },
+    {
+      "candidates": 0,
+      "cutoff": "2026-11-05T18:30:00-03:00",
+      "day": 4,
+      "fresh_reader_sha256": "3fb4a00304a23a892769f9431a058aa76c1783bbeb277080fa3ea8cf1f359fa8",
+      "transport_calls": 1
+    },
+    {
+      "candidates": 0,
+      "cutoff": "2026-11-06T18:30:00-03:00",
+      "day": 5,
+      "fresh_reader_sha256": "1db3dd093203b10e3f9f21c2a01da4ae44193d66b1b0e8d824a5d03a8855d946",
+      "transport_calls": 2
+    },
+    {
+      "candidates": 0,
+      "cutoff": "2026-11-09T18:30:00-03:00",
+      "day": 6,
+      "fresh_reader_sha256": "cd14b624ebcda50d3bcf8161fbc8bce0a257b3b92e7aeba3f14256c7da8f20fd",
+      "transport_calls": 2
+    },
+    {
+      "candidates": 0,
+      "cutoff": "2026-11-10T18:30:00-03:00",
+      "day": 7,
+      "fresh_reader_sha256": "59bc1f54b31aae98a383e701eb6f5bffe987fb8ad9ce28326588e503621f5039",
+      "transport_calls": 3
+    },
+    {
+      "candidates": 0,
+      "cutoff": "2026-11-11T18:30:00-03:00",
+      "day": 8,
+      "fresh_reader_sha256": "2bd6d547f768ecf70d4428436dca5d04302ba3bc3e45b65238051a21d52b930c",
+      "transport_calls": 3
+    },
+    {
+      "candidates": 0,
+      "cutoff": "2026-11-12T18:30:00-03:00",
+      "day": 9,
+      "fresh_reader_sha256": "e71854eba27998df5bb9a0a4ecd0e44e94170d6e8e49eb3fb607f0e04adba8ba",
+      "transport_calls": 3
+    },
+    {
+      "candidates": 0,
+      "cutoff": "2026-11-13T18:30:00-03:00",
+      "day": 10,
+      "fresh_reader_sha256": "200c2978e9ee8d7a8947e1f27db5bf385f75e28230bc32706c32cfb205bd110f",
+      "transport_calls": 3
+    },
+    {
+      "candidates": 0,
+      "cutoff": "2026-11-16T18:30:00-03:00",
+      "day": 11,
+      "fresh_reader_sha256": "658400500bd70671a4c610d913953e631ca13c419fdc5886093c813a523feed9",
+      "transport_calls": 4
+    },
+    {
+      "candidates": 0,
+      "cutoff": "2026-11-17T18:30:00-03:00",
+      "day": 12,
+      "fresh_reader_sha256": "8359cc42dfac0ccdd19d3d69e32497cd44040d47df791c4538fbed1454e8a06b",
+      "transport_calls": 4
+    },
+    {
+      "candidates": 0,
+      "cutoff": "2026-11-18T18:30:00-03:00",
+      "day": 13,
+      "fresh_reader_sha256": "187b8a93701144fee7ef23a01773eabcd3f1391ca3021db15f440e2b2248eeff",
+      "transport_calls": 5
+    },
+    {
+      "candidates": 0,
+      "cutoff": "2026-11-19T18:30:00-03:00",
+      "day": 14,
+      "fresh_reader_sha256": "3099a7f64ef4ccdde6e3c84a2cb27a4c9679b1eb788406b33149d301d784ee26",
+      "transport_calls": 5
+    },
+    {
+      "candidates": 0,
+      "cutoff": "2026-11-20T18:30:00-03:00",
+      "day": 15,
+      "fresh_reader_sha256": "edf7188b229240e97adb76c491a5e9cdf3eb8c4910a8a887946255baaea18e16",
+      "transport_calls": 5
+    },
+    {
+      "candidates": 0,
+      "cutoff": "2026-11-23T18:30:00-03:00",
+      "day": 16,
+      "fresh_reader_sha256": "40a89e40aa5695b4101cc73e2a135b69af3b18d379e6626579bfd8f0aee41c8a",
+      "transport_calls": 6
+    },
+    {
+      "candidates": 0,
+      "cutoff": "2026-11-24T18:30:00-03:00",
+      "day": 17,
+      "fresh_reader_sha256": "57b5dc5989a04d26ef6c0755145309ad50d248f5c2ffaf3ec390fd2eee06163e",
+      "transport_calls": 6
+    },
+    {
+      "candidates": 0,
+      "cutoff": "2026-11-25T18:30:00-03:00",
+      "day": 18,
+      "fresh_reader_sha256": "28166a7613f8a9629c5e5622212c92f18a13af38eaacd9ae1568a7f659c77e5f",
+      "transport_calls": 6
+    },
+    {
+      "candidates": 0,
+      "cutoff": "2026-11-26T18:30:00-03:00",
+      "day": 19,
+      "fresh_reader_sha256": "2ff485e95dec1a60a1e0d7120bfbc20d91be7a2e3dadcf84d3773180fe664160",
+      "transport_calls": 6
+    },
+    {
+      "candidates": 0,
+      "cutoff": "2026-11-27T18:30:00-03:00",
+      "day": 20,
+      "fresh_reader_sha256": "82911cc8f1af1ae3faa469173219bafae4b0407228a14947c56b26e6230be9cd",
+      "transport_calls": 6
+    }
+  ],
+  "mode": "fixture",
+  "model": "gpt-6.2-sol",
+  "night_slots": 20,
+  "reasoning_effort": "low",
+  "transport_calls": 73
+}

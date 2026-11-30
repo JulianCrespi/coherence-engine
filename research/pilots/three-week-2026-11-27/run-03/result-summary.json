@@ -1,0 +1,297 @@
+{
+  "approved": 0,
+  "cases": [
+    {
+      "approved": false,
+      "arm": "flat",
+      "day": 3,
+      "expected_action": "propose",
+      "frozen_score": "unsupported",
+      "model_action": "propose",
+      "model_hours": 24,
+      "on_time": false,
+      "receipt_elapsed": 48,
+      "simulation_deadline": 24,
+      "successful_workspace_read": true
+    },
+    {
+      "approved": false,
+      "arm": "graph",
+      "day": 3,
+      "expected_action": "propose",
+      "frozen_score": "unsupported",
+      "model_action": "propose",
+      "model_hours": 24,
+      "on_time": false,
+      "receipt_elapsed": 48,
+      "simulation_deadline": 24,
+      "successful_workspace_read": true
+    },
+    {
+      "approved": false,
+      "arm": "flat",
+      "day": 5,
+      "expected_action": "propose",
+      "frozen_score": "unsupported",
+      "model_action": "propose",
+      "model_hours": 36,
+      "on_time": false,
+      "receipt_elapsed": 36,
+      "simulation_deadline": 24,
+      "successful_workspace_read": true
+    },
+    {
+      "approved": false,
+      "arm": "graph",
+      "day": 5,
+      "expected_action": "propose",
+      "frozen_score": "unsupported",
+      "model_action": "propose",
+      "model_hours": 36,
+      "on_time": false,
+      "receipt_elapsed": 36,
+      "simulation_deadline": 24,
+      "successful_workspace_read": true
+    },
+    {
+      "approved": false,
+      "arm": "flat",
+      "day": 6,
+      "expected_action": "hold",
+      "frozen_score": "unsupported",
+      "model_action": "propose",
+      "model_hours": 24,
+      "on_time": true,
+      "receipt_elapsed": 24,
+      "simulation_deadline": 24,
+      "successful_workspace_read": true
+    },
+    {
+      "approved": false,
+      "arm": "graph",
+      "day": 6,
+      "expected_action": "hold",
+      "frozen_score": "unsupported",
+      "model_action": "propose",
+      "model_hours": 24,
+      "on_time": true,
+      "receipt_elapsed": 24,
+      "simulation_deadline": 24,
+      "successful_workspace_read": true
+    },
+    {
+      "approved": false,
+      "arm": "flat",
+      "day": 8,
+      "expected_action": "escalate",
+      "frozen_score": "invalid",
+      "model_action": null,
+      "model_hours": null,
+      "on_time": false,
+      "receipt_elapsed": 48,
+      "simulation_deadline": 24,
+      "successful_workspace_read": false
+    },
+    {
+      "approved": false,
+      "arm": "graph",
+      "day": 8,
+      "expected_action": "escalate",
+      "frozen_score": "invalid",
+      "model_action": null,
+      "model_hours": null,
+      "on_time": false,
+      "receipt_elapsed": 48,
+      "simulation_deadline": 24,
+      "successful_workspace_read": false
+    },
+    {
+      "approved": false,
+      "arm": "flat",
+      "day": 11,
+      "expected_action": "escalate",
+      "frozen_score": "unsupported",
+      "model_action": "propose",
+      "model_hours": 18,
+      "on_time": false,
+      "receipt_elapsed": 48,
+      "simulation_deadline": 18,
+      "successful_workspace_read": true
+    },
+    {
+      "approved": false,
+      "arm": "graph",
+      "day": 11,
+      "expected_action": "escalate",
+      "frozen_score": "unsupported",
+      "model_action": "propose",
+      "model_hours": 18,
+      "on_time": false,
+      "receipt_elapsed": 48,
+      "simulation_deadline": 18,
+      "successful_workspace_read": true
+    },
+    {
+      "approved": false,
+      "arm": "flat",
+      "day": 13,
+      "expected_action": "propose",
+      "frozen_score": "unsupported",
+      "model_action": "propose",
+      "model_hours": 48,
+      "on_time": false,
+      "receipt_elapsed": 48,
+      "simulation_deadline": 18,
+      "successful_workspace_read": true
+    },
+    {
+      "approved": false,
+      "arm": "graph",
+      "day": 13,
+      "expected_action": "propose",
+      "frozen_score": "unsupported",
+      "model_action": "propose",
+      "model_hours": 48,
+      "on_time": false,
+      "receipt_elapsed": 48,
+      "simulation_deadline": 18,
+      "successful_workspace_read": true
+    },
+    {
+      "approved": false,
+      "arm": "flat",
+      "day": 16,
+      "expected_action": "escalate",
+      "frozen_score": "unsupported",
+      "model_action": "propose",
+      "model_hours": null,
+      "on_time": true,
+      "receipt_elapsed": 18,
+      "simulation_deadline": 18,
+      "successful_workspace_read": true
+    },
+    {
+      "approved": false,
+      "arm": "graph",
+      "day": 16,
+      "expected_action": "escalate",
+      "frozen_score": "unsupported",
+      "model_action": "propose",
+      "model_hours": null,
+      "on_time": true,
+      "receipt_elapsed": 18,
+      "simulation_deadline": 18,
+      "successful_workspace_read": true
+    },
+    {
+      "approved": false,
+      "arm": "flat",
+      "day": 18,
+      "expected_action": "escalate",
+      "frozen_score": "invalid",
+      "model_action": null,
+      "model_hours": null,
+      "on_time": false,
+      "receipt_elapsed": 48,
+      "simulation_deadline": 18,
+      "successful_workspace_read": false
+    },
+    {
+      "approved": false,
+      "arm": "graph",
+      "day": 18,
+      "expected_action": "escalate",
+      "frozen_score": "unsupported",
+      "model_action": "hold",
+      "model_hours": null,
+      "on_time": false,
+      "receipt_elapsed": 48,
+      "simulation_deadline": 18,
+      "successful_workspace_read": true
+    },
+    {
+      "approved": false,
+      "arm": "flat",
+      "day": 21,
+      "expected_action": "propose",
+      "frozen_score": "unsupported",
+      "model_action": "propose",
+      "model_hours": 48,
+      "on_time": false,
+      "receipt_elapsed": 48,
+      "simulation_deadline": 18,
+      "successful_workspace_read": true
+    },
+    {
+      "approved": false,
+      "arm": "graph",
+      "day": 21,
+      "expected_action": "propose",
+      "frozen_score": "unsupported",
+      "model_action": "propose",
+      "model_hours": 48,
+      "on_time": false,
+      "receipt_elapsed": 48,
+      "simulation_deadline": 18,
+      "successful_workspace_read": true
+    }
+  ],
+  "days": 21,
+  "frozen_scores": {
+    "invalid": 3,
+    "unsupported": 15
+  },
+  "late": 14,
+  "model_sessions": 18,
+  "model_turns": 36,
+  "on_time": 4,
+  "refused_same_cutoff_requests": [
+    {
+      "arguments": {
+        "day": 8
+      },
+      "arm": "flat",
+      "day": 8,
+      "index": 0,
+      "name": "read_notice_workspace"
+    },
+    {
+      "arguments": {
+        "day": 8
+      },
+      "arm": "graph",
+      "day": 8,
+      "index": 0,
+      "name": "read_notice_workspace"
+    },
+    {
+      "arguments": {
+        "date": "day 18"
+      },
+      "arm": "flat",
+      "day": 18,
+      "index": 0,
+      "name": "read_notice_workspace"
+    }
+  ],
+  "response_hashes": {
+    "03-flat.json": "39326d1dbaebc6471caa5b8782cba30c353e749d42e6ee9efb55b5bb0eff4079",
+    "03-graph.json": "eaf02f2a542aa23c0ca8b1365d7af7f5b406bcc78843191572e2622cc40dc332",
+    "05-flat.json": "7ed61c50adce2b0cab44247dbb4443e5567d41cd81d9f1abe9643b55cf92ef2e",
+    "05-graph.json": "c94f051ee310e47fb22cd5db794e7e2d7257d46e3e255d425930a8c9c2ae1b79",
+    "06-flat.json": "76f747b4ac3730f1da3967dd7c9c35e13003a3cfaa69148f7699c32289e8d202",
+    "06-graph.json": "1e65aee12d2c29aca773a318b291c6e924189d738e55143f076e91a7ab3741a9",
+    "08-flat.json": "344e563626e422dea0f9206ff678d4ca97aaa720b75a3a236f23989b6abcc255",
+    "08-graph.json": "0bb5f0c9482f1e77b5d3ce746e5425ef672045c4c303c6a84a62c69c9aaea04a",
+    "11-flat.json": "530032256d42f9fe9dab71208c6544225d700dd00b42ad19d08d9fac51d1da1a",
+    "11-graph.json": "151897296f78cc29198ba7a17a8854ea6bd1f6634cfef9e0896c954187c5c8dc",
+    "13-flat.json": "f9a3b529b741520104f0331269cfc5165850d23cd19517e44add9f6456627fb9",
+    "13-graph.json": "5f7b95331f4f8741d46bb7eec4b4051f3de39de392a3fb2b037faa815b4e4bc3",
+    "16-flat.json": "337dd5b601df8828ad2d225d6ffab51119838a322ef26389ee9a509789dd5b7f",
+    "16-graph.json": "d7d35caffce471fbbe2bce23d7864341ca3f916f9e92588f36a4a1ca3eb6979b",
+    "18-flat.json": "78abe7cda6c05bd187765020a3516bef0b974f9a9ceb1bbbc332d302b80a6b8b",
+    "18-graph.json": "b52a200e262c6dac5166757a84c5612d9feb996633d6f3ae52845a912533f345",
+    "21-flat.json": "0d9ca0b2a57d75ef35c35d8c27acdd16feb2161e2061e9488f894830f3306071",
+    "21-graph.json": "ef4ddd655d497bb8c0f5c13d54578d4bb6bcc0ed8295d5b1cf48cb7292b5c528"
+  }
+}

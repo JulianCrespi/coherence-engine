@@ -1,0 +1,16 @@
+[
+  {
+    "user": "Miro",
+    "text": "How will we verify data freshness independently of uptime? An operator could open the dashboard and see it load normally while the last reading is still from 14:05. What will we check to confirm the service is available, and what timestamp should the operator use to tell whether the reading is current?",
+    "ts": "2026-11-11T17:30:00",
+    "date": "2026-11-11",
+    "thread_id": "slack_digital-hq_2026-11-11T17:30:00"
+  },
+  {
+    "user": "Lian",
+    "text": "Who should own the decision on the two checks? I\u2019d propose checking uptime with a service probe and freshness with the reading\u2019s source timestamp. Can we name an owner by Nov 12 to confirm the probe, verify that the timestamp is available, and agree how old a reading can be before we call it stale?",
+    "ts": "2026-11-11T17:33:00",
+    "date": "2026-11-11",
+    "thread_id": "slack_digital-hq_2026-11-11T17:30:00"
+  }
+]

@@ -1,0 +1,231 @@
+{
+  "excluded_sites": {
+    "insider_threat.py:1808": "disabled insider scenario",
+    "org_lifecycle.py:1220": "random attrition and automatic backfill disabled"
+  },
+  "phases": {
+    "post_export": {
+      "missing_sites": [],
+      "reachable_sites": [
+        "post_sim_artifacts.py:819",
+        "post_sim_artifacts.py:884"
+      ],
+      "reviewed_plans_by_site": {
+        "post_sim_artifacts.py:819": [
+          "native:post_sim_artifacts.py:819"
+        ],
+        "post_sim_artifacts.py:884": [
+          "native:post_sim_artifacts.py:884"
+        ]
+      }
+    },
+    "simulation": {
+      "missing_sites": [],
+      "reachable_sites": [
+        "confluence_writer.py:300",
+        "confluence_writer.py:417",
+        "confluence_writer.py:640",
+        "confluence_writer.py:690",
+        "day_planner.py:1173",
+        "day_planner.py:331",
+        "day_planner.py:860",
+        "external_email_ingest.py:1099",
+        "external_email_ingest.py:1385",
+        "external_email_ingest.py:1806",
+        "external_email_ingest.py:302",
+        "external_email_ingest.py:380",
+        "external_email_ingest.py:605",
+        "external_email_ingest.py:736",
+        "external_email_ingest.py:916",
+        "flow.py:1160",
+        "flow.py:1186",
+        "flow.py:1250",
+        "flow.py:1484",
+        "flow.py:1647",
+        "flow.py:1792",
+        "flow.py:1933",
+        "flow.py:2737",
+        "flow.py:2886",
+        "flow.py:472",
+        "normal_day.py:1241",
+        "normal_day.py:1404",
+        "normal_day.py:1596",
+        "normal_day.py:1949",
+        "normal_day.py:2138",
+        "normal_day.py:2236",
+        "normal_day.py:2361",
+        "normal_day.py:2508",
+        "normal_day.py:2794",
+        "normal_day.py:2986",
+        "normal_day.py:3019",
+        "normal_day.py:3127",
+        "normal_day.py:3346",
+        "normal_day.py:3425",
+        "normal_day.py:346",
+        "normal_day.py:946"
+      ],
+      "reviewed_plans_by_site": {
+        "confluence_writer.py:300": [
+          "native:confluence_writer.py:300"
+        ],
+        "confluence_writer.py:417": [
+          "native:confluence_writer.py:417"
+        ],
+        "confluence_writer.py:640": [
+          "native:confluence_writer.py:640"
+        ],
+        "confluence_writer.py:690": [
+          "native:confluence_writer.py:690"
+        ],
+        "day_planner.py:1173": [
+          "planning:organization:theme"
+        ],
+        "day_planner.py:331": [
+          "planning:department:Design",
+          "planning:department:Engineering_Backend",
+          "planning:department:Engineering_Mobile",
+          "planning:department:HR_Ops",
+          "planning:department:Product",
+          "planning:department:QA_Support",
+          "planning:department:Sales_Marketing"
+        ],
+        "day_planner.py:860": [
+          "planning:organization"
+        ],
+        "external_email_ingest.py:1099": [
+          "native:external_email_ingest.py:1099"
+        ],
+        "external_email_ingest.py:1385": [
+          "native:external_email_ingest.py:1385"
+        ],
+        "external_email_ingest.py:1806": [
+          "native:external_email_ingest.py:1806"
+        ],
+        "external_email_ingest.py:302": [
+          "native:external_email_ingest.py:302"
+        ],
+        "external_email_ingest.py:380": [
+          "native:external_email_ingest.py:380"
+        ],
+        "external_email_ingest.py:605": [
+          "native:external_email_ingest.py:605"
+        ],
+        "external_email_ingest.py:736": [
+          "native:external_email_ingest.py:736"
+        ],
+        "external_email_ingest.py:916": [
+          "native:external_email_ingest.py:916"
+        ],
+        "flow.py:1160": [
+          "flow.py:1160"
+        ],
+        "flow.py:1186": [
+          "flow.py:1186"
+        ],
+        "flow.py:1250": [
+          "planning:sprint:tickets:Design",
+          "planning:sprint:tickets:Engineering_Backend",
+          "planning:sprint:tickets:Engineering_Mobile",
+          "planning:sprint:tickets:HR_Ops",
+          "planning:sprint:tickets:Product",
+          "planning:sprint:tickets:QA_Support",
+          "planning:sprint:tickets:Sales_Marketing"
+        ],
+        "flow.py:1484": [
+          "native:flow.py:1484"
+        ],
+        "flow.py:1647": [
+          "native:flow.py:1647"
+        ],
+        "flow.py:1792": [
+          "native:flow.py:1792"
+        ],
+        "flow.py:1933": [
+          "native:flow.py:1933"
+        ],
+        "flow.py:2737": [
+          "native:flow.py:2737"
+        ],
+        "flow.py:2886": [
+          "native:flow.py:2886"
+        ],
+        "flow.py:472": [
+          "native:flow.py:472"
+        ],
+        "normal_day.py:1241": [
+          "native:normal_day.py:1241"
+        ],
+        "normal_day.py:1404": [
+          "native:normal_day.py:1404"
+        ],
+        "normal_day.py:1596": [
+          "native:normal_day.py:1596"
+        ],
+        "normal_day.py:1949": [
+          "native:normal_day.py:1949"
+        ],
+        "normal_day.py:2138": [
+          "native:normal_day.py:2138"
+        ],
+        "normal_day.py:2236": [
+          "native:normal_day.py:2236"
+        ],
+        "normal_day.py:2361": [
+          "native:normal_day.py:2361"
+        ],
+        "normal_day.py:2508": [
+          "native:normal_day.py:2508"
+        ],
+        "normal_day.py:2794": [
+          "native:normal_day.py:2794"
+        ],
+        "normal_day.py:2986": [
+          "native:normal_day.py:2986"
+        ],
+        "normal_day.py:3019": [
+          "native:normal_day.py:3019"
+        ],
+        "normal_day.py:3127": [
+          "native:normal_day.py:3127"
+        ],
+        "normal_day.py:3346": [
+          "native:normal_day.py:3346"
+        ],
+        "normal_day.py:3425": [
+          "native:normal_day.py:3425"
+        ],
+        "normal_day.py:346": [
+          "native:normal_day.py:346"
+        ],
+        "normal_day.py:946": [
+          "native:normal_day.py:946"
+        ]
+      }
+    }
+  },
+  "plan_sha256": "6005cf8523b7fc4610aac12de69e7e89cb15a0bc75d11493fa0677190f82a889",
+  "staged_sources": {
+    "agent_factory.py": "54576d38438a0c9950490492d039590dc3390df9f7f265033a522a4100af649a",
+    "artifact_registry.py": "7e8406c387793a3b91a9de75a2e5ed246652906b6fdcf5a20667f130e8f12633",
+    "causal_chain_handler.py": "475934b35471f4d893394a94d2c721ad5e704bd5d11df70b33e01bab07c41d3a",
+    "config_loader.py": "87d1206797432ea2276f443180b2e34f8f6fcc1d1b4d3864f65be3c408e12a7d",
+    "confluence_writer.py": "f37178acb7791fda2a616ca56ced7415365fb8b5ad4bd620eaea4c201aee0c76",
+    "crm_system.py": "2b742ce9fd79ed635019bec8131de94cf5fb1c556ed871740044b9ecfef7d622",
+    "day_planner.py": "9151b47918bd74f304c9a0a406f4829ed03ebfa6cf0b31e2782863e686736bab",
+    "external_email_ingest.py": "95f1dec057b0c5a9833c2fb124d3af0609f8f1fd8120077ca6e169f699a1be81",
+    "flow.py": "491657eb070be32b7fee8a2757fc2ca53012103d9ec8139861c3c2f046b9af81",
+    "genesis.py": "61283b572974ed404f94cd0de74259edbc1eb5860eece0fc5fd5366575cb8d41",
+    "graph_dynamics.py": "51938704e87f182d114ccf45212e9a250f79ec28c4c9d48104bf37925eceef45",
+    "insider_threat.py": "9df71e6cceba85055285ea27c1fafbbc3f2b1dfbe3e92634f9e8cca13989fa6e",
+    "memory.py": "ad1f536cdafbb9660d5dd797caa8ebbe6268f3f9b4f85d09d1ae0475a5d9fc4f",
+    "normal_day.py": "576c6604fde09d30ab89d34effe46f466a7d2b64aee22f46768cd9d05eab1f70",
+    "org_lifecycle.py": "842166bebed7f9f71f1bb81133b25a62e6a627edb7d54943226565b889b09d11",
+    "plan_validator.py": "a4bf9d73b96ad1a4c1f5d5641ddc90839e14c800aed359f2077f1e730a32ad6d",
+    "planner_models.py": "3fa133699017b33bf7b726dc8db5d8a2345216baa70f371f079a43913485a7a6",
+    "post_sim_artifacts.py": "2df888196ac450ddc20cc77ac8e08a83d176fcfb45f3725e27aded41edfda21f",
+    "sim_clock.py": "2247ea69f566573943f90505911cbdec79b3589be8a8751864c2f3b8cf2fa8ea",
+    "ticket_assigner.py": "f8d2baf779a504440a14e38180d44b36caf6fb73fb6931b0596ec7b2cc1d40f0",
+    "utils/helpers.py": "3fab52176ef4ddf5ed3394ffbf76681b0a7fa8cc40f61cc481d83421d7c878c9",
+    "utils/persona_utils.py": "4b5b15dccf7d040415dc656253f2c60c90f9d2d6ff9bd30cc8d74ec2386060e7"
+  }
+}

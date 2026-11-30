@@ -1,0 +1,54 @@
+{
+  "arms": {
+    "baseline": {
+      "prior_stop": {
+        "path": "research/evidence/paired-development/aster-harbor-full-loop/live-baseline-05/stopped.json",
+        "sha256": "bb8fc99fa1b561e2a267c172014a9f0ef60cc869cc3c03b12a7389c7b3731f2d"
+      },
+      "manifest": {
+        "path": "research/evidence/paired-development/aster-harbor-full-loop/live-baseline-06/manifest.json",
+        "sha256": "4f5e9bf0bf73911c6c60f21152d28a693a1fb04febad174376d512f79641553b"
+      },
+      "start": {
+        "path": "research/evidence/paired-development/aster-harbor-full-loop/live-baseline-06/launch-disposition.json",
+        "sha256": "33ec1727256d2471b29e80c0c98fb8b4c05546c93b5ebcab93bd17d5116d1e90"
+      },
+      "native_operating_references": {
+        "path": "research/evidence/paired-development/aster-harbor-full-loop/live-baseline-06/runtime/operating-references.json",
+        "sha256": "0b10d625dc7d3f15c5350c6067657aaf75c667710700fdba81dba019c4438bb4"
+      },
+      "reviewed_root_code_files": 31
+    },
+    "relate_pass": {
+      "prior_stop": {
+        "path": "research/evidence/paired-development/aster-harbor-full-loop/live-relate-05/stopped.json",
+        "sha256": "e85b8cf47f0b4f0263bd40d932b265725f41d15b0c93b708177691c7ceb045b4"
+      },
+      "manifest": {
+        "path": "research/evidence/paired-development/aster-harbor-full-loop/live-relate-06/manifest.json",
+        "sha256": "10af0b6debb4e83b365cd5b751f9bbae16f82598bd867bd1d7c7ad7ed7f1e174"
+      },
+      "start": {
+        "path": "research/evidence/paired-development/aster-harbor-full-loop/live-relate-06/launch-disposition.json",
+        "sha256": "8c8d162339cf0bef5df3fef41d2c3df595da251d297f31daec4a49432396a620"
+      },
+      "native_operating_references": {
+        "path": "research/evidence/paired-development/aster-harbor-full-loop/live-relate-06/runtime/operating-references.json",
+        "sha256": "0b10d625dc7d3f15c5350c6067657aaf75c667710700fdba81dba019c4438bb4"
+      },
+      "reviewed_root_code_files": 31
+    }
+  },
+  "old_night_root_cause": {
+    "path": "research/evidence/paired-development/aster-harbor-full-loop/live05-day09-night-root-cause.json",
+    "sha256": "19debc95ddbc3f4569a43477959ec2c92e5154a6cffc3707a1cc6e83bf6ec30e"
+  },
+  "expanded_offline_preflight": {
+    "path": "research/evidence/paired-development/aster-harbor-full-loop/follow-up-qualifications/expanded-native-preflight/qualification.json",
+    "sha256": "3acae7a512d451fac44c27ff2a0fed56bed7342d170d7eb8ecf784c9e5c39454"
+  },
+  "exact_live_case_qualification": {
+    "path": "research/evidence/paired-development/aster-harbor-full-loop/follow-up-qualifications/expanded-native-preflight/fresh-case-bridge.json",
+    "sha256": "e6c30892f56b92d888f500ce868d81fffd2117d7224e05970acc43e31c734cd2"
+  }
+}

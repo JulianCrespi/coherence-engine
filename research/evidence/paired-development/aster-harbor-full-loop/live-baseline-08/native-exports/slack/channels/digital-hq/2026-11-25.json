@@ -1,0 +1,30 @@
+[
+  {
+    "user": "Inez",
+    "text": "Who can cover the Tideglass handoff? I don\u2019t have a confirmed primary or backup as of November 25. Sora, can you confirm who\u2019s available on the field side? Lian, can you confirm who should make the coverage decision?",
+    "ts": "2026-11-25T17:30:00",
+    "date": "2026-11-25",
+    "thread_id": "slack_digital-hq_2026-11-25T17:30:00"
+  },
+  {
+    "user": "Sora",
+    "text": "What time is the handoff, and how long does coverage need to run? I need that window before I can confirm a field primary and backup.",
+    "ts": "2026-11-25T17:33:00",
+    "date": "2026-11-25",
+    "thread_id": "slack_digital-hq_2026-11-25T17:30:00"
+  },
+  {
+    "user": "Lian",
+    "text": "Inez, can you own the coverage decision once Sora confirms field availability? We need one person to confirm the primary and backup and tell both teams who\u2019s covering.",
+    "ts": "2026-11-25T17:36:00",
+    "date": "2026-11-25",
+    "thread_id": "slack_digital-hq_2026-11-25T17:30:00"
+  },
+  {
+    "user": "Inez",
+    "text": "I\u2019ll own the coverage decision. The handoff window and both names are still open. Let\u2019s check in on November 26 to confirm the window and see who\u2019s available.",
+    "ts": "2026-11-25T17:39:00",
+    "date": "2026-11-25",
+    "thread_id": "slack_digital-hq_2026-11-25T17:30:00"
+  }
+]

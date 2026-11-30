@@ -1,0 +1,37 @@
+[
+  {
+    "user": "Ren",
+    "text": "I want to test whether operators can tell when an event happened and how recently the display updated. If we ask only \u201cWhat time does this show?\u201d, someone can copy the timestamp while misunderstanding both. Let\u2019s use a scenario where the two times differ and ask what each one means.",
+    "ts": "2026-11-04T15:40:00",
+    "date": "2026-11-04",
+    "thread_id": "slack_digital-hq_2026-11-04T15:40:00"
+  },
+  {
+    "user": "Ren",
+    "text": "I\u2019d start with \u201cWhen did the event happen?\u201d and \u201cHow many minutes ago did this display last update?\u201d Put the current time in the scenario and ask which part of the screen supports each answer. Score the time and the evidence separately, and record when someone swaps the two timestamps. Keep the first attempt unassisted.",
+    "ts": "2026-11-04T15:43:00",
+    "date": "2026-11-04",
+    "thread_id": "slack_digital-hq_2026-11-04T15:40:00"
+  },
+  {
+    "user": "Lian",
+    "text": "Can we decide today whether this round tests the current display or compares two versions? I\u2019d start with the current display so we can see where people get stuck before we change the labels. Ren, can you own the prompt wording and scoring? I\u2019ll coordinate the operator sessions.",
+    "ts": "2026-11-04T15:46:00",
+    "date": "2026-11-04",
+    "thread_id": "slack_digital-hq_2026-11-04T15:40:00"
+  },
+  {
+    "user": "Teo",
+    "text": "Start with the current display. I\u2019d like the first readout before the renewal review, with the number of operators who mixed up the times and whether that changed what they would do next. That\u2019s enough to decide whether a label change needs attention now.",
+    "ts": "2026-11-04T15:49:00",
+    "date": "2026-11-04",
+    "thread_id": "slack_digital-hq_2026-11-04T15:40:00"
+  },
+  {
+    "user": "Ren",
+    "text": "I\u2019ll own the prompts and scoring for the current display. After both timestamp questions, I\u2019ll ask \u201cWould you act on what you see now or check for a newer update first? What led you to that choice?\u201d I\u2019ll report counts with the number tested and flag cases where the timestamp mix-up affected the decision.",
+    "ts": "2026-11-04T15:52:00",
+    "date": "2026-11-04",
+    "thread_id": "slack_digital-hq_2026-11-04T15:40:00"
+  }
+]

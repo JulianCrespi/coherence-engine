@@ -1,0 +1,135 @@
+[
+  {
+    "user": "Jules",
+    "text": "I want to review what our replay ordering checks actually prove. A replay can reach the expected final state even if it applied events in the wrong order along the way. Which ordering guarantees do consumers depend on, and do we check those at the point where consumers observe them?",
+    "ts": "2026-11-16T16:11:00",
+    "date": "2026-11-16",
+    "thread_id": "slack_digital-hq_2026-11-16T16:11:00"
+  },
+  {
+    "user": "Jules",
+    "text": "I'd start with one stream and three cases. Deliver a later event before its predecessor, retry an event after it was applied, and restart replay after applying an event but before saving the checkpoint. Capture what the consumer sees in each run. That gives us something concrete to compare with the final-state check.",
+    "ts": "2026-11-16T16:14:00",
+    "date": "2026-11-16",
+    "thread_id": "slack_digital-hq_2026-11-16T16:11:00"
+  },
+  {
+    "user": "Ava",
+    "text": "On the customer side, I'd keep two questions distinct. Did the records arrive in the expected order, and did a retry make the same change appear twice? A customer can report either symptom, so I'd like the replay results to tell us which one we observed.",
+    "ts": "2026-11-16T16:20:00",
+    "date": "2026-11-16",
+    "thread_id": "slack_digital-hq_2026-11-16T16:11:00"
+  },
+  {
+    "user": "Imani",
+    "text": "Before we turn those cases into a gate, let's pin down where the ordering guarantee applies and what happens when a predecessor is missing. If a stream is allowed to pause or fail on a gap, the check should accept the documented behavior. I'd also want the restart case to exercise the actual checkpoint and consumer path before we rely on it for an operational claim.",
+    "ts": "2026-11-16T16:22:00",
+    "date": "2026-11-16",
+    "thread_id": "slack_digital-hq_2026-11-16T16:11:00"
+  },
+  {
+    "user": "Jules",
+    "text": "I'll make the cases deterministic by controlling delivery and inserting the restart at the checkpoint boundary. For each run I'll capture the input sequence, what the consumer observed, and the checkpoint after recovery. I'll keep the final-state assertion too, so we can tell whether the path, the outcome, or both diverged.",
+    "ts": "2026-11-16T16:23:00",
+    "date": "2026-11-16",
+    "thread_id": "slack_digital-hq_2026-11-16T16:11:00"
+  },
+  {
+    "user": "Ava",
+    "text": "For the review summary, can we name the boundary we exercised? If the check observes events for a single stream, say that. If it also observes customer-visible side effects, report whether any repeated. That gives support language it can use without guessing what 'replay passed' covers.",
+    "ts": "2026-11-16T16:24:00",
+    "date": "2026-11-16",
+    "thread_id": "slack_digital-hq_2026-11-16T16:11:00"
+  },
+  {
+    "user": "Imani",
+    "text": "Let's review the expected result for each case against the consumer contract before making the checks blocking. For the restart case, the evidence should show where replay resumed and whether it skipped or repeated an observable change. Once we've reviewed the traces, we can name the guarantees those checks cover.",
+    "ts": "2026-11-16T16:28:00",
+    "date": "2026-11-16",
+    "thread_id": "slack_digital-hq_2026-11-16T16:11:00"
+  },
+  {
+    "user": "Talia",
+    "text": "I want to pin down two cases before we review the timestamp mapping. A resend can arrive later than the original, and two separate readings can share a device timestamp. If we use one timestamp for both ordering and deduplication, we risk counting the resend and dropping a real reading.",
+    "ts": "2026-11-16T17:30:00",
+    "date": "2026-11-16",
+    "thread_id": "slack_digital-hq_2026-11-16T17:30:00"
+  },
+  {
+    "user": "Talia",
+    "text": "I\u2019d keep the raw device timestamp and the server receipt time. Map device time to UTC when we know the offset. If the offset is missing, leave event time unresolved and label receipt time explicitly wherever we use it.",
+    "ts": "2026-11-16T17:36:00",
+    "date": "2026-11-16",
+    "thread_id": "slack_digital-hq_2026-11-16T17:30:00"
+  },
+  {
+    "user": "Ren",
+    "text": "I\u2019d measure duplicate retention and distinct-reading loss separately. For the first, replay the same event with a different receipt time. For the second, send two readings from the same device in the same timestamp tick. I\u2019d also report how often we have to leave event time unresolved.",
+    "ts": "2026-11-16T17:39:00",
+    "date": "2026-11-16",
+    "thread_id": "slack_digital-hq_2026-11-16T17:30:00"
+  },
+  {
+    "user": "Sora",
+    "text": "Use device ID plus an event ID that survives retries where the client supplies one. If the client only sends a sequence number, check whether it resets on reboot before relying on it. An offline batch can come in all at once, so receipt time tells us when the server got it.",
+    "ts": "2026-11-16T17:40:00",
+    "date": "2026-11-16",
+    "thread_id": "slack_digital-hq_2026-11-16T17:30:00"
+  },
+  {
+    "user": "Talia",
+    "text": "For records without a stable ID, I\u2019d keep timestamp matches flagged as possible duplicates and retain both readings. Let\u2019s also test a pair across a reboot and a batch that arrives out of order. Those cases will tell us whether identity and timestamp mapping are behaving independently.",
+    "ts": "2026-11-16T17:45:00",
+    "date": "2026-11-16",
+    "thread_id": "slack_digital-hq_2026-11-16T17:30:00"
+  },
+  {
+    "user": "Ren",
+    "text": "For the fixture, I\u2019d label event identity and expected UTC time independently. I\u2019d check that stable-ID retries collapse to one row, distinct readings with the same timestamp both survive, and missing offsets leave event time unresolved. Then we can count the flagged pairs separately and see how much data still needs review.",
+    "ts": "2026-11-16T17:51:00",
+    "date": "2026-11-16",
+    "thread_id": "slack_digital-hq_2026-11-16T17:30:00"
+  },
+  {
+    "user": "Inez",
+    "text": "Sora, can you confirm who takes field escalations at the next handoff, when they take over, and who backs them up? I\u2019ll keep coverage open until the incoming owner confirms.",
+    "ts": "2026-11-16T17:30:00",
+    "date": "2026-11-16",
+    "thread_id": "slack_digital-hq_2026-11-16T17:30:00"
+  },
+  {
+    "user": "Sora",
+    "text": "I don\u2019t have an accepting owner or backup yet. I\u2019ll check both with the field team and send you the names and effective time by 10:00 on November 17. If either is still open, I\u2019ll tell you what\u2019s missing.",
+    "ts": "2026-11-16T17:33:00",
+    "date": "2026-11-16",
+    "thread_id": "slack_digital-hq_2026-11-16T17:30:00"
+  },
+  {
+    "user": "Inez",
+    "text": "I\u2019ll follow up at 10:00 on November 17. The handoff stays pending until we have the incoming owner\u2019s acceptance, the effective time, and a confirmed backup.",
+    "ts": "2026-11-16T17:37:00",
+    "date": "2026-11-16",
+    "thread_id": "slack_digital-hq_2026-11-16T17:30:00"
+  },
+  {
+    "user": "Teo",
+    "text": "Quick check while I\u2019m drafting Flint Pier\u2019s renewal commitments. Can I call the replayed reading \u201ccurrent,\u201d or should I leave that line open?",
+    "ts": "2026-11-16T17:30:00",
+    "date": "2026-11-16",
+    "thread_id": "slack_digital-hq_2026-11-16T17:30:00"
+  },
+  {
+    "user": "Imani",
+    "text": "Leave it open for now. I\u2019m still checking the replay evidence. We need to compare the reading\u2019s device timestamp and data age with Flint Pier\u2019s signed freshness terms. The console delivery time tells us when the buffered reading arrived. Network uptime is a separate measure.",
+    "ts": "2026-11-16T17:34:00",
+    "date": "2026-11-16",
+    "thread_id": "slack_digital-hq_2026-11-16T17:30:00"
+  },
+  {
+    "user": "Teo",
+    "text": "Got it. I\u2019ll finish the rest of the draft and leave \u201ccurrent\u201d out until you\u2019ve checked it against the signed terms.",
+    "ts": "2026-11-16T17:36:00",
+    "date": "2026-11-16",
+    "thread_id": "slack_digital-hq_2026-11-16T17:30:00"
+  }
+]

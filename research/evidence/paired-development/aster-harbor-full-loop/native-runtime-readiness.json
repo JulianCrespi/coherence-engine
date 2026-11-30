@@ -1,0 +1,28 @@
+{
+  "python": "local-artifact/python",
+  "inventory": "local-artifact/requirements.freeze.txt",
+  "inventory_sha256": "1886c86a81c52949df958ba2b9f1bcdf5f279bdeb47d6e9a41d6f4f90246ef21",
+  "relate_abi3_sha256": "c532fa25b0ea92d5c79f40fb552beb586d145316c0b0e616819bb6e61aaefeaf",
+  "relate_scratch_query": {
+    "n": 1
+  },
+  "direct_versions": {
+    "crewai": "1.14.5",
+    "pymongo": "4.17.0",
+    "PyYAML": "6.0.3",
+    "json-repair": "0.59.10",
+    "networkx": "3.6.1",
+    "rich": "14.3.4",
+    "vaderSentiment": "3.3.2"
+  },
+  "known_dependency_override": "Native OrgForge uses json-repair 0.59.10 as in the old runtime. CrewAI 1.14.5 declares json-repair~=0.25.2.",
+  "test_log": "local-artifact/test.log",
+  "test_log_sha256": "4eb09d872e015124b26adb0ecbea2800090061f3113c7190652905bfb85d11f3",
+  "native_crew_recorder_calls": 15,
+  "live_model_calls": 0,
+  "route_files": {
+    "ceremony_routes.py": "bcfe78318040c8797c99b0d19746ddfb98ce576f2eea50552c3343466746100b",
+    "test_ceremony_routes.py": "9312731944161c0231710c946e653610b770db94915010ef46cd69da24512db7"
+  },
+  "executable_sha256": "427e28ecb3bc50bdb33b106c996d0d19b6effbf7a4021b7043c2965e3b186b6c"
+}

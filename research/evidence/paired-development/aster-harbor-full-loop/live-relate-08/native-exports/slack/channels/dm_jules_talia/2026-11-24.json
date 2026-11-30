@@ -1,0 +1,23 @@
+[
+  {
+    "user": "Talia",
+    "text": "I saw a pigeon step around a chalk circle on the sidewalk. Twice.",
+    "ts": "2026-11-24T17:30:00",
+    "date": "2026-11-24",
+    "thread_id": "slack_dm_jules_talia_2026-11-24T17:30:00"
+  },
+  {
+    "user": "Jules",
+    "text": "Now I want to draw a square and see if it takes the corners.",
+    "ts": "2026-11-24T17:31:00",
+    "date": "2026-11-24",
+    "thread_id": "slack_dm_jules_talia_2026-11-24T17:30:00"
+  },
+  {
+    "user": "Talia",
+    "text": "It walked straight through the hopscotch grid, so you might be onto something.",
+    "ts": "2026-11-24T17:34:00",
+    "date": "2026-11-24",
+    "thread_id": "slack_dm_jules_talia_2026-11-24T17:30:00"
+  }
+]

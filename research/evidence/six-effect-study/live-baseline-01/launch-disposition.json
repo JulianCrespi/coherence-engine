@@ -1,0 +1,12 @@
+{
+  "arm": "baseline",
+  "completed_checkpoints": 0,
+  "exit_code": 130,
+  "manifest_sha256": "12752ef30c8a253e89c7570b3c7d599f753f445531631fa011bd1a4b0ead8a98",
+  "model_requests": 0,
+  "model_responses": 0,
+  "normal_review": "allowed_separately",
+  "reason": "Stopped baseline startup after treatment review was rejected so neither arm would make model calls.",
+  "status": "stopped_before_provider",
+  "stopped_at": "local Atlas search readiness"
+}

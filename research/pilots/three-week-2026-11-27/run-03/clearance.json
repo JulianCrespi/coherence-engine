@@ -1,0 +1,9 @@
+{
+  "decision": "clear",
+  "reviewers": [
+    "critical/plan",
+    "devils-advocate"
+  ],
+  "manifest_sha256": "14ba50edd6de420f25ba16381e2f6436fa8e3aef62b88fad403578ab2cb7221e",
+  "review_sha256": "9a7b679f462d65d8935c9731b709f6a4f613b70d472ad87ebf652a7253ad2570"
+}

@@ -1,0 +1,58 @@
+[
+  {
+    "user": "Sora",
+    "text": "When a unit moves from depot Wi-Fi to a field connection, the crew needs to know two things before it leaves the bay. Can it reach the service over the new link, and is any work still queued? I want the handoff screen to answer both without sending anyone to the logs.",
+    "ts": "2026-11-02T15:10:45.546530",
+    "date": "2026-11-02",
+    "thread_id": "slack_engineering_mobile_2026-11-02T15:10:45.546530"
+  },
+  {
+    "user": "Bram",
+    "text": "Picture a unit at the loading door. The modem has signal, but the service still can\u2019t be reached. If the screen turns green at that point, the tech signs off and the queue stays put. I\u2019d check for a service response over the field link before calling it ready.",
+    "ts": "2026-11-02T15:15:45.546530",
+    "date": "2026-11-02",
+    "thread_id": "slack_engineering_mobile_2026-11-02T15:10:45.546530"
+  },
+  {
+    "user": "Sora",
+    "text": "Agreed. Show \u2018Checking field connection\u2019 while we wait for that response. If the check times out, show \u2018Service unreachable\u2019 and keep the pending count visible. Can the older firmware confirm which link carried the check while depot Wi-Fi is still up?",
+    "ts": "2026-11-02T15:18:45.546530",
+    "date": "2026-11-02",
+    "thread_id": "slack_engineering_mobile_2026-11-02T15:10:45.546530"
+  },
+  {
+    "user": "Bram",
+    "text": "I wouldn\u2019t count on that across the older units. If both links are up, the check can succeed over Wi-Fi and tell us nothing about the modem. For units that can\u2019t confirm the route, make disconnecting depot Wi-Fi an explicit step in the handoff, then run the check.",
+    "ts": "2026-11-02T15:25:45.546530",
+    "date": "2026-11-02",
+    "thread_id": "slack_engineering_mobile_2026-11-02T15:10:45.546530"
+  },
+  {
+    "user": "Sora",
+    "text": "Let\u2019s use that step on the older units. Once the service responds, show \u2018Field connection verified\u2019 and keep the queue status beside it. A crew lead can see whether there\u2019s still work to send before signing off.",
+    "ts": "2026-11-02T15:29:45.546530",
+    "date": "2026-11-02",
+    "thread_id": "slack_engineering_mobile_2026-11-02T15:10:45.546530"
+  },
+  {
+    "user": "Bram",
+    "text": "There\u2019s one more failure path. The service accepts an upload, then the link drops before the unit gets the receipt. The item should stay pending locally. On retry, reuse its original ID so the service can recognize the upload if it already accepted it.",
+    "ts": "2026-11-02T15:34:45.546530",
+    "date": "2026-11-02",
+    "thread_id": "slack_engineering_mobile_2026-11-02T15:10:45.546530"
+  },
+  {
+    "user": "Sora",
+    "text": "Let\u2019s walk through three cases in the bay. The modem has signal but the service is unreachable. Wi-Fi is still up on an older unit. The field link drops after the service accepts an upload. I\u2019ll check that the screen gives the tech a clear next action in each case.",
+    "ts": "2026-11-02T15:36:45.546530",
+    "date": "2026-11-02",
+    "thread_id": "slack_engineering_mobile_2026-11-02T15:10:45.546530"
+  },
+  {
+    "user": "Bram",
+    "text": "I\u2019ll set up those runs with one older unit and one that can verify the route. For the dropped receipt, I\u2019ll also check that reconnecting clears the pending item after acknowledgment and leaves a single copy on the service.",
+    "ts": "2026-11-02T15:38:45.546530",
+    "date": "2026-11-02",
+    "thread_id": "slack_engineering_mobile_2026-11-02T15:10:45.546530"
+  }
+]

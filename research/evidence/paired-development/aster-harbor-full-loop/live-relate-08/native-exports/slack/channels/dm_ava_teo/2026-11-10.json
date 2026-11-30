@@ -1,0 +1,23 @@
+[
+  {
+    "user": "Ava",
+    "text": "What\u2019s your go-to lunch spot when you\u2019ve only got twenty minutes? I want something I can actually sit down and eat.",
+    "ts": "2026-11-10T13:37:00",
+    "date": "2026-11-10",
+    "thread_id": "slack_dm_ava_teo_2026-11-10T13:37:00"
+  },
+  {
+    "user": "Teo",
+    "text": "The little taco place around the corner. Two al pastor tacos, and you\u2019ll still have time to sit.",
+    "ts": "2026-11-10T13:40:00",
+    "date": "2026-11-10",
+    "thread_id": "slack_dm_ava_teo_2026-11-10T13:37:00"
+  },
+  {
+    "user": "Ava",
+    "text": "Perfect. That\u2019s exactly what I wanted. I\u2019m getting the pineapple salsa if they have it.",
+    "ts": "2026-11-10T13:44:00",
+    "date": "2026-11-10",
+    "thread_id": "slack_dm_ava_teo_2026-11-10T13:37:00"
+  }
+]

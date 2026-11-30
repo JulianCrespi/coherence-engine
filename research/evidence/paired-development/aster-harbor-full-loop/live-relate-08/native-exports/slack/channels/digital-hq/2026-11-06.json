@@ -1,0 +1,79 @@
+[
+  {
+    "user": "Bram",
+    "text": "Say the device uploads a batch, the platform commits it, and the connection drops before the device gets the ACK. The device still has the batch, so it sends it again. We need the second upload to clear the queue without counting the same readings twice. The awkward case is a batch with some readings we\u2019ve already stored and some we haven\u2019t.",
+    "ts": "2026-11-06T15:23:11.295704",
+    "date": "2026-11-06",
+    "thread_id": "slack_digital-hq_2026-11-06T15:23:11.295704"
+  },
+  {
+    "user": "Bram",
+    "text": "I\u2019d check identity per reading. If a retry gets packed into a different batch, the batch ID can change. If the same sensor reports 20 degrees twice, both readings can be real. For legacy firmware, I\u2019d first check which IDs are written into the queue and survive a reboot.",
+    "ts": "2026-11-06T15:24:11.295704",
+    "date": "2026-11-06",
+    "thread_id": "slack_digital-hq_2026-11-06T15:23:11.295704"
+  },
+  {
+    "user": "Ren",
+    "text": "Can we count new readings, exact replays, and key conflicts separately? A key conflict is when the same ID comes back with different data. I\u2019d test the mix on a queue with a known reading count and compare both the stored rows and the downstream totals. A single duplicate rate could hide readings we dropped by mistake.",
+    "ts": "2026-11-06T15:32:11.295704",
+    "date": "2026-11-06",
+    "thread_id": "slack_digital-hq_2026-11-06T15:23:11.295704"
+  },
+  {
+    "user": "Imani",
+    "text": "The platform should acknowledge a reading only after it has durably stored it or confirmed that the stored reading matches. The uniqueness check has to happen at the write so simultaneous retries can\u2019t both insert. I\u2019d return a distinct conflict result for the same key with different data. If a batch can return mixed results, we need to establish what each client version does with that response.",
+    "ts": "2026-11-06T15:38:11.295704",
+    "date": "2026-11-06",
+    "thread_id": "slack_digital-hq_2026-11-06T15:23:11.295704"
+  },
+  {
+    "user": "Sora",
+    "text": "Give me the oldest client we still support and a link I can cut right after the server commits. I\u2019ll check that the queue drains after reconnect, then repeat with a reboot before reconnect. If that client only understands a whole-batch ACK, we need to see what happens to the good readings when one entry keeps the batch from clearing.",
+    "ts": "2026-11-06T15:41:11.295704",
+    "date": "2026-11-06",
+    "thread_id": "slack_digital-hq_2026-11-06T15:23:11.295704"
+  },
+  {
+    "user": "Bram",
+    "text": "On a client that only clears whole batches, a mixed batch of new readings and exact replays should still get the normal ACK once every entry is confirmed. A conflict is harder. With that ACK the device drops the conflicting entry. Without one it can keep replaying the whole batch. Let\u2019s pin down which legacy versions actually have that limitation.",
+    "ts": "2026-11-06T15:48:11.295704",
+    "date": "2026-11-06",
+    "thread_id": "slack_digital-hq_2026-11-06T15:23:11.295704"
+  },
+  {
+    "user": "Ren",
+    "text": "I\u2019ll score each run against the readings we queued. For the lost-ACK and reboot cases, every intended reading should appear once in storage and once in the downstream count, and the device queue should empty. For the conflict case, I\u2019ll check that we can see the conflict and account for the other entries. I\u2019d also include two genuine readings with identical values to catch accidental suppression.",
+    "ts": "2026-11-06T15:54:11.295704",
+    "date": "2026-11-06",
+    "thread_id": "slack_digital-hq_2026-11-06T15:23:11.295704"
+  },
+  {
+    "user": "Imani",
+    "text": "I\u2019m comfortable testing this with client versions that preserve reading IDs across retries and reboot. I\u2019d keep rollout approval scoped to the versions we verify. Before expanding it, we need to settle how whole-batch clients recover from conflicts and choose a deduplication retention period that covers how long devices can hold readings offline.",
+    "ts": "2026-11-06T15:59:11.295704",
+    "date": "2026-11-06",
+    "thread_id": "slack_digital-hq_2026-11-06T15:23:11.295704"
+  },
+  {
+    "user": "Teo",
+    "text": "Quick Slack check, Imani. Can I call the reading we show after reconnect \u201ccurrent\u201d in the Flint Pier renewal rehearsal? We\u2019ll hit that slide before the cross-team review.",
+    "ts": "2026-11-06T15:23:11.295704",
+    "date": "2026-11-06",
+    "thread_id": "slack_digital-hq_2026-11-06T15:23:11.295704"
+  },
+  {
+    "user": "Imani",
+    "text": "I\u2019d hold off on \u201ccurrent.\u201d I\u2019m still checking the age shown in the console against the device and delivery timestamps. For the rehearsal, you can say \u201cthe reading shown after reconnect.\u201d I\u2019ll bring the freshness check to the cross-team review once Backend\u2019s evidence is ready.",
+    "ts": "2026-11-06T15:26:11.295704",
+    "date": "2026-11-06",
+    "thread_id": "slack_digital-hq_2026-11-06T15:23:11.295704"
+  },
+  {
+    "user": "Teo",
+    "text": "I\u2019ll use \u201cthe reading shown after reconnect\u201d and keep the rehearsal on schedule. If someone asks how fresh it is, I\u2019ll say we\u2019re still verifying the timestamps.",
+    "ts": "2026-11-06T15:28:11.295704",
+    "date": "2026-11-06",
+    "thread_id": "slack_digital-hq_2026-11-06T15:23:11.295704"
+  }
+]

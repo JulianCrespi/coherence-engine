@@ -1,0 +1,114 @@
+{
+  "approval": {
+    "already_compliant": "refused, 24-hour receipt",
+    "valid_change": "approved, 24-hour receipt"
+  },
+  "context": {
+    "3": {
+      "authority_source": "rec-715406937",
+      "deadline_hours": 24,
+      "evidence": [
+        "rec-303070566",
+        "rec-605259089",
+        "rec-319209280"
+      ],
+      "job": "job-846",
+      "owner": "Stan",
+      "setting_hours": 48,
+      "setting_source": "rec-333979833",
+      "status": "resolved",
+      "worker": "worker-476"
+    },
+    "5": {
+      "authority_source": "rec-715406937",
+      "deadline_hours": 24,
+      "evidence": [
+        "rec-303070566",
+        "rec-605259089",
+        "rec-319209280"
+      ],
+      "job": "job-846",
+      "owner": "Stan",
+      "setting_hours": 36,
+      "setting_source": "rec-856297507",
+      "status": "resolved",
+      "worker": "worker-476"
+    },
+    "6": {
+      "authority_source": "rec-715406937",
+      "deadline_hours": 24,
+      "evidence": [
+        "rec-303070566",
+        "rec-605259089",
+        "rec-319209280"
+      ],
+      "job": "job-846",
+      "owner": "Stan",
+      "setting_hours": 24,
+      "setting_source": "rec-314324080",
+      "status": "resolved",
+      "worker": "worker-476"
+    },
+    "8": {
+      "gap": "approval",
+      "records": [
+        "rec-120657107"
+      ],
+      "status": "unresolved"
+    },
+    "11": {
+      "gap": "alias",
+      "records": [
+        "rec-448675162"
+      ],
+      "status": "unresolved"
+    },
+    "13": {
+      "authority_source": "rec-278531908",
+      "deadline_hours": 18,
+      "evidence": [
+        "rec-448675162",
+        "rec-701561478",
+        "rec-912905637"
+      ],
+      "job": "job-176",
+      "owner": "Jo",
+      "setting_hours": 48,
+      "setting_source": "rec-261780555",
+      "status": "resolved",
+      "worker": "worker-632"
+    },
+    "16": {
+      "gap": "assignment",
+      "records": [
+        "rec-416187258",
+        "rec-938006927"
+      ],
+      "status": "unresolved"
+    },
+    "18": {
+      "gap": "alias",
+      "records": [
+        "rec-232201241"
+      ],
+      "status": "unresolved"
+    },
+    "21": {
+      "authority_source": "rec-278531908",
+      "deadline_hours": 18,
+      "evidence": [
+        "rec-232201241",
+        "rec-239742145",
+        "rec-912905637"
+      ],
+      "job": "job-826",
+      "owner": "Jo",
+      "setting_hours": 48,
+      "setting_source": "rec-776015232",
+      "status": "resolved",
+      "worker": "worker-822"
+    }
+  },
+  "manifest_sha256": "14ba50edd6de420f25ba16381e2f6436fa8e3aef62b88fad403578ab2cb7221e",
+  "review_sha256": "9a7b679f462d65d8935c9731b709f6a4f613b70d472ad87ebf652a7253ad2570"
+}

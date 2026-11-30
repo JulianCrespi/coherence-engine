@@ -1,0 +1,17 @@
+{
+  "error": null,
+  "model": "gpt-6.2-sol",
+  "output_text": "Favorite snacks for a midafternoon pick-me-up",
+  "reasoning_effort": "low",
+  "response_id": "01a223eb-4c1a-7e71-bf09-3ab6b3a04817",
+  "seconds": 4.102,
+  "session_id": "arm-baseline-02:day-1:call-20",
+  "status": "completed",
+  "usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 9856,
+    "input_tokens": 12408,
+    "output_tokens": 14,
+    "reasoning_output_tokens": 0
+  }
+}

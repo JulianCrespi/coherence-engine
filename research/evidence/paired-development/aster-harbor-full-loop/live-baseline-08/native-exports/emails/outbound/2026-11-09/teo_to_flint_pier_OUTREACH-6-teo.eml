@@ -1,0 +1,21 @@
+Content-Type: multipart/alternative; boundary="===============2427186051920368084=="
+MIME-Version: 1.0
+From: Teo <teo@asterharbor.example>
+To: Flint Pier <elena.varela@flintpier.example>
+Subject: Tideglass readings after an outage at Flint Pier
+Date: 2026-11-09T17:30:00
+X-OrgForge-Direction: outbound
+
+--===============2427186051920368084==
+Content-Type: text/plain; charset="us-ascii"
+MIME-Version: 1.0
+Content-Transfer-Encoding: 7bit
+
+Hi Flint Pier team,
+
+When a device reconnects after an outage, Tideglass can show a reading that arrived moments ago but was measured earlier. The console shows when the temperature was measured, when the reading arrived, and how old it is. What decision does your team need to make after reconnect, and how old can a reading be for you to use it with confidence?
+
+Best,
+Teo
+Sales & Marketing
+--===============2427186051920368084==--

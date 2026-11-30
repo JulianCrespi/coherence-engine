@@ -1,0 +1,26 @@
+{
+  "embedded": 1771,
+  "communities": 8,
+  "memberships": 443,
+  "replay_nodes": 8,
+  "replay_edges": 17,
+  "self_query": [
+    {
+      "id": "observation:slack:slack/channels/dm_bram_lian_mina/2026-11-06.json:3:d197ffd26a5ec5b0",
+      "score": 1.0
+    },
+    {
+      "id": "observation:slack:slack/channels/dm_bram_lian_mina/2026-11-06.json:2:0cd5db08d4e1b5cc",
+      "score": 0.897736668586731
+    },
+    {
+      "id": "observation:slack:slack/channels/dm_mina_miro/2026-11-11.json:2:daae0db578b0873f",
+      "score": 0.8730816841125488
+    },
+    {
+      "id": "observation:slack:slack/channels/dm_miro_sora_teo/2026-11-17.json:2:81cbf0accd22a250",
+      "score": 0.8721820116043091
+    }
+  ],
+  "sha256": "eda739bfc683f43b78340ed26eca2f440d92197a7f1f293f4d7ef41d308a7b51"
+}

@@ -1,0 +1,45 @@
+{
+  "evidence_origin": "offline_fixture",
+  "arms": {
+    "baseline": {
+      "jira": {
+        "db": 36,
+        "files": 36,
+        "db_only": [],
+        "file_only": [],
+        "different_fields": {}
+      },
+      "slack": {
+        "db": 205,
+        "files": 205,
+        "db_only": 0,
+        "file_only": 0,
+        "nonlocal_path_rows": []
+      },
+      "emails": {
+        "db": 8,
+        "disagreements": []
+      }
+    },
+    "relate_pass": {
+      "jira": {
+        "db": 36,
+        "files": 36,
+        "db_only": [],
+        "file_only": [],
+        "different_fields": {}
+      },
+      "slack": {
+        "db": 205,
+        "files": 205,
+        "db_only": 0,
+        "file_only": 0,
+        "nonlocal_path_rows": []
+      },
+      "emails": {
+        "db": 8,
+        "disagreements": []
+      }
+    }
+  }
+}

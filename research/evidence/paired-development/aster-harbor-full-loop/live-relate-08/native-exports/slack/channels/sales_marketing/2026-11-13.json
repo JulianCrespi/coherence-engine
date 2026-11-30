@@ -1,0 +1,16 @@
+[
+  {
+    "user": "Ava",
+    "text": "Can you confirm where I should route a customer report that the data is stale, and whether I should use a different route if they say the service is unavailable? If they report both, who should get the first handoff?",
+    "ts": "2026-11-13T17:09:15.190769",
+    "date": "2026-11-13",
+    "thread_id": "slack_sales_marketing_2026-11-13T17:09:15.190769"
+  },
+  {
+    "user": "Teo",
+    "text": "I still need to confirm who takes each report and who gets the first handoff when both come in. Can we check on Monday, Nov 16, so we know who to contact before the next renewal conversation?",
+    "ts": "2026-11-13T17:13:15.190769",
+    "date": "2026-11-13",
+    "thread_id": "slack_sales_marketing_2026-11-13T17:09:15.190769"
+  }
+]

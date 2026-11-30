@@ -1,0 +1,25 @@
+Content-Type: multipart/alternative;
+ boundary="orgforge-4e99122c085469b4beb8eb217a957ae9f9345cba"
+MIME-Version: 1.0
+From: Elena Varela <elena.varela@flintpier.example>
+To: Teo <teo@asterharbor.example>
+Subject: Feature request for refrigerated terminal operations
+Date: 2026-11-05T11:43:27
+X-OrgForge-Direction: inbound
+
+--orgforge-4e99122c085469b4beb8eb217a957ae9f9345cba
+Content-Type: text/plain; charset="us-ascii"
+MIME-Version: 1.0
+Content-Transfer-Encoding: 7bit
+
+Dear Teo,
+
+I would like to explore whether your instruments could support additional workflows at Flint Pier, particularly temperature monitoring during cargo transfers and reporting at shift handover. Our team would benefit from configurable temperature alerts by cargo type and an exportable record of excursions and acknowledgments.
+
+Could you let me know which of these capabilities are available today and whether you would consider the others for future development? I would be glad to share examples from our operations.
+
+Kind regards,
+Elena Varela
+Director of Refrigerated Terminal Operations
+Flint Pier
+--orgforge-4e99122c085469b4beb8eb217a957ae9f9345cba--

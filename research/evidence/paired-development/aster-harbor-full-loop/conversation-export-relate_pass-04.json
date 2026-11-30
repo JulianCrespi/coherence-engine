@@ -1,0 +1,201 @@
+{
+  "arm": "relate_pass",
+  "checks": {
+    "confluence": {
+      "database": 13,
+      "database_only": [],
+      "different_ids": [],
+      "file_only": [],
+      "files": 13
+    },
+    "confluence_pages": {
+      "database": 13,
+      "database_only": 0,
+      "snapshot": 13,
+      "snapshot_only": 0
+    },
+    "email_files": {
+      "database": 34,
+      "file_only": [],
+      "files": 31,
+      "mismatches": [
+        {
+          "fields": [
+            "subject",
+            "timestamp"
+          ],
+          "id": "reply_customer_elena_1",
+          "path": "emails/outbound/2026-11-02/teo.eml",
+          "path_reused_from": null
+        },
+        {
+          "fields": [],
+          "id": "reply_customer_flint_pier_1",
+          "path": "emails/outbound/2026-11-02/teo.eml",
+          "path_reused_from": "reply_customer_elena_1"
+        },
+        {
+          "fields": [
+            "subject",
+            "timestamp"
+          ],
+          "id": "reply_customer_elena_5",
+          "path": "emails/outbound/2026-11-06/teo.eml",
+          "path_reused_from": null
+        },
+        {
+          "fields": [],
+          "id": "reply_customer_flint_pier_5",
+          "path": "emails/outbound/2026-11-06/teo.eml",
+          "path_reused_from": "reply_customer_elena_5"
+        },
+        {
+          "fields": [
+            "subject",
+            "timestamp"
+          ],
+          "id": "reply_customer_elena_17",
+          "path": "emails/outbound/2026-11-24/teo.eml",
+          "path_reused_from": null
+        },
+        {
+          "fields": [],
+          "id": "reply_customer_flint_pier_17",
+          "path": "emails/outbound/2026-11-24/teo.eml",
+          "path_reused_from": "reply_customer_elena_17"
+        }
+      ]
+    },
+    "emails": {
+      "database": 34,
+      "database_only": 0,
+      "snapshot": 34,
+      "snapshot_only": 0
+    },
+    "jira_tickets": {
+      "database": 36,
+      "database_only": 0,
+      "snapshot": 36,
+      "snapshot_only": 0
+    },
+    "native_artifacts": {
+      "derived_telemetry_rows": 9600,
+      "design_events": 4,
+      "jira_records": 36,
+      "slack_messages": 242,
+      "spawned_jira": 0
+    },
+    "pr_registry": {
+      "database": 0,
+      "database_only": 0,
+      "snapshot": 0,
+      "snapshot_only": 0
+    },
+    "sf_accounts": {
+      "database": 2,
+      "database_only": 0,
+      "snapshot": 2,
+      "snapshot_only": 0
+    },
+    "sf_opps": {
+      "database": 1,
+      "database_only": 0,
+      "snapshot": 1,
+      "snapshot_only": 0
+    },
+    "slack_threads": {
+      "database": 242,
+      "database_only": 0,
+      "snapshot": 242,
+      "snapshot_only": 0
+    },
+    "zd_tickets": {
+      "database": 0,
+      "database_only": 0,
+      "snapshot": 0,
+      "snapshot_only": 0
+    },
+    "zoom": {
+      "database": 5,
+      "database_only": [],
+      "different_ids": [],
+      "file_only": [],
+      "files": 5
+    }
+  },
+  "corpus": "local-artifact/native-exports",
+  "file_counts": {
+    "confluence": 13,
+    "datadog": 1,
+    "emails": 31,
+    "invoices": 2,
+    "jira": 36,
+    "nps": 1,
+    "salesforce": 3,
+    "simulation.log": 1,
+    "simulation_snapshot.json": 1,
+    "slack": 56,
+    "zoom": 5
+  },
+  "issues": [
+    "Native email files differ from their database records"
+  ],
+  "manifest_sha256": "64ca70f8eff08fcefe51a8ecbf543739635d438e80aa9a7ac7b6071793931fa1",
+  "native": {
+    "closed_cutoffs": [
+      "2026-11-02T18:30:00-03:00",
+      "2026-11-03T18:30:00-03:00",
+      "2026-11-04T18:30:00-03:00",
+      "2026-11-05T18:30:00-03:00",
+      "2026-11-06T18:30:00-03:00",
+      "2026-11-09T18:30:00-03:00",
+      "2026-11-10T18:30:00-03:00",
+      "2026-11-11T18:30:00-03:00",
+      "2026-11-12T18:30:00-03:00",
+      "2026-11-13T18:30:00-03:00",
+      "2026-11-16T18:30:00-03:00",
+      "2026-11-17T18:30:00-03:00",
+      "2026-11-18T18:30:00-03:00",
+      "2026-11-19T18:30:00-03:00",
+      "2026-11-20T18:30:00-03:00",
+      "2026-11-23T18:30:00-03:00",
+      "2026-11-24T18:30:00-03:00",
+      "2026-11-25T18:30:00-03:00",
+      "2026-11-26T18:30:00-03:00",
+      "2026-11-27T18:30:00-03:00"
+    ],
+    "database": "orgforge_aster_paired_aster4w_v3_verify_a15_relate_pass",
+    "days": {
+      "1": "2026-11-02",
+      "2": "2026-11-03",
+      "3": "2026-11-04",
+      "4": "2026-11-05",
+      "5": "2026-11-06",
+      "6": "2026-11-09",
+      "7": "2026-11-10",
+      "8": "2026-11-11",
+      "9": "2026-11-12",
+      "10": "2026-11-13",
+      "11": "2026-11-16",
+      "12": "2026-11-17",
+      "13": "2026-11-18",
+      "14": "2026-11-19",
+      "15": "2026-11-20",
+      "16": "2026-11-23",
+      "17": "2026-11-24",
+      "18": "2026-11-25",
+      "19": "2026-11-26",
+      "20": "2026-11-27"
+    },
+    "disruptions": 8,
+    "native_incidents": 0,
+    "retained_genesis_departures": 2,
+    "schedule_sha256": "3bf0a6e981a53212093569ebd22702a8bae05ac77a4ed15f37e83ef98af0f3e7",
+    "staffing": 4,
+    "stage": "relate_pass"
+  },
+  "origin": "fixture",
+  "other_exports": "The terminal SHA-256 inventory covers post-run files and logs without direct DB representations.",
+  "run_id": "a15",
+  "terminal_receipt_sha256": "f37d6d9bf137d45f4d628965526098a99a9b23edc173ecb8a7211ee9d0774787"
+}

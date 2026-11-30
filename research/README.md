@@ -29,6 +29,11 @@ need to measure readback and clock interpretation separately.
 The [CEO archive reader](pilots/aster-harbor-ceo/README.md) can answer
 questions at two cutoffs when supplied with the matching read-only archive.
 
+Open the [four-week archive and viewer](archive/README.md) to inspect
+Aster Harbor Instruments across its business areas. The
+[artifact index](evidence/README.md) links to the full paired readouts
+and portable source receipts.
+
 ## Verify locally
 
 Use the same Python 3.14 environment as the demo. Install the research

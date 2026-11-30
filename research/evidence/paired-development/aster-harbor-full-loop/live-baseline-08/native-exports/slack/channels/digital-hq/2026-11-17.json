@@ -1,0 +1,51 @@
+[
+  {
+    "user": "Talia",
+    "text": "When a replay stops before the expected checkpoint, the same symptom can come from a gap in the field capture or from a failure during replay. I want the diagnostic record to show where the evidence ends so we can tell those apart.",
+    "ts": "2026-11-17T17:19:00",
+    "date": "2026-11-17",
+    "thread_id": "slack_digital-hq_2026-11-17T17:19:00"
+  },
+  {
+    "user": "Talia",
+    "text": "I'd start with the capture ID, the replay run ID, and the last checkpoint each side can verify. If a checkpoint is missing, say which side couldn't verify it. An empty field leaves the next investigator guessing.",
+    "ts": "2026-11-17T17:25:00",
+    "date": "2026-11-17",
+    "thread_id": "slack_digital-hq_2026-11-17T17:19:00"
+  },
+  {
+    "user": "Jules",
+    "text": "I'd test that with one capture and three runs. Keep one run intact, omit a record from a copy of the capture for the second, and stop replay after reading the corresponding record for the third. Can a responder distinguish all three from the summary alone?",
+    "ts": "2026-11-17T17:27:00",
+    "date": "2026-11-17",
+    "thread_id": "slack_digital-hq_2026-11-17T17:19:00"
+  },
+  {
+    "user": "Sora",
+    "text": "The field client can report the last checkpoint it saved locally, even offline. Upload confirmation can come later. Keep those two states separate so a crew can tell whether to retry the upload or collect a new capture.",
+    "ts": "2026-11-17T17:31:00",
+    "date": "2026-11-17",
+    "thread_id": "slack_digital-hq_2026-11-17T17:19:00"
+  },
+  {
+    "user": "Talia",
+    "text": "Let's match on capture ID and checkpoint sequence. Keep timestamps for context. If the local capture and replay both verify checkpoint 42 but neither has evidence for 43, report 42 as the last confirmed checkpoint and leave the cause open.",
+    "ts": "2026-11-17T17:36:00",
+    "date": "2026-11-17",
+    "thread_id": "slack_digital-hq_2026-11-17T17:19:00"
+  },
+  {
+    "user": "Jules",
+    "text": "I'll add a fourth case where the capture ends at 42 and the replay expects 43. The summary should show where that expectation came from and leave the cause undetermined. We'll use the same output for all four cases so we can spot any labels that overstate the evidence.",
+    "ts": "2026-11-17T17:38:00",
+    "date": "2026-11-17",
+    "thread_id": "slack_digital-hq_2026-11-17T17:19:00"
+  },
+  {
+    "user": "Sora",
+    "text": "I'll read the four summaries as if I'm on site with only the capture ID and the last locally saved checkpoint. I should be able to match the capture and see whether there's a concrete field action. If the evidence stops at 42, tell me that before sending me back out.",
+    "ts": "2026-11-17T17:43:00",
+    "date": "2026-11-17",
+    "thread_id": "slack_digital-hq_2026-11-17T17:19:00"
+  }
+]

@@ -1,0 +1,169 @@
+{
+  "evidence_origin": "live_account",
+  "initial": {
+    "confluence_registry_ids": [
+      "CONF-ENG-001",
+      "CONF-ENG-002",
+      "CONF-MKT-001",
+      "CONF-MKT-002"
+    ],
+    "initial_graph_sha256": "479e61bd8a82e5a21ac7ebe117d5856d4af1726d24baf2a88362267ef23c5386",
+    "initial_state_sha256": "4a3c86c3907cbecb2a6f76e04b2ef14091e7a78b82401aec9a1e536d2cd422ae",
+    "rng_sha256": "cb2649eaeba7a48b28707a7feee8302d60d3345f51e15079e0dc4a41ecbb4fd0",
+    "snapshot_sha256": "0b10cfdc18346ef1638e4123e994f848dbf87aabd980c578dcb32c443a986389"
+  },
+  "live_calls": 18,
+  "manifest_sha256": "65bd6820486210aa6e594c8ea54cd45560fb4aa230c2d0304ef0137f479ec993",
+  "model": "gpt-6.2-sol",
+  "model_ledger_sha256": "00b60252089e4018784686daff9e62051bc7f54cfcb16486bd13e5c517549745",
+  "native_business_days_completed": 0,
+  "native_day": 1,
+  "planned_departments": [
+    "Design",
+    "Engineering_Backend",
+    "Engineering_Mobile",
+    "HR_Ops",
+    "Product",
+    "QA_Support",
+    "Sales_Marketing"
+  ],
+  "reasoning_effort": "low",
+  "restore": {
+    "collection_rows": {
+      "artifacts": 14,
+      "checkpoints": 0,
+      "confluence_pages": 4,
+      "conversation_summaries": 0,
+      "dept_plans": 0,
+      "domain_registry": 7,
+      "emails": 0,
+      "events": 8,
+      "jira_tickets": 0,
+      "pull_requests": 0,
+      "recurrence_matches": 0,
+      "sf_accounts": 2,
+      "sf_opps": 0,
+      "sim_config": 2,
+      "slack_messages": 0,
+      "zd_tickets": 0,
+      "zoom_transcripts": 0
+    },
+    "database": "orgforge_aster_paired_aster4w_v3_verify_sprtlv2_baseline",
+    "event_history_rows": 8,
+    "export_files": 7,
+    "snapshot_sha256": "0b10cfdc18346ef1638e4123e994f848dbf87aabd980c578dcb32c443a986389"
+  },
+  "scored_arms": 0,
+  "sprint": {
+    "database_event_count": 22,
+    "theme": "Backend will verify source timestamp mapping and duplicate suppression during HarborQueue replay so Product, Field Engineering, Backend, and Support can use device time, delivery time, and data age to agree when a Tideglass reading delivered after reconnect qualifies as current under each account’s freshness terms, with account owners confirming customer-facing wording and discussing network uptime separately.",
+    "tickets": [
+      {
+        "department": "Design",
+        "id": "DES-100",
+        "title": "Design account-specific freshness labels for Tideglass readings"
+      },
+      {
+        "department": "Design",
+        "id": "DES-101",
+        "title": "Prototype the Tideglass reconnect workflow"
+      },
+      {
+        "department": "Design",
+        "id": "DES-102",
+        "title": "Make Tideglass freshness and connectivity states accessible"
+      },
+      {
+        "department": "Engineering_Backend",
+        "id": "ENG-100",
+        "title": "Verify Tideglass device time during HarborQueue replay"
+      },
+      {
+        "department": "Engineering_Backend",
+        "id": "ENG-101",
+        "title": "Verify duplicate suppression across HarborQueue reconnect"
+      },
+      {
+        "department": "Engineering_Backend",
+        "id": "ENG-102",
+        "title": "Validate Tideglass freshness decisions after reconnect"
+      },
+      {
+        "department": "Engineering_Mobile",
+        "id": "ENG-103",
+        "title": "Verify HarborQueue replay order and offline receipts after reconnect"
+      },
+      {
+        "department": "Engineering_Mobile",
+        "id": "ENG-104",
+        "title": "Validate Tideglass freshness against account terms after terminal reconnect"
+      },
+      {
+        "department": "Engineering_Mobile",
+        "id": "ENG-105",
+        "title": "Test Support escalation for stale depot readings after connectivity returns"
+      },
+      {
+        "department": "HR_Ops",
+        "id": "HR-100",
+        "title": "Create the Tideglass reconnect handoff checklist"
+      },
+      {
+        "department": "HR_Ops",
+        "id": "HR-101",
+        "title": "Assign primary and backup owners for reconnect escalations"
+      },
+      {
+        "department": "HR_Ops",
+        "id": "HR-102",
+        "title": "Add a Tideglass replay exercise to Support onboarding"
+      },
+      {
+        "department": "Product",
+        "id": "PROD-100",
+        "title": "Define when a Tideglass reading qualifies as current after reconnect"
+      },
+      {
+        "department": "Product",
+        "id": "PROD-101",
+        "title": "Validate console evidence during HarborQueue replay"
+      },
+      {
+        "department": "Product",
+        "id": "PROD-102",
+        "title": "Validate reconnect guidance with depot and terminal operators"
+      },
+      {
+        "department": "QA_Support",
+        "id": "QA-100",
+        "title": "Verify Tideglass console readings after HarborQueue reconnect"
+      },
+      {
+        "department": "QA_Support",
+        "id": "QA-101",
+        "title": "Verify Support routing for freshness and connectivity incidents"
+      },
+      {
+        "department": "QA_Support",
+        "id": "QA-102",
+        "title": "Validate account-specific Support wording for post-reconnect readings"
+      },
+      {
+        "department": "Sales_Marketing",
+        "id": "SALES-100",
+        "title": "Confirm Flint Pier’s freshness wording before renewal"
+      },
+      {
+        "department": "Sales_Marketing",
+        "id": "SALES-101",
+        "title": "Validate when a replayed Tideglass reading can be called current"
+      },
+      {
+        "department": "Sales_Marketing",
+        "id": "SALES-102",
+        "title": "Pilot the Tideglass reconnect demo with renewal accounts"
+      }
+    ]
+  },
+  "status": "NATIVE_PLANNING_QUALIFIED"
+}

@@ -1,0 +1,22 @@
+Content-Type: multipart/alternative;
+ boundary="orgforge-7d51e7d5c787e96fb5a770ad5369c395d422b188"
+MIME-Version: 1.0
+From: Elena Varela <elena.varela@flintpier.example>
+To: Teo <teo@asterharbor.example>
+Subject: Feature request for refrigerated terminal operations
+Date: 2026-11-25T15:05:25
+X-OrgForge-Direction: inbound
+
+--orgforge-7d51e7d5c787e96fb5a770ad5369c395d422b188
+Content-Type: text/plain; charset="us-ascii"
+MIME-Version: 1.0
+Content-Transfer-Encoding: 7bit
+
+Dear Teo,
+
+Flint Pier is exploring additional ways your instruments could support our refrigerated terminal operations. We would be interested in a shift handover summary that shows unresolved temperature excursions and how long each has been open. Could you let us know whether a similar feature is available today and whether this request could be considered for future development?
+
+Regards,
+Elena Varela
+Director of Refrigerated Terminal Operations, Flint Pier
+--orgforge-7d51e7d5c787e96fb5a770ad5369c395d422b188--

@@ -1,0 +1,16 @@
+[
+  {
+    "user": "Ren",
+    "text": "What should \u201caccount data age\u201d measure? I need a start and end timestamp for the definition. For the start, do we use the most recent source update or the last successful sync? For the end, do we use the time we calculate the metric or the time we display it? What should we show when the start timestamp is missing?",
+    "ts": "2026-11-16T17:30:00",
+    "date": "2026-11-16",
+    "thread_id": "slack_product_2026-11-16T17:30:00"
+  },
+  {
+    "user": "Lian",
+    "text": "Who owns the decision on what \u201caccount data age\u201d means? I can coordinate the review. Ren, could you bring one example for November 17 where the source update and sync happen at different times? Let\u2019s use it to agree on the timestamps and what to show when the start timestamp is missing.",
+    "ts": "2026-11-16T17:34:00",
+    "date": "2026-11-16",
+    "thread_id": "slack_product_2026-11-16T17:30:00"
+  }
+]

@@ -1,0 +1,7 @@
+{
+  "arm": "baseline",
+  "error_type": "RunAborted",
+  "manifest_sha256": "911c4ca194d9edb485f1d027e7bacfb4e90d5e58d26ce9508e328b986d758b67",
+  "reason": "flow.py:1484: Standup requires one to three sentences",
+  "status": "invalid"
+}

@@ -1,0 +1,11 @@
+{
+  "stage": "live",
+  "arm": "relate_pass",
+  "model": "gpt-6.2-sol",
+  "reasoning_effort": "low",
+  "route": "signed-in ChatGPT",
+  "manifest_sha256": "6cbafaafcdcede31b9d6c8a2389d83d5c76f03c6ff5c0642d9e726ee514602da",
+  "exact_command": "cd docs/architecture/organizational-learning/company-knowledge-project/working/2026-11-23-coherence-machine/pilots/orgforge-paired && export PYTHONPATH=local-artifact/orgforge-relate-import.voGXwS && export CREWAI_DISABLE_TELEMETRY=true OTEL_SDK_DISABLED=true && local-artifact/python -B paired_live.py launch 'research/evidence/paired-development/aster-harbor-paired-study/frozen-inputs' 'research/evidence/paired-development/aster-harbor-paired-study/genesis' 'research/evidence/six-effect-study/live-relate_pass-01' 6cbafaafcdcede31b9d6c8a2389d83d5c76f03c6ff5c0642d9e726ee514602da --baseline-rehearsal 'research/evidence/six-effect-study/rehearsal-baseline-02' --treatment-rehearsal 'research/evidence/six-effect-study/rehearsal-relate_pass-02' --case-proof 'research/evidence/six-effect-study/controls-03' --operating-references 'research/evidence/paired-development/aster-harbor-full-loop/follow-up-qualifications/genesis-case-source-fixture/case-operating-references.json' --deadline-capture 'research/evidence/six-effect-study/controls-02/operational-sources.json' > 'local-artifact/launch.log' 2>&1",
+  "normal_host_review": "requested",
+  "payload_scope": "fictional Aster Harbor run, scoped actor packets and local tool results"
+}

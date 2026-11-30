@@ -1,0 +1,93 @@
+[
+  {
+    "user": "Teo",
+    "text": "We need a small preview group that can give us feedback before renewal conversations pick up. I\u2019d start with accounts that can try the feature in a limited workflow and return to their usual process the same day. Which customer signals should we use to decide who gets an invite?",
+    "ts": "2026-11-11T16:43:29.331652",
+    "date": "2026-11-11",
+    "thread_id": "slack_sales_marketing_2026-11-11T16:43:29.331652"
+  },
+  {
+    "user": "Ava",
+    "text": "I\u2019d look for a customer contact who can coordinate the trial and a team that can keep its usual workflow available. I\u2019d also distinguish \u2018we\u2019d like to see it\u2019 from \u2018we can put time aside to try it.\u2019 If a customer is counting on the feature to resolve an open issue, I\u2019d hold their invite until we understand that expectation.",
+    "ts": "2026-11-11T16:51:29.331652",
+    "date": "2026-11-11",
+    "thread_id": "slack_sales_marketing_2026-11-11T16:43:29.331652"
+  },
+  {
+    "user": "Teo",
+    "text": "How would you handle a good fit with a renewal coming up? Their feedback could help us prepare, but I\u2019d defer if the account team has already discussed the feature as part of the renewal.",
+    "ts": "2026-11-11T16:54:29.331652",
+    "date": "2026-11-11",
+    "thread_id": "slack_sales_marketing_2026-11-11T16:43:29.331652"
+  },
+  {
+    "user": "Ava",
+    "text": "I\u2019d include them if the trial can stand on its own and the customer understands what they\u2019re agreeing to. I\u2019d say it\u2019s an optional preview, give them the dates, and explain how to stop. If they ask whether it will be available by renewal, we should answer that separately before they decide.",
+    "ts": "2026-11-11T16:58:29.331652",
+    "date": "2026-11-11",
+    "thread_id": "slack_sales_marketing_2026-11-11T16:43:29.331652"
+  },
+  {
+    "user": "Teo",
+    "text": "Let\u2019s shortlist two accounts. For each, record the workflow they\u2019d try, who can coordinate it, how they\u2019d switch back, and any expectations tied to support or renewal. We can use renewal timing to choose between accounts that otherwise qualify. We\u2019ll send an invite once the account lead confirms the scope with the customer.",
+    "ts": "2026-11-11T16:59:29.331652",
+    "date": "2026-11-11",
+    "thread_id": "slack_sales_marketing_2026-11-11T16:43:29.331652"
+  },
+  {
+    "user": "Ava",
+    "text": "I'm trying to confirm where a preview escalation goes and who owns the reply. When a customer says \u2018we're blocked,\u2019 they might mean they can't access the preview, they can't complete a workflow, or they can't make a renewal decision without an answer. Those need different people, but the customer should have one point of contact.",
+    "ts": "2026-11-11T17:25:29.331652",
+    "date": "2026-11-11",
+    "thread_id": "slack_sales_marketing_2026-11-11T17:25:29.331652"
+  },
+  {
+    "user": "Ava",
+    "text": "I'd have the account lead capture what the customer tried, what they expected, and what decision or date is affected. Access and unexpected behavior go to the preview support owner. Questions about intended behavior or preview scope go to the product owner. The account lead stays responsible for the customer update.",
+    "ts": "2026-11-11T17:32:29.331652",
+    "date": "2026-11-11",
+    "thread_id": "slack_sales_marketing_2026-11-11T17:25:29.331652"
+  },
+  {
+    "user": "Teo",
+    "text": "If the answer could move a renewal decision, loop me in when you route it. Include the date and the exact question the customer needs answered. I can work the decision timeline while the technical owner investigates.",
+    "ts": "2026-11-11T17:37:29.331652",
+    "date": "2026-11-11",
+    "thread_id": "slack_sales_marketing_2026-11-11T17:25:29.331652"
+  },
+  {
+    "user": "Ava",
+    "text": "Agreed. I'll distinguish \u2018we need an answer before the review\u2019 from \u2018we need a fix before signing.\u2019 If the customer hasn't said which, I'll clarify before we represent it as a renewal condition.",
+    "ts": "2026-11-11T17:43:29.331652",
+    "date": "2026-11-11",
+    "thread_id": "slack_sales_marketing_2026-11-11T17:25:29.331652"
+  },
+  {
+    "user": "Teo",
+    "text": "What happens when support and product both think the other team owns it? That's where we can lose a day before a review. I'd give the first recipient responsibility for getting an explicit handoff.",
+    "ts": "2026-11-11T17:46:29.331652",
+    "date": "2026-11-11",
+    "thread_id": "slack_sales_marketing_2026-11-11T17:25:29.331652"
+  },
+  {
+    "user": "Ava",
+    "text": "That works. The first recipient holds the issue until someone accepts it. If we still lack an owner when the customer update is due, the account lead escalates to the preview lead and sends the customer a status update with the next check-in time.",
+    "ts": "2026-11-11T17:47:29.331652",
+    "date": "2026-11-11",
+    "thread_id": "slack_sales_marketing_2026-11-11T17:25:29.331652"
+  },
+  {
+    "user": "Teo",
+    "text": "Agreed. Flag any renewal decision that comes before the next check-in so I can coordinate timing with the account lead. We'll keep the customer update tied to what the technical owner has confirmed.",
+    "ts": "2026-11-11T17:55:29.331652",
+    "date": "2026-11-11",
+    "thread_id": "slack_sales_marketing_2026-11-11T17:25:29.331652"
+  },
+  {
+    "user": "Ava",
+    "text": "Then we're aligned. The account lead owns customer communication. Preview support takes access and unexpected behavior, product takes scope and intended behavior, and Teo joins in parallel when a renewal decision is at stake. The first recipient holds the issue until a handoff is accepted, and the preview lead resolves ownership if it\u2019s still open when an update is due.",
+    "ts": "2026-11-11T18:03:29.331652",
+    "date": "2026-11-11",
+    "thread_id": "slack_sales_marketing_2026-11-11T17:25:29.331652"
+  }
+]

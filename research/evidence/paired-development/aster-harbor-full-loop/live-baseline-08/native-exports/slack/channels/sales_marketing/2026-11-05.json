@@ -1,0 +1,58 @@
+[
+  {
+    "user": "Ava",
+    "text": "For Flint Pier, I want the renewal wording to keep three things distinct: what the customer is asking for, what\u2019s included in the proposed renewal, and what still needs agreement. If we put all three under \u201crenewal scope,\u201d a customer could reasonably read the whole list as included.",
+    "ts": "2026-11-05T15:24:09.621175",
+    "date": "2026-11-05",
+    "thread_id": "slack_sales_marketing_2026-11-05T15:24:09.621175"
+  },
+  {
+    "user": "Teo",
+    "text": "Agreed. Lead with the proposed terms so Flint Pier can review them now. Give open requests their own short section and keep them out of the sentence that asks for a signature.",
+    "ts": "2026-11-05T15:28:09.621175",
+    "date": "2026-11-05",
+    "thread_id": "slack_sales_marketing_2026-11-05T15:24:09.621175"
+  },
+  {
+    "user": "Ava",
+    "text": "I\u2019d call that section \u201cRequests we\u2019re still discussing.\u201d \u201cPending approval\u201d could suggest the customer and we already agree on the details and there\u2019s only a sign-off left.",
+    "ts": "2026-11-05T15:36:09.621175",
+    "date": "2026-11-05",
+    "thread_id": "slack_sales_marketing_2026-11-05T15:24:09.621175"
+  },
+  {
+    "user": "Teo",
+    "text": "That works. I\u2019d also drop \u201cwe\u2019ll follow up separately\u201d unless we have a follow-up to offer. We can keep the next step focused on reviewing the proposed terms.",
+    "ts": "2026-11-05T15:41:09.621175",
+    "date": "2026-11-05",
+    "thread_id": "slack_sales_marketing_2026-11-05T15:24:09.621175"
+  },
+  {
+    "user": "Ava",
+    "text": "How about \u201cPlease review the proposed renewal terms below. We\u2019re still discussing the requests listed separately, which would require separate agreement.\u201d That lets us acknowledge their requests in the same note and makes clear what they\u2019re being asked to review.",
+    "ts": "2026-11-05T15:43:09.621175",
+    "date": "2026-11-05",
+    "thread_id": "slack_sales_marketing_2026-11-05T15:24:09.621175"
+  },
+  {
+    "user": "Teo",
+    "text": "I\u2019d make the second sentence more direct: \u201cThe requests listed separately are still under discussion and are outside this proposal.\u201d Then we can ask whether the proposed terms are ready to move to signature.",
+    "ts": "2026-11-05T15:46:09.621175",
+    "date": "2026-11-05",
+    "thread_id": "slack_sales_marketing_2026-11-05T15:24:09.621175"
+  },
+  {
+    "user": "Ava",
+    "text": "I\u2019ll use that. Under \u201cRequests we\u2019re still discussing,\u201d I\u2019ll keep Flint Pier\u2019s wording where it affects the meaning. For the close, I\u2019d use \u201cPlease let us know if you\u2019re ready to proceed to signature on the proposed renewal terms.\u201d",
+    "ts": "2026-11-05T15:48:09.621175",
+    "date": "2026-11-05",
+    "thread_id": "slack_sales_marketing_2026-11-05T15:24:09.621175"
+  },
+  {
+    "user": "Teo",
+    "text": "Let\u2019s use that version. Before it goes out, check that every item under the proposed terms appears in the renewal document. Then the email and the document ask Flint Pier to agree to the same scope.",
+    "ts": "2026-11-05T15:53:09.621175",
+    "date": "2026-11-05",
+    "thread_id": "slack_sales_marketing_2026-11-05T15:24:09.621175"
+  }
+]

@@ -1,0 +1,58 @@
+{
+  "baseline": {
+    "manifest": {
+      "path": "research/evidence/paired-development/aster-harbor-full-loop/live-baseline-04/manifest.json",
+      "sha256": "911c4ca194d9edb485f1d027e7bacfb4e90d5e58d26ce9508e328b986d758b67"
+    },
+    "launch": {
+      "path": "research/evidence/paired-development/aster-harbor-full-loop/live-baseline-04/launch-disposition.json",
+      "sha256": "a6e068bd3f034f86c1c9bc6567036c40bb1588af98be22c91c614b97fe03e4f8"
+    },
+    "stopped": {
+      "path": "research/evidence/paired-development/aster-harbor-full-loop/live-baseline-04/stopped.json",
+      "sha256": "74c0497349a6f1d9c9ee4c92b5022d7a20219df796c088d32f7bf713dbb45e4f"
+    },
+    "admitted_packet": {
+      "path": "research/evidence/paired-development/aster-harbor-full-loop/live-baseline-04/runtime/model-sessions/session-00094/admitted-packet.json",
+      "sha256": "ca22552c7b569dc310e86ccb4cf3e995b76d71fb8636679a4575541df88bf0d9"
+    },
+    "provider_result": {
+      "path": "research/evidence/paired-development/aster-harbor-full-loop/live-baseline-04/runtime/model-sessions/session-00094/result.json",
+      "sha256": "e5eb5a6cb584a253021d53a632ebad699149f714c2fa7f49b79bac0efa6dcc82"
+    },
+    "closes": 2,
+    "provider_calls": 94,
+    "sentences": 4,
+    "words": 75,
+    "all_reference_ids_admitted": true,
+    "added_foreign_ticket_refused": true
+  },
+  "relate": {
+    "manifest": {
+      "path": "research/evidence/paired-development/aster-harbor-full-loop/live-relate-04/manifest.json",
+      "sha256": "bcfea985a1141bfe672abe652fb1ac17581f18e127d3403edf1d59b5d82caa98"
+    },
+    "launch": {
+      "path": "research/evidence/paired-development/aster-harbor-full-loop/live-relate-04/launch-disposition.json",
+      "sha256": "9c49277a6cd1dd2caa68e9b373152ffcc41073571e7e06370a708875d7105356"
+    },
+    "stopped": {
+      "path": "research/evidence/paired-development/aster-harbor-full-loop/live-relate-04/stopped.json",
+      "sha256": "d7f3c0e47a1381788e5191bf1b79c4d997accdeb1870b15792e5a641308b5112"
+    },
+    "admitted_packet": {
+      "path": "research/evidence/paired-development/aster-harbor-full-loop/live-relate-04/runtime/model-sessions/session-00097/admitted-packet.json",
+      "sha256": "40c76e95e30df3a9b20f5d73d141f30216712269660ec2dc1abea44e00b88ebc"
+    },
+    "provider_result": {
+      "path": "research/evidence/paired-development/aster-harbor-full-loop/live-relate-04/runtime/model-sessions/session-00097/result.json",
+      "sha256": "1d9d2cdb16730664b2f49eafe47a24213805ffba5a267eb18a98a51bcaacdc23"
+    },
+    "closes": 2,
+    "provider_calls": 97,
+    "sentences": 4,
+    "words": 44,
+    "all_reference_ids_admitted": true,
+    "added_foreign_ticket_refused": true
+  }
+}

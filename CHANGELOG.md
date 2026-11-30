@@ -5,6 +5,13 @@ repository is the working home for the prototype and Aster Harbor research.
 
 ## 2026-11-29
 
+### Public project documentation and evidence
+
+- Published the storyboard, specification, build record, and project decisions.
+- Packaged the Aster Harbor Instruments archive, viewer, and documented study
+  records. Added the archive data needed for the CEO reader.
+- Standardized the demo company and customer-site names across the public docs.
+
 ### Project workspace
 
 - Made this repository the working home for Coherence Engine. Added the

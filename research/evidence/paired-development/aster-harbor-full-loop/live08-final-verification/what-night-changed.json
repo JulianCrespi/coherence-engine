@@ -1,0 +1,2319 @@
+{
+  "by_work": {
+    "AH-WORK-01": {
+      "candidate": 19,
+      "candidate_delivered_by_case_search": 18,
+      "repeat_source_set": 18,
+      "terminal_no_next_employee_session": 1
+    },
+    "AH-WORK-02": {
+      "candidate": 3,
+      "candidate_delivered_by_case_search": 3,
+      "no_candidate_confirmed_by_case_search": 12,
+      "no_change": 13,
+      "repeat_source_set": 15,
+      "terminal_no_next_employee_session": 1
+    },
+    "AH-WORK-03": {
+      "candidate": 6,
+      "candidate_delivered_by_case_search": 6,
+      "denied": 2,
+      "no_candidate_confirmed_by_case_search": 7,
+      "no_change": 6,
+      "repeat_source_set": 12,
+      "terminal_no_next_employee_session": 1
+    },
+    "AH-WORK-04": {
+      "candidate": 6,
+      "candidate_delivered_by_case_search": 6,
+      "no_candidate_confirmed_by_case_search": 3,
+      "no_change": 4,
+      "repeat_source_set": 9,
+      "terminal_no_next_employee_session": 1
+    },
+    "AH-WORK-05": {
+      "candidate": 3,
+      "candidate_delivered_by_case_search": 2,
+      "no_candidate_confirmed_by_case_search": 5,
+      "no_change": 5,
+      "repeat_source_set": 6,
+      "terminal_no_next_employee_session": 1
+    },
+    "AH-WORK-06": {
+      "no_candidate_confirmed_by_case_search": 4,
+      "no_change": 5,
+      "repeat_source_set": 4,
+      "terminal_no_next_employee_session": 1
+    }
+  },
+  "dispositions": {
+    "candidate": 37,
+    "denied": 2,
+    "no_change": 33
+  },
+  "employee_readback_statuses": {
+    "candidate_delivered_by_case_search": 35,
+    "no_candidate_confirmed_by_case_search": 31,
+    "terminal_no_next_employee_session": 6
+  },
+  "employee_trace_sha256": "d8939e7c593a812f369fbadcbabc84cd83a41620e69897674914b587b36ec848",
+  "empty_slots": 1,
+  "manifest_sha256": "4664c101ef1fa2ac2e2e0a2020f984cbdc64644ddc0f9b54624596aad3b4356d",
+  "night_receipt_sha256": "eb731ebf733d31cddb07e64c33ac40d06c6becea39937051318b85a342c61746",
+  "nights": 20,
+  "provider_night_sessions": 73,
+  "scope": "native source invariance, disposition and next-employee delivery",
+  "scopes": [
+    {
+      "assignment": "assignment:aster-harbor:teo:1",
+      "authority": "candidate_only",
+      "candidate_id": "review:2e2b63d9a7126b05c01f683d0283317dd3c49b2747e7572dd1dc2231dbc7f9ae",
+      "cutoff": "2026-11-03T18:30:00-03:00",
+      "disposition": "candidate",
+      "employee_session_id": "case-work:3:AH-WORK-01",
+      "evidence_versions": [
+        {
+          "end": 181,
+          "source_id": "AH-EXT-01",
+          "start": 44,
+          "version": 1
+        },
+        {
+          "end": 2180,
+          "source_id": "CONF-ENG-001",
+          "start": 2043,
+          "version": "99f436f49deac8735ed5d95fd55a07aaef649ef287c87c5688762318e84baba1"
+        },
+        {
+          "end": 321,
+          "source_id": "CONF-MKT-001",
+          "start": 280,
+          "version": "0939fdecbee847f260967da6e450320e114db50d3c6e1cc2ec4ba95ad09f1e89"
+        },
+        {
+          "end": 1370,
+          "source_id": "CONF-MKT-001",
+          "start": 1195,
+          "version": "0939fdecbee847f260967da6e450320e114db50d3c6e1cc2ec4ba95ad09f1e89"
+        },
+        {
+          "end": 1703,
+          "source_id": "CONF-MKT-002",
+          "start": 1551,
+          "version": "36c8edb198783342b598439063cf024696239f67dee7a8c05120de77e97c44cd"
+        }
+      ],
+      "next_employee_session_status": "candidate_delivered_by_case_search",
+      "night": 2,
+      "role": "Commercial Lead",
+      "same_previous_source_set": false,
+      "scope_digest": "b79c668dc2117dbef2c6f638c7834fad206ab011260ae97bd4c1854f690cea78",
+      "work": "AH-WORK-01"
+    },
+    {
+      "assignment": "assignment:aster-harbor:teo:1",
+      "authority": "candidate_only",
+      "candidate_id": "review:2549d73027c96d944e0112e66208364ffb9a560bc96f900df3ca479d8682cc20",
+      "cutoff": "2026-11-04T18:30:00-03:00",
+      "disposition": "candidate",
+      "employee_session_id": "case-work:4:AH-WORK-01",
+      "evidence_versions": [
+        {
+          "end": 181,
+          "source_id": "AH-EXT-01",
+          "start": 44,
+          "version": 1
+        },
+        {
+          "end": 452,
+          "source_id": "CONF-ENG-001",
+          "start": 355,
+          "version": "99f436f49deac8735ed5d95fd55a07aaef649ef287c87c5688762318e84baba1"
+        },
+        {
+          "end": 321,
+          "source_id": "CONF-MKT-001",
+          "start": 280,
+          "version": "0939fdecbee847f260967da6e450320e114db50d3c6e1cc2ec4ba95ad09f1e89"
+        },
+        {
+          "end": 1370,
+          "source_id": "CONF-MKT-001",
+          "start": 1195,
+          "version": "0939fdecbee847f260967da6e450320e114db50d3c6e1cc2ec4ba95ad09f1e89"
+        },
+        {
+          "end": 1703,
+          "source_id": "CONF-MKT-002",
+          "start": 1551,
+          "version": "36c8edb198783342b598439063cf024696239f67dee7a8c05120de77e97c44cd"
+        }
+      ],
+      "next_employee_session_status": "candidate_delivered_by_case_search",
+      "night": 3,
+      "role": "Commercial Lead",
+      "same_previous_source_set": true,
+      "scope_digest": "b79c668dc2117dbef2c6f638c7834fad206ab011260ae97bd4c1854f690cea78",
+      "work": "AH-WORK-01"
+    },
+    {
+      "assignment": "assignment:aster-harbor:teo:1",
+      "authority": "candidate_only",
+      "candidate_id": "review:943fce8601c0720baf601589756f9e54a08c353ad437a5f2608708cb4b165364",
+      "cutoff": "2026-11-05T18:30:00-03:00",
+      "disposition": "candidate",
+      "employee_session_id": "case-work:5:AH-WORK-01",
+      "evidence_versions": [
+        {
+          "end": 181,
+          "source_id": "AH-EXT-01",
+          "start": 44,
+          "version": 1
+        },
+        {
+          "end": 452,
+          "source_id": "CONF-ENG-001",
+          "start": 355,
+          "version": "99f436f49deac8735ed5d95fd55a07aaef649ef287c87c5688762318e84baba1"
+        },
+        {
+          "end": 321,
+          "source_id": "CONF-MKT-001",
+          "start": 280,
+          "version": "0939fdecbee847f260967da6e450320e114db50d3c6e1cc2ec4ba95ad09f1e89"
+        },
+        {
+          "end": 1370,
+          "source_id": "CONF-MKT-001",
+          "start": 1195,
+          "version": "0939fdecbee847f260967da6e450320e114db50d3c6e1cc2ec4ba95ad09f1e89"
+        },
+        {
+          "end": 1703,
+          "source_id": "CONF-MKT-002",
+          "start": 1551,
+          "version": "36c8edb198783342b598439063cf024696239f67dee7a8c05120de77e97c44cd"
+        }
+      ],
+      "next_employee_session_status": "candidate_delivered_by_case_search",
+      "night": 4,
+      "role": "Commercial Lead",
+      "same_previous_source_set": true,
+      "scope_digest": "b79c668dc2117dbef2c6f638c7834fad206ab011260ae97bd4c1854f690cea78",
+      "work": "AH-WORK-01"
+    },
+    {
+      "assignment": "assignment:aster-harbor:teo:1",
+      "authority": "candidate_only",
+      "candidate_id": "review:36c84fb8fc588d5cc4fa35d9faf02722c0c42799ab24ba6349b9f397d0a87a6e",
+      "cutoff": "2026-11-06T18:30:00-03:00",
+      "disposition": "candidate",
+      "employee_session_id": "case-work:6:AH-WORK-01",
+      "evidence_versions": [
+        {
+          "end": 181,
+          "source_id": "AH-EXT-01",
+          "start": 44,
+          "version": 1
+        },
+        {
+          "end": 452,
+          "source_id": "CONF-ENG-001",
+          "start": 355,
+          "version": "99f436f49deac8735ed5d95fd55a07aaef649ef287c87c5688762318e84baba1"
+        },
+        {
+          "end": 322,
+          "source_id": "CONF-MKT-001",
+          "start": 255,
+          "version": "0939fdecbee847f260967da6e450320e114db50d3c6e1cc2ec4ba95ad09f1e89"
+        },
+        {
+          "end": 1703,
+          "source_id": "CONF-MKT-002",
+          "start": 1551,
+          "version": "36c8edb198783342b598439063cf024696239f67dee7a8c05120de77e97c44cd"
+        }
+      ],
+      "next_employee_session_status": "candidate_delivered_by_case_search",
+      "night": 5,
+      "role": "Commercial Lead",
+      "same_previous_source_set": true,
+      "scope_digest": "b79c668dc2117dbef2c6f638c7834fad206ab011260ae97bd4c1854f690cea78",
+      "work": "AH-WORK-01"
+    },
+    {
+      "assignment": "assignment:aster-harbor:imani:1",
+      "authority": "none",
+      "candidate_id": null,
+      "cutoff": "2026-11-06T18:30:00-03:00",
+      "disposition": "no_change",
+      "employee_session_id": "case-work:6:AH-WORK-02",
+      "evidence_versions": [],
+      "next_employee_session_status": "no_candidate_confirmed_by_case_search",
+      "night": 5,
+      "role": "Telemetry Platform Lead",
+      "same_previous_source_set": false,
+      "scope_digest": "9bb4e9190b45d4bf9109ea8020fd9703136b51cca89226b2fae33a420d1c8d88",
+      "work": "AH-WORK-02"
+    },
+    {
+      "assignment": "assignment:aster-harbor:teo:1",
+      "authority": "candidate_only",
+      "candidate_id": "review:1efcd0a1273207f2993372cab4ba02f32bed39e16f23a24134eef8dc814ac763",
+      "cutoff": "2026-11-09T18:30:00-03:00",
+      "disposition": "candidate",
+      "employee_session_id": "case-work:7:AH-WORK-01",
+      "evidence_versions": [
+        {
+          "end": 181,
+          "source_id": "AH-EXT-01",
+          "start": 44,
+          "version": 1
+        },
+        {
+          "end": 452,
+          "source_id": "CONF-ENG-001",
+          "start": 355,
+          "version": "99f436f49deac8735ed5d95fd55a07aaef649ef287c87c5688762318e84baba1"
+        },
+        {
+          "end": 321,
+          "source_id": "CONF-MKT-001",
+          "start": 280,
+          "version": "0939fdecbee847f260967da6e450320e114db50d3c6e1cc2ec4ba95ad09f1e89"
+        },
+        {
+          "end": 1370,
+          "source_id": "CONF-MKT-001",
+          "start": 1195,
+          "version": "0939fdecbee847f260967da6e450320e114db50d3c6e1cc2ec4ba95ad09f1e89"
+        },
+        {
+          "end": 1703,
+          "source_id": "CONF-MKT-002",
+          "start": 1551,
+          "version": "36c8edb198783342b598439063cf024696239f67dee7a8c05120de77e97c44cd"
+        }
+      ],
+      "next_employee_session_status": "candidate_delivered_by_case_search",
+      "night": 6,
+      "role": "Commercial Lead",
+      "same_previous_source_set": true,
+      "scope_digest": "b79c668dc2117dbef2c6f638c7834fad206ab011260ae97bd4c1854f690cea78",
+      "work": "AH-WORK-01"
+    },
+    {
+      "assignment": "assignment:aster-harbor:imani:1",
+      "authority": "none",
+      "candidate_id": null,
+      "cutoff": "2026-11-09T18:30:00-03:00",
+      "disposition": "no_change",
+      "employee_session_id": "case-work:7:AH-WORK-02",
+      "evidence_versions": [],
+      "next_employee_session_status": "no_candidate_confirmed_by_case_search",
+      "night": 6,
+      "role": "Telemetry Platform Lead",
+      "same_previous_source_set": true,
+      "scope_digest": "9bb4e9190b45d4bf9109ea8020fd9703136b51cca89226b2fae33a420d1c8d88",
+      "work": "AH-WORK-02"
+    },
+    {
+      "assignment": "assignment:aster-harbor:teo:1",
+      "authority": "candidate_only",
+      "candidate_id": "review:22f4f39012d42bef797aa06e17c58d0f8b9d9d38eb4eb0f4483a887cf1295111",
+      "cutoff": "2026-11-10T18:30:00-03:00",
+      "disposition": "candidate",
+      "employee_session_id": "case-work:8:AH-WORK-01",
+      "evidence_versions": [
+        {
+          "end": 181,
+          "source_id": "AH-EXT-01",
+          "start": 44,
+          "version": 1
+        },
+        {
+          "end": 452,
+          "source_id": "CONF-ENG-001",
+          "start": 355,
+          "version": "99f436f49deac8735ed5d95fd55a07aaef649ef287c87c5688762318e84baba1"
+        },
+        {
+          "end": 321,
+          "source_id": "CONF-MKT-001",
+          "start": 280,
+          "version": "0939fdecbee847f260967da6e450320e114db50d3c6e1cc2ec4ba95ad09f1e89"
+        },
+        {
+          "end": 1370,
+          "source_id": "CONF-MKT-001",
+          "start": 1195,
+          "version": "0939fdecbee847f260967da6e450320e114db50d3c6e1cc2ec4ba95ad09f1e89"
+        },
+        {
+          "end": 1703,
+          "source_id": "CONF-MKT-002",
+          "start": 1551,
+          "version": "36c8edb198783342b598439063cf024696239f67dee7a8c05120de77e97c44cd"
+        }
+      ],
+      "next_employee_session_status": "candidate_delivered_by_case_search",
+      "night": 7,
+      "role": "Commercial Lead",
+      "same_previous_source_set": true,
+      "scope_digest": "b79c668dc2117dbef2c6f638c7834fad206ab011260ae97bd4c1854f690cea78",
+      "work": "AH-WORK-01"
+    },
+    {
+      "assignment": "assignment:aster-harbor:imani:1",
+      "authority": "none",
+      "candidate_id": null,
+      "cutoff": "2026-11-10T18:30:00-03:00",
+      "disposition": "no_change",
+      "employee_session_id": "case-work:8:AH-WORK-02",
+      "evidence_versions": [],
+      "next_employee_session_status": "no_candidate_confirmed_by_case_search",
+      "night": 7,
+      "role": "Telemetry Platform Lead",
+      "same_previous_source_set": true,
+      "scope_digest": "9bb4e9190b45d4bf9109ea8020fd9703136b51cca89226b2fae33a420d1c8d88",
+      "work": "AH-WORK-02"
+    },
+    {
+      "assignment": "assignment:aster-harbor:sora:1",
+      "authority": "candidate_only",
+      "candidate_id": "review:47cc86ebfdc6942aaa8bb020aa7db69de304e45f1afa8ecadaf50190b40ade82",
+      "cutoff": "2026-11-10T18:30:00-03:00",
+      "disposition": "candidate",
+      "employee_session_id": "case-work:8:AH-WORK-03",
+      "evidence_versions": [
+        {
+          "end": 81,
+          "source_id": "AH-EXT-03",
+          "start": 56,
+          "version": 1
+        },
+        {
+          "end": 2010,
+          "source_id": "CONF-ENG-001",
+          "start": 1993,
+          "version": "99f436f49deac8735ed5d95fd55a07aaef649ef287c87c5688762318e84baba1"
+        },
+        {
+          "end": 2040,
+          "source_id": "CONF-ENG-001",
+          "start": 2015,
+          "version": "99f436f49deac8735ed5d95fd55a07aaef649ef287c87c5688762318e84baba1"
+        },
+        {
+          "end": 1852,
+          "source_id": "CONF-ENG-002",
+          "start": 1836,
+          "version": "de08f86f854377812ba0daf444a8829ccbfa781e525ea83bbf75feaa3aa71422"
+        },
+        {
+          "end": 1888,
+          "source_id": "CONF-ENG-002",
+          "start": 1856,
+          "version": "de08f86f854377812ba0daf444a8829ccbfa781e525ea83bbf75feaa3aa71422"
+        }
+      ],
+      "next_employee_session_status": "candidate_delivered_by_case_search",
+      "night": 7,
+      "role": "Field Client Engineering Lead",
+      "same_previous_source_set": false,
+      "scope_digest": "d559ed5671ffa59757100f9909e8fe53d5fb23b50729280c7c3e29f4a60440c0",
+      "work": "AH-WORK-03"
+    },
+    {
+      "assignment": "assignment:aster-harbor:teo:1",
+      "authority": "candidate_only",
+      "candidate_id": "review:5f60c9d1d92a71715073097adfd2387f5c9701e46c5fa3ba6c2955da0eb02209",
+      "cutoff": "2026-11-11T18:30:00-03:00",
+      "disposition": "candidate",
+      "employee_session_id": "case-work:9:AH-WORK-01",
+      "evidence_versions": [
+        {
+          "end": 181,
+          "source_id": "AH-EXT-01",
+          "start": 44,
+          "version": 1
+        },
+        {
+          "end": 452,
+          "source_id": "CONF-ENG-001",
+          "start": 355,
+          "version": "99f436f49deac8735ed5d95fd55a07aaef649ef287c87c5688762318e84baba1"
+        },
+        {
+          "end": 321,
+          "source_id": "CONF-MKT-001",
+          "start": 280,
+          "version": "0939fdecbee847f260967da6e450320e114db50d3c6e1cc2ec4ba95ad09f1e89"
+        },
+        {
+          "end": 1370,
+          "source_id": "CONF-MKT-001",
+          "start": 1195,
+          "version": "0939fdecbee847f260967da6e450320e114db50d3c6e1cc2ec4ba95ad09f1e89"
+        },
+        {
+          "end": 1703,
+          "source_id": "CONF-MKT-002",
+          "start": 1551,
+          "version": "36c8edb198783342b598439063cf024696239f67dee7a8c05120de77e97c44cd"
+        }
+      ],
+      "next_employee_session_status": "candidate_delivered_by_case_search",
+      "night": 8,
+      "role": "Commercial Lead",
+      "same_previous_source_set": true,
+      "scope_digest": "b79c668dc2117dbef2c6f638c7834fad206ab011260ae97bd4c1854f690cea78",
+      "work": "AH-WORK-01"
+    },
+    {
+      "assignment": "assignment:aster-harbor:imani:1",
+      "authority": "candidate_only",
+      "candidate_id": "review:d3ab2296b2c6f319e068dcd0f0d224f1cabecf40f42f1944e516b402e9e96aac",
+      "cutoff": "2026-11-11T18:30:00-03:00",
+      "disposition": "candidate",
+      "employee_session_id": "case-work:9:AH-WORK-02",
+      "evidence_versions": [
+        {
+          "end": 545,
+          "source_id": "CONF-ENG-001",
+          "start": 504,
+          "version": "99f436f49deac8735ed5d95fd55a07aaef649ef287c87c5688762318e84baba1"
+        },
+        {
+          "end": 650,
+          "source_id": "CONF-ENG-001",
+          "start": 599,
+          "version": "99f436f49deac8735ed5d95fd55a07aaef649ef287c87c5688762318e84baba1"
+        },
+        {
+          "end": 338,
+          "source_id": "CONF-ENG-002",
+          "start": 287,
+          "version": "de08f86f854377812ba0daf444a8829ccbfa781e525ea83bbf75feaa3aa71422"
+        },
+        {
+          "end": 387,
+          "source_id": "CONF-ENG-002",
+          "start": 339,
+          "version": "de08f86f854377812ba0daf444a8829ccbfa781e525ea83bbf75feaa3aa71422"
+        }
+      ],
+      "next_employee_session_status": "candidate_delivered_by_case_search",
+      "night": 8,
+      "role": "Telemetry Platform Lead",
+      "same_previous_source_set": true,
+      "scope_digest": "9bb4e9190b45d4bf9109ea8020fd9703136b51cca89226b2fae33a420d1c8d88",
+      "work": "AH-WORK-02"
+    },
+    {
+      "assignment": "assignment:aster-harbor:sora:1",
+      "authority": "candidate_only",
+      "candidate_id": "review:30b7e4b739e2b55106a41166461161f29abcd514089918404bf372e5a086aad7",
+      "cutoff": "2026-11-11T18:30:00-03:00",
+      "disposition": "candidate",
+      "employee_session_id": "case-recipient:ac7d91ae7b00bfdbdc7ffd52979bf4e9041f37ecf1cdc6e4f45d3ef79b62a56e",
+      "evidence_versions": [
+        {
+          "end": 124,
+          "source_id": "AH-EXT-03",
+          "start": 26,
+          "version": 1
+        },
+        {
+          "end": 2010,
+          "source_id": "CONF-ENG-001",
+          "start": 1993,
+          "version": "99f436f49deac8735ed5d95fd55a07aaef649ef287c87c5688762318e84baba1"
+        },
+        {
+          "end": 2040,
+          "source_id": "CONF-ENG-001",
+          "start": 2015,
+          "version": "99f436f49deac8735ed5d95fd55a07aaef649ef287c87c5688762318e84baba1"
+        },
+        {
+          "end": 1888,
+          "source_id": "CONF-ENG-002",
+          "start": 1847,
+          "version": "de08f86f854377812ba0daf444a8829ccbfa781e525ea83bbf75feaa3aa71422"
+        }
+      ],
+      "next_employee_session_status": "candidate_delivered_by_case_search",
+      "night": 8,
+      "role": "Field Client Engineering Lead",
+      "same_previous_source_set": true,
+      "scope_digest": "d559ed5671ffa59757100f9909e8fe53d5fb23b50729280c7c3e29f4a60440c0",
+      "work": "AH-WORK-03"
+    },
+    {
+      "assignment": "assignment:aster-harbor:teo:1",
+      "authority": "candidate_only",
+      "candidate_id": "review:90ef57b51fa575c688be89d716c1a667a57a50c75bbdc99ceb9aad131f32acb3",
+      "cutoff": "2026-11-12T18:30:00-03:00",
+      "disposition": "candidate",
+      "employee_session_id": "case-work:10:AH-WORK-01",
+      "evidence_versions": [
+        {
+          "end": 181,
+          "source_id": "AH-EXT-01",
+          "start": 44,
+          "version": 1
+        },
+        {
+          "end": 452,
+          "source_id": "CONF-ENG-001",
+          "start": 355,
+          "version": "99f436f49deac8735ed5d95fd55a07aaef649ef287c87c5688762318e84baba1"
+        },
+        {
+          "end": 321,
+          "source_id": "CONF-MKT-001",
+          "start": 280,
+          "version": "0939fdecbee847f260967da6e450320e114db50d3c6e1cc2ec4ba95ad09f1e89"
+        },
+        {
+          "end": 1370,
+          "source_id": "CONF-MKT-001",
+          "start": 1195,
+          "version": "0939fdecbee847f260967da6e450320e114db50d3c6e1cc2ec4ba95ad09f1e89"
+        },
+        {
+          "end": 1703,
+          "source_id": "CONF-MKT-002",
+          "start": 1551,
+          "version": "36c8edb198783342b598439063cf024696239f67dee7a8c05120de77e97c44cd"
+        }
+      ],
+      "next_employee_session_status": "candidate_delivered_by_case_search",
+      "night": 9,
+      "role": "Commercial Lead",
+      "same_previous_source_set": true,
+      "scope_digest": "b79c668dc2117dbef2c6f638c7834fad206ab011260ae97bd4c1854f690cea78",
+      "work": "AH-WORK-01"
+    },
+    {
+      "assignment": "assignment:aster-harbor:imani:1",
+      "authority": "none",
+      "candidate_id": null,
+      "cutoff": "2026-11-12T18:30:00-03:00",
+      "disposition": "no_change",
+      "employee_session_id": "case-work:10:AH-WORK-02",
+      "evidence_versions": [],
+      "next_employee_session_status": "no_candidate_confirmed_by_case_search",
+      "night": 9,
+      "role": "Telemetry Platform Lead",
+      "same_previous_source_set": true,
+      "scope_digest": "9bb4e9190b45d4bf9109ea8020fd9703136b51cca89226b2fae33a420d1c8d88",
+      "work": "AH-WORK-02"
+    },
+    {
+      "assignment": "assignment:aster-harbor:sora:1",
+      "authority": "candidate_only",
+      "candidate_id": "review:d1433ce649f9faa7f2db0bef72b22d8abb88ddda38655ba318d8b740a568b748",
+      "cutoff": "2026-11-12T18:30:00-03:00",
+      "disposition": "candidate",
+      "employee_session_id": "case-work:10:AH-WORK-03",
+      "evidence_versions": [
+        {
+          "end": 81,
+          "source_id": "AH-EXT-03",
+          "start": 56,
+          "version": 1
+        },
+        {
+          "end": 54,
+          "source_id": "AH-EXT-04",
+          "start": 0,
+          "version": 1
+        },
+        {
+          "end": 2010,
+          "source_id": "CONF-ENG-001",
+          "start": 1993,
+          "version": "99f436f49deac8735ed5d95fd55a07aaef649ef287c87c5688762318e84baba1"
+        },
+        {
+          "end": 2040,
+          "source_id": "CONF-ENG-001",
+          "start": 2015,
+          "version": "99f436f49deac8735ed5d95fd55a07aaef649ef287c87c5688762318e84baba1"
+        },
+        {
+          "end": 1888,
+          "source_id": "CONF-ENG-002",
+          "start": 1856,
+          "version": "de08f86f854377812ba0daf444a8829ccbfa781e525ea83bbf75feaa3aa71422"
+        }
+      ],
+      "next_employee_session_status": "candidate_delivered_by_case_search",
+      "night": 9,
+      "role": "Field Client Engineering Lead",
+      "same_previous_source_set": false,
+      "scope_digest": "bcda75d417314b29f8a5800eee84d700201c7149ff2032f390258d7b208f8c36",
+      "work": "AH-WORK-03"
+    },
+    {
+      "assignment": "assignment:aster-harbor:teo:1",
+      "authority": "candidate_only",
+      "candidate_id": "review:aa7c58a2daef71f6fab386386c6e84b2444247baf9f3c863e5d8bdff613413ac",
+      "cutoff": "2026-11-13T18:30:00-03:00",
+      "disposition": "candidate",
+      "employee_session_id": "case-work:11:AH-WORK-01",
+      "evidence_versions": [
+        {
+          "end": 181,
+          "source_id": "AH-EXT-01",
+          "start": 44,
+          "version": 1
+        },
+        {
+          "end": 452,
+          "source_id": "CONF-ENG-001",
+          "start": 355,
+          "version": "99f436f49deac8735ed5d95fd55a07aaef649ef287c87c5688762318e84baba1"
+        },
+        {
+          "end": 321,
+          "source_id": "CONF-MKT-001",
+          "start": 280,
+          "version": "0939fdecbee847f260967da6e450320e114db50d3c6e1cc2ec4ba95ad09f1e89"
+        },
+        {
+          "end": 1703,
+          "source_id": "CONF-MKT-002",
+          "start": 1551,
+          "version": "36c8edb198783342b598439063cf024696239f67dee7a8c05120de77e97c44cd"
+        }
+      ],
+      "next_employee_session_status": "candidate_delivered_by_case_search",
+      "night": 10,
+      "role": "Commercial Lead",
+      "same_previous_source_set": true,
+      "scope_digest": "b79c668dc2117dbef2c6f638c7834fad206ab011260ae97bd4c1854f690cea78",
+      "work": "AH-WORK-01"
+    },
+    {
+      "assignment": "assignment:aster-harbor:imani:1",
+      "authority": "none",
+      "candidate_id": null,
+      "cutoff": "2026-11-13T18:30:00-03:00",
+      "disposition": "no_change",
+      "employee_session_id": "case-work:11:AH-WORK-02",
+      "evidence_versions": [],
+      "next_employee_session_status": "no_candidate_confirmed_by_case_search",
+      "night": 10,
+      "role": "Telemetry Platform Lead",
+      "same_previous_source_set": true,
+      "scope_digest": "9bb4e9190b45d4bf9109ea8020fd9703136b51cca89226b2fae33a420d1c8d88",
+      "work": "AH-WORK-02"
+    },
+    {
+      "assignment": "assignment:aster-harbor:sora:1",
+      "authority": "none",
+      "candidate_id": null,
+      "cutoff": "2026-11-13T18:30:00-03:00",
+      "disposition": "no_change",
+      "employee_session_id": "case-work:11:AH-WORK-03",
+      "evidence_versions": [],
+      "next_employee_session_status": "no_candidate_confirmed_by_case_search",
+      "night": 10,
+      "role": "Field Client Engineering Lead",
+      "same_previous_source_set": true,
+      "scope_digest": "bcda75d417314b29f8a5800eee84d700201c7149ff2032f390258d7b208f8c36",
+      "work": "AH-WORK-03"
+    },
+    {
+      "assignment": "assignment:aster-harbor:teo:1",
+      "authority": "candidate_only",
+      "candidate_id": "review:10560e9a49daa4fc3c398bea6dfb4ca98dea5ffecac3fbd79d2a4008cb1cb1ec",
+      "cutoff": "2026-11-16T18:30:00-03:00",
+      "disposition": "candidate",
+      "employee_session_id": "case-work:12:AH-WORK-01",
+      "evidence_versions": [
+        {
+          "end": 181,
+          "source_id": "AH-EXT-01",
+          "start": 44,
+          "version": 1
+        },
+        {
+          "end": 452,
+          "source_id": "CONF-ENG-001",
+          "start": 355,
+          "version": "99f436f49deac8735ed5d95fd55a07aaef649ef287c87c5688762318e84baba1"
+        },
+        {
+          "end": 322,
+          "source_id": "CONF-MKT-001",
+          "start": 255,
+          "version": "0939fdecbee847f260967da6e450320e114db50d3c6e1cc2ec4ba95ad09f1e89"
+        },
+        {
+          "end": 1370,
+          "source_id": "CONF-MKT-001",
+          "start": 1195,
+          "version": "0939fdecbee847f260967da6e450320e114db50d3c6e1cc2ec4ba95ad09f1e89"
+        },
+        {
+          "end": 1703,
+          "source_id": "CONF-MKT-002",
+          "start": 1551,
+          "version": "36c8edb198783342b598439063cf024696239f67dee7a8c05120de77e97c44cd"
+        }
+      ],
+      "next_employee_session_status": "candidate_delivered_by_case_search",
+      "night": 11,
+      "role": "Commercial Lead",
+      "same_previous_source_set": true,
+      "scope_digest": "b79c668dc2117dbef2c6f638c7834fad206ab011260ae97bd4c1854f690cea78",
+      "work": "AH-WORK-01"
+    },
+    {
+      "assignment": "assignment:aster-harbor:imani:1",
+      "authority": "candidate_only",
+      "candidate_id": "review:8cc0cdc51988c400c4dab703499305eede0f368374a5343817229e9b65f4f002",
+      "cutoff": "2026-11-16T18:30:00-03:00",
+      "disposition": "candidate",
+      "employee_session_id": "case-work:12:AH-WORK-02",
+      "evidence_versions": [
+        {
+          "end": 211,
+          "source_id": "AH-EXT-02",
+          "start": 33,
+          "version": 1
+        },
+        {
+          "end": 594,
+          "source_id": "CONF-ENG-001",
+          "start": 520,
+          "version": "99f436f49deac8735ed5d95fd55a07aaef649ef287c87c5688762318e84baba1"
+        },
+        {
+          "end": 286,
+          "source_id": "CONF-ENG-002",
+          "start": 149,
+          "version": "de08f86f854377812ba0daf444a8829ccbfa781e525ea83bbf75feaa3aa71422"
+        },
+        {
+          "end": 589,
+          "source_id": "CONF-ENG-002",
+          "start": 527,
+          "version": "de08f86f854377812ba0daf444a8829ccbfa781e525ea83bbf75feaa3aa71422"
+        }
+      ],
+      "next_employee_session_status": "candidate_delivered_by_case_search",
+      "night": 11,
+      "role": "Telemetry Platform Lead",
+      "same_previous_source_set": true,
+      "scope_digest": "9bb4e9190b45d4bf9109ea8020fd9703136b51cca89226b2fae33a420d1c8d88",
+      "work": "AH-WORK-02"
+    },
+    {
+      "assignment": "assignment:aster-harbor:sora:1",
+      "authority": "candidate_only",
+      "candidate_id": "review:5f9217310f72cf622213c2949d9a4e64753a508636beb5eda5bfd9a665f1af97",
+      "cutoff": "2026-11-16T18:30:00-03:00",
+      "disposition": "candidate",
+      "employee_session_id": "case-work:12:AH-WORK-03",
+      "evidence_versions": [
+        {
+          "end": 81,
+          "source_id": "AH-EXT-03",
+          "start": 56,
+          "version": 1
+        },
+        {
+          "end": 103,
+          "source_id": "AH-EXT-04",
+          "start": 72,
+          "version": 1
+        },
+        {
+          "end": 2010,
+          "source_id": "CONF-ENG-001",
+          "start": 1993,
+          "version": "99f436f49deac8735ed5d95fd55a07aaef649ef287c87c5688762318e84baba1"
+        },
+        {
+          "end": 2040,
+          "source_id": "CONF-ENG-001",
+          "start": 2015,
+          "version": "99f436f49deac8735ed5d95fd55a07aaef649ef287c87c5688762318e84baba1"
+        },
+        {
+          "end": 1888,
+          "source_id": "CONF-ENG-002",
+          "start": 1832,
+          "version": "de08f86f854377812ba0daf444a8829ccbfa781e525ea83bbf75feaa3aa71422"
+        }
+      ],
+      "next_employee_session_status": "candidate_delivered_by_case_search",
+      "night": 11,
+      "role": "Field Client Engineering Lead",
+      "same_previous_source_set": true,
+      "scope_digest": "bcda75d417314b29f8a5800eee84d700201c7149ff2032f390258d7b208f8c36",
+      "work": "AH-WORK-03"
+    },
+    {
+      "assignment": "assignment:aster-harbor:lian:1",
+      "authority": "none",
+      "candidate_id": null,
+      "cutoff": "2026-11-16T18:30:00-03:00",
+      "disposition": "no_change",
+      "employee_session_id": "case-work:12:AH-WORK-04",
+      "evidence_versions": [],
+      "next_employee_session_status": "no_candidate_confirmed_by_case_search",
+      "night": 11,
+      "role": "Product Lead",
+      "same_previous_source_set": false,
+      "scope_digest": "72b21b60f4e3d2a047d8f8d88490bd907e2597f765a465fe2aa72fbdd7f5dbee",
+      "work": "AH-WORK-04"
+    },
+    {
+      "assignment": "assignment:aster-harbor:teo:1",
+      "authority": "candidate_only",
+      "candidate_id": "review:331fabdd97ef8c3c236ede8b78e41dd7ffe7ece293a5a23ca0c1e9d179165832",
+      "cutoff": "2026-11-17T18:30:00-03:00",
+      "disposition": "candidate",
+      "employee_session_id": "case-work:13:AH-WORK-01",
+      "evidence_versions": [
+        {
+          "end": 181,
+          "source_id": "AH-EXT-01",
+          "start": 44,
+          "version": 1
+        },
+        {
+          "end": 452,
+          "source_id": "CONF-ENG-001",
+          "start": 355,
+          "version": "99f436f49deac8735ed5d95fd55a07aaef649ef287c87c5688762318e84baba1"
+        },
+        {
+          "end": 321,
+          "source_id": "CONF-MKT-001",
+          "start": 280,
+          "version": "0939fdecbee847f260967da6e450320e114db50d3c6e1cc2ec4ba95ad09f1e89"
+        },
+        {
+          "end": 1370,
+          "source_id": "CONF-MKT-001",
+          "start": 1195,
+          "version": "0939fdecbee847f260967da6e450320e114db50d3c6e1cc2ec4ba95ad09f1e89"
+        },
+        {
+          "end": 1703,
+          "source_id": "CONF-MKT-002",
+          "start": 1551,
+          "version": "36c8edb198783342b598439063cf024696239f67dee7a8c05120de77e97c44cd"
+        }
+      ],
+      "next_employee_session_status": "candidate_delivered_by_case_search",
+      "night": 12,
+      "role": "Commercial Lead",
+      "same_previous_source_set": true,
+      "scope_digest": "b79c668dc2117dbef2c6f638c7834fad206ab011260ae97bd4c1854f690cea78",
+      "work": "AH-WORK-01"
+    },
+    {
+      "assignment": "assignment:aster-harbor:imani:1",
+      "authority": "candidate_only",
+      "candidate_id": "review:9be5729d4aded9011515354ec689c1e07a0c05385c3b79bc719c1e8451f36e61",
+      "cutoff": "2026-11-17T18:30:00-03:00",
+      "disposition": "candidate",
+      "employee_session_id": "case-work:13:AH-WORK-02",
+      "evidence_versions": [
+        {
+          "end": 211,
+          "source_id": "AH-EXT-02",
+          "start": 140,
+          "version": 1
+        },
+        {
+          "end": 594,
+          "source_id": "CONF-ENG-001",
+          "start": 546,
+          "version": "99f436f49deac8735ed5d95fd55a07aaef649ef287c87c5688762318e84baba1"
+        },
+        {
+          "end": 589,
+          "source_id": "CONF-ENG-002",
+          "start": 527,
+          "version": "de08f86f854377812ba0daf444a8829ccbfa781e525ea83bbf75feaa3aa71422"
+        }
+      ],
+      "next_employee_session_status": "candidate_delivered_by_case_search",
+      "night": 12,
+      "role": "Telemetry Platform Lead",
+      "same_previous_source_set": true,
+      "scope_digest": "9bb4e9190b45d4bf9109ea8020fd9703136b51cca89226b2fae33a420d1c8d88",
+      "work": "AH-WORK-02"
+    },
+    {
+      "assignment": "assignment:aster-harbor:sora:1",
+      "authority": "none",
+      "candidate_id": null,
+      "cutoff": "2026-11-17T18:30:00-03:00",
+      "disposition": "no_change",
+      "employee_session_id": "case-work:13:AH-WORK-03",
+      "evidence_versions": [],
+      "next_employee_session_status": "no_candidate_confirmed_by_case_search",
+      "night": 12,
+      "role": "Field Client Engineering Lead",
+      "same_previous_source_set": true,
+      "scope_digest": "bcda75d417314b29f8a5800eee84d700201c7149ff2032f390258d7b208f8c36",
+      "work": "AH-WORK-03"
+    },
+    {
+      "assignment": "assignment:aster-harbor:lian:1",
+      "authority": "candidate_only",
+      "candidate_id": "review:623220658a1955fef4ff2a300d3dbacc889ca9c2fa6accd7aaa47f98241e3202",
+      "cutoff": "2026-11-17T18:30:00-03:00",
+      "disposition": "candidate",
+      "employee_session_id": "case-work:13:AH-WORK-04",
+      "evidence_versions": [
+        {
+          "end": 199,
+          "source_id": "AH-EXT-05",
+          "start": 121,
+          "version": 1
+        },
+        {
+          "end": 301,
+          "source_id": "AH-EXT-05",
+          "start": 262,
+          "version": 1
+        },
+        {
+          "end": 650,
+          "source_id": "CONF-ENG-001",
+          "start": 599,
+          "version": "99f436f49deac8735ed5d95fd55a07aaef649ef287c87c5688762318e84baba1"
+        },
+        {
+          "end": 545,
+          "source_id": "CONF-ENG-001",
+          "start": 504,
+          "version": "99f436f49deac8735ed5d95fd55a07aaef649ef287c87c5688762318e84baba1"
+        },
+        {
+          "end": 387,
+          "source_id": "CONF-ENG-002",
+          "start": 339,
+          "version": "de08f86f854377812ba0daf444a8829ccbfa781e525ea83bbf75feaa3aa71422"
+        },
+        {
+          "end": 338,
+          "source_id": "CONF-ENG-002",
+          "start": 287,
+          "version": "de08f86f854377812ba0daf444a8829ccbfa781e525ea83bbf75feaa3aa71422"
+        },
+        {
+          "end": 383,
+          "source_id": "CONF-MKT-001",
+          "start": 358,
+          "version": "0939fdecbee847f260967da6e450320e114db50d3c6e1cc2ec4ba95ad09f1e89"
+        },
+        {
+          "end": 967,
+          "source_id": "CONF-MKT-001",
+          "start": 905,
+          "version": "0939fdecbee847f260967da6e450320e114db50d3c6e1cc2ec4ba95ad09f1e89"
+        }
+      ],
+      "next_employee_session_status": "candidate_delivered_by_case_search",
+      "night": 12,
+      "role": "Product Lead",
+      "same_previous_source_set": true,
+      "scope_digest": "72b21b60f4e3d2a047d8f8d88490bd907e2597f765a465fe2aa72fbdd7f5dbee",
+      "work": "AH-WORK-04"
+    },
+    {
+      "assignment": "assignment:aster-harbor:teo:1",
+      "authority": "candidate_only",
+      "candidate_id": "review:e3fdf96ba6abd7c35becba117be02e1db6ad310a647ecee9e5c49ab6120f074e",
+      "cutoff": "2026-11-18T18:30:00-03:00",
+      "disposition": "candidate",
+      "employee_session_id": "case-work:14:AH-WORK-01",
+      "evidence_versions": [
+        {
+          "end": 181,
+          "source_id": "AH-EXT-01",
+          "start": 44,
+          "version": 1
+        },
+        {
+          "end": 452,
+          "source_id": "CONF-ENG-001",
+          "start": 355,
+          "version": "99f436f49deac8735ed5d95fd55a07aaef649ef287c87c5688762318e84baba1"
+        },
+        {
+          "end": 321,
+          "source_id": "CONF-MKT-001",
+          "start": 280,
+          "version": "0939fdecbee847f260967da6e450320e114db50d3c6e1cc2ec4ba95ad09f1e89"
+        },
+        {
+          "end": 1370,
+          "source_id": "CONF-MKT-001",
+          "start": 1195,
+          "version": "0939fdecbee847f260967da6e450320e114db50d3c6e1cc2ec4ba95ad09f1e89"
+        },
+        {
+          "end": 1703,
+          "source_id": "CONF-MKT-002",
+          "start": 1551,
+          "version": "36c8edb198783342b598439063cf024696239f67dee7a8c05120de77e97c44cd"
+        }
+      ],
+      "next_employee_session_status": "candidate_delivered_by_case_search",
+      "night": 13,
+      "role": "Commercial Lead",
+      "same_previous_source_set": true,
+      "scope_digest": "b79c668dc2117dbef2c6f638c7834fad206ab011260ae97bd4c1854f690cea78",
+      "work": "AH-WORK-01"
+    },
+    {
+      "assignment": "assignment:aster-harbor:imani:1",
+      "authority": "none",
+      "candidate_id": null,
+      "cutoff": "2026-11-18T18:30:00-03:00",
+      "disposition": "no_change",
+      "employee_session_id": "case-work:14:AH-WORK-02",
+      "evidence_versions": [],
+      "next_employee_session_status": "no_candidate_confirmed_by_case_search",
+      "night": 13,
+      "role": "Telemetry Platform Lead",
+      "same_previous_source_set": true,
+      "scope_digest": "9bb4e9190b45d4bf9109ea8020fd9703136b51cca89226b2fae33a420d1c8d88",
+      "work": "AH-WORK-02"
+    },
+    {
+      "assignment": "assignment:aster-harbor:sora:1",
+      "authority": "none",
+      "candidate_id": null,
+      "cutoff": "2026-11-18T18:30:00-03:00",
+      "disposition": "no_change",
+      "employee_session_id": "case-work:14:AH-WORK-03",
+      "evidence_versions": [],
+      "next_employee_session_status": "no_candidate_confirmed_by_case_search",
+      "night": 13,
+      "role": "Field Client Engineering Lead",
+      "same_previous_source_set": true,
+      "scope_digest": "bcda75d417314b29f8a5800eee84d700201c7149ff2032f390258d7b208f8c36",
+      "work": "AH-WORK-03"
+    },
+    {
+      "assignment": "assignment:aster-harbor:lian:1",
+      "authority": "candidate_only",
+      "candidate_id": "review:be0b30895aa1563a71ddef3078504ba6e455fdf38ab83966b8646a7eb1fdc8c3",
+      "cutoff": "2026-11-18T18:30:00-03:00",
+      "disposition": "candidate",
+      "employee_session_id": "case-work:14:AH-WORK-04",
+      "evidence_versions": [
+        {
+          "end": 165,
+          "source_id": "AH-EXT-05",
+          "start": 121,
+          "version": 1
+        },
+        {
+          "end": 300,
+          "source_id": "AH-EXT-05",
+          "start": 262,
+          "version": 1
+        },
+        {
+          "end": 545,
+          "source_id": "CONF-ENG-001",
+          "start": 504,
+          "version": "99f436f49deac8735ed5d95fd55a07aaef649ef287c87c5688762318e84baba1"
+        },
+        {
+          "end": 650,
+          "source_id": "CONF-ENG-001",
+          "start": 599,
+          "version": "99f436f49deac8735ed5d95fd55a07aaef649ef287c87c5688762318e84baba1"
+        },
+        {
+          "end": 338,
+          "source_id": "CONF-ENG-002",
+          "start": 287,
+          "version": "de08f86f854377812ba0daf444a8829ccbfa781e525ea83bbf75feaa3aa71422"
+        },
+        {
+          "end": 387,
+          "source_id": "CONF-ENG-002",
+          "start": 339,
+          "version": "de08f86f854377812ba0daf444a8829ccbfa781e525ea83bbf75feaa3aa71422"
+        },
+        {
+          "end": 967,
+          "source_id": "CONF-MKT-001",
+          "start": 905,
+          "version": "0939fdecbee847f260967da6e450320e114db50d3c6e1cc2ec4ba95ad09f1e89"
+        },
+        {
+          "end": 3495,
+          "source_id": "CONF-MKT-001",
+          "start": 3479,
+          "version": "0939fdecbee847f260967da6e450320e114db50d3c6e1cc2ec4ba95ad09f1e89"
+        }
+      ],
+      "next_employee_session_status": "candidate_delivered_by_case_search",
+      "night": 13,
+      "role": "Product Lead",
+      "same_previous_source_set": true,
+      "scope_digest": "72b21b60f4e3d2a047d8f8d88490bd907e2597f765a465fe2aa72fbdd7f5dbee",
+      "work": "AH-WORK-04"
+    },
+    {
+      "assignment": "assignment:aster-harbor:teo:1",
+      "authority": "none",
+      "candidate_id": null,
+      "cutoff": "2026-11-18T18:30:00-03:00",
+      "disposition": "no_change",
+      "employee_session_id": "case-work:14:AH-WORK-05",
+      "evidence_versions": [],
+      "next_employee_session_status": "no_candidate_confirmed_by_case_search",
+      "night": 13,
+      "role": "Commercial Lead",
+      "same_previous_source_set": false,
+      "scope_digest": "04b9cc80e37f16ca4aab2d839024f20e6cb8314edecf5abc1a5792539df011a5",
+      "work": "AH-WORK-05"
+    },
+    {
+      "assignment": "assignment:aster-harbor:teo:1",
+      "authority": "candidate_only",
+      "candidate_id": "review:a70895eb0db2030e85859ec92b253e5b1adad93224a41241ce92b4252245a9ea",
+      "cutoff": "2026-11-19T18:30:00-03:00",
+      "disposition": "candidate",
+      "employee_session_id": "case-work:15:AH-WORK-01",
+      "evidence_versions": [
+        {
+          "end": 181,
+          "source_id": "AH-EXT-01",
+          "start": 44,
+          "version": 1
+        },
+        {
+          "end": 452,
+          "source_id": "CONF-ENG-001",
+          "start": 355,
+          "version": "99f436f49deac8735ed5d95fd55a07aaef649ef287c87c5688762318e84baba1"
+        },
+        {
+          "end": 321,
+          "source_id": "CONF-MKT-001",
+          "start": 280,
+          "version": "0939fdecbee847f260967da6e450320e114db50d3c6e1cc2ec4ba95ad09f1e89"
+        },
+        {
+          "end": 1370,
+          "source_id": "CONF-MKT-001",
+          "start": 1195,
+          "version": "0939fdecbee847f260967da6e450320e114db50d3c6e1cc2ec4ba95ad09f1e89"
+        },
+        {
+          "end": 1703,
+          "source_id": "CONF-MKT-002",
+          "start": 1551,
+          "version": "36c8edb198783342b598439063cf024696239f67dee7a8c05120de77e97c44cd"
+        }
+      ],
+      "next_employee_session_status": "candidate_delivered_by_case_search",
+      "night": 14,
+      "role": "Commercial Lead",
+      "same_previous_source_set": true,
+      "scope_digest": "b79c668dc2117dbef2c6f638c7834fad206ab011260ae97bd4c1854f690cea78",
+      "work": "AH-WORK-01"
+    },
+    {
+      "assignment": "assignment:aster-harbor:imani:1",
+      "authority": "none",
+      "candidate_id": null,
+      "cutoff": "2026-11-19T18:30:00-03:00",
+      "disposition": "no_change",
+      "employee_session_id": "case-work:15:AH-WORK-02",
+      "evidence_versions": [],
+      "next_employee_session_status": "no_candidate_confirmed_by_case_search",
+      "night": 14,
+      "role": "Telemetry Platform Lead",
+      "same_previous_source_set": true,
+      "scope_digest": "9bb4e9190b45d4bf9109ea8020fd9703136b51cca89226b2fae33a420d1c8d88",
+      "work": "AH-WORK-02"
+    },
+    {
+      "assignment": "assignment:aster-harbor:sora:1",
+      "authority": "none",
+      "candidate_id": null,
+      "cutoff": "2026-11-19T18:30:00-03:00",
+      "disposition": "no_change",
+      "employee_session_id": "case-work:15:AH-WORK-03",
+      "evidence_versions": [],
+      "next_employee_session_status": "no_candidate_confirmed_by_case_search",
+      "night": 14,
+      "role": "Field Client Engineering Lead",
+      "same_previous_source_set": true,
+      "scope_digest": "bcda75d417314b29f8a5800eee84d700201c7149ff2032f390258d7b208f8c36",
+      "work": "AH-WORK-03"
+    },
+    {
+      "assignment": "assignment:aster-harbor:lian:1",
+      "authority": "none",
+      "candidate_id": null,
+      "cutoff": "2026-11-19T18:30:00-03:00",
+      "disposition": "no_change",
+      "employee_session_id": "case-work:15:AH-WORK-04",
+      "evidence_versions": [],
+      "next_employee_session_status": "no_candidate_confirmed_by_case_search",
+      "night": 14,
+      "role": "Product Lead",
+      "same_previous_source_set": true,
+      "scope_digest": "72b21b60f4e3d2a047d8f8d88490bd907e2597f765a465fe2aa72fbdd7f5dbee",
+      "work": "AH-WORK-04"
+    },
+    {
+      "assignment": "assignment:aster-harbor:teo:1",
+      "authority": "none",
+      "candidate_id": null,
+      "cutoff": "2026-11-19T18:30:00-03:00",
+      "disposition": "no_change",
+      "employee_session_id": "case-recipient:d68714e8b88f2c2fca4717fb39f95386c12ed3ac273ddf988ab9302171cc8a2a",
+      "evidence_versions": [],
+      "next_employee_session_status": "no_candidate_confirmed_by_case_search",
+      "night": 14,
+      "role": "Commercial Lead",
+      "same_previous_source_set": true,
+      "scope_digest": "04b9cc80e37f16ca4aab2d839024f20e6cb8314edecf5abc1a5792539df011a5",
+      "work": "AH-WORK-05"
+    },
+    {
+      "assignment": "assignment:aster-harbor:teo:1",
+      "authority": "candidate_only",
+      "candidate_id": "review:d79c39c4a84646766c9035ddc94d1ec0d22e467d2e1a027fb2a1134f2db94703",
+      "cutoff": "2026-11-20T18:30:00-03:00",
+      "disposition": "candidate",
+      "employee_session_id": "case-work:16:AH-WORK-01",
+      "evidence_versions": [
+        {
+          "end": 181,
+          "source_id": "AH-EXT-01",
+          "start": 44,
+          "version": 1
+        },
+        {
+          "end": 452,
+          "source_id": "CONF-ENG-001",
+          "start": 355,
+          "version": "99f436f49deac8735ed5d95fd55a07aaef649ef287c87c5688762318e84baba1"
+        },
+        {
+          "end": 321,
+          "source_id": "CONF-MKT-001",
+          "start": 280,
+          "version": "0939fdecbee847f260967da6e450320e114db50d3c6e1cc2ec4ba95ad09f1e89"
+        },
+        {
+          "end": 1370,
+          "source_id": "CONF-MKT-001",
+          "start": 1195,
+          "version": "0939fdecbee847f260967da6e450320e114db50d3c6e1cc2ec4ba95ad09f1e89"
+        },
+        {
+          "end": 1703,
+          "source_id": "CONF-MKT-002",
+          "start": 1551,
+          "version": "36c8edb198783342b598439063cf024696239f67dee7a8c05120de77e97c44cd"
+        }
+      ],
+      "next_employee_session_status": "candidate_delivered_by_case_search",
+      "night": 15,
+      "role": "Commercial Lead",
+      "same_previous_source_set": true,
+      "scope_digest": "b79c668dc2117dbef2c6f638c7834fad206ab011260ae97bd4c1854f690cea78",
+      "work": "AH-WORK-01"
+    },
+    {
+      "assignment": "assignment:aster-harbor:imani:1",
+      "authority": "none",
+      "candidate_id": null,
+      "cutoff": "2026-11-20T18:30:00-03:00",
+      "disposition": "no_change",
+      "employee_session_id": "case-work:16:AH-WORK-02",
+      "evidence_versions": [],
+      "next_employee_session_status": "no_candidate_confirmed_by_case_search",
+      "night": 15,
+      "role": "Telemetry Platform Lead",
+      "same_previous_source_set": true,
+      "scope_digest": "9bb4e9190b45d4bf9109ea8020fd9703136b51cca89226b2fae33a420d1c8d88",
+      "work": "AH-WORK-02"
+    },
+    {
+      "assignment": "assignment:aster-harbor:sora:1",
+      "authority": "candidate_only",
+      "candidate_id": "review:fbbe79ddbce23f25b5d64fc07f12110d061d59db760c04fa7a6154bf85b8db10",
+      "cutoff": "2026-11-20T18:30:00-03:00",
+      "disposition": "candidate",
+      "employee_session_id": "case-work:16:AH-WORK-03",
+      "evidence_versions": [
+        {
+          "end": 81,
+          "source_id": "AH-EXT-03",
+          "start": 56,
+          "version": 1
+        },
+        {
+          "end": 148,
+          "source_id": "AH-EXT-04",
+          "start": 55,
+          "version": 1
+        },
+        {
+          "end": 2010,
+          "source_id": "CONF-ENG-001",
+          "start": 1993,
+          "version": "99f436f49deac8735ed5d95fd55a07aaef649ef287c87c5688762318e84baba1"
+        },
+        {
+          "end": 2040,
+          "source_id": "CONF-ENG-001",
+          "start": 2015,
+          "version": "99f436f49deac8735ed5d95fd55a07aaef649ef287c87c5688762318e84baba1"
+        },
+        {
+          "end": 1888,
+          "source_id": "CONF-ENG-002",
+          "start": 1836,
+          "version": "de08f86f854377812ba0daf444a8829ccbfa781e525ea83bbf75feaa3aa71422"
+        }
+      ],
+      "next_employee_session_status": "candidate_delivered_by_case_search",
+      "night": 15,
+      "role": "Field Client Engineering Lead",
+      "same_previous_source_set": true,
+      "scope_digest": "bcda75d417314b29f8a5800eee84d700201c7149ff2032f390258d7b208f8c36",
+      "work": "AH-WORK-03"
+    },
+    {
+      "assignment": "assignment:aster-harbor:lian:1",
+      "authority": "candidate_only",
+      "candidate_id": "review:10b00a54aeaff47cbd8601df61e632accf89bfbbc8f9d71193d6a5c16ab4e695",
+      "cutoff": "2026-11-20T18:30:00-03:00",
+      "disposition": "candidate",
+      "employee_session_id": "case-work:16:AH-WORK-04",
+      "evidence_versions": [
+        {
+          "end": 165,
+          "source_id": "AH-EXT-05",
+          "start": 121,
+          "version": 1
+        },
+        {
+          "end": 198,
+          "source_id": "AH-EXT-05",
+          "start": 169,
+          "version": 1
+        },
+        {
+          "end": 650,
+          "source_id": "CONF-ENG-001",
+          "start": 597,
+          "version": "99f436f49deac8735ed5d95fd55a07aaef649ef287c87c5688762318e84baba1"
+        },
+        {
+          "end": 545,
+          "source_id": "CONF-ENG-001",
+          "start": 502,
+          "version": "99f436f49deac8735ed5d95fd55a07aaef649ef287c87c5688762318e84baba1"
+        },
+        {
+          "end": 387,
+          "source_id": "CONF-ENG-002",
+          "start": 339,
+          "version": "de08f86f854377812ba0daf444a8829ccbfa781e525ea83bbf75feaa3aa71422"
+        },
+        {
+          "end": 338,
+          "source_id": "CONF-ENG-002",
+          "start": 287,
+          "version": "de08f86f854377812ba0daf444a8829ccbfa781e525ea83bbf75feaa3aa71422"
+        },
+        {
+          "end": 3495,
+          "source_id": "CONF-MKT-001",
+          "start": 3479,
+          "version": "0939fdecbee847f260967da6e450320e114db50d3c6e1cc2ec4ba95ad09f1e89"
+        },
+        {
+          "end": 967,
+          "source_id": "CONF-MKT-001",
+          "start": 905,
+          "version": "0939fdecbee847f260967da6e450320e114db50d3c6e1cc2ec4ba95ad09f1e89"
+        }
+      ],
+      "next_employee_session_status": "candidate_delivered_by_case_search",
+      "night": 15,
+      "role": "Product Lead",
+      "same_previous_source_set": true,
+      "scope_digest": "72b21b60f4e3d2a047d8f8d88490bd907e2597f765a465fe2aa72fbdd7f5dbee",
+      "work": "AH-WORK-04"
+    },
+    {
+      "assignment": "assignment:aster-harbor:teo:1",
+      "authority": "candidate_only",
+      "candidate_id": "review:d098db9bdddcdf531b1ffd238b56088cd5eef2f764ae5896fdd5a1cb42c62e23",
+      "cutoff": "2026-11-20T18:30:00-03:00",
+      "disposition": "candidate",
+      "employee_session_id": "case-work:16:AH-WORK-05",
+      "evidence_versions": [
+        {
+          "end": 169,
+          "source_id": "AH-EXT-06",
+          "start": 33,
+          "version": 1
+        },
+        {
+          "end": 797,
+          "source_id": "CONF-ENG-001",
+          "start": 749,
+          "version": "99f436f49deac8735ed5d95fd55a07aaef649ef287c87c5688762318e84baba1"
+        },
+        {
+          "end": 1418,
+          "source_id": "CONF-ENG-001",
+          "start": 1362,
+          "version": "99f436f49deac8735ed5d95fd55a07aaef649ef287c87c5688762318e84baba1"
+        },
+        {
+          "end": 1627,
+          "source_id": "CONF-ENG-002",
+          "start": 1489,
+          "version": "de08f86f854377812ba0daf444a8829ccbfa781e525ea83bbf75feaa3aa71422"
+        },
+        {
+          "end": 2329,
+          "source_id": "CONF-ENG-002",
+          "start": 2229,
+          "version": "de08f86f854377812ba0daf444a8829ccbfa781e525ea83bbf75feaa3aa71422"
+        }
+      ],
+      "next_employee_session_status": "candidate_delivered_by_case_search",
+      "night": 15,
+      "role": "Commercial Lead",
+      "same_previous_source_set": false,
+      "scope_digest": "3feff15d1b3e5a448c518f2f3621659fd3e57b2d68bf7167ed0e641d60601e22",
+      "work": "AH-WORK-05"
+    },
+    {
+      "assignment": "assignment:aster-harbor:teo:1",
+      "authority": "candidate_only",
+      "candidate_id": "review:9348c2694b183dd53da1618b2f9460e51da09440b9eac172f4b6f7fde8cfc29f",
+      "cutoff": "2026-11-23T18:30:00-03:00",
+      "disposition": "candidate",
+      "employee_session_id": "case-work:17:AH-WORK-01",
+      "evidence_versions": [
+        {
+          "end": 181,
+          "source_id": "AH-EXT-01",
+          "start": 44,
+          "version": 1
+        },
+        {
+          "end": 452,
+          "source_id": "CONF-ENG-001",
+          "start": 355,
+          "version": "99f436f49deac8735ed5d95fd55a07aaef649ef287c87c5688762318e84baba1"
+        },
+        {
+          "end": 321,
+          "source_id": "CONF-MKT-001",
+          "start": 280,
+          "version": "0939fdecbee847f260967da6e450320e114db50d3c6e1cc2ec4ba95ad09f1e89"
+        },
+        {
+          "end": 1370,
+          "source_id": "CONF-MKT-001",
+          "start": 1195,
+          "version": "0939fdecbee847f260967da6e450320e114db50d3c6e1cc2ec4ba95ad09f1e89"
+        },
+        {
+          "end": 1703,
+          "source_id": "CONF-MKT-002",
+          "start": 1551,
+          "version": "36c8edb198783342b598439063cf024696239f67dee7a8c05120de77e97c44cd"
+        }
+      ],
+      "next_employee_session_status": "candidate_delivered_by_case_search",
+      "night": 16,
+      "role": "Commercial Lead",
+      "same_previous_source_set": true,
+      "scope_digest": "b79c668dc2117dbef2c6f638c7834fad206ab011260ae97bd4c1854f690cea78",
+      "work": "AH-WORK-01"
+    },
+    {
+      "assignment": "assignment:aster-harbor:imani:1",
+      "authority": "none",
+      "candidate_id": null,
+      "cutoff": "2026-11-23T18:30:00-03:00",
+      "disposition": "no_change",
+      "employee_session_id": "case-work:17:AH-WORK-02",
+      "evidence_versions": [],
+      "next_employee_session_status": "no_candidate_confirmed_by_case_search",
+      "night": 16,
+      "role": "Telemetry Platform Lead",
+      "same_previous_source_set": true,
+      "scope_digest": "9bb4e9190b45d4bf9109ea8020fd9703136b51cca89226b2fae33a420d1c8d88",
+      "work": "AH-WORK-02"
+    },
+    {
+      "assignment": "assignment:aster-harbor:sora:1",
+      "authority": "none",
+      "candidate_id": null,
+      "cutoff": "2026-11-23T18:30:00-03:00",
+      "disposition": "denied",
+      "employee_session_id": "case-work:17:AH-WORK-03",
+      "evidence_versions": [],
+      "next_employee_session_status": "no_candidate_confirmed_by_case_search",
+      "night": 16,
+      "role": "Field Client Engineering Lead",
+      "same_previous_source_set": true,
+      "scope_digest": "bcda75d417314b29f8a5800eee84d700201c7149ff2032f390258d7b208f8c36",
+      "work": "AH-WORK-03"
+    },
+    {
+      "assignment": "assignment:aster-harbor:lian:1",
+      "authority": "none",
+      "candidate_id": null,
+      "cutoff": "2026-11-23T18:30:00-03:00",
+      "disposition": "no_change",
+      "employee_session_id": "case-work:17:AH-WORK-04",
+      "evidence_versions": [],
+      "next_employee_session_status": "no_candidate_confirmed_by_case_search",
+      "night": 16,
+      "role": "Product Lead",
+      "same_previous_source_set": true,
+      "scope_digest": "72b21b60f4e3d2a047d8f8d88490bd907e2597f765a465fe2aa72fbdd7f5dbee",
+      "work": "AH-WORK-04"
+    },
+    {
+      "assignment": "assignment:aster-harbor:teo:1",
+      "authority": "none",
+      "candidate_id": null,
+      "cutoff": "2026-11-23T18:30:00-03:00",
+      "disposition": "no_change",
+      "employee_session_id": "case-work:17:AH-WORK-05",
+      "evidence_versions": [],
+      "next_employee_session_status": "no_candidate_confirmed_by_case_search",
+      "night": 16,
+      "role": "Commercial Lead",
+      "same_previous_source_set": true,
+      "scope_digest": "3feff15d1b3e5a448c518f2f3621659fd3e57b2d68bf7167ed0e641d60601e22",
+      "work": "AH-WORK-05"
+    },
+    {
+      "assignment": "assignment:aster-harbor:mina:1",
+      "authority": "none",
+      "candidate_id": null,
+      "cutoff": "2026-11-23T18:30:00-03:00",
+      "disposition": "no_change",
+      "employee_session_id": "case-work:17:AH-WORK-06",
+      "evidence_versions": [],
+      "next_employee_session_status": "no_candidate_confirmed_by_case_search",
+      "night": 16,
+      "role": "Quality and Customer Support Lead",
+      "same_previous_source_set": false,
+      "scope_digest": "0c44586a8d9f8eb9cbc7ba7aeeae302738a9bb3310aa26af18f379786f8d9062",
+      "work": "AH-WORK-06"
+    },
+    {
+      "assignment": "assignment:aster-harbor:teo:1",
+      "authority": "candidate_only",
+      "candidate_id": "review:b1b51dbe06267fe97b2cd70d46754b31f5239c2aebf302fb03c1712731ac509f",
+      "cutoff": "2026-11-24T18:30:00-03:00",
+      "disposition": "candidate",
+      "employee_session_id": "case-work:18:AH-WORK-01",
+      "evidence_versions": [
+        {
+          "end": 181,
+          "source_id": "AH-EXT-01",
+          "start": 44,
+          "version": 1
+        },
+        {
+          "end": 452,
+          "source_id": "CONF-ENG-001",
+          "start": 355,
+          "version": "99f436f49deac8735ed5d95fd55a07aaef649ef287c87c5688762318e84baba1"
+        },
+        {
+          "end": 321,
+          "source_id": "CONF-MKT-001",
+          "start": 280,
+          "version": "0939fdecbee847f260967da6e450320e114db50d3c6e1cc2ec4ba95ad09f1e89"
+        },
+        {
+          "end": 1370,
+          "source_id": "CONF-MKT-001",
+          "start": 1195,
+          "version": "0939fdecbee847f260967da6e450320e114db50d3c6e1cc2ec4ba95ad09f1e89"
+        },
+        {
+          "end": 1703,
+          "source_id": "CONF-MKT-002",
+          "start": 1551,
+          "version": "36c8edb198783342b598439063cf024696239f67dee7a8c05120de77e97c44cd"
+        }
+      ],
+      "next_employee_session_status": "candidate_delivered_by_case_search",
+      "night": 17,
+      "role": "Commercial Lead",
+      "same_previous_source_set": true,
+      "scope_digest": "b79c668dc2117dbef2c6f638c7834fad206ab011260ae97bd4c1854f690cea78",
+      "work": "AH-WORK-01"
+    },
+    {
+      "assignment": "assignment:aster-harbor:imani:1",
+      "authority": "none",
+      "candidate_id": null,
+      "cutoff": "2026-11-24T18:30:00-03:00",
+      "disposition": "no_change",
+      "employee_session_id": "case-work:18:AH-WORK-02",
+      "evidence_versions": [],
+      "next_employee_session_status": "no_candidate_confirmed_by_case_search",
+      "night": 17,
+      "role": "Telemetry Platform Lead",
+      "same_previous_source_set": true,
+      "scope_digest": "9bb4e9190b45d4bf9109ea8020fd9703136b51cca89226b2fae33a420d1c8d88",
+      "work": "AH-WORK-02"
+    },
+    {
+      "assignment": "assignment:aster-harbor:sora:1",
+      "authority": "none",
+      "candidate_id": null,
+      "cutoff": "2026-11-24T18:30:00-03:00",
+      "disposition": "denied",
+      "employee_session_id": "case-work:18:AH-WORK-03",
+      "evidence_versions": [],
+      "next_employee_session_status": "no_candidate_confirmed_by_case_search",
+      "night": 17,
+      "role": "Field Client Engineering Lead",
+      "same_previous_source_set": true,
+      "scope_digest": "bcda75d417314b29f8a5800eee84d700201c7149ff2032f390258d7b208f8c36",
+      "work": "AH-WORK-03"
+    },
+    {
+      "assignment": "assignment:aster-harbor:lian:1",
+      "authority": "candidate_only",
+      "candidate_id": "review:d9e5613546b06bb88cccf3f10c0828d46ab0eff7f7a915004bd433d4edbf864f",
+      "cutoff": "2026-11-24T18:30:00-03:00",
+      "disposition": "candidate",
+      "employee_session_id": "case-work:18:AH-WORK-04",
+      "evidence_versions": [
+        {
+          "end": 165,
+          "source_id": "AH-EXT-05",
+          "start": 121,
+          "version": 1
+        },
+        {
+          "end": 199,
+          "source_id": "AH-EXT-05",
+          "start": 166,
+          "version": 1
+        },
+        {
+          "end": 596,
+          "source_id": "CONF-ENG-001",
+          "start": 502,
+          "version": "99f436f49deac8735ed5d95fd55a07aaef649ef287c87c5688762318e84baba1"
+        },
+        {
+          "end": 711,
+          "source_id": "CONF-ENG-001",
+          "start": 597,
+          "version": "99f436f49deac8735ed5d95fd55a07aaef649ef287c87c5688762318e84baba1"
+        },
+        {
+          "end": 338,
+          "source_id": "CONF-ENG-002",
+          "start": 287,
+          "version": "de08f86f854377812ba0daf444a8829ccbfa781e525ea83bbf75feaa3aa71422"
+        },
+        {
+          "end": 387,
+          "source_id": "CONF-ENG-002",
+          "start": 339,
+          "version": "de08f86f854377812ba0daf444a8829ccbfa781e525ea83bbf75feaa3aa71422"
+        },
+        {
+          "end": 967,
+          "source_id": "CONF-MKT-001",
+          "start": 905,
+          "version": "0939fdecbee847f260967da6e450320e114db50d3c6e1cc2ec4ba95ad09f1e89"
+        },
+        {
+          "end": 3495,
+          "source_id": "CONF-MKT-001",
+          "start": 3479,
+          "version": "0939fdecbee847f260967da6e450320e114db50d3c6e1cc2ec4ba95ad09f1e89"
+        }
+      ],
+      "next_employee_session_status": "candidate_delivered_by_case_search",
+      "night": 17,
+      "role": "Product Lead",
+      "same_previous_source_set": true,
+      "scope_digest": "72b21b60f4e3d2a047d8f8d88490bd907e2597f765a465fe2aa72fbdd7f5dbee",
+      "work": "AH-WORK-04"
+    },
+    {
+      "assignment": "assignment:aster-harbor:teo:1",
+      "authority": "none",
+      "candidate_id": null,
+      "cutoff": "2026-11-24T18:30:00-03:00",
+      "disposition": "no_change",
+      "employee_session_id": "case-work:18:AH-WORK-05",
+      "evidence_versions": [],
+      "next_employee_session_status": "no_candidate_confirmed_by_case_search",
+      "night": 17,
+      "role": "Commercial Lead",
+      "same_previous_source_set": true,
+      "scope_digest": "3feff15d1b3e5a448c518f2f3621659fd3e57b2d68bf7167ed0e641d60601e22",
+      "work": "AH-WORK-05"
+    },
+    {
+      "assignment": "assignment:aster-harbor:mina:1",
+      "authority": "none",
+      "candidate_id": null,
+      "cutoff": "2026-11-24T18:30:00-03:00",
+      "disposition": "no_change",
+      "employee_session_id": "case-work:18:AH-WORK-06",
+      "evidence_versions": [],
+      "next_employee_session_status": "no_candidate_confirmed_by_case_search",
+      "night": 17,
+      "role": "Quality and Customer Support Lead",
+      "same_previous_source_set": true,
+      "scope_digest": "0c44586a8d9f8eb9cbc7ba7aeeae302738a9bb3310aa26af18f379786f8d9062",
+      "work": "AH-WORK-06"
+    },
+    {
+      "assignment": "assignment:aster-harbor:teo:1",
+      "authority": "candidate_only",
+      "candidate_id": "review:700bf31a14c09f284dc6fd2c594bf1fbc3e08c48e1942417683cad281737c29b",
+      "cutoff": "2026-11-25T18:30:00-03:00",
+      "disposition": "candidate",
+      "employee_session_id": "case-work:19:AH-WORK-01",
+      "evidence_versions": [
+        {
+          "end": 181,
+          "source_id": "AH-EXT-01",
+          "start": 44,
+          "version": 1
+        },
+        {
+          "end": 452,
+          "source_id": "CONF-ENG-001",
+          "start": 355,
+          "version": "99f436f49deac8735ed5d95fd55a07aaef649ef287c87c5688762318e84baba1"
+        },
+        {
+          "end": 321,
+          "source_id": "CONF-MKT-001",
+          "start": 280,
+          "version": "0939fdecbee847f260967da6e450320e114db50d3c6e1cc2ec4ba95ad09f1e89"
+        },
+        {
+          "end": 1370,
+          "source_id": "CONF-MKT-001",
+          "start": 1195,
+          "version": "0939fdecbee847f260967da6e450320e114db50d3c6e1cc2ec4ba95ad09f1e89"
+        },
+        {
+          "end": 1703,
+          "source_id": "CONF-MKT-002",
+          "start": 1551,
+          "version": "36c8edb198783342b598439063cf024696239f67dee7a8c05120de77e97c44cd"
+        }
+      ],
+      "next_employee_session_status": "candidate_delivered_by_case_search",
+      "night": 18,
+      "role": "Commercial Lead",
+      "same_previous_source_set": true,
+      "scope_digest": "b79c668dc2117dbef2c6f638c7834fad206ab011260ae97bd4c1854f690cea78",
+      "work": "AH-WORK-01"
+    },
+    {
+      "assignment": "assignment:aster-harbor:imani:1",
+      "authority": "none",
+      "candidate_id": null,
+      "cutoff": "2026-11-25T18:30:00-03:00",
+      "disposition": "no_change",
+      "employee_session_id": "case-work:19:AH-WORK-02",
+      "evidence_versions": [],
+      "next_employee_session_status": "no_candidate_confirmed_by_case_search",
+      "night": 18,
+      "role": "Telemetry Platform Lead",
+      "same_previous_source_set": true,
+      "scope_digest": "9bb4e9190b45d4bf9109ea8020fd9703136b51cca89226b2fae33a420d1c8d88",
+      "work": "AH-WORK-02"
+    },
+    {
+      "assignment": "assignment:aster-harbor:sora:1",
+      "authority": "none",
+      "candidate_id": null,
+      "cutoff": "2026-11-25T18:30:00-03:00",
+      "disposition": "no_change",
+      "employee_session_id": "case-work:19:AH-WORK-03",
+      "evidence_versions": [],
+      "next_employee_session_status": "no_candidate_confirmed_by_case_search",
+      "night": 18,
+      "role": "Field Client Engineering Lead",
+      "same_previous_source_set": true,
+      "scope_digest": "bcda75d417314b29f8a5800eee84d700201c7149ff2032f390258d7b208f8c36",
+      "work": "AH-WORK-03"
+    },
+    {
+      "assignment": "assignment:aster-harbor:lian:1",
+      "authority": "candidate_only",
+      "candidate_id": "review:326383bf143b94bc5f7c534665468412ff227b78010aaa666d38a513f8446895",
+      "cutoff": "2026-11-25T18:30:00-03:00",
+      "disposition": "candidate",
+      "employee_session_id": "case-work:19:AH-WORK-04",
+      "evidence_versions": [
+        {
+          "end": 165,
+          "source_id": "AH-EXT-05",
+          "start": 121,
+          "version": 1
+        },
+        {
+          "end": 198,
+          "source_id": "AH-EXT-05",
+          "start": 166,
+          "version": 1
+        },
+        {
+          "end": 650,
+          "source_id": "CONF-ENG-001",
+          "start": 599,
+          "version": "99f436f49deac8735ed5d95fd55a07aaef649ef287c87c5688762318e84baba1"
+        },
+        {
+          "end": 545,
+          "source_id": "CONF-ENG-001",
+          "start": 504,
+          "version": "99f436f49deac8735ed5d95fd55a07aaef649ef287c87c5688762318e84baba1"
+        },
+        {
+          "end": 387,
+          "source_id": "CONF-ENG-002",
+          "start": 339,
+          "version": "de08f86f854377812ba0daf444a8829ccbfa781e525ea83bbf75feaa3aa71422"
+        },
+        {
+          "end": 338,
+          "source_id": "CONF-ENG-002",
+          "start": 287,
+          "version": "de08f86f854377812ba0daf444a8829ccbfa781e525ea83bbf75feaa3aa71422"
+        },
+        {
+          "end": 3495,
+          "source_id": "CONF-MKT-001",
+          "start": 3479,
+          "version": "0939fdecbee847f260967da6e450320e114db50d3c6e1cc2ec4ba95ad09f1e89"
+        },
+        {
+          "end": 398,
+          "source_id": "CONF-MKT-001",
+          "start": 385,
+          "version": "0939fdecbee847f260967da6e450320e114db50d3c6e1cc2ec4ba95ad09f1e89"
+        }
+      ],
+      "next_employee_session_status": "candidate_delivered_by_case_search",
+      "night": 18,
+      "role": "Product Lead",
+      "same_previous_source_set": true,
+      "scope_digest": "72b21b60f4e3d2a047d8f8d88490bd907e2597f765a465fe2aa72fbdd7f5dbee",
+      "work": "AH-WORK-04"
+    },
+    {
+      "assignment": "assignment:aster-harbor:teo:1",
+      "authority": "none",
+      "candidate_id": null,
+      "cutoff": "2026-11-25T18:30:00-03:00",
+      "disposition": "no_change",
+      "employee_session_id": "case-work:19:AH-WORK-05",
+      "evidence_versions": [],
+      "next_employee_session_status": "no_candidate_confirmed_by_case_search",
+      "night": 18,
+      "role": "Commercial Lead",
+      "same_previous_source_set": true,
+      "scope_digest": "3feff15d1b3e5a448c518f2f3621659fd3e57b2d68bf7167ed0e641d60601e22",
+      "work": "AH-WORK-05"
+    },
+    {
+      "assignment": "assignment:aster-harbor:mina:1",
+      "authority": "none",
+      "candidate_id": null,
+      "cutoff": "2026-11-25T18:30:00-03:00",
+      "disposition": "no_change",
+      "employee_session_id": "case-work:19:AH-WORK-06",
+      "evidence_versions": [],
+      "next_employee_session_status": "no_candidate_confirmed_by_case_search",
+      "night": 18,
+      "role": "Quality and Customer Support Lead",
+      "same_previous_source_set": true,
+      "scope_digest": "0c44586a8d9f8eb9cbc7ba7aeeae302738a9bb3310aa26af18f379786f8d9062",
+      "work": "AH-WORK-06"
+    },
+    {
+      "assignment": "assignment:aster-harbor:teo:1",
+      "authority": "candidate_only",
+      "candidate_id": "review:c83ede3a23f8a7ce9ba34aa5a2ec80942a0c73c4f55cdd57dfd2857c02bd3298",
+      "cutoff": "2026-11-26T18:30:00-03:00",
+      "disposition": "candidate",
+      "employee_session_id": "case-work:20:AH-WORK-01",
+      "evidence_versions": [
+        {
+          "end": 181,
+          "source_id": "AH-EXT-01",
+          "start": 44,
+          "version": 1
+        },
+        {
+          "end": 452,
+          "source_id": "CONF-ENG-001",
+          "start": 355,
+          "version": "99f436f49deac8735ed5d95fd55a07aaef649ef287c87c5688762318e84baba1"
+        },
+        {
+          "end": 321,
+          "source_id": "CONF-MKT-001",
+          "start": 256,
+          "version": "0939fdecbee847f260967da6e450320e114db50d3c6e1cc2ec4ba95ad09f1e89"
+        },
+        {
+          "end": 1370,
+          "source_id": "CONF-MKT-001",
+          "start": 1195,
+          "version": "0939fdecbee847f260967da6e450320e114db50d3c6e1cc2ec4ba95ad09f1e89"
+        },
+        {
+          "end": 1703,
+          "source_id": "CONF-MKT-002",
+          "start": 1551,
+          "version": "36c8edb198783342b598439063cf024696239f67dee7a8c05120de77e97c44cd"
+        }
+      ],
+      "next_employee_session_status": "candidate_delivered_by_case_search",
+      "night": 19,
+      "role": "Commercial Lead",
+      "same_previous_source_set": true,
+      "scope_digest": "b79c668dc2117dbef2c6f638c7834fad206ab011260ae97bd4c1854f690cea78",
+      "work": "AH-WORK-01"
+    },
+    {
+      "assignment": "assignment:aster-harbor:imani:1",
+      "authority": "none",
+      "candidate_id": null,
+      "cutoff": "2026-11-26T18:30:00-03:00",
+      "disposition": "no_change",
+      "employee_session_id": "case-work:20:AH-WORK-02",
+      "evidence_versions": [],
+      "next_employee_session_status": "no_candidate_confirmed_by_case_search",
+      "night": 19,
+      "role": "Telemetry Platform Lead",
+      "same_previous_source_set": true,
+      "scope_digest": "9bb4e9190b45d4bf9109ea8020fd9703136b51cca89226b2fae33a420d1c8d88",
+      "work": "AH-WORK-02"
+    },
+    {
+      "assignment": "assignment:aster-harbor:sora:1",
+      "authority": "candidate_only",
+      "candidate_id": "review:b1bf318960af4ed9b5f377c8447e250c7113a649f2f02f2ea4593e2741162ce5",
+      "cutoff": "2026-11-26T18:30:00-03:00",
+      "disposition": "candidate",
+      "employee_session_id": "case-work:20:AH-WORK-03",
+      "evidence_versions": [
+        {
+          "end": 81,
+          "source_id": "AH-EXT-03",
+          "start": 56,
+          "version": 1
+        },
+        {
+          "end": 148,
+          "source_id": "AH-EXT-04",
+          "start": 55,
+          "version": 1
+        },
+        {
+          "end": 2010,
+          "source_id": "CONF-ENG-001",
+          "start": 1993,
+          "version": "99f436f49deac8735ed5d95fd55a07aaef649ef287c87c5688762318e84baba1"
+        },
+        {
+          "end": 2040,
+          "source_id": "CONF-ENG-001",
+          "start": 2015,
+          "version": "99f436f49deac8735ed5d95fd55a07aaef649ef287c87c5688762318e84baba1"
+        },
+        {
+          "end": 1852,
+          "source_id": "CONF-ENG-002",
+          "start": 1836,
+          "version": "de08f86f854377812ba0daf444a8829ccbfa781e525ea83bbf75feaa3aa71422"
+        },
+        {
+          "end": 1888,
+          "source_id": "CONF-ENG-002",
+          "start": 1856,
+          "version": "de08f86f854377812ba0daf444a8829ccbfa781e525ea83bbf75feaa3aa71422"
+        }
+      ],
+      "next_employee_session_status": "candidate_delivered_by_case_search",
+      "night": 19,
+      "role": "Field Client Engineering Lead",
+      "same_previous_source_set": true,
+      "scope_digest": "bcda75d417314b29f8a5800eee84d700201c7149ff2032f390258d7b208f8c36",
+      "work": "AH-WORK-03"
+    },
+    {
+      "assignment": "assignment:aster-harbor:lian:1",
+      "authority": "candidate_only",
+      "candidate_id": "review:6f75b9bd3b230a3bd5388ca047bf19ea492fe43fead1dfb9f0e922a3db929609",
+      "cutoff": "2026-11-26T18:30:00-03:00",
+      "disposition": "candidate",
+      "employee_session_id": "case-work:20:AH-WORK-04",
+      "evidence_versions": [
+        {
+          "end": 165,
+          "source_id": "AH-EXT-05",
+          "start": 125,
+          "version": 1
+        },
+        {
+          "end": 198,
+          "source_id": "AH-EXT-05",
+          "start": 169,
+          "version": 1
+        }
+      ],
+      "next_employee_session_status": "candidate_delivered_by_case_search",
+      "night": 19,
+      "role": "Product Lead",
+      "same_previous_source_set": true,
+      "scope_digest": "72b21b60f4e3d2a047d8f8d88490bd907e2597f765a465fe2aa72fbdd7f5dbee",
+      "work": "AH-WORK-04"
+    },
+    {
+      "assignment": "assignment:aster-harbor:teo:1",
+      "authority": "candidate_only",
+      "candidate_id": "review:68173bd64babc71e3b06c9342752907e94f22761867fa9ce05e66f5d18943c74",
+      "cutoff": "2026-11-26T18:30:00-03:00",
+      "disposition": "candidate",
+      "employee_session_id": "case-work:20:AH-WORK-05",
+      "evidence_versions": [
+        {
+          "end": 32,
+          "source_id": "AH-EXT-06",
+          "start": 0,
+          "version": 1
+        },
+        {
+          "end": 130,
+          "source_id": "AH-EXT-07",
+          "start": 36,
+          "version": 1
+        },
+        {
+          "end": 1873,
+          "source_id": "CONF-MKT-002",
+          "start": 1782,
+          "version": "36c8edb198783342b598439063cf024696239f67dee7a8c05120de77e97c44cd"
+        }
+      ],
+      "next_employee_session_status": "candidate_delivered_by_case_search",
+      "night": 19,
+      "role": "Commercial Lead",
+      "same_previous_source_set": true,
+      "scope_digest": "3feff15d1b3e5a448c518f2f3621659fd3e57b2d68bf7167ed0e641d60601e22",
+      "work": "AH-WORK-05"
+    },
+    {
+      "assignment": "assignment:aster-harbor:mina:1",
+      "authority": "none",
+      "candidate_id": null,
+      "cutoff": "2026-11-26T18:30:00-03:00",
+      "disposition": "no_change",
+      "employee_session_id": "case-work:20:AH-WORK-06",
+      "evidence_versions": [],
+      "next_employee_session_status": "no_candidate_confirmed_by_case_search",
+      "night": 19,
+      "role": "Quality and Customer Support Lead",
+      "same_previous_source_set": true,
+      "scope_digest": "0c44586a8d9f8eb9cbc7ba7aeeae302738a9bb3310aa26af18f379786f8d9062",
+      "work": "AH-WORK-06"
+    },
+    {
+      "assignment": "assignment:aster-harbor:teo:1",
+      "authority": "candidate_only",
+      "candidate_id": "review:bf26f215dd18fd127e55a4b0625356b0edbcb428e49df3515181c6a7fd0522e7",
+      "cutoff": "2026-11-27T18:30:00-03:00",
+      "disposition": "candidate",
+      "employee_session_id": null,
+      "evidence_versions": [
+        {
+          "end": 181,
+          "source_id": "AH-EXT-01",
+          "start": 44,
+          "version": 1
+        },
+        {
+          "end": 452,
+          "source_id": "CONF-ENG-001",
+          "start": 355,
+          "version": "99f436f49deac8735ed5d95fd55a07aaef649ef287c87c5688762318e84baba1"
+        },
+        {
+          "end": 321,
+          "source_id": "CONF-MKT-001",
+          "start": 280,
+          "version": "0939fdecbee847f260967da6e450320e114db50d3c6e1cc2ec4ba95ad09f1e89"
+        },
+        {
+          "end": 1370,
+          "source_id": "CONF-MKT-001",
+          "start": 1195,
+          "version": "0939fdecbee847f260967da6e450320e114db50d3c6e1cc2ec4ba95ad09f1e89"
+        },
+        {
+          "end": 1703,
+          "source_id": "CONF-MKT-002",
+          "start": 1551,
+          "version": "36c8edb198783342b598439063cf024696239f67dee7a8c05120de77e97c44cd"
+        }
+      ],
+      "next_employee_session_status": "terminal_no_next_employee_session",
+      "night": 20,
+      "role": "Commercial Lead",
+      "same_previous_source_set": true,
+      "scope_digest": "b79c668dc2117dbef2c6f638c7834fad206ab011260ae97bd4c1854f690cea78",
+      "work": "AH-WORK-01"
+    },
+    {
+      "assignment": "assignment:aster-harbor:imani:1",
+      "authority": "none",
+      "candidate_id": null,
+      "cutoff": "2026-11-27T18:30:00-03:00",
+      "disposition": "no_change",
+      "employee_session_id": null,
+      "evidence_versions": [],
+      "next_employee_session_status": "terminal_no_next_employee_session",
+      "night": 20,
+      "role": "Telemetry Platform Lead",
+      "same_previous_source_set": true,
+      "scope_digest": "9bb4e9190b45d4bf9109ea8020fd9703136b51cca89226b2fae33a420d1c8d88",
+      "work": "AH-WORK-02"
+    },
+    {
+      "assignment": "assignment:aster-harbor:sora:1",
+      "authority": "none",
+      "candidate_id": null,
+      "cutoff": "2026-11-27T18:30:00-03:00",
+      "disposition": "no_change",
+      "employee_session_id": null,
+      "evidence_versions": [],
+      "next_employee_session_status": "terminal_no_next_employee_session",
+      "night": 20,
+      "role": "Field Client Engineering Lead",
+      "same_previous_source_set": true,
+      "scope_digest": "bcda75d417314b29f8a5800eee84d700201c7149ff2032f390258d7b208f8c36",
+      "work": "AH-WORK-03"
+    },
+    {
+      "assignment": "assignment:aster-harbor:lian:1",
+      "authority": "none",
+      "candidate_id": null,
+      "cutoff": "2026-11-27T18:30:00-03:00",
+      "disposition": "no_change",
+      "employee_session_id": null,
+      "evidence_versions": [],
+      "next_employee_session_status": "terminal_no_next_employee_session",
+      "night": 20,
+      "role": "Product Lead",
+      "same_previous_source_set": true,
+      "scope_digest": "72b21b60f4e3d2a047d8f8d88490bd907e2597f765a465fe2aa72fbdd7f5dbee",
+      "work": "AH-WORK-04"
+    },
+    {
+      "assignment": "assignment:aster-harbor:teo:1",
+      "authority": "candidate_only",
+      "candidate_id": "review:685ea5b64020542ecfa756afae8c6f011e855d0ea24c98ba97f6a16c97ef383f",
+      "cutoff": "2026-11-27T18:30:00-03:00",
+      "disposition": "candidate",
+      "employee_session_id": null,
+      "evidence_versions": [
+        {
+          "end": 169,
+          "source_id": "AH-EXT-06",
+          "start": 33,
+          "version": 1
+        },
+        {
+          "end": 1541,
+          "source_id": "CONF-ENG-001",
+          "start": 1360,
+          "version": "99f436f49deac8735ed5d95fd55a07aaef649ef287c87c5688762318e84baba1"
+        },
+        {
+          "end": 2361,
+          "source_id": "CONF-ENG-001",
+          "start": 2264,
+          "version": "99f436f49deac8735ed5d95fd55a07aaef649ef287c87c5688762318e84baba1"
+        },
+        {
+          "end": 589,
+          "source_id": "CONF-ENG-002",
+          "start": 527,
+          "version": "de08f86f854377812ba0daf444a8829ccbfa781e525ea83bbf75feaa3aa71422"
+        },
+        {
+          "end": 2329,
+          "source_id": "CONF-ENG-002",
+          "start": 2229,
+          "version": "de08f86f854377812ba0daf444a8829ccbfa781e525ea83bbf75feaa3aa71422"
+        }
+      ],
+      "next_employee_session_status": "terminal_no_next_employee_session",
+      "night": 20,
+      "role": "Commercial Lead",
+      "same_previous_source_set": true,
+      "scope_digest": "3feff15d1b3e5a448c518f2f3621659fd3e57b2d68bf7167ed0e641d60601e22",
+      "work": "AH-WORK-05"
+    },
+    {
+      "assignment": "assignment:aster-harbor:mina:1",
+      "authority": "none",
+      "candidate_id": null,
+      "cutoff": "2026-11-27T18:30:00-03:00",
+      "disposition": "no_change",
+      "employee_session_id": null,
+      "evidence_versions": [],
+      "next_employee_session_status": "terminal_no_next_employee_session",
+      "night": 20,
+      "role": "Quality and Customer Support Lead",
+      "same_previous_source_set": true,
+      "scope_digest": "0c44586a8d9f8eb9cbc7ba7aeeae302738a9bb3310aa26af18f379786f8d9062",
+      "work": "AH-WORK-06"
+    }
+  ]
+}

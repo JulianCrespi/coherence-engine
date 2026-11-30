@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "scope": "Separate synthetic write fixture",
+  "model_calls": 0,
+  "checks": [
+    "All 14 employees wrote separately attributed owner, self, and work observations",
+    "A fresh session's identical retry preserved the existing observation",
+    "Eight invalid writes were refused, including a retry after grant revocation",
+    "Reopen verified the work \u2192 request \u2192 peer reply path, pinned to source evidence"
+  ],
+  "observations": 44,
+  "verified_exchange": {
+    "requester": "agent:aster-harbor:teo",
+    "respondent": "agent:aster-harbor:jules",
+    "work": "pilot:freshness-evidence",
+    "request": "observation:205a0e92b45bd1057be3731e013b11f6cb04485d47d19bf621c053e9f4ddb874",
+    "reply": "observation:66d63ebee16eebaaf447068f8e1e1f394baf65e70fa33a4eb1415e50e9c9f772",
+    "witness": "fixture:reply"
+  },
+  "database_sha256": "d097f721c29d683b3a11debc54f826258eb50c2dda3d4150eacf62da0be6d0bb"
+}

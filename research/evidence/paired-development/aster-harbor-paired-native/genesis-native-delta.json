@@ -1,0 +1,24 @@
+{
+  "graph_equal": true,
+  "stress_equal": true,
+  "state_field_deltas": {
+    "actor_cursors": {
+      "fresh": {},
+      "frozen": {
+        "system": "2026-11-02T09:00:00"
+      }
+    },
+    "daily_artifacts_created": {
+      "fresh": 0,
+      "frozen": 4
+    }
+  },
+  "confluence_registry_slots": {},
+  "confluence_stored": [
+    "CONF-ENG-001",
+    "CONF-MKT-001",
+    "CONF-ENG-002",
+    "CONF-MKT-002"
+  ],
+  "confluence_generic_count": 0
+}

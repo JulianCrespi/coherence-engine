@@ -1,0 +1,25 @@
+Content-Type: multipart/alternative;
+ boundary="orgforge-ca5c71bfd974fc1d0f753ffd617dd37710495dc0"
+MIME-Version: 1.0
+From: Elena Varela <elena.varela@flintpier.example>
+To: Teo <teo@asterharbor.example>
+Subject: Feature request for refrigerated terminal operations
+Date: 2026-11-16T15:01:10
+X-OrgForge-Direction: inbound
+
+--orgforge-ca5c71bfd974fc1d0f753ffd617dd37710495dc0
+Content-Type: text/plain; charset="us-ascii"
+MIME-Version: 1.0
+Content-Transfer-Encoding: 7bit
+
+Hello Teo,
+
+We are exploring additional ways to support our refrigerated terminal team. Two features would be particularly useful: configurable alerts when a unit remains outside its temperature range for a specified period, and a shift handover view showing unresolved alerts and recent actions.
+
+Could you let us know whether either capability is available today or could be considered for future development? I would be happy to share examples from our operations.
+
+Regards,
+Elena Varela
+Director of Refrigerated Terminal Operations
+Flint Pier
+--orgforge-ca5c71bfd974fc1d0f753ffd617dd37710495dc0--

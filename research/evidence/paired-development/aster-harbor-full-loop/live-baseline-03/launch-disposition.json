@@ -1,0 +1,9 @@
+{
+  "review": "normal automatic host review approved the scoped command",
+  "manifest_sha256": "1d4f46fdf746fa5fdf2f1efdaada8e76fbda12b96d783fae293e1d53767ccd0b",
+  "arm": "baseline",
+  "model": "gpt-6.2-sol",
+  "reasoning_effort": "low",
+  "execution_disposition": "started_live",
+  "observed_completed_at_receipt": 23
+}

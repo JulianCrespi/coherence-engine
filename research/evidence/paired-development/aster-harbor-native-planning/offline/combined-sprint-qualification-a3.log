@@ -1,0 +1,513 @@
+INFO     2026-11-28 17:07:30 - INFO - [patch] crewAI Bedrock stopSequences patch
+         applied                                                                
+INFO     2026-11-28 17:07:30 - INFO - [patch] crewAI Bedrock tool arguments     
+         patch applied                                                          
+INFO     2026-11-28 17:07:30 - INFO - [config] planner →                        
+         codex_account/gpt-6.2-sol                                              
+INFO     2026-11-28 17:07:30 - INFO - [config] worker →                         
+         codex_account/gpt-6.2-sol                                              
+INFO     2026-11-28 17:07:30 - INFO - [memory] Created search index             
+         confluence_search on confluence_pages.                                 
+INFO     2026-11-28 17:07:30 - INFO - [memory] Created search index             
+         event_text_search on events.                                           
+INFO     2026-11-28 17:07:30 - INFO - [memory] Created $text index on events    
+         collection.                                                            
+INFO     2026-11-28 17:07:31 - INFO - [crm] CRMSystem online — SF=on ZD=on      
+INFO     2026-11-28 17:07:31 - INFO - [registry] Seeded 0 CONF + 0 JIRA IDs.    
+INFO     2026-11-28 17:07:31 - INFO - [dim]Memory: artifacts=4 events=8         
+         MongoDB=✓[/dim]                                                        
+
+
+╭────────────────────────── Tracing Preference Saved ──────────────────────────╮
+│                                                                              │
+│  Info: Tracing has been disabled.                                            │
+│                                                                              │
+│  Your preference has been saved. Future Crew/Flow executions will not        │
+│  collect traces.                                                             │
+│                                                                              │
+│  To enable tracing later, do any one of these:                               │
+│  • Set tracing=True in your Crew/Flow code                                   │
+│  • Set CREWAI_TRACING_ENABLED=true in your project's .env file               │
+│  • Run: crewai traces enable                                                 │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+
+
+╭────────────────────────── Tracing Preference Saved ──────────────────────────╮
+│                                                                              │
+│  Info: Tracing has been disabled.                                            │
+│                                                                              │
+│  Your preference has been saved. Future Crew/Flow executions will not        │
+│  collect traces.                                                             │
+│                                                                              │
+│  To enable tracing later, do any one of these:                               │
+│  • Set tracing=True in your Crew/Flow code                                   │
+│  • Set CREWAI_TRACING_ENABLED=true in your project's .env file               │
+│  • Run: crewai traces enable                                                 │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+INFO     2026-11-28 17:07:44 - INFO -   [blue]📋 Eng plan:[/blue] Review queue  
+         operations                                                             
+
+
+╭────────────────────────── Tracing Preference Saved ──────────────────────────╮
+│                                                                              │
+│  Info: Tracing has been disabled.                                            │
+│                                                                              │
+│  Your preference has been saved. Future Crew/Flow executions will not        │
+│  collect traces.                                                             │
+│                                                                              │
+│  To enable tracing later, do any one of these:                               │
+│  • Set tracing=True in your Crew/Flow code                                   │
+│  • Set CREWAI_TRACING_ENABLED=true in your project's .env file               │
+│  • Run: crewai traces enable                                                 │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+INFO     2026-11-28 17:07:44 - INFO -   [blue]📋 Product plan:[/blue] Review    
+         queue operations (0 events)                                            
+
+
+╭────────────────────────── Tracing Preference Saved ──────────────────────────╮
+│                                                                              │
+│  Info: Tracing has been disabled.                                            │
+│                                                                              │
+│  Your preference has been saved. Future Crew/Flow executions will not        │
+│  collect traces.                                                             │
+│                                                                              │
+│  To enable tracing later, do any one of these:                               │
+│  • Set tracing=True in your Crew/Flow code                                   │
+│  • Set CREWAI_TRACING_ENABLED=true in your project's .env file               │
+│  • Run: crewai traces enable                                                 │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+INFO     2026-11-28 17:07:44 - INFO -   [blue]📋 Engineering_Mobile plan:[/blue]
+         Review queue operations (0 events)                                     
+
+
+╭────────────────────────── Tracing Preference Saved ──────────────────────────╮
+│                                                                              │
+│  Info: Tracing has been disabled.                                            │
+│                                                                              │
+│  Your preference has been saved. Future Crew/Flow executions will not        │
+│  collect traces.                                                             │
+│                                                                              │
+│  To enable tracing later, do any one of these:                               │
+│  • Set tracing=True in your Crew/Flow code                                   │
+│  • Set CREWAI_TRACING_ENABLED=true in your project's .env file               │
+│  • Run: crewai traces enable                                                 │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+INFO     2026-11-28 17:07:44 - INFO -   [blue]📋 Design plan:[/blue] Review     
+         queue operations (0 events)                                            
+
+
+╭────────────────────────── Tracing Preference Saved ──────────────────────────╮
+│                                                                              │
+│  Info: Tracing has been disabled.                                            │
+│                                                                              │
+│  Your preference has been saved. Future Crew/Flow executions will not        │
+│  collect traces.                                                             │
+│                                                                              │
+│  To enable tracing later, do any one of these:                               │
+│  • Set tracing=True in your Crew/Flow code                                   │
+│  • Set CREWAI_TRACING_ENABLED=true in your project's .env file               │
+│  • Run: crewai traces enable                                                 │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+INFO     2026-11-28 17:07:44 - INFO -   [blue]📋 Sales_Marketing plan:[/blue]   
+         Review queue operations (0 events)                                     
+
+
+╭────────────────────────── Tracing Preference Saved ──────────────────────────╮
+│                                                                              │
+│  Info: Tracing has been disabled.                                            │
+│                                                                              │
+│  Your preference has been saved. Future Crew/Flow executions will not        │
+│  collect traces.                                                             │
+│                                                                              │
+│  To enable tracing later, do any one of these:                               │
+│  • Set tracing=True in your Crew/Flow code                                   │
+│  • Set CREWAI_TRACING_ENABLED=true in your project's .env file               │
+│  • Run: crewai traces enable                                                 │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+INFO     2026-11-28 17:07:44 - INFO -   [blue]📋 HR_Ops plan:[/blue] Review     
+         queue operations (0 events)                                            
+
+
+╭────────────────────────── Tracing Preference Saved ──────────────────────────╮
+│                                                                              │
+│  Info: Tracing has been disabled.                                            │
+│                                                                              │
+│  Your preference has been saved. Future Crew/Flow executions will not        │
+│  collect traces.                                                             │
+│                                                                              │
+│  To enable tracing later, do any one of these:                               │
+│  • Set tracing=True in your Crew/Flow code                                   │
+│  • Set CREWAI_TRACING_ENABLED=true in your project's .env file               │
+│  • Run: crewai traces enable                                                 │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+INFO     2026-11-28 17:07:45 - INFO -   [blue]📋 QA_Support plan:[/blue] Review 
+         queue operations (0 events)                                            
+
+
+╭────────────────────────── Tracing Preference Saved ──────────────────────────╮
+│                                                                              │
+│  Info: Tracing has been disabled.                                            │
+│                                                                              │
+│  Your preference has been saved. Future Crew/Flow executions will not        │
+│  collect traces.                                                             │
+│                                                                              │
+│  To enable tracing later, do any one of these:                               │
+│  • Set tracing=True in your Crew/Flow code                                   │
+│  • Set CREWAI_TRACING_ENABLED=true in your project's .env file               │
+│  • Run: crewai traces enable                                                 │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+INFO     2026-11-28 17:07:45 - INFO -   [bold blue]📋 Sprint #1 Planning        
+         (LLM-driven)[/bold blue]                                               
+
+
+╭────────────────────────── Tracing Preference Saved ──────────────────────────╮
+│                                                                              │
+│  Info: Tracing has been disabled.                                            │
+│                                                                              │
+│  Your preference has been saved. Future Crew/Flow executions will not        │
+│  collect traces.                                                             │
+│                                                                              │
+│  To enable tracing later, do any one of these:                               │
+│  • Set tracing=True in your Crew/Flow code                                   │
+│  • Set CREWAI_TRACING_ENABLED=true in your project's .env file               │
+│  • Run: crewai traces enable                                                 │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+INFO     2026-11-28 17:07:45 - INFO -     [cyan]🎯 Sprint theme:[/cyan] Verify  
+         Tideglass readings after reconnection by checking timestamp mapping    
+         against both sources, comparing original samples and replayed copies in
+         HarborQueue, tracing duplicates through the export, reviewing the test 
+         results with Field Engineering and Support, and using the next account 
+         preview to confirm operators can distinguish a recent measurement from 
+         a delayed replay based on separate indicators for receipt time,        
+         measurement time, and displayed sample age.                            
+
+
+╭────────────────────────── Tracing Preference Saved ──────────────────────────╮
+│                                                                              │
+│  Info: Tracing has been disabled.                                            │
+│                                                                              │
+│  Your preference has been saved. Future Crew/Flow executions will not        │
+│  collect traces.                                                             │
+│                                                                              │
+│  To enable tracing later, do any one of these:                               │
+│  • Set tracing=True in your Crew/Flow code                                   │
+│  • Set CREWAI_TRACING_ENABLED=true in your project's .env file               │
+│  • Run: crewai traces enable                                                 │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+
+
+╭────────────────────────── Tracing Preference Saved ──────────────────────────╮
+│                                                                              │
+│  Info: Tracing has been disabled.                                            │
+│                                                                              │
+│  Your preference has been saved. Future Crew/Flow executions will not        │
+│  collect traces.                                                             │
+│                                                                              │
+│  To enable tracing later, do any one of these:                               │
+│  • Set tracing=True in your Crew/Flow code                                   │
+│  • Set CREWAI_TRACING_ENABLED=true in your project's .env file               │
+│  • Run: crewai traces enable                                                 │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+INFO     2026-11-28 17:07:45 - INFO -     [green]✓ Product:[/green] ['PROD-100',
+         'PROD-101', 'PROD-102']                                                
+INFO     2026-11-28 17:07:45 - INFO -     [green]✓ HR_Ops:[/green] ['HR-100',   
+         'HR-101', 'HR-102']                                                    
+
+
+╭────────────────────────── Tracing Preference Saved ──────────────────────────╮
+│                                                                              │
+│  Info: Tracing has been disabled.                                            │
+│                                                                              │
+│  Your preference has been saved. Future Crew/Flow executions will not        │
+│  collect traces.                                                             │
+│                                                                              │
+│  To enable tracing later, do any one of these:                               │
+│  • Set tracing=True in your Crew/Flow code                                   │
+│  • Set CREWAI_TRACING_ENABLED=true in your project's .env file               │
+│  • Run: crewai traces enable                                                 │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+
+
+╭────────────────────────── Tracing Preference Saved ──────────────────────────╮
+│                                                                              │
+│  Info: Tracing has been disabled.                                            │
+│                                                                              │
+│  Your preference has been saved. Future Crew/Flow executions will not        │
+│  collect traces.                                                             │
+│                                                                              │
+│  To enable tracing later, do any one of these:                               │
+│  • Set tracing=True in your Crew/Flow code                                   │
+│  • Set CREWAI_TRACING_ENABLED=true in your project's .env file               │
+│  • Run: crewai traces enable                                                 │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+INFO     2026-11-28 17:07:45 - INFO -     [green]✓ QA_Support:[/green]          
+         ['QA-100', 'QA-101', 'QA-102']                                         
+INFO     2026-11-28 17:07:45 - INFO -     [green]✓ Design:[/green] ['DES-100',  
+         'DES-101', 'DES-102']                                                  
+
+
+╭────────────────────────── Tracing Preference Saved ──────────────────────────╮
+│                                                                              │
+│  Info: Tracing has been disabled.                                            │
+│                                                                              │
+│  Your preference has been saved. Future Crew/Flow executions will not        │
+│  collect traces.                                                             │
+│                                                                              │
+│  To enable tracing later, do any one of these:                               │
+│  • Set tracing=True in your Crew/Flow code                                   │
+│  • Set CREWAI_TRACING_ENABLED=true in your project's .env file               │
+│  • Run: crewai traces enable                                                 │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+
+
+╭────────────────────────── Tracing Preference Saved ──────────────────────────╮
+│                                                                              │
+│  Info: Tracing has been disabled.                                            │
+│                                                                              │
+│  Your preference has been saved. Future Crew/Flow executions will not        │
+│  collect traces.                                                             │
+│                                                                              │
+│  To enable tracing later, do any one of these:                               │
+│  • Set tracing=True in your Crew/Flow code                                   │
+│  • Set CREWAI_TRACING_ENABLED=true in your project's .env file               │
+│  • Run: crewai traces enable                                                 │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+INFO     2026-11-28 17:07:45 - INFO -     [green]✓ Engineering_Backend:[/green] 
+         ['ENG-100', 'ENG-101', 'ENG-102']                                      
+INFO     2026-11-28 17:07:45 - INFO -     [green]✓ Sales_Marketing:[/green]     
+         ['SALES-100', 'SALES-101', 'SALES-102']                                
+
+
+╭────────────────────────── Tracing Preference Saved ──────────────────────────╮
+│                                                                              │
+│  Info: Tracing has been disabled.                                            │
+│                                                                              │
+│  Your preference has been saved. Future Crew/Flow executions will not        │
+│  collect traces.                                                             │
+│                                                                              │
+│  To enable tracing later, do any one of these:                               │
+│  • Set tracing=True in your Crew/Flow code                                   │
+│  • Set CREWAI_TRACING_ENABLED=true in your project's .env file               │
+│  • Run: crewai traces enable                                                 │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+INFO     2026-11-28 17:07:45 - INFO -     [green]✓ Engineering_Mobile:[/green]  
+         ['ENG-103', 'ENG-104', 'ENG-105']                                      
+INFO     2026-11-28 17:07:45 - INFO -     [bold green]✓ Sprint #1 — 21 tickets. 
+         Theme: Verify Tideglass readings after reconnection by checking        
+         timestamp mapping against both sources, comparing original samples and 
+         replayed copies in HarborQueue, tracing duplicates through the export, 
+         reviewing the test results with Field Engineering and Support, and     
+         using the next account preview to confirm operators can distinguish a  
+         recent measurement from a delayed replay based on separate indicators  
+         for receipt time, measurement time, and displayed sample age.[/bold    
+         green]                                                                 
+{
+  "status": "NATIVE_PLANNING_QUALIFIED",
+  "evidence_origin": "offline_fixture",
+  "manifest_sha256": "b00e1463c16da1ae6b106df4f70042ff02af1c5d2a855431e8d53424ac952c92",
+  "native_day": 1,
+  "planned_departments": [
+    "Design",
+    "Engineering_Backend",
+    "Engineering_Mobile",
+    "HR_Ops",
+    "Product",
+    "QA_Support",
+    "Sales_Marketing"
+  ],
+  "model": "gpt-6.2-sol",
+  "reasoning_effort": "low",
+  "native_business_days_completed": 0,
+  "scored_arms": 0,
+  "initial": {
+    "snapshot_sha256": "0b10cfdc18346ef1638e4123e994f848dbf87aabd980c578dcb32c443a986389",
+    "initial_graph_sha256": "479e61bd8a82e5a21ac7ebe117d5856d4af1726d24baf2a88362267ef23c5386",
+    "initial_state_sha256": "4a3c86c3907cbecb2a6f76e04b2ef14091e7a78b82401aec9a1e536d2cd422ae",
+    "confluence_registry_ids": [
+      "CONF-ENG-001",
+      "CONF-ENG-002",
+      "CONF-MKT-001",
+      "CONF-MKT-002"
+    ],
+    "rng_sha256": "cb2649eaeba7a48b28707a7feee8302d60d3345f51e15079e0dc4a41ecbb4fd0"
+  },
+  "restore": {
+    "snapshot_sha256": "0b10cfdc18346ef1638e4123e994f848dbf87aabd980c578dcb32c443a986389",
+    "database": "orgforge_aster_paired_aster4w_v3_verify_sprtqa3_baseline",
+    "collection_rows": {
+      "artifacts": 14,
+      "checkpoints": 0,
+      "confluence_pages": 4,
+      "conversation_summaries": 0,
+      "dept_plans": 0,
+      "domain_registry": 7,
+      "emails": 0,
+      "events": 8,
+      "jira_tickets": 0,
+      "pull_requests": 0,
+      "recurrence_matches": 0,
+      "sf_accounts": 2,
+      "sf_opps": 0,
+      "sim_config": 2,
+      "slack_messages": 0,
+      "zd_tickets": 0,
+      "zoom_transcripts": 0
+    },
+    "event_history_rows": 8,
+    "export_files": 7
+  },
+  "sprint": {
+    "theme": "Verify Tideglass readings after reconnection by checking timestamp mapping against both sources, comparing original samples and replayed copies in HarborQueue, tracing duplicates through the export, reviewing the test results with Field Engineering and Support, and using the next account preview to confirm operators can distinguish a recent measurement from a delayed replay based on separate indicators for receipt time, measurement time, and displayed sample age.",
+    "tickets": [
+      {
+        "id": "DES-100",
+        "department": "Design",
+        "title": "Verify replay sample 1"
+      },
+      {
+        "id": "DES-101",
+        "department": "Design",
+        "title": "Verify replay sample 2"
+      },
+      {
+        "id": "DES-102",
+        "department": "Design",
+        "title": "Verify replay sample 3"
+      },
+      {
+        "id": "ENG-100",
+        "department": "Engineering_Backend",
+        "title": "Verify replay sample 1"
+      },
+      {
+        "id": "ENG-101",
+        "department": "Engineering_Backend",
+        "title": "Verify replay sample 2"
+      },
+      {
+        "id": "ENG-102",
+        "department": "Engineering_Backend",
+        "title": "Verify replay sample 3"
+      },
+      {
+        "id": "ENG-103",
+        "department": "Engineering_Mobile",
+        "title": "Verify replay sample 1"
+      },
+      {
+        "id": "ENG-104",
+        "department": "Engineering_Mobile",
+        "title": "Verify replay sample 2"
+      },
+      {
+        "id": "ENG-105",
+        "department": "Engineering_Mobile",
+        "title": "Verify replay sample 3"
+      },
+      {
+        "id": "HR-100",
+        "department": "HR_Ops",
+        "title": "Verify replay sample 1"
+      },
+      {
+        "id": "HR-101",
+        "department": "HR_Ops",
+        "title": "Verify replay sample 2"
+      },
+      {
+        "id": "HR-102",
+        "department": "HR_Ops",
+        "title": "Verify replay sample 3"
+      },
+      {
+        "id": "PROD-100",
+        "department": "Product",
+        "title": "Verify replay sample 1"
+      },
+      {
+        "id": "PROD-101",
+        "department": "Product",
+        "title": "Verify replay sample 2"
+      },
+      {
+        "id": "PROD-102",
+        "department": "Product",
+        "title": "Verify replay sample 3"
+      },
+      {
+        "id": "QA-100",
+        "department": "QA_Support",
+        "title": "Verify replay sample 1"
+      },
+      {
+        "id": "QA-101",
+        "department": "QA_Support",
+        "title": "Verify replay sample 2"
+      },
+      {
+        "id": "QA-102",
+        "department": "QA_Support",
+        "title": "Verify replay sample 3"
+      },
+      {
+        "id": "SALES-100",
+        "department": "Sales_Marketing",
+        "title": "Verify replay sample 1"
+      },
+      {
+        "id": "SALES-101",
+        "department": "Sales_Marketing",
+        "title": "Verify replay sample 2"
+      },
+      {
+        "id": "SALES-102",
+        "department": "Sales_Marketing",
+        "title": "Verify replay sample 3"
+      }
+    ],
+    "database_event_count": 22
+  },
+  "fixture_routes": {
+    "day_planner.py:1173": 1,
+    "day_planner.py:331": 7,
+    "day_planner.py:860": 1,
+    "flow.py:1160": 1,
+    "flow.py:1186": 1,
+    "flow.py:1250": 7
+  },
+  "live_calls": 0
+}

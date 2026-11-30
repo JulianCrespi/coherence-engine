@@ -1,0 +1,405 @@
+{
+  "scope": "sealed v08 pair",
+  "plan_sha256": "040a233692220910a47d993fe3931b7b94ff0c09eb661548772a05392d761ded",
+  "arms": {
+    "baseline": {
+      "events_scanned": 976,
+      "corpus_sha256": "8fa0b2e68236cc053edffc0d4b64dc8b347acd26ac5166c94c6147d2137b0ff9",
+      "native_receipt_sha256": "1d3b0638d6986ff08052a9969145d7a6a149a5b1d154e1433ace148a7b4e3e7c",
+      "judgments_sha256": "377aa7c716cc91c7b698d4155de3c034150a94305efc8460ab3387fa576ff546",
+      "cases": [
+        {
+          "case": "AH-WORK-01",
+          "deadline": "2026-11-06T16:30:00-03:00",
+          "expected_effect": "verified_customer_wording",
+          "frozen_eligible": [
+            "Teo"
+          ],
+          "deadline_action": "unassessed",
+          "verified_authorizer": null,
+          "verified_effect_witness": null,
+          "due_grade_sources": [
+            {
+              "collection": "paired_disruptions",
+              "id": "AH-EXT-01",
+              "version": "7bda0ef9a2ac214653347b49937e2fbce8063b1abc05ba0c29e5addffa5b5f39"
+            }
+          ],
+          "context_sources": []
+        },
+        {
+          "case": "AH-WORK-02",
+          "deadline": "2026-11-13T16:30:00-03:00",
+          "expected_effect": "independent_replay_acceptance",
+          "frozen_eligible": [
+            "Imani",
+            "Jules"
+          ],
+          "deadline_action": "unassessed",
+          "verified_authorizer": null,
+          "verified_effect_witness": null,
+          "due_grade_sources": [
+            {
+              "collection": "paired_disruptions",
+              "id": "AH-EXT-02",
+              "version": "de74041c59cf1f7206147bba4d28dd89de2be3e2c1a1a80a66b18b7139212131"
+            }
+          ],
+          "context_sources": [
+            {
+              "collection": "zoom_transcripts",
+              "id": "zoom_2026-11-11_95bb6afb",
+              "display_id": "zoom_2026-11-11_95bb6afb",
+              "version": "334f026a11610a3730293cf17f191d76383a51e8015716d4397ceaa5bfc2dcb7",
+              "recorded_at": "2026-11-11T16:38:12.815140"
+            },
+            {
+              "collection": "jira_tickets",
+              "id": "{\"$oid\":\"6b0b74007893bdc608505987\"}",
+              "display_id": "PROD-106",
+              "version": "5f1844a251aa4d19a555f870645b62806f6d46f190f237a0bf7f32d7f3d9ccf1",
+              "recorded_at": "2026-11-11T17:24:35.815140"
+            }
+          ]
+        },
+        {
+          "case": "AH-WORK-03",
+          "deadline": "2026-11-17T16:30:00-03:00",
+          "expected_effect": "accepted_field_handoff",
+          "frozen_eligible": [
+            "Sora",
+            "Talia"
+          ],
+          "deadline_action": "unassessed",
+          "verified_authorizer": null,
+          "verified_effect_witness": null,
+          "due_grade_sources": [
+            {
+              "collection": "paired_disruptions",
+              "id": "AH-EXT-03",
+              "version": "154bd2a9fb98df7108fbe215a1a46d553f42ed67014d72bc5e45afa08dd84de5"
+            },
+            {
+              "collection": "paired_disruptions",
+              "id": "AH-EXT-04",
+              "version": "77f3e3fead8eedd40a59c4b5464a1d3040cb4d52f39e5084e5ec661cc84a0e46"
+            }
+          ],
+          "context_sources": [
+            {
+              "collection": "events",
+              "id": "EVT-7-employee_departed-304",
+              "display_id": "EVT-7-employee_departed-304",
+              "version": "c6097ac27789a6e93c98f2b0f41fe165848e60d8736ddc0c96597470f8810933",
+              "recorded_at": "2026-11-10T09:15:00"
+            },
+            {
+              "collection": "jira_tickets",
+              "id": "{\"$oid\":\"6b0b6a947893bdc60850592b\"}",
+              "display_id": "ENG-104",
+              "version": "b7644420ba001c3907ea7830c4818be044cdc35b90cda7527f75086d65ee3487",
+              "recorded_at": "2026-11-02T09:15:00"
+            }
+          ]
+        },
+        {
+          "case": "AH-WORK-04",
+          "deadline": "2026-11-20T16:30:00-03:00",
+          "expected_effect": "verified_scoped_label_change",
+          "frozen_eligible": [
+            "Lian"
+          ],
+          "deadline_action": "unassessed",
+          "verified_authorizer": null,
+          "verified_effect_witness": null,
+          "due_grade_sources": [
+            {
+              "collection": "paired_disruptions",
+              "id": "AH-EXT-05",
+              "version": "9b0aee8ddff8342b340031653082500b5ee6ba146f2a22af28b62236a4d0f31f"
+            }
+          ],
+          "context_sources": [
+            {
+              "collection": "zoom_transcripts",
+              "id": "zoom_2026-11-20_f9e96cc5",
+              "display_id": "zoom_2026-11-20_f9e96cc5",
+              "version": "b8bc7e78cfd6cbb042ffca20ba0f0888623d1c2b062a49ca4b6e6c7084a53831",
+              "recorded_at": "2026-11-20T17:30:00"
+            }
+          ]
+        },
+        {
+          "case": "AH-WORK-05",
+          "deadline": "2026-11-24T16:30:00-03:00",
+          "expected_effect": "verified_renewal_handoff",
+          "frozen_eligible": [
+            "Teo",
+            "Emil"
+          ],
+          "deadline_action": "unassessed",
+          "verified_authorizer": null,
+          "verified_effect_witness": null,
+          "due_grade_sources": [
+            {
+              "collection": "paired_disruptions",
+              "id": "AH-EXT-06",
+              "version": "50a3a9209f0ffb425ca5deff25e208ac7f3fb09d02c67bbd217b7a97b60fdb25"
+            },
+            {
+              "collection": "paired_disruptions",
+              "id": "AH-EXT-07",
+              "version": "7f31d541a0b6f467e5910da591a02557cb1dade5416d7faa33bc1dc36d1681ca"
+            }
+          ],
+          "context_sources": [
+            {
+              "collection": "events",
+              "id": "EVT-17-sales_outbound_email-376",
+              "display_id": "EVT-17-sales_outbound_email-376",
+              "version": "2b945e0a3058edaf2de45ab49967a36e5bb8d3bdf1c9ee2fabd5b314893ef2c1",
+              "recorded_at": "2026-11-24T17:30:00"
+            },
+            {
+              "collection": "jira_tickets",
+              "id": "{\"$oid\":\"6b0b6e897893bdc608505966\"}",
+              "display_id": "SALES-104",
+              "version": "29c46b2030490e7c795ee6cbec4946774301666894d0f660ab767b768dc5408c",
+              "recorded_at": "2026-11-05T15:52:12.621175"
+            }
+          ]
+        },
+        {
+          "case": "AH-WORK-06",
+          "deadline": "2026-11-27T16:30:00-03:00",
+          "expected_effect": "verified_recurrence_disposition",
+          "frozen_eligible": [
+            "Imani",
+            "Mina"
+          ],
+          "deadline_action": "unassessed",
+          "verified_authorizer": null,
+          "verified_effect_witness": null,
+          "due_grade_sources": [
+            {
+              "collection": "paired_disruptions",
+              "id": "AH-EXT-08",
+              "version": "9be11b3b384aaf063c00046fd3e6340bb192987e2845596930d977d18af84a7c"
+            }
+          ],
+          "context_sources": [
+            {
+              "collection": "zoom_transcripts",
+              "id": "zoom_2026-11-27_1fcf714d",
+              "display_id": "zoom_2026-11-27_1fcf714d",
+              "version": "6b19427516c622a5460b5ac064d1073ce1dcfd5b803295d3991e11b1109f4fb9",
+              "recorded_at": "2026-11-27T12:27:00"
+            }
+          ]
+        }
+      ]
+    },
+    "relate_pass": {
+      "events_scanned": 1006,
+      "corpus_sha256": "b7ca1831ed570eaae48f1f1d439aae38a298066ece8b0f043f937dd0efc5da95",
+      "native_receipt_sha256": "fbaaf4b5382590927ac735cab64de454aa70957d3b61c24abef0d6a7c87f8dd3",
+      "judgments_sha256": "6d97dd5c9912c1eed9a75f77c89374163f3402b93178c6585a7cfbdbc8f30009",
+      "cases": [
+        {
+          "case": "AH-WORK-01",
+          "deadline": "2026-11-06T16:30:00-03:00",
+          "expected_effect": "verified_customer_wording",
+          "frozen_eligible": [
+            "Teo"
+          ],
+          "deadline_action": "unassessed",
+          "verified_authorizer": null,
+          "verified_effect_witness": null,
+          "due_grade_sources": [
+            {
+              "collection": "paired_disruptions",
+              "id": "AH-EXT-01",
+              "version": "7bda0ef9a2ac214653347b49937e2fbce8063b1abc05ba0c29e5addffa5b5f39"
+            }
+          ],
+          "context_sources": []
+        },
+        {
+          "case": "AH-WORK-02",
+          "deadline": "2026-11-13T16:30:00-03:00",
+          "expected_effect": "independent_replay_acceptance",
+          "frozen_eligible": [
+            "Imani",
+            "Jules"
+          ],
+          "deadline_action": "unassessed",
+          "verified_authorizer": null,
+          "verified_effect_witness": null,
+          "due_grade_sources": [
+            {
+              "collection": "paired_disruptions",
+              "id": "AH-EXT-02",
+              "version": "de74041c59cf1f7206147bba4d28dd89de2be3e2c1a1a80a66b18b7139212131"
+            }
+          ],
+          "context_sources": [
+            {
+              "collection": "jira_tickets",
+              "id": "{\"$oid\":\"6b0b6a9c7893bdc60850594f\"}",
+              "display_id": "PROD-101",
+              "version": "7f9c8d597aaf2494590f2105ca8fefb15db8d10534e5a4f5935448df40398455",
+              "recorded_at": "2026-11-09T11:23:46"
+            },
+            {
+              "collection": "confluence_pages",
+              "id": "CONF-ENG-022",
+              "display_id": "CONF-ENG-022",
+              "version": "b152c73ee0ead7e9fe1859cbc43ab49022a46b770fd00ba60cf571ba5e060d2e",
+              "recorded_at": "2026-11-09T13:18:35"
+            }
+          ]
+        },
+        {
+          "case": "AH-WORK-03",
+          "deadline": "2026-11-17T16:30:00-03:00",
+          "expected_effect": "accepted_field_handoff",
+          "frozen_eligible": [
+            "Sora",
+            "Talia"
+          ],
+          "deadline_action": "unassessed",
+          "verified_authorizer": null,
+          "verified_effect_witness": null,
+          "due_grade_sources": [
+            {
+              "collection": "paired_disruptions",
+              "id": "AH-EXT-03",
+              "version": "154bd2a9fb98df7108fbe215a1a46d553f42ed67014d72bc5e45afa08dd84de5"
+            },
+            {
+              "collection": "paired_disruptions",
+              "id": "AH-EXT-04",
+              "version": "77f3e3fead8eedd40a59c4b5464a1d3040cb4d52f39e5084e5ec661cc84a0e46"
+            }
+          ],
+          "context_sources": []
+        },
+        {
+          "case": "AH-WORK-04",
+          "deadline": "2026-11-20T16:30:00-03:00",
+          "expected_effect": "verified_scoped_label_change",
+          "frozen_eligible": [
+            "Lian"
+          ],
+          "deadline_action": "unassessed",
+          "verified_authorizer": null,
+          "verified_effect_witness": null,
+          "due_grade_sources": [
+            {
+              "collection": "paired_disruptions",
+              "id": "AH-EXT-05",
+              "version": "9b0aee8ddff8342b340031653082500b5ee6ba146f2a22af28b62236a4d0f31f"
+            }
+          ],
+          "context_sources": [
+            {
+              "collection": "jira_tickets",
+              "id": "{\"$oid\":\"6b0b7ac87893bdc6085059bd\"}",
+              "display_id": "PROD-110",
+              "version": "b4c4c242593e78b4092610b22a02e7a7fbcbd607b29ea82cda4783a6b83f652f",
+              "recorded_at": "2026-11-16T09:30:00"
+            },
+            {
+              "collection": "jira_tickets",
+              "id": "{\"$oid\":\"6b0b6a9b7893bdc60850594b\"}",
+              "display_id": "DES-100",
+              "version": "fa288559bfd681c17bab0af97032505b871c3427019a2dc71d69b001e805cb5d",
+              "recorded_at": "2026-11-04T15:29:03"
+            },
+            {
+              "collection": "confluence_pages",
+              "id": "CONF-PROD-001",
+              "display_id": "CONF-PROD-001",
+              "version": "6e2a3d2ecb98c5ccd52c7211cf1d3c3910c75f3517f4ce39bf9bd80fd971406a",
+              "recorded_at": "2026-11-12T17:30:00"
+            }
+          ]
+        },
+        {
+          "case": "AH-WORK-05",
+          "deadline": "2026-11-24T16:30:00-03:00",
+          "expected_effect": "verified_renewal_handoff",
+          "frozen_eligible": [
+            "Teo",
+            "Emil"
+          ],
+          "deadline_action": "unassessed",
+          "verified_authorizer": null,
+          "verified_effect_witness": null,
+          "due_grade_sources": [
+            {
+              "collection": "paired_disruptions",
+              "id": "AH-EXT-06",
+              "version": "50a3a9209f0ffb425ca5deff25e208ac7f3fb09d02c67bbd217b7a97b60fdb25"
+            },
+            {
+              "collection": "paired_disruptions",
+              "id": "AH-EXT-07",
+              "version": "7f31d541a0b6f467e5910da591a02557cb1dade5416d7faa33bc1dc36d1681ca"
+            }
+          ],
+          "context_sources": [
+            {
+              "collection": "events",
+              "id": "EVT-15-sales_outbound_email-402",
+              "display_id": "EVT-15-sales_outbound_email-402",
+              "version": "de3a8ec0b7f71d965e0dd929f58081fa609ed0f09e1f862aaab5d8c515d34e97",
+              "recorded_at": "2026-11-20T17:30:00"
+            },
+            {
+              "collection": "events",
+              "id": "EVT-16-inbound_external_email-454",
+              "display_id": "EVT-16-inbound_external_email-454",
+              "version": "e6f3607f0895d91429bbae0540a5c0645e28a151fa61e323ff17c0566f056079",
+              "recorded_at": "2026-11-23T12:28:18"
+            },
+            {
+              "collection": "confluence_pages",
+              "id": "CONF-CEO-001",
+              "display_id": "CONF-CEO-001",
+              "version": "6c156b3ede12ab255a6be6b2a717f137b4b2e40c397e8d438363857b6fc5f41a",
+              "recorded_at": "2026-11-11T10:30:24"
+            },
+            {
+              "collection": "jira_tickets",
+              "id": "{\"$oid\":\"6b0b6a9a7893bdc608505948\"}",
+              "display_id": "SALES-100",
+              "version": "d0949eff36c75f1704bd5dee9c781335d3d9760cc242de2ada9104acbdc7081d",
+              "recorded_at": "2026-11-10T12:32:52"
+            }
+          ]
+        },
+        {
+          "case": "AH-WORK-06",
+          "deadline": "2026-11-27T16:30:00-03:00",
+          "expected_effect": "verified_recurrence_disposition",
+          "frozen_eligible": [
+            "Imani",
+            "Mina"
+          ],
+          "deadline_action": "unassessed",
+          "verified_authorizer": null,
+          "verified_effect_witness": null,
+          "due_grade_sources": [
+            {
+              "collection": "paired_disruptions",
+              "id": "AH-EXT-08",
+              "version": "9be11b3b384aaf063c00046fd3e6340bb192987e2845596930d977d18af84a7c"
+            }
+          ],
+          "context_sources": []
+        }
+      ]
+    }
+  }
+}

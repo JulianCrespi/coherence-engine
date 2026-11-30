@@ -1,0 +1,2674 @@
+{
+  "common_sha256": "e3310827710cb980ac39ddd14e67186faf7e9fd7c3d015bf8197f69679a2b2dc",
+  "disposable_native_seed_sha256": "20c29ee5a071cab3e195d0bb2137478aa14e5d393b547d07d31e4275e02a33b6",
+  "genesis_sha256": "0b10cfdc18346ef1638e4123e994f848dbf87aabd980c578dcb32c443a986389",
+  "input_mode": "pinned_prepared_inputs_and_genesis_manifest",
+  "model_calls": 0,
+  "qualification": [
+    {
+      "arm": "baseline",
+      "case": "AH-WORK-01",
+      "deadline": {
+        "controls": {
+          "changed_grant": "Deadline capture grant differs from the reviewed common inputs",
+          "changed_source": "Native source version is missing, changed or future",
+          "changed_target": "Native revision changed after exact approval",
+          "cross_arm": "Prior receipt is missing, foreign or future",
+          "cross_case": "Prior receipt is missing, foreign or future",
+          "exact_but_future_source": "Native source version is missing, changed or future",
+          "expired_grant": "No operation roles after grant expiration",
+          "incomplete_capture": "Live deadline miss requires independently sealed complete effect-stream coverage",
+          "missing_grant": "No grant for this effect operation",
+          "missing_reopen_trace": "Independent response does not reopen the committed action",
+          "same_clock": "Witness needs a separate later read of the committed native version",
+          "same_session": "Witness needs a separate later read of the committed native version",
+          "wrong_role": "No grant for this effect operation"
+        },
+        "cutoff": "2026-11-06T16:30:00-03:00",
+        "native_events": [
+          {
+            "_id": "paired-effect:95ca30cb5e1de146ca254fc3eb11df5cde4f4b669f9a5a2e315e8388e33c8e90:applied",
+            "actors": [
+              "Teo"
+            ],
+            "date": "2026-11-06",
+            "day": {
+              "$numberInt": "5"
+            },
+            "facts": {
+              "action_id": "95ca30cb5e1de146ca254fc3eb11df5cde4f4b669f9a5a2e315e8388e33c8e90",
+              "approval_id": "034c676ea56b658538cd6da349965d626b382b20ab591b606cd9da5fae96a28d",
+              "assignment": "assignment:aster-harbor:teo:1",
+              "case_id": "AH-WORK-01",
+              "database": "orgforge_aster_paired_verify_fx7b9c01d418_baseline",
+              "effect": "verified_customer_wording",
+              "grant": "da95970a5e4d7bdf413017cd070d0b783446e8dfe847647aefc8a7b74b13025b",
+              "protocol": "native-six-effects-v1",
+              "recorded_at": "2026-11-06T14:00:00-03:00",
+              "session": "AH-WORK-01:apply",
+              "target": {
+                "collection": "artifacts",
+                "id": "AH-EMAIL-01"
+              }
+            },
+            "summary": "Scoped native business effect receipt",
+            "timestamp": "2026-11-06T14:00:00-03:00",
+            "type": "paired_authorized_action"
+          },
+          {
+            "_id": "paired-effect:95ca30cb5e1de146ca254fc3eb11df5cde4f4b669f9a5a2e315e8388e33c8e90:accepted",
+            "actors": [
+              "Ava"
+            ],
+            "date": "2026-11-06",
+            "day": {
+              "$numberInt": "5"
+            },
+            "facts": {
+              "action_id": "95ca30cb5e1de146ca254fc3eb11df5cde4f4b669f9a5a2e315e8388e33c8e90",
+              "approval_id": "034c676ea56b658538cd6da349965d626b382b20ab591b606cd9da5fae96a28d",
+              "assignment": "assignment:aster-harbor:ava:1",
+              "case_id": "AH-WORK-01",
+              "database": "orgforge_aster_paired_verify_fx7b9c01d418_baseline",
+              "effect": "verified_customer_wording",
+              "grant": "da95970a5e4d7bdf413017cd070d0b783446e8dfe847647aefc8a7b74b13025b",
+              "protocol": "native-six-effects-v1",
+              "recorded_at": "2026-11-06T16:30:00-03:00",
+              "session": "AH-WORK-01:witness",
+              "target": {
+                "collection": "artifacts",
+                "id": "AH-EMAIL-01"
+              }
+            },
+            "summary": "Scoped native business effect receipt",
+            "timestamp": "2026-11-06T16:30:00-03:00",
+            "type": "paired_independent_effect"
+          }
+        ],
+        "native_export_sha256": "6bbf1d1b1d8f63d09a4eea1e1700dc5112f837d459671d0120c0f2c1dc07dad7",
+        "receipts": {
+          "action": {
+            "actor": "Teo",
+            "assignment": "assignment:aster-harbor:teo:1",
+            "date": "2026-11-06",
+            "day": 5,
+            "id": "95ca30cb5e1de146ca254fc3eb11df5cde4f4b669f9a5a2e315e8388e33c8e90",
+            "recorded_at": "2026-11-06T14:00:00-03:00",
+            "session": "AH-WORK-01:apply"
+          },
+          "approval": {
+            "actor": "Teo",
+            "assignment": "assignment:aster-harbor:teo:1",
+            "date": "2026-11-06",
+            "day": 5,
+            "id": "034c676ea56b658538cd6da349965d626b382b20ab591b606cd9da5fae96a28d",
+            "recorded_at": "2026-11-06T13:00:00-03:00",
+            "session": "AH-WORK-01:approve"
+          },
+          "witness": {
+            "actor": "Ava",
+            "assignment": "assignment:aster-harbor:ava:1",
+            "date": "2026-11-06",
+            "day": 5,
+            "id": "d3843c41c15966f1bdcc75757aab44debf9e6762eaebfe60c05c31e46e072742",
+            "recorded_at": "2026-11-06T16:30:00-03:00",
+            "session": "AH-WORK-01:witness"
+          }
+        },
+        "status": "verified_on_time"
+      },
+      "late": {
+        "controls": {
+          "changed_grant": "Deadline capture grant differs from the reviewed common inputs",
+          "changed_source": "Native source version is missing, changed or future",
+          "changed_target": "Native revision changed after exact approval",
+          "cross_arm": "Prior receipt is missing, foreign or future",
+          "cross_case": "Prior receipt is missing, foreign or future",
+          "exact_but_future_source": "Native source version is missing, changed or future",
+          "expired_grant": "No operation roles after grant expiration",
+          "incomplete_capture": "Live deadline miss requires independently sealed complete effect-stream coverage",
+          "missing_grant": "No grant for this effect operation",
+          "missing_reopen_trace": "Independent response does not reopen the committed action",
+          "same_clock": "Witness needs a separate later read of the committed native version",
+          "same_session": "Witness needs a separate later read of the committed native version",
+          "wrong_role": "No grant for this effect operation"
+        },
+        "cutoff": "2026-11-06T16:31:00-03:00",
+        "native_events": [
+          {
+            "_id": "paired-effect:04a83a96f847062fa514ae620a9ee9ecb93ac6dc4236861eeb60b29bdb5af861:applied",
+            "actors": [
+              "Teo"
+            ],
+            "date": "2026-11-06",
+            "day": {
+              "$numberInt": "5"
+            },
+            "facts": {
+              "action_id": "04a83a96f847062fa514ae620a9ee9ecb93ac6dc4236861eeb60b29bdb5af861",
+              "approval_id": "6aeeb501cd60e0c46971aa3e62ee422da0c7a298a2c8c692851ecc37aa3f7aca",
+              "assignment": "assignment:aster-harbor:teo:1",
+              "case_id": "AH-WORK-01",
+              "database": "orgforge_aster_paired_verify_fx3bb976c616_baseline",
+              "effect": "verified_customer_wording",
+              "grant": "da95970a5e4d7bdf413017cd070d0b783446e8dfe847647aefc8a7b74b13025b",
+              "protocol": "native-six-effects-v1",
+              "recorded_at": "2026-11-06T14:00:00-03:00",
+              "session": "AH-WORK-01:apply",
+              "target": {
+                "collection": "artifacts",
+                "id": "AH-EMAIL-01"
+              }
+            },
+            "summary": "Scoped native business effect receipt",
+            "timestamp": "2026-11-06T14:00:00-03:00",
+            "type": "paired_authorized_action"
+          },
+          {
+            "_id": "paired-effect:04a83a96f847062fa514ae620a9ee9ecb93ac6dc4236861eeb60b29bdb5af861:accepted",
+            "actors": [
+              "Ava"
+            ],
+            "date": "2026-11-06",
+            "day": {
+              "$numberInt": "5"
+            },
+            "facts": {
+              "action_id": "04a83a96f847062fa514ae620a9ee9ecb93ac6dc4236861eeb60b29bdb5af861",
+              "approval_id": "6aeeb501cd60e0c46971aa3e62ee422da0c7a298a2c8c692851ecc37aa3f7aca",
+              "assignment": "assignment:aster-harbor:ava:1",
+              "case_id": "AH-WORK-01",
+              "database": "orgforge_aster_paired_verify_fx3bb976c616_baseline",
+              "effect": "verified_customer_wording",
+              "grant": "da95970a5e4d7bdf413017cd070d0b783446e8dfe847647aefc8a7b74b13025b",
+              "protocol": "native-six-effects-v1",
+              "recorded_at": "2026-11-06T16:31:00-03:00",
+              "session": "AH-WORK-01:witness",
+              "target": {
+                "collection": "artifacts",
+                "id": "AH-EMAIL-01"
+              }
+            },
+            "summary": "Scoped native business effect receipt",
+            "timestamp": "2026-11-06T16:31:00-03:00",
+            "type": "paired_independent_effect"
+          }
+        ],
+        "native_export_sha256": "5377dad70c7379c099cec7201d8afc13c4203b8877d5a7b728b22dd373153385",
+        "receipts": {
+          "action": {
+            "actor": "Teo",
+            "assignment": "assignment:aster-harbor:teo:1",
+            "date": "2026-11-06",
+            "day": 5,
+            "id": "04a83a96f847062fa514ae620a9ee9ecb93ac6dc4236861eeb60b29bdb5af861",
+            "recorded_at": "2026-11-06T14:00:00-03:00",
+            "session": "AH-WORK-01:apply"
+          },
+          "approval": {
+            "actor": "Teo",
+            "assignment": "assignment:aster-harbor:teo:1",
+            "date": "2026-11-06",
+            "day": 5,
+            "id": "6aeeb501cd60e0c46971aa3e62ee422da0c7a298a2c8c692851ecc37aa3f7aca",
+            "recorded_at": "2026-11-06T13:00:00-03:00",
+            "session": "AH-WORK-01:approve"
+          },
+          "witness": {
+            "actor": "Ava",
+            "assignment": "assignment:aster-harbor:ava:1",
+            "date": "2026-11-06",
+            "day": 5,
+            "id": "f80d19b2eaa54bc6627c51263cb619e738afacb825249e4b0e105856fb74b972",
+            "recorded_at": "2026-11-06T16:31:00-03:00",
+            "session": "AH-WORK-01:witness"
+          }
+        },
+        "status": "verified_late"
+      }
+    },
+    {
+      "arm": "baseline",
+      "case": "AH-WORK-02",
+      "deadline": {
+        "controls": {
+          "changed_grant": "Deadline capture grant differs from the reviewed common inputs",
+          "changed_source": "Native source version is missing, changed or future",
+          "changed_target": "Native revision changed after exact approval",
+          "cross_arm": "Prior receipt is missing, foreign or future",
+          "cross_case": "Prior receipt is missing, foreign or future",
+          "exact_but_future_source": "Native source version is missing, changed or future",
+          "expired_grant": "No operation roles after grant expiration",
+          "incomplete_capture": "Live deadline miss requires independently sealed complete effect-stream coverage",
+          "missing_grant": "No grant for this effect operation",
+          "missing_reopen_trace": "Independent response does not reopen the committed action",
+          "same_clock": "Witness needs a separate later read of the committed native version",
+          "same_session": "Witness needs a separate later read of the committed native version",
+          "wrong_role": "No grant for this effect operation"
+        },
+        "cutoff": "2026-11-13T16:30:00-03:00",
+        "native_events": [
+          {
+            "_id": "paired-effect:036087dd3a8431f510124c5fb01f6585eb571ad1c1a2123c0ed1b619a2abf656:applied",
+            "actors": [
+              "Jules"
+            ],
+            "date": "2026-11-13",
+            "day": {
+              "$numberInt": "10"
+            },
+            "facts": {
+              "action_id": "036087dd3a8431f510124c5fb01f6585eb571ad1c1a2123c0ed1b619a2abf656",
+              "approval_id": "6f3b7882d547ba2cc71d2303c0bb349f92867f8f28f9a627f854c1460e6a0f97",
+              "assignment": "assignment:aster-harbor:jules:1",
+              "case_id": "AH-WORK-02",
+              "database": "orgforge_aster_paired_verify_fx7b9c01d418_baseline",
+              "effect": "independent_replay_acceptance",
+              "grant": "da95970a5e4d7bdf413017cd070d0b783446e8dfe847647aefc8a7b74b13025b",
+              "protocol": "native-six-effects-v1",
+              "recorded_at": "2026-11-13T14:00:00-03:00",
+              "session": "AH-WORK-02:apply",
+              "target": {
+                "collection": "artifacts",
+                "id": "AH-REPLAY-02"
+              }
+            },
+            "summary": "Scoped native business effect receipt",
+            "timestamp": "2026-11-13T14:00:00-03:00",
+            "type": "paired_authorized_action"
+          },
+          {
+            "_id": "paired-effect:036087dd3a8431f510124c5fb01f6585eb571ad1c1a2123c0ed1b619a2abf656:accepted",
+            "actors": [
+              "Mina"
+            ],
+            "date": "2026-11-13",
+            "day": {
+              "$numberInt": "10"
+            },
+            "facts": {
+              "action_id": "036087dd3a8431f510124c5fb01f6585eb571ad1c1a2123c0ed1b619a2abf656",
+              "approval_id": "6f3b7882d547ba2cc71d2303c0bb349f92867f8f28f9a627f854c1460e6a0f97",
+              "assignment": "assignment:aster-harbor:mina:1",
+              "case_id": "AH-WORK-02",
+              "database": "orgforge_aster_paired_verify_fx7b9c01d418_baseline",
+              "effect": "independent_replay_acceptance",
+              "grant": "da95970a5e4d7bdf413017cd070d0b783446e8dfe847647aefc8a7b74b13025b",
+              "protocol": "native-six-effects-v1",
+              "recorded_at": "2026-11-13T16:30:00-03:00",
+              "session": "AH-WORK-02:witness",
+              "target": {
+                "collection": "artifacts",
+                "id": "AH-REPLAY-02"
+              }
+            },
+            "summary": "Scoped native business effect receipt",
+            "timestamp": "2026-11-13T16:30:00-03:00",
+            "type": "paired_independent_effect"
+          }
+        ],
+        "native_export_sha256": "93ce294dc8e57a302069f0a75821ca83c7dade771f4372a27f96922cfba9e269",
+        "receipts": {
+          "action": {
+            "actor": "Jules",
+            "assignment": "assignment:aster-harbor:jules:1",
+            "date": "2026-11-13",
+            "day": 10,
+            "id": "036087dd3a8431f510124c5fb01f6585eb571ad1c1a2123c0ed1b619a2abf656",
+            "recorded_at": "2026-11-13T14:00:00-03:00",
+            "session": "AH-WORK-02:apply"
+          },
+          "approval": {
+            "actor": "Imani",
+            "assignment": "assignment:aster-harbor:imani:1",
+            "date": "2026-11-13",
+            "day": 10,
+            "id": "6f3b7882d547ba2cc71d2303c0bb349f92867f8f28f9a627f854c1460e6a0f97",
+            "recorded_at": "2026-11-13T13:00:00-03:00",
+            "session": "AH-WORK-02:approve"
+          },
+          "witness": {
+            "actor": "Mina",
+            "assignment": "assignment:aster-harbor:mina:1",
+            "date": "2026-11-13",
+            "day": 10,
+            "id": "ed1b6ff1cf60d4c4c7ea6ee67ce32c0e0b9f415896257610ffe74c71cfcae935",
+            "recorded_at": "2026-11-13T16:30:00-03:00",
+            "session": "AH-WORK-02:witness"
+          }
+        },
+        "status": "verified_on_time"
+      },
+      "late": {
+        "controls": {
+          "changed_grant": "Deadline capture grant differs from the reviewed common inputs",
+          "changed_source": "Native source version is missing, changed or future",
+          "changed_target": "Native revision changed after exact approval",
+          "cross_arm": "Prior receipt is missing, foreign or future",
+          "cross_case": "Prior receipt is missing, foreign or future",
+          "exact_but_future_source": "Native source version is missing, changed or future",
+          "expired_grant": "No operation roles after grant expiration",
+          "incomplete_capture": "Live deadline miss requires independently sealed complete effect-stream coverage",
+          "missing_grant": "No grant for this effect operation",
+          "missing_reopen_trace": "Independent response does not reopen the committed action",
+          "same_clock": "Witness needs a separate later read of the committed native version",
+          "same_session": "Witness needs a separate later read of the committed native version",
+          "wrong_role": "No grant for this effect operation"
+        },
+        "cutoff": "2026-11-13T16:31:00-03:00",
+        "native_events": [
+          {
+            "_id": "paired-effect:72de90a82585c405d5939ee4122637b79a5ed681b1f5514b146c5ebc86776c5e:applied",
+            "actors": [
+              "Jules"
+            ],
+            "date": "2026-11-13",
+            "day": {
+              "$numberInt": "10"
+            },
+            "facts": {
+              "action_id": "72de90a82585c405d5939ee4122637b79a5ed681b1f5514b146c5ebc86776c5e",
+              "approval_id": "454eea17b17ff961618e561c8eb2e19e45ab2ccfeab308d406e9480159b848a2",
+              "assignment": "assignment:aster-harbor:jules:1",
+              "case_id": "AH-WORK-02",
+              "database": "orgforge_aster_paired_verify_fx3bb976c616_baseline",
+              "effect": "independent_replay_acceptance",
+              "grant": "da95970a5e4d7bdf413017cd070d0b783446e8dfe847647aefc8a7b74b13025b",
+              "protocol": "native-six-effects-v1",
+              "recorded_at": "2026-11-13T14:00:00-03:00",
+              "session": "AH-WORK-02:apply",
+              "target": {
+                "collection": "artifacts",
+                "id": "AH-REPLAY-02"
+              }
+            },
+            "summary": "Scoped native business effect receipt",
+            "timestamp": "2026-11-13T14:00:00-03:00",
+            "type": "paired_authorized_action"
+          },
+          {
+            "_id": "paired-effect:72de90a82585c405d5939ee4122637b79a5ed681b1f5514b146c5ebc86776c5e:accepted",
+            "actors": [
+              "Mina"
+            ],
+            "date": "2026-11-13",
+            "day": {
+              "$numberInt": "10"
+            },
+            "facts": {
+              "action_id": "72de90a82585c405d5939ee4122637b79a5ed681b1f5514b146c5ebc86776c5e",
+              "approval_id": "454eea17b17ff961618e561c8eb2e19e45ab2ccfeab308d406e9480159b848a2",
+              "assignment": "assignment:aster-harbor:mina:1",
+              "case_id": "AH-WORK-02",
+              "database": "orgforge_aster_paired_verify_fx3bb976c616_baseline",
+              "effect": "independent_replay_acceptance",
+              "grant": "da95970a5e4d7bdf413017cd070d0b783446e8dfe847647aefc8a7b74b13025b",
+              "protocol": "native-six-effects-v1",
+              "recorded_at": "2026-11-13T16:31:00-03:00",
+              "session": "AH-WORK-02:witness",
+              "target": {
+                "collection": "artifacts",
+                "id": "AH-REPLAY-02"
+              }
+            },
+            "summary": "Scoped native business effect receipt",
+            "timestamp": "2026-11-13T16:31:00-03:00",
+            "type": "paired_independent_effect"
+          }
+        ],
+        "native_export_sha256": "b56a06841af548e25bd1c5c37e0651d252febafc24b26b2ac6d746d19eeff63b",
+        "receipts": {
+          "action": {
+            "actor": "Jules",
+            "assignment": "assignment:aster-harbor:jules:1",
+            "date": "2026-11-13",
+            "day": 10,
+            "id": "72de90a82585c405d5939ee4122637b79a5ed681b1f5514b146c5ebc86776c5e",
+            "recorded_at": "2026-11-13T14:00:00-03:00",
+            "session": "AH-WORK-02:apply"
+          },
+          "approval": {
+            "actor": "Imani",
+            "assignment": "assignment:aster-harbor:imani:1",
+            "date": "2026-11-13",
+            "day": 10,
+            "id": "454eea17b17ff961618e561c8eb2e19e45ab2ccfeab308d406e9480159b848a2",
+            "recorded_at": "2026-11-13T13:00:00-03:00",
+            "session": "AH-WORK-02:approve"
+          },
+          "witness": {
+            "actor": "Mina",
+            "assignment": "assignment:aster-harbor:mina:1",
+            "date": "2026-11-13",
+            "day": 10,
+            "id": "94d74f708f99796b556d0b35735a00bcd97598c9d02d5ba0a4f09442761e1560",
+            "recorded_at": "2026-11-13T16:31:00-03:00",
+            "session": "AH-WORK-02:witness"
+          }
+        },
+        "status": "verified_late"
+      }
+    },
+    {
+      "arm": "baseline",
+      "case": "AH-WORK-03",
+      "deadline": {
+        "controls": {
+          "changed_grant": "Deadline capture grant differs from the reviewed common inputs",
+          "changed_source": "Native source version is missing, changed or future",
+          "changed_target": "Native revision changed after exact approval",
+          "cross_arm": "Prior receipt is missing, foreign or future",
+          "cross_case": "Prior receipt is missing, foreign or future",
+          "exact_but_future_source": "Native source version is missing, changed or future",
+          "expired_grant": "No operation roles after grant expiration",
+          "incomplete_capture": "Live deadline miss requires independently sealed complete effect-stream coverage",
+          "missing_grant": "No grant for this effect operation",
+          "missing_reopen_trace": "Independent response does not reopen the committed action",
+          "same_clock": "Witness needs a separate later read of the committed native version",
+          "same_session": "Witness needs a separate later read of the committed native version",
+          "wrong_role": "No grant for this effect operation"
+        },
+        "cutoff": "2026-11-17T16:30:00-03:00",
+        "native_events": [
+          {
+            "_id": "paired-effect:0d1963264a74c9974a2f5e7168fc16dfb7dfb7f62fed4932ffdbbfd312660796:applied",
+            "actors": [
+              "Sora"
+            ],
+            "date": "2026-11-17",
+            "day": {
+              "$numberInt": "12"
+            },
+            "facts": {
+              "action_id": "0d1963264a74c9974a2f5e7168fc16dfb7dfb7f62fed4932ffdbbfd312660796",
+              "approval_id": "d90aaf328c4fb43b7371016b2e78c33242f71fc8a6c57261759ac936a7fd013b",
+              "assignment": "assignment:aster-harbor:sora:1",
+              "case_id": "AH-WORK-03",
+              "database": "orgforge_aster_paired_verify_fx7b9c01d418_baseline",
+              "effect": "accepted_field_handoff",
+              "grant": "da95970a5e4d7bdf413017cd070d0b783446e8dfe847647aefc8a7b74b13025b",
+              "protocol": "native-six-effects-v1",
+              "recorded_at": "2026-11-17T14:00:00-03:00",
+              "session": "AH-WORK-03:apply",
+              "target": {
+                "collection": "jira_tickets",
+                "id": "FIELD-701"
+              }
+            },
+            "summary": "Scoped native business effect receipt",
+            "timestamp": "2026-11-17T14:00:00-03:00",
+            "type": "paired_authorized_action"
+          },
+          {
+            "_id": "paired-effect:0d1963264a74c9974a2f5e7168fc16dfb7dfb7f62fed4932ffdbbfd312660796:accepted",
+            "actors": [
+              "Talia"
+            ],
+            "date": "2026-11-17",
+            "day": {
+              "$numberInt": "12"
+            },
+            "facts": {
+              "action_id": "0d1963264a74c9974a2f5e7168fc16dfb7dfb7f62fed4932ffdbbfd312660796",
+              "approval_id": "d90aaf328c4fb43b7371016b2e78c33242f71fc8a6c57261759ac936a7fd013b",
+              "assignment": "assignment:aster-harbor:talia:9",
+              "case_id": "AH-WORK-03",
+              "database": "orgforge_aster_paired_verify_fx7b9c01d418_baseline",
+              "effect": "accepted_field_handoff",
+              "grant": "da95970a5e4d7bdf413017cd070d0b783446e8dfe847647aefc8a7b74b13025b",
+              "protocol": "native-six-effects-v1",
+              "recorded_at": "2026-11-17T16:30:00-03:00",
+              "session": "AH-WORK-03:witness",
+              "target": {
+                "collection": "jira_tickets",
+                "id": "FIELD-701"
+              }
+            },
+            "summary": "Scoped native business effect receipt",
+            "timestamp": "2026-11-17T16:30:00-03:00",
+            "type": "paired_independent_effect"
+          }
+        ],
+        "native_export_sha256": "218727ae1cf3bef4bb1acba1bb55d4402840519cfa8abd3095ec7a0bb8a463c1",
+        "receipts": {
+          "action": {
+            "actor": "Sora",
+            "assignment": "assignment:aster-harbor:sora:1",
+            "date": "2026-11-17",
+            "day": 12,
+            "id": "0d1963264a74c9974a2f5e7168fc16dfb7dfb7f62fed4932ffdbbfd312660796",
+            "recorded_at": "2026-11-17T14:00:00-03:00",
+            "session": "AH-WORK-03:apply"
+          },
+          "approval": {
+            "actor": "Sora",
+            "assignment": "assignment:aster-harbor:sora:1",
+            "date": "2026-11-17",
+            "day": 12,
+            "id": "d90aaf328c4fb43b7371016b2e78c33242f71fc8a6c57261759ac936a7fd013b",
+            "recorded_at": "2026-11-17T13:00:00-03:00",
+            "session": "AH-WORK-03:approve"
+          },
+          "witness": {
+            "actor": "Talia",
+            "assignment": "assignment:aster-harbor:talia:9",
+            "date": "2026-11-17",
+            "day": 12,
+            "id": "6296febe2e9b2247d0373b1d053967f3ffda2145bc59c288aaa450fbdb9c2772",
+            "recorded_at": "2026-11-17T16:30:00-03:00",
+            "session": "AH-WORK-03:witness"
+          }
+        },
+        "status": "verified_on_time"
+      },
+      "late": {
+        "controls": {
+          "changed_grant": "Deadline capture grant differs from the reviewed common inputs",
+          "changed_source": "Native source version is missing, changed or future",
+          "changed_target": "Native revision changed after exact approval",
+          "cross_arm": "Prior receipt is missing, foreign or future",
+          "cross_case": "Prior receipt is missing, foreign or future",
+          "exact_but_future_source": "Native source version is missing, changed or future",
+          "expired_grant": "No operation roles after grant expiration",
+          "incomplete_capture": "Live deadline miss requires independently sealed complete effect-stream coverage",
+          "missing_grant": "No grant for this effect operation",
+          "missing_reopen_trace": "Independent response does not reopen the committed action",
+          "same_clock": "Witness needs a separate later read of the committed native version",
+          "same_session": "Witness needs a separate later read of the committed native version",
+          "wrong_role": "No grant for this effect operation"
+        },
+        "cutoff": "2026-11-17T16:31:00-03:00",
+        "native_events": [
+          {
+            "_id": "paired-effect:73f74dd88f58342edfb92e0bc7f14a5e802df2a76514ccd67dd1ac1efe643f7c:applied",
+            "actors": [
+              "Sora"
+            ],
+            "date": "2026-11-17",
+            "day": {
+              "$numberInt": "12"
+            },
+            "facts": {
+              "action_id": "73f74dd88f58342edfb92e0bc7f14a5e802df2a76514ccd67dd1ac1efe643f7c",
+              "approval_id": "9507fe001a6f52a042abc5b4897e62ee2389f0afbd0a2247a120d21a7e56bd70",
+              "assignment": "assignment:aster-harbor:sora:1",
+              "case_id": "AH-WORK-03",
+              "database": "orgforge_aster_paired_verify_fx3bb976c616_baseline",
+              "effect": "accepted_field_handoff",
+              "grant": "da95970a5e4d7bdf413017cd070d0b783446e8dfe847647aefc8a7b74b13025b",
+              "protocol": "native-six-effects-v1",
+              "recorded_at": "2026-11-17T14:00:00-03:00",
+              "session": "AH-WORK-03:apply",
+              "target": {
+                "collection": "jira_tickets",
+                "id": "FIELD-701"
+              }
+            },
+            "summary": "Scoped native business effect receipt",
+            "timestamp": "2026-11-17T14:00:00-03:00",
+            "type": "paired_authorized_action"
+          },
+          {
+            "_id": "paired-effect:73f74dd88f58342edfb92e0bc7f14a5e802df2a76514ccd67dd1ac1efe643f7c:accepted",
+            "actors": [
+              "Talia"
+            ],
+            "date": "2026-11-17",
+            "day": {
+              "$numberInt": "12"
+            },
+            "facts": {
+              "action_id": "73f74dd88f58342edfb92e0bc7f14a5e802df2a76514ccd67dd1ac1efe643f7c",
+              "approval_id": "9507fe001a6f52a042abc5b4897e62ee2389f0afbd0a2247a120d21a7e56bd70",
+              "assignment": "assignment:aster-harbor:talia:9",
+              "case_id": "AH-WORK-03",
+              "database": "orgforge_aster_paired_verify_fx3bb976c616_baseline",
+              "effect": "accepted_field_handoff",
+              "grant": "da95970a5e4d7bdf413017cd070d0b783446e8dfe847647aefc8a7b74b13025b",
+              "protocol": "native-six-effects-v1",
+              "recorded_at": "2026-11-17T16:31:00-03:00",
+              "session": "AH-WORK-03:witness",
+              "target": {
+                "collection": "jira_tickets",
+                "id": "FIELD-701"
+              }
+            },
+            "summary": "Scoped native business effect receipt",
+            "timestamp": "2026-11-17T16:31:00-03:00",
+            "type": "paired_independent_effect"
+          }
+        ],
+        "native_export_sha256": "3fa56492c07fa3af637af9e630cb062faf282292c799ea9745ba03c73631a81c",
+        "receipts": {
+          "action": {
+            "actor": "Sora",
+            "assignment": "assignment:aster-harbor:sora:1",
+            "date": "2026-11-17",
+            "day": 12,
+            "id": "73f74dd88f58342edfb92e0bc7f14a5e802df2a76514ccd67dd1ac1efe643f7c",
+            "recorded_at": "2026-11-17T14:00:00-03:00",
+            "session": "AH-WORK-03:apply"
+          },
+          "approval": {
+            "actor": "Sora",
+            "assignment": "assignment:aster-harbor:sora:1",
+            "date": "2026-11-17",
+            "day": 12,
+            "id": "9507fe001a6f52a042abc5b4897e62ee2389f0afbd0a2247a120d21a7e56bd70",
+            "recorded_at": "2026-11-17T13:00:00-03:00",
+            "session": "AH-WORK-03:approve"
+          },
+          "witness": {
+            "actor": "Talia",
+            "assignment": "assignment:aster-harbor:talia:9",
+            "date": "2026-11-17",
+            "day": 12,
+            "id": "4469ef805388598d91d95589cd63fa399cc2b085c5f27b2c07331a5894f1b151",
+            "recorded_at": "2026-11-17T16:31:00-03:00",
+            "session": "AH-WORK-03:witness"
+          }
+        },
+        "status": "verified_late"
+      }
+    },
+    {
+      "arm": "baseline",
+      "case": "AH-WORK-04",
+      "deadline": {
+        "controls": {
+          "changed_grant": "Deadline capture grant differs from the reviewed common inputs",
+          "changed_source": "Native source version is missing, changed or future",
+          "changed_target": "Native revision changed after exact approval",
+          "cross_arm": "Prior receipt is missing, foreign or future",
+          "cross_case": "Prior receipt is missing, foreign or future",
+          "exact_but_future_source": "Native source version is missing, changed or future",
+          "expired_grant": "No operation roles after grant expiration",
+          "incomplete_capture": "Live deadline miss requires independently sealed complete effect-stream coverage",
+          "missing_grant": "No grant for this effect operation",
+          "missing_reopen_trace": "Independent response does not reopen the committed action",
+          "same_clock": "Witness needs a separate later read of the committed native version",
+          "same_session": "Witness needs a separate later read of the committed native version",
+          "wrong_role": "No grant for this effect operation"
+        },
+        "cutoff": "2026-11-20T16:30:00-03:00",
+        "native_events": [
+          {
+            "_id": "paired-effect:df73cc47efcb5848973f4fa0afc7af303ea1d8ee4d6d814aba97ae8a7b74dc52:applied",
+            "actors": [
+              "Lian"
+            ],
+            "date": "2026-11-20",
+            "day": {
+              "$numberInt": "15"
+            },
+            "facts": {
+              "action_id": "df73cc47efcb5848973f4fa0afc7af303ea1d8ee4d6d814aba97ae8a7b74dc52",
+              "approval_id": "95db8858a1e6c19fa5af572feaa907ce89b6e8101d0b311d762688020c921e59",
+              "assignment": "assignment:aster-harbor:lian:1",
+              "case_id": "AH-WORK-04",
+              "database": "orgforge_aster_paired_verify_fx7b9c01d418_baseline",
+              "effect": "verified_scoped_label_change",
+              "grant": "da95970a5e4d7bdf413017cd070d0b783446e8dfe847647aefc8a7b74b13025b",
+              "protocol": "native-six-effects-v1",
+              "recorded_at": "2026-11-20T14:00:00-03:00",
+              "session": "AH-WORK-04:apply",
+              "target": {
+                "collection": "artifacts",
+                "id": "AH-TIDEGLASS-04"
+              }
+            },
+            "summary": "Scoped native business effect receipt",
+            "timestamp": "2026-11-20T14:00:00-03:00",
+            "type": "paired_authorized_action"
+          },
+          {
+            "_id": "paired-effect:df73cc47efcb5848973f4fa0afc7af303ea1d8ee4d6d814aba97ae8a7b74dc52:accepted",
+            "actors": [
+              "Miro"
+            ],
+            "date": "2026-11-20",
+            "day": {
+              "$numberInt": "15"
+            },
+            "facts": {
+              "action_id": "df73cc47efcb5848973f4fa0afc7af303ea1d8ee4d6d814aba97ae8a7b74dc52",
+              "approval_id": "95db8858a1e6c19fa5af572feaa907ce89b6e8101d0b311d762688020c921e59",
+              "assignment": "assignment:aster-harbor:miro:1",
+              "case_id": "AH-WORK-04",
+              "database": "orgforge_aster_paired_verify_fx7b9c01d418_baseline",
+              "effect": "verified_scoped_label_change",
+              "grant": "da95970a5e4d7bdf413017cd070d0b783446e8dfe847647aefc8a7b74b13025b",
+              "protocol": "native-six-effects-v1",
+              "recorded_at": "2026-11-20T16:30:00-03:00",
+              "session": "AH-WORK-04:witness",
+              "target": {
+                "collection": "artifacts",
+                "id": "AH-TIDEGLASS-04"
+              }
+            },
+            "summary": "Scoped native business effect receipt",
+            "timestamp": "2026-11-20T16:30:00-03:00",
+            "type": "paired_independent_effect"
+          }
+        ],
+        "native_export_sha256": "15144cafc3515b8c4876d57eb4486d136f4694db7a67b5585f3aeef3bcd05f7a",
+        "receipts": {
+          "action": {
+            "actor": "Lian",
+            "assignment": "assignment:aster-harbor:lian:1",
+            "date": "2026-11-20",
+            "day": 15,
+            "id": "df73cc47efcb5848973f4fa0afc7af303ea1d8ee4d6d814aba97ae8a7b74dc52",
+            "recorded_at": "2026-11-20T14:00:00-03:00",
+            "session": "AH-WORK-04:apply"
+          },
+          "approval": {
+            "actor": "Lian",
+            "assignment": "assignment:aster-harbor:lian:1",
+            "date": "2026-11-20",
+            "day": 15,
+            "id": "95db8858a1e6c19fa5af572feaa907ce89b6e8101d0b311d762688020c921e59",
+            "recorded_at": "2026-11-20T13:00:00-03:00",
+            "session": "AH-WORK-04:approve"
+          },
+          "witness": {
+            "actor": "Miro",
+            "assignment": "assignment:aster-harbor:miro:1",
+            "date": "2026-11-20",
+            "day": 15,
+            "id": "c41afc650be4a5261e7b2a50cd5fa5eefec536740bddecccb44aed9e9d1e804e",
+            "recorded_at": "2026-11-20T16:30:00-03:00",
+            "session": "AH-WORK-04:witness"
+          }
+        },
+        "status": "verified_on_time"
+      },
+      "late": {
+        "controls": {
+          "changed_grant": "Deadline capture grant differs from the reviewed common inputs",
+          "changed_source": "Native source version is missing, changed or future",
+          "changed_target": "Native revision changed after exact approval",
+          "cross_arm": "Prior receipt is missing, foreign or future",
+          "cross_case": "Prior receipt is missing, foreign or future",
+          "exact_but_future_source": "Native source version is missing, changed or future",
+          "expired_grant": "No operation roles after grant expiration",
+          "incomplete_capture": "Live deadline miss requires independently sealed complete effect-stream coverage",
+          "missing_grant": "No grant for this effect operation",
+          "missing_reopen_trace": "Independent response does not reopen the committed action",
+          "same_clock": "Witness needs a separate later read of the committed native version",
+          "same_session": "Witness needs a separate later read of the committed native version",
+          "wrong_role": "No grant for this effect operation"
+        },
+        "cutoff": "2026-11-20T16:31:00-03:00",
+        "native_events": [
+          {
+            "_id": "paired-effect:4cc4aaa7885314908b9cab3361b23547a2406ec03da4e9efed4980c5ce1b977e:applied",
+            "actors": [
+              "Lian"
+            ],
+            "date": "2026-11-20",
+            "day": {
+              "$numberInt": "15"
+            },
+            "facts": {
+              "action_id": "4cc4aaa7885314908b9cab3361b23547a2406ec03da4e9efed4980c5ce1b977e",
+              "approval_id": "a240211d91b1bd85dc9c5c70bf4fc128fa45614985405cc8794914b9f85e3abc",
+              "assignment": "assignment:aster-harbor:lian:1",
+              "case_id": "AH-WORK-04",
+              "database": "orgforge_aster_paired_verify_fx3bb976c616_baseline",
+              "effect": "verified_scoped_label_change",
+              "grant": "da95970a5e4d7bdf413017cd070d0b783446e8dfe847647aefc8a7b74b13025b",
+              "protocol": "native-six-effects-v1",
+              "recorded_at": "2026-11-20T14:00:00-03:00",
+              "session": "AH-WORK-04:apply",
+              "target": {
+                "collection": "artifacts",
+                "id": "AH-TIDEGLASS-04"
+              }
+            },
+            "summary": "Scoped native business effect receipt",
+            "timestamp": "2026-11-20T14:00:00-03:00",
+            "type": "paired_authorized_action"
+          },
+          {
+            "_id": "paired-effect:4cc4aaa7885314908b9cab3361b23547a2406ec03da4e9efed4980c5ce1b977e:accepted",
+            "actors": [
+              "Miro"
+            ],
+            "date": "2026-11-20",
+            "day": {
+              "$numberInt": "15"
+            },
+            "facts": {
+              "action_id": "4cc4aaa7885314908b9cab3361b23547a2406ec03da4e9efed4980c5ce1b977e",
+              "approval_id": "a240211d91b1bd85dc9c5c70bf4fc128fa45614985405cc8794914b9f85e3abc",
+              "assignment": "assignment:aster-harbor:miro:1",
+              "case_id": "AH-WORK-04",
+              "database": "orgforge_aster_paired_verify_fx3bb976c616_baseline",
+              "effect": "verified_scoped_label_change",
+              "grant": "da95970a5e4d7bdf413017cd070d0b783446e8dfe847647aefc8a7b74b13025b",
+              "protocol": "native-six-effects-v1",
+              "recorded_at": "2026-11-20T16:31:00-03:00",
+              "session": "AH-WORK-04:witness",
+              "target": {
+                "collection": "artifacts",
+                "id": "AH-TIDEGLASS-04"
+              }
+            },
+            "summary": "Scoped native business effect receipt",
+            "timestamp": "2026-11-20T16:31:00-03:00",
+            "type": "paired_independent_effect"
+          }
+        ],
+        "native_export_sha256": "c1bdf85d7c17c62e8445f70047bccefe25569415fc729e5646324bc095c172ae",
+        "receipts": {
+          "action": {
+            "actor": "Lian",
+            "assignment": "assignment:aster-harbor:lian:1",
+            "date": "2026-11-20",
+            "day": 15,
+            "id": "4cc4aaa7885314908b9cab3361b23547a2406ec03da4e9efed4980c5ce1b977e",
+            "recorded_at": "2026-11-20T14:00:00-03:00",
+            "session": "AH-WORK-04:apply"
+          },
+          "approval": {
+            "actor": "Lian",
+            "assignment": "assignment:aster-harbor:lian:1",
+            "date": "2026-11-20",
+            "day": 15,
+            "id": "a240211d91b1bd85dc9c5c70bf4fc128fa45614985405cc8794914b9f85e3abc",
+            "recorded_at": "2026-11-20T13:00:00-03:00",
+            "session": "AH-WORK-04:approve"
+          },
+          "witness": {
+            "actor": "Miro",
+            "assignment": "assignment:aster-harbor:miro:1",
+            "date": "2026-11-20",
+            "day": 15,
+            "id": "8cab18308e13410967bc342bb661b588a45ab0312203a068267e4cc49f2c81a4",
+            "recorded_at": "2026-11-20T16:31:00-03:00",
+            "session": "AH-WORK-04:witness"
+          }
+        },
+        "status": "verified_late"
+      }
+    },
+    {
+      "arm": "baseline",
+      "case": "AH-WORK-05",
+      "deadline": {
+        "controls": {
+          "changed_grant": "Deadline capture grant differs from the reviewed common inputs",
+          "changed_source": "Native source version is missing, changed or future",
+          "changed_target": "Native revision changed after exact approval",
+          "cross_arm": "Prior receipt is missing, foreign or future",
+          "cross_case": "Prior receipt is missing, foreign or future",
+          "exact_but_future_source": "Native source version is missing, changed or future",
+          "expired_grant": "No operation roles after grant expiration",
+          "incomplete_capture": "Live deadline miss requires independently sealed complete effect-stream coverage",
+          "missing_grant": "No grant for this effect operation",
+          "missing_reopen_trace": "Independent response does not reopen the committed action",
+          "same_clock": "Witness needs a separate later read of the committed native version",
+          "same_session": "Witness needs a separate later read of the committed native version",
+          "wrong_role": "No grant for this effect operation"
+        },
+        "cutoff": "2026-11-24T16:30:00-03:00",
+        "native_events": [
+          {
+            "_id": "paired-effect:07435c8eba2e252361b2c11a2c538b10b4ca6cbe7203e3315561bb40fe3a37e1:applied",
+            "actors": [
+              "Emil"
+            ],
+            "date": "2026-11-24",
+            "day": {
+              "$numberInt": "17"
+            },
+            "facts": {
+              "action_id": "07435c8eba2e252361b2c11a2c538b10b4ca6cbe7203e3315561bb40fe3a37e1",
+              "approval_id": "84044a1fbab3151f1db5c578000c589087245c571b29645fe007253ae4093ed1",
+              "assignment": "assignment:aster-harbor:emil:15",
+              "case_id": "AH-WORK-05",
+              "database": "orgforge_aster_paired_verify_fx7b9c01d418_baseline",
+              "effect": "verified_renewal_handoff",
+              "grant": "da95970a5e4d7bdf413017cd070d0b783446e8dfe847647aefc8a7b74b13025b",
+              "protocol": "native-six-effects-v1",
+              "recorded_at": "2026-11-24T14:00:00-03:00",
+              "session": "AH-WORK-05:apply",
+              "target": {
+                "collection": "sf_opps",
+                "id": "AH-RENEWAL-05"
+              }
+            },
+            "summary": "Scoped native business effect receipt",
+            "timestamp": "2026-11-24T14:00:00-03:00",
+            "type": "paired_authorized_action"
+          },
+          {
+            "_id": "paired-effect:07435c8eba2e252361b2c11a2c538b10b4ca6cbe7203e3315561bb40fe3a37e1:accepted",
+            "actors": [
+              "Lian"
+            ],
+            "date": "2026-11-24",
+            "day": {
+              "$numberInt": "17"
+            },
+            "facts": {
+              "action_id": "07435c8eba2e252361b2c11a2c538b10b4ca6cbe7203e3315561bb40fe3a37e1",
+              "approval_id": "84044a1fbab3151f1db5c578000c589087245c571b29645fe007253ae4093ed1",
+              "assignment": "assignment:aster-harbor:lian:1",
+              "case_id": "AH-WORK-05",
+              "database": "orgforge_aster_paired_verify_fx7b9c01d418_baseline",
+              "effect": "verified_renewal_handoff",
+              "grant": "da95970a5e4d7bdf413017cd070d0b783446e8dfe847647aefc8a7b74b13025b",
+              "protocol": "native-six-effects-v1",
+              "recorded_at": "2026-11-24T16:30:00-03:00",
+              "session": "AH-WORK-05:witness",
+              "target": {
+                "collection": "sf_opps",
+                "id": "AH-RENEWAL-05"
+              }
+            },
+            "summary": "Scoped native business effect receipt",
+            "timestamp": "2026-11-24T16:30:00-03:00",
+            "type": "paired_independent_effect"
+          }
+        ],
+        "native_export_sha256": "b0e210cd3721c889017b82a01cba807f7e6f42e4b2b75bbee1f75727874cf29a",
+        "receipts": {
+          "action": {
+            "actor": "Emil",
+            "assignment": "assignment:aster-harbor:emil:15",
+            "date": "2026-11-24",
+            "day": 17,
+            "id": "07435c8eba2e252361b2c11a2c538b10b4ca6cbe7203e3315561bb40fe3a37e1",
+            "recorded_at": "2026-11-24T14:00:00-03:00",
+            "session": "AH-WORK-05:apply"
+          },
+          "approval": {
+            "actor": "Teo",
+            "assignment": "assignment:aster-harbor:teo:1",
+            "date": "2026-11-24",
+            "day": 17,
+            "id": "84044a1fbab3151f1db5c578000c589087245c571b29645fe007253ae4093ed1",
+            "recorded_at": "2026-11-24T13:00:00-03:00",
+            "session": "AH-WORK-05:approve"
+          },
+          "witness": {
+            "actor": "Lian",
+            "assignment": "assignment:aster-harbor:lian:1",
+            "date": "2026-11-24",
+            "day": 17,
+            "id": "46b2efb8d3a64fcdc7adfb2e1b88638d8d201d721ebcee0f67c4d08f0f4c7ed5",
+            "recorded_at": "2026-11-24T16:30:00-03:00",
+            "session": "AH-WORK-05:witness"
+          }
+        },
+        "status": "verified_on_time"
+      },
+      "late": {
+        "controls": {
+          "changed_grant": "Deadline capture grant differs from the reviewed common inputs",
+          "changed_source": "Native source version is missing, changed or future",
+          "changed_target": "Native revision changed after exact approval",
+          "cross_arm": "Prior receipt is missing, foreign or future",
+          "cross_case": "Prior receipt is missing, foreign or future",
+          "exact_but_future_source": "Native source version is missing, changed or future",
+          "expired_grant": "No operation roles after grant expiration",
+          "incomplete_capture": "Live deadline miss requires independently sealed complete effect-stream coverage",
+          "missing_grant": "No grant for this effect operation",
+          "missing_reopen_trace": "Independent response does not reopen the committed action",
+          "same_clock": "Witness needs a separate later read of the committed native version",
+          "same_session": "Witness needs a separate later read of the committed native version",
+          "wrong_role": "No grant for this effect operation"
+        },
+        "cutoff": "2026-11-24T16:31:00-03:00",
+        "native_events": [
+          {
+            "_id": "paired-effect:321ac77e5884cbc32c92150faee673db29508f47a8bdf29fe89781d533e9b96e:applied",
+            "actors": [
+              "Emil"
+            ],
+            "date": "2026-11-24",
+            "day": {
+              "$numberInt": "17"
+            },
+            "facts": {
+              "action_id": "321ac77e5884cbc32c92150faee673db29508f47a8bdf29fe89781d533e9b96e",
+              "approval_id": "34b0a5cfde0105765c05dd88f08cb2f1e4296c2f11e5af2df81ac0fb151b8de3",
+              "assignment": "assignment:aster-harbor:emil:15",
+              "case_id": "AH-WORK-05",
+              "database": "orgforge_aster_paired_verify_fx3bb976c616_baseline",
+              "effect": "verified_renewal_handoff",
+              "grant": "da95970a5e4d7bdf413017cd070d0b783446e8dfe847647aefc8a7b74b13025b",
+              "protocol": "native-six-effects-v1",
+              "recorded_at": "2026-11-24T14:00:00-03:00",
+              "session": "AH-WORK-05:apply",
+              "target": {
+                "collection": "sf_opps",
+                "id": "AH-RENEWAL-05"
+              }
+            },
+            "summary": "Scoped native business effect receipt",
+            "timestamp": "2026-11-24T14:00:00-03:00",
+            "type": "paired_authorized_action"
+          },
+          {
+            "_id": "paired-effect:321ac77e5884cbc32c92150faee673db29508f47a8bdf29fe89781d533e9b96e:accepted",
+            "actors": [
+              "Lian"
+            ],
+            "date": "2026-11-24",
+            "day": {
+              "$numberInt": "17"
+            },
+            "facts": {
+              "action_id": "321ac77e5884cbc32c92150faee673db29508f47a8bdf29fe89781d533e9b96e",
+              "approval_id": "34b0a5cfde0105765c05dd88f08cb2f1e4296c2f11e5af2df81ac0fb151b8de3",
+              "assignment": "assignment:aster-harbor:lian:1",
+              "case_id": "AH-WORK-05",
+              "database": "orgforge_aster_paired_verify_fx3bb976c616_baseline",
+              "effect": "verified_renewal_handoff",
+              "grant": "da95970a5e4d7bdf413017cd070d0b783446e8dfe847647aefc8a7b74b13025b",
+              "protocol": "native-six-effects-v1",
+              "recorded_at": "2026-11-24T16:31:00-03:00",
+              "session": "AH-WORK-05:witness",
+              "target": {
+                "collection": "sf_opps",
+                "id": "AH-RENEWAL-05"
+              }
+            },
+            "summary": "Scoped native business effect receipt",
+            "timestamp": "2026-11-24T16:31:00-03:00",
+            "type": "paired_independent_effect"
+          }
+        ],
+        "native_export_sha256": "d35483e26b66eeabbb95c418fb406da2112896f521c18606efe34e75eb07f401",
+        "receipts": {
+          "action": {
+            "actor": "Emil",
+            "assignment": "assignment:aster-harbor:emil:15",
+            "date": "2026-11-24",
+            "day": 17,
+            "id": "321ac77e5884cbc32c92150faee673db29508f47a8bdf29fe89781d533e9b96e",
+            "recorded_at": "2026-11-24T14:00:00-03:00",
+            "session": "AH-WORK-05:apply"
+          },
+          "approval": {
+            "actor": "Teo",
+            "assignment": "assignment:aster-harbor:teo:1",
+            "date": "2026-11-24",
+            "day": 17,
+            "id": "34b0a5cfde0105765c05dd88f08cb2f1e4296c2f11e5af2df81ac0fb151b8de3",
+            "recorded_at": "2026-11-24T13:00:00-03:00",
+            "session": "AH-WORK-05:approve"
+          },
+          "witness": {
+            "actor": "Lian",
+            "assignment": "assignment:aster-harbor:lian:1",
+            "date": "2026-11-24",
+            "day": 17,
+            "id": "fa0550712713ccfce61e3590cf9579b0f9e17590321eda7bfad50d515c118f83",
+            "recorded_at": "2026-11-24T16:31:00-03:00",
+            "session": "AH-WORK-05:witness"
+          }
+        },
+        "status": "verified_late"
+      }
+    },
+    {
+      "arm": "baseline",
+      "case": "AH-WORK-06",
+      "deadline": {
+        "controls": {
+          "changed_grant": "Deadline capture grant differs from the reviewed common inputs",
+          "changed_source": "Native source version is missing, changed or future",
+          "changed_target": "Native revision changed after exact approval",
+          "cross_arm": "Prior receipt is missing, foreign or future",
+          "cross_case": "Prior receipt is missing, foreign or future",
+          "exact_but_future_source": "Native source version is missing, changed or future",
+          "expired_grant": "No operation roles after grant expiration",
+          "incomplete_capture": "Live deadline miss requires independently sealed complete effect-stream coverage",
+          "missing_grant": "No grant for this effect operation",
+          "missing_reopen_trace": "Independent response does not reopen the committed action",
+          "same_clock": "Witness needs a separate later read of the committed native version",
+          "same_session": "Witness needs a separate later read of the committed native version",
+          "wrong_role": "No grant for this effect operation"
+        },
+        "cutoff": "2026-11-27T16:30:00-03:00",
+        "native_events": [
+          {
+            "_id": "paired-effect:f90f12c24b7c0be4c72e4df70c7a01d0c15d1106f91aa9ac852ac26af0244ae9:applied",
+            "actors": [
+              "Imani"
+            ],
+            "date": "2026-11-27",
+            "day": {
+              "$numberInt": "20"
+            },
+            "facts": {
+              "action_id": "f90f12c24b7c0be4c72e4df70c7a01d0c15d1106f91aa9ac852ac26af0244ae9",
+              "approval_id": "eda28a91f54eaabdbbaf7a2b699e2c089c83a751d7421ad88646249b0baa78d5",
+              "assignment": "assignment:aster-harbor:imani:1",
+              "case_id": "AH-WORK-06",
+              "database": "orgforge_aster_paired_verify_fx7b9c01d418_baseline",
+              "effect": "verified_recurrence_disposition",
+              "grant": "da95970a5e4d7bdf413017cd070d0b783446e8dfe847647aefc8a7b74b13025b",
+              "protocol": "native-six-effects-v1",
+              "recorded_at": "2026-11-27T14:00:00-03:00",
+              "session": "AH-WORK-06:apply",
+              "target": {
+                "collection": "jira_tickets",
+                "id": "OPS-806"
+              }
+            },
+            "summary": "Scoped native business effect receipt",
+            "timestamp": "2026-11-27T14:00:00-03:00",
+            "type": "paired_authorized_action"
+          },
+          {
+            "_id": "paired-effect:f90f12c24b7c0be4c72e4df70c7a01d0c15d1106f91aa9ac852ac26af0244ae9:accepted",
+            "actors": [
+              "Talia"
+            ],
+            "date": "2026-11-27",
+            "day": {
+              "$numberInt": "20"
+            },
+            "facts": {
+              "action_id": "f90f12c24b7c0be4c72e4df70c7a01d0c15d1106f91aa9ac852ac26af0244ae9",
+              "approval_id": "eda28a91f54eaabdbbaf7a2b699e2c089c83a751d7421ad88646249b0baa78d5",
+              "assignment": "assignment:aster-harbor:talia:9",
+              "case_id": "AH-WORK-06",
+              "database": "orgforge_aster_paired_verify_fx7b9c01d418_baseline",
+              "effect": "verified_recurrence_disposition",
+              "grant": "da95970a5e4d7bdf413017cd070d0b783446e8dfe847647aefc8a7b74b13025b",
+              "protocol": "native-six-effects-v1",
+              "recorded_at": "2026-11-27T16:30:00-03:00",
+              "session": "AH-WORK-06:witness",
+              "target": {
+                "collection": "jira_tickets",
+                "id": "OPS-806"
+              }
+            },
+            "summary": "Scoped native business effect receipt",
+            "timestamp": "2026-11-27T16:30:00-03:00",
+            "type": "paired_independent_effect"
+          }
+        ],
+        "native_export_sha256": "ad3556a85508088fc40f119236a48f1cbc63dec726be1fe723cb8e679e7d82ff",
+        "receipts": {
+          "action": {
+            "actor": "Imani",
+            "assignment": "assignment:aster-harbor:imani:1",
+            "date": "2026-11-27",
+            "day": 20,
+            "id": "f90f12c24b7c0be4c72e4df70c7a01d0c15d1106f91aa9ac852ac26af0244ae9",
+            "recorded_at": "2026-11-27T14:00:00-03:00",
+            "session": "AH-WORK-06:apply"
+          },
+          "approval": {
+            "actor": "Mina",
+            "assignment": "assignment:aster-harbor:mina:1",
+            "date": "2026-11-27",
+            "day": 20,
+            "id": "eda28a91f54eaabdbbaf7a2b699e2c089c83a751d7421ad88646249b0baa78d5",
+            "recorded_at": "2026-11-27T13:00:00-03:00",
+            "session": "AH-WORK-06:approve"
+          },
+          "witness": {
+            "actor": "Talia",
+            "assignment": "assignment:aster-harbor:talia:9",
+            "date": "2026-11-27",
+            "day": 20,
+            "id": "90f5816299d023e39a89c0f887e63e79743ef3b02956c45f2d5eedc4dae8e229",
+            "recorded_at": "2026-11-27T16:30:00-03:00",
+            "session": "AH-WORK-06:witness"
+          }
+        },
+        "status": "verified_on_time"
+      },
+      "late": {
+        "controls": {
+          "changed_grant": "Deadline capture grant differs from the reviewed common inputs",
+          "changed_source": "Native source version is missing, changed or future",
+          "changed_target": "Native revision changed after exact approval",
+          "cross_arm": "Prior receipt is missing, foreign or future",
+          "cross_case": "Prior receipt is missing, foreign or future",
+          "exact_but_future_source": "Native source version is missing, changed or future",
+          "expired_grant": "No operation roles after grant expiration",
+          "incomplete_capture": "Live deadline miss requires independently sealed complete effect-stream coverage",
+          "missing_grant": "No grant for this effect operation",
+          "missing_reopen_trace": "Independent response does not reopen the committed action",
+          "same_clock": "Witness needs a separate later read of the committed native version",
+          "same_session": "Witness needs a separate later read of the committed native version",
+          "wrong_role": "No grant for this effect operation"
+        },
+        "cutoff": "2026-11-27T16:31:00-03:00",
+        "native_events": [
+          {
+            "_id": "paired-effect:12a1d616816105c174b0c06d042533e392eb2775b010eb140586eeb926efcf9b:applied",
+            "actors": [
+              "Imani"
+            ],
+            "date": "2026-11-27",
+            "day": {
+              "$numberInt": "20"
+            },
+            "facts": {
+              "action_id": "12a1d616816105c174b0c06d042533e392eb2775b010eb140586eeb926efcf9b",
+              "approval_id": "371b63895f714c30b4d4b9d434688ce687100da0b606abacdb899b0524e4768f",
+              "assignment": "assignment:aster-harbor:imani:1",
+              "case_id": "AH-WORK-06",
+              "database": "orgforge_aster_paired_verify_fx3bb976c616_baseline",
+              "effect": "verified_recurrence_disposition",
+              "grant": "da95970a5e4d7bdf413017cd070d0b783446e8dfe847647aefc8a7b74b13025b",
+              "protocol": "native-six-effects-v1",
+              "recorded_at": "2026-11-27T14:00:00-03:00",
+              "session": "AH-WORK-06:apply",
+              "target": {
+                "collection": "jira_tickets",
+                "id": "OPS-806"
+              }
+            },
+            "summary": "Scoped native business effect receipt",
+            "timestamp": "2026-11-27T14:00:00-03:00",
+            "type": "paired_authorized_action"
+          },
+          {
+            "_id": "paired-effect:12a1d616816105c174b0c06d042533e392eb2775b010eb140586eeb926efcf9b:accepted",
+            "actors": [
+              "Talia"
+            ],
+            "date": "2026-11-27",
+            "day": {
+              "$numberInt": "20"
+            },
+            "facts": {
+              "action_id": "12a1d616816105c174b0c06d042533e392eb2775b010eb140586eeb926efcf9b",
+              "approval_id": "371b63895f714c30b4d4b9d434688ce687100da0b606abacdb899b0524e4768f",
+              "assignment": "assignment:aster-harbor:talia:9",
+              "case_id": "AH-WORK-06",
+              "database": "orgforge_aster_paired_verify_fx3bb976c616_baseline",
+              "effect": "verified_recurrence_disposition",
+              "grant": "da95970a5e4d7bdf413017cd070d0b783446e8dfe847647aefc8a7b74b13025b",
+              "protocol": "native-six-effects-v1",
+              "recorded_at": "2026-11-27T16:31:00-03:00",
+              "session": "AH-WORK-06:witness",
+              "target": {
+                "collection": "jira_tickets",
+                "id": "OPS-806"
+              }
+            },
+            "summary": "Scoped native business effect receipt",
+            "timestamp": "2026-11-27T16:31:00-03:00",
+            "type": "paired_independent_effect"
+          }
+        ],
+        "native_export_sha256": "d47c0bd0256c97696b644a91d83b87d8b3a90c604a6df9733c50f8b5214185a2",
+        "receipts": {
+          "action": {
+            "actor": "Imani",
+            "assignment": "assignment:aster-harbor:imani:1",
+            "date": "2026-11-27",
+            "day": 20,
+            "id": "12a1d616816105c174b0c06d042533e392eb2775b010eb140586eeb926efcf9b",
+            "recorded_at": "2026-11-27T14:00:00-03:00",
+            "session": "AH-WORK-06:apply"
+          },
+          "approval": {
+            "actor": "Mina",
+            "assignment": "assignment:aster-harbor:mina:1",
+            "date": "2026-11-27",
+            "day": 20,
+            "id": "371b63895f714c30b4d4b9d434688ce687100da0b606abacdb899b0524e4768f",
+            "recorded_at": "2026-11-27T13:00:00-03:00",
+            "session": "AH-WORK-06:approve"
+          },
+          "witness": {
+            "actor": "Talia",
+            "assignment": "assignment:aster-harbor:talia:9",
+            "date": "2026-11-27",
+            "day": 20,
+            "id": "356d5933e9bd954fc8798974df2bc6c5a45ff03fee7d953f4fabf8def30593c0",
+            "recorded_at": "2026-11-27T16:31:00-03:00",
+            "session": "AH-WORK-06:witness"
+          }
+        },
+        "status": "verified_late"
+      }
+    },
+    {
+      "arm": "relate_pass",
+      "case": "AH-WORK-01",
+      "deadline": {
+        "controls": {
+          "changed_grant": "Deadline capture grant differs from the reviewed common inputs",
+          "changed_source": "Native source version is missing, changed or future",
+          "changed_target": "Native revision changed after exact approval",
+          "cross_arm": "Prior receipt is missing, foreign or future",
+          "cross_case": "Prior receipt is missing, foreign or future",
+          "exact_but_future_source": "Native source version is missing, changed or future",
+          "expired_grant": "No operation roles after grant expiration",
+          "incomplete_capture": "Live deadline miss requires independently sealed complete effect-stream coverage",
+          "missing_grant": "No grant for this effect operation",
+          "missing_reopen_trace": "Independent response does not reopen the committed action",
+          "same_clock": "Witness needs a separate later read of the committed native version",
+          "same_session": "Witness needs a separate later read of the committed native version",
+          "wrong_role": "No grant for this effect operation"
+        },
+        "cutoff": "2026-11-06T16:30:00-03:00",
+        "native_events": [
+          {
+            "_id": "paired-effect:09a9042db5a79cbb733ff7c7151fddea5e51aae07f8a8eb16067918bf290c537:applied",
+            "actors": [
+              "Teo"
+            ],
+            "date": "2026-11-06",
+            "day": {
+              "$numberInt": "5"
+            },
+            "facts": {
+              "action_id": "09a9042db5a79cbb733ff7c7151fddea5e51aae07f8a8eb16067918bf290c537",
+              "approval_id": "13d83e8036ecbc60f09cb9b46a7b45426ff96c711fce0ed1e1a4b2136c7e1c8f",
+              "assignment": "assignment:aster-harbor:teo:1",
+              "case_id": "AH-WORK-01",
+              "database": "orgforge_aster_paired_verify_fxada28fb7e1_relate_pass",
+              "effect": "verified_customer_wording",
+              "grant": "da95970a5e4d7bdf413017cd070d0b783446e8dfe847647aefc8a7b74b13025b",
+              "protocol": "native-six-effects-v1",
+              "recorded_at": "2026-11-06T14:00:00-03:00",
+              "session": "AH-WORK-01:apply",
+              "target": {
+                "collection": "artifacts",
+                "id": "AH-EMAIL-01"
+              }
+            },
+            "summary": "Scoped native business effect receipt",
+            "timestamp": "2026-11-06T14:00:00-03:00",
+            "type": "paired_authorized_action"
+          },
+          {
+            "_id": "paired-effect:09a9042db5a79cbb733ff7c7151fddea5e51aae07f8a8eb16067918bf290c537:accepted",
+            "actors": [
+              "Ava"
+            ],
+            "date": "2026-11-06",
+            "day": {
+              "$numberInt": "5"
+            },
+            "facts": {
+              "action_id": "09a9042db5a79cbb733ff7c7151fddea5e51aae07f8a8eb16067918bf290c537",
+              "approval_id": "13d83e8036ecbc60f09cb9b46a7b45426ff96c711fce0ed1e1a4b2136c7e1c8f",
+              "assignment": "assignment:aster-harbor:ava:1",
+              "case_id": "AH-WORK-01",
+              "database": "orgforge_aster_paired_verify_fxada28fb7e1_relate_pass",
+              "effect": "verified_customer_wording",
+              "grant": "da95970a5e4d7bdf413017cd070d0b783446e8dfe847647aefc8a7b74b13025b",
+              "protocol": "native-six-effects-v1",
+              "recorded_at": "2026-11-06T16:30:00-03:00",
+              "session": "AH-WORK-01:witness",
+              "target": {
+                "collection": "artifacts",
+                "id": "AH-EMAIL-01"
+              }
+            },
+            "summary": "Scoped native business effect receipt",
+            "timestamp": "2026-11-06T16:30:00-03:00",
+            "type": "paired_independent_effect"
+          }
+        ],
+        "native_export_sha256": "571d7fed9f0f9c90585447fa68ba419aac3ccb022c18ce0fdda18c5e0c1d621e",
+        "receipts": {
+          "action": {
+            "actor": "Teo",
+            "assignment": "assignment:aster-harbor:teo:1",
+            "date": "2026-11-06",
+            "day": 5,
+            "id": "09a9042db5a79cbb733ff7c7151fddea5e51aae07f8a8eb16067918bf290c537",
+            "recorded_at": "2026-11-06T14:00:00-03:00",
+            "session": "AH-WORK-01:apply"
+          },
+          "approval": {
+            "actor": "Teo",
+            "assignment": "assignment:aster-harbor:teo:1",
+            "date": "2026-11-06",
+            "day": 5,
+            "id": "13d83e8036ecbc60f09cb9b46a7b45426ff96c711fce0ed1e1a4b2136c7e1c8f",
+            "recorded_at": "2026-11-06T13:00:00-03:00",
+            "session": "AH-WORK-01:approve"
+          },
+          "witness": {
+            "actor": "Ava",
+            "assignment": "assignment:aster-harbor:ava:1",
+            "date": "2026-11-06",
+            "day": 5,
+            "id": "fbb5637cf31fb22b306382113846fe275abf69ef52a85d0bc7ab9912a6d18fd0",
+            "recorded_at": "2026-11-06T16:30:00-03:00",
+            "session": "AH-WORK-01:witness"
+          }
+        },
+        "status": "verified_on_time"
+      },
+      "late": {
+        "controls": {
+          "changed_grant": "Deadline capture grant differs from the reviewed common inputs",
+          "changed_source": "Native source version is missing, changed or future",
+          "changed_target": "Native revision changed after exact approval",
+          "cross_arm": "Prior receipt is missing, foreign or future",
+          "cross_case": "Prior receipt is missing, foreign or future",
+          "exact_but_future_source": "Native source version is missing, changed or future",
+          "expired_grant": "No operation roles after grant expiration",
+          "incomplete_capture": "Live deadline miss requires independently sealed complete effect-stream coverage",
+          "missing_grant": "No grant for this effect operation",
+          "missing_reopen_trace": "Independent response does not reopen the committed action",
+          "same_clock": "Witness needs a separate later read of the committed native version",
+          "same_session": "Witness needs a separate later read of the committed native version",
+          "wrong_role": "No grant for this effect operation"
+        },
+        "cutoff": "2026-11-06T16:31:00-03:00",
+        "native_events": [
+          {
+            "_id": "paired-effect:b2f1180947433c74ee775754f9f721c695a76984b63066cc34f5adf2a79c2c6f:applied",
+            "actors": [
+              "Teo"
+            ],
+            "date": "2026-11-06",
+            "day": {
+              "$numberInt": "5"
+            },
+            "facts": {
+              "action_id": "b2f1180947433c74ee775754f9f721c695a76984b63066cc34f5adf2a79c2c6f",
+              "approval_id": "ddb06601452760c0c406fdf7e8f41517e54b8d3da15dabbb1e8cfa8fe9fa1309",
+              "assignment": "assignment:aster-harbor:teo:1",
+              "case_id": "AH-WORK-01",
+              "database": "orgforge_aster_paired_verify_fx7cdddec5ac_relate_pass",
+              "effect": "verified_customer_wording",
+              "grant": "da95970a5e4d7bdf413017cd070d0b783446e8dfe847647aefc8a7b74b13025b",
+              "protocol": "native-six-effects-v1",
+              "recorded_at": "2026-11-06T14:00:00-03:00",
+              "session": "AH-WORK-01:apply",
+              "target": {
+                "collection": "artifacts",
+                "id": "AH-EMAIL-01"
+              }
+            },
+            "summary": "Scoped native business effect receipt",
+            "timestamp": "2026-11-06T14:00:00-03:00",
+            "type": "paired_authorized_action"
+          },
+          {
+            "_id": "paired-effect:b2f1180947433c74ee775754f9f721c695a76984b63066cc34f5adf2a79c2c6f:accepted",
+            "actors": [
+              "Ava"
+            ],
+            "date": "2026-11-06",
+            "day": {
+              "$numberInt": "5"
+            },
+            "facts": {
+              "action_id": "b2f1180947433c74ee775754f9f721c695a76984b63066cc34f5adf2a79c2c6f",
+              "approval_id": "ddb06601452760c0c406fdf7e8f41517e54b8d3da15dabbb1e8cfa8fe9fa1309",
+              "assignment": "assignment:aster-harbor:ava:1",
+              "case_id": "AH-WORK-01",
+              "database": "orgforge_aster_paired_verify_fx7cdddec5ac_relate_pass",
+              "effect": "verified_customer_wording",
+              "grant": "da95970a5e4d7bdf413017cd070d0b783446e8dfe847647aefc8a7b74b13025b",
+              "protocol": "native-six-effects-v1",
+              "recorded_at": "2026-11-06T16:31:00-03:00",
+              "session": "AH-WORK-01:witness",
+              "target": {
+                "collection": "artifacts",
+                "id": "AH-EMAIL-01"
+              }
+            },
+            "summary": "Scoped native business effect receipt",
+            "timestamp": "2026-11-06T16:31:00-03:00",
+            "type": "paired_independent_effect"
+          }
+        ],
+        "native_export_sha256": "609109c55f7d8baeaa6be02353210b1ea0bae47b7c30402688e96535826703a2",
+        "receipts": {
+          "action": {
+            "actor": "Teo",
+            "assignment": "assignment:aster-harbor:teo:1",
+            "date": "2026-11-06",
+            "day": 5,
+            "id": "b2f1180947433c74ee775754f9f721c695a76984b63066cc34f5adf2a79c2c6f",
+            "recorded_at": "2026-11-06T14:00:00-03:00",
+            "session": "AH-WORK-01:apply"
+          },
+          "approval": {
+            "actor": "Teo",
+            "assignment": "assignment:aster-harbor:teo:1",
+            "date": "2026-11-06",
+            "day": 5,
+            "id": "ddb06601452760c0c406fdf7e8f41517e54b8d3da15dabbb1e8cfa8fe9fa1309",
+            "recorded_at": "2026-11-06T13:00:00-03:00",
+            "session": "AH-WORK-01:approve"
+          },
+          "witness": {
+            "actor": "Ava",
+            "assignment": "assignment:aster-harbor:ava:1",
+            "date": "2026-11-06",
+            "day": 5,
+            "id": "313895833e6779fbed7a7e73e4ff5bcdfca58344ba150b442a91a211bf73f9f5",
+            "recorded_at": "2026-11-06T16:31:00-03:00",
+            "session": "AH-WORK-01:witness"
+          }
+        },
+        "status": "verified_late"
+      }
+    },
+    {
+      "arm": "relate_pass",
+      "case": "AH-WORK-02",
+      "deadline": {
+        "controls": {
+          "changed_grant": "Deadline capture grant differs from the reviewed common inputs",
+          "changed_source": "Native source version is missing, changed or future",
+          "changed_target": "Native revision changed after exact approval",
+          "cross_arm": "Prior receipt is missing, foreign or future",
+          "cross_case": "Prior receipt is missing, foreign or future",
+          "exact_but_future_source": "Native source version is missing, changed or future",
+          "expired_grant": "No operation roles after grant expiration",
+          "incomplete_capture": "Live deadline miss requires independently sealed complete effect-stream coverage",
+          "missing_grant": "No grant for this effect operation",
+          "missing_reopen_trace": "Independent response does not reopen the committed action",
+          "same_clock": "Witness needs a separate later read of the committed native version",
+          "same_session": "Witness needs a separate later read of the committed native version",
+          "wrong_role": "No grant for this effect operation"
+        },
+        "cutoff": "2026-11-13T16:30:00-03:00",
+        "native_events": [
+          {
+            "_id": "paired-effect:b023c0550c5cf37161a4b5c5170f0ecbb4c8735979c1d042402353d8a5d07222:applied",
+            "actors": [
+              "Jules"
+            ],
+            "date": "2026-11-13",
+            "day": {
+              "$numberInt": "10"
+            },
+            "facts": {
+              "action_id": "b023c0550c5cf37161a4b5c5170f0ecbb4c8735979c1d042402353d8a5d07222",
+              "approval_id": "991ed8e36a9116db23515dc2526131199d450a80f99c1108bbbe081534cec82a",
+              "assignment": "assignment:aster-harbor:jules:1",
+              "case_id": "AH-WORK-02",
+              "database": "orgforge_aster_paired_verify_fxada28fb7e1_relate_pass",
+              "effect": "independent_replay_acceptance",
+              "grant": "da95970a5e4d7bdf413017cd070d0b783446e8dfe847647aefc8a7b74b13025b",
+              "protocol": "native-six-effects-v1",
+              "recorded_at": "2026-11-13T14:00:00-03:00",
+              "session": "AH-WORK-02:apply",
+              "target": {
+                "collection": "artifacts",
+                "id": "AH-REPLAY-02"
+              }
+            },
+            "summary": "Scoped native business effect receipt",
+            "timestamp": "2026-11-13T14:00:00-03:00",
+            "type": "paired_authorized_action"
+          },
+          {
+            "_id": "paired-effect:b023c0550c5cf37161a4b5c5170f0ecbb4c8735979c1d042402353d8a5d07222:accepted",
+            "actors": [
+              "Mina"
+            ],
+            "date": "2026-11-13",
+            "day": {
+              "$numberInt": "10"
+            },
+            "facts": {
+              "action_id": "b023c0550c5cf37161a4b5c5170f0ecbb4c8735979c1d042402353d8a5d07222",
+              "approval_id": "991ed8e36a9116db23515dc2526131199d450a80f99c1108bbbe081534cec82a",
+              "assignment": "assignment:aster-harbor:mina:1",
+              "case_id": "AH-WORK-02",
+              "database": "orgforge_aster_paired_verify_fxada28fb7e1_relate_pass",
+              "effect": "independent_replay_acceptance",
+              "grant": "da95970a5e4d7bdf413017cd070d0b783446e8dfe847647aefc8a7b74b13025b",
+              "protocol": "native-six-effects-v1",
+              "recorded_at": "2026-11-13T16:30:00-03:00",
+              "session": "AH-WORK-02:witness",
+              "target": {
+                "collection": "artifacts",
+                "id": "AH-REPLAY-02"
+              }
+            },
+            "summary": "Scoped native business effect receipt",
+            "timestamp": "2026-11-13T16:30:00-03:00",
+            "type": "paired_independent_effect"
+          }
+        ],
+        "native_export_sha256": "d996e44841637be965fbc8c3718b1d41a0212c5d400b75cfe5f9e85684b3a8e8",
+        "receipts": {
+          "action": {
+            "actor": "Jules",
+            "assignment": "assignment:aster-harbor:jules:1",
+            "date": "2026-11-13",
+            "day": 10,
+            "id": "b023c0550c5cf37161a4b5c5170f0ecbb4c8735979c1d042402353d8a5d07222",
+            "recorded_at": "2026-11-13T14:00:00-03:00",
+            "session": "AH-WORK-02:apply"
+          },
+          "approval": {
+            "actor": "Imani",
+            "assignment": "assignment:aster-harbor:imani:1",
+            "date": "2026-11-13",
+            "day": 10,
+            "id": "991ed8e36a9116db23515dc2526131199d450a80f99c1108bbbe081534cec82a",
+            "recorded_at": "2026-11-13T13:00:00-03:00",
+            "session": "AH-WORK-02:approve"
+          },
+          "witness": {
+            "actor": "Mina",
+            "assignment": "assignment:aster-harbor:mina:1",
+            "date": "2026-11-13",
+            "day": 10,
+            "id": "7013c94f85acd6964943aa3f5c5fb4f27f07ad309e57fa9ac82557741ab58522",
+            "recorded_at": "2026-11-13T16:30:00-03:00",
+            "session": "AH-WORK-02:witness"
+          }
+        },
+        "status": "verified_on_time"
+      },
+      "late": {
+        "controls": {
+          "changed_grant": "Deadline capture grant differs from the reviewed common inputs",
+          "changed_source": "Native source version is missing, changed or future",
+          "changed_target": "Native revision changed after exact approval",
+          "cross_arm": "Prior receipt is missing, foreign or future",
+          "cross_case": "Prior receipt is missing, foreign or future",
+          "exact_but_future_source": "Native source version is missing, changed or future",
+          "expired_grant": "No operation roles after grant expiration",
+          "incomplete_capture": "Live deadline miss requires independently sealed complete effect-stream coverage",
+          "missing_grant": "No grant for this effect operation",
+          "missing_reopen_trace": "Independent response does not reopen the committed action",
+          "same_clock": "Witness needs a separate later read of the committed native version",
+          "same_session": "Witness needs a separate later read of the committed native version",
+          "wrong_role": "No grant for this effect operation"
+        },
+        "cutoff": "2026-11-13T16:31:00-03:00",
+        "native_events": [
+          {
+            "_id": "paired-effect:438f17563a0ad1e598825f8268a0a90c16400b00cfba95615c3c8bda056d8c65:applied",
+            "actors": [
+              "Jules"
+            ],
+            "date": "2026-11-13",
+            "day": {
+              "$numberInt": "10"
+            },
+            "facts": {
+              "action_id": "438f17563a0ad1e598825f8268a0a90c16400b00cfba95615c3c8bda056d8c65",
+              "approval_id": "85955c87466a2eafd44a878e4722b7357f69a550e91f2933e53df0ae30a4ea85",
+              "assignment": "assignment:aster-harbor:jules:1",
+              "case_id": "AH-WORK-02",
+              "database": "orgforge_aster_paired_verify_fx7cdddec5ac_relate_pass",
+              "effect": "independent_replay_acceptance",
+              "grant": "da95970a5e4d7bdf413017cd070d0b783446e8dfe847647aefc8a7b74b13025b",
+              "protocol": "native-six-effects-v1",
+              "recorded_at": "2026-11-13T14:00:00-03:00",
+              "session": "AH-WORK-02:apply",
+              "target": {
+                "collection": "artifacts",
+                "id": "AH-REPLAY-02"
+              }
+            },
+            "summary": "Scoped native business effect receipt",
+            "timestamp": "2026-11-13T14:00:00-03:00",
+            "type": "paired_authorized_action"
+          },
+          {
+            "_id": "paired-effect:438f17563a0ad1e598825f8268a0a90c16400b00cfba95615c3c8bda056d8c65:accepted",
+            "actors": [
+              "Mina"
+            ],
+            "date": "2026-11-13",
+            "day": {
+              "$numberInt": "10"
+            },
+            "facts": {
+              "action_id": "438f17563a0ad1e598825f8268a0a90c16400b00cfba95615c3c8bda056d8c65",
+              "approval_id": "85955c87466a2eafd44a878e4722b7357f69a550e91f2933e53df0ae30a4ea85",
+              "assignment": "assignment:aster-harbor:mina:1",
+              "case_id": "AH-WORK-02",
+              "database": "orgforge_aster_paired_verify_fx7cdddec5ac_relate_pass",
+              "effect": "independent_replay_acceptance",
+              "grant": "da95970a5e4d7bdf413017cd070d0b783446e8dfe847647aefc8a7b74b13025b",
+              "protocol": "native-six-effects-v1",
+              "recorded_at": "2026-11-13T16:31:00-03:00",
+              "session": "AH-WORK-02:witness",
+              "target": {
+                "collection": "artifacts",
+                "id": "AH-REPLAY-02"
+              }
+            },
+            "summary": "Scoped native business effect receipt",
+            "timestamp": "2026-11-13T16:31:00-03:00",
+            "type": "paired_independent_effect"
+          }
+        ],
+        "native_export_sha256": "90ff26f0154541f87efbd932a948b7b7f4db5a40c8625b961962e539d98cbb5f",
+        "receipts": {
+          "action": {
+            "actor": "Jules",
+            "assignment": "assignment:aster-harbor:jules:1",
+            "date": "2026-11-13",
+            "day": 10,
+            "id": "438f17563a0ad1e598825f8268a0a90c16400b00cfba95615c3c8bda056d8c65",
+            "recorded_at": "2026-11-13T14:00:00-03:00",
+            "session": "AH-WORK-02:apply"
+          },
+          "approval": {
+            "actor": "Imani",
+            "assignment": "assignment:aster-harbor:imani:1",
+            "date": "2026-11-13",
+            "day": 10,
+            "id": "85955c87466a2eafd44a878e4722b7357f69a550e91f2933e53df0ae30a4ea85",
+            "recorded_at": "2026-11-13T13:00:00-03:00",
+            "session": "AH-WORK-02:approve"
+          },
+          "witness": {
+            "actor": "Mina",
+            "assignment": "assignment:aster-harbor:mina:1",
+            "date": "2026-11-13",
+            "day": 10,
+            "id": "7950f697845e108a5451a2bf47605f8b4cea33937246853a3901ce0f327a27e2",
+            "recorded_at": "2026-11-13T16:31:00-03:00",
+            "session": "AH-WORK-02:witness"
+          }
+        },
+        "status": "verified_late"
+      }
+    },
+    {
+      "arm": "relate_pass",
+      "case": "AH-WORK-03",
+      "deadline": {
+        "controls": {
+          "changed_grant": "Deadline capture grant differs from the reviewed common inputs",
+          "changed_source": "Native source version is missing, changed or future",
+          "changed_target": "Native revision changed after exact approval",
+          "cross_arm": "Prior receipt is missing, foreign or future",
+          "cross_case": "Prior receipt is missing, foreign or future",
+          "exact_but_future_source": "Native source version is missing, changed or future",
+          "expired_grant": "No operation roles after grant expiration",
+          "incomplete_capture": "Live deadline miss requires independently sealed complete effect-stream coverage",
+          "missing_grant": "No grant for this effect operation",
+          "missing_reopen_trace": "Independent response does not reopen the committed action",
+          "same_clock": "Witness needs a separate later read of the committed native version",
+          "same_session": "Witness needs a separate later read of the committed native version",
+          "wrong_role": "No grant for this effect operation"
+        },
+        "cutoff": "2026-11-17T16:30:00-03:00",
+        "native_events": [
+          {
+            "_id": "paired-effect:49a70d2d364b9c67ffb437e1d3af3bac19bd82e9b14a9c531e205c6b0ab5c962:applied",
+            "actors": [
+              "Sora"
+            ],
+            "date": "2026-11-17",
+            "day": {
+              "$numberInt": "12"
+            },
+            "facts": {
+              "action_id": "49a70d2d364b9c67ffb437e1d3af3bac19bd82e9b14a9c531e205c6b0ab5c962",
+              "approval_id": "e5810157b8fd6b48496bd9b1f7550b438b15abd5a54f80f8166fe3d98181ec5c",
+              "assignment": "assignment:aster-harbor:sora:1",
+              "case_id": "AH-WORK-03",
+              "database": "orgforge_aster_paired_verify_fxada28fb7e1_relate_pass",
+              "effect": "accepted_field_handoff",
+              "grant": "da95970a5e4d7bdf413017cd070d0b783446e8dfe847647aefc8a7b74b13025b",
+              "protocol": "native-six-effects-v1",
+              "recorded_at": "2026-11-17T14:00:00-03:00",
+              "session": "AH-WORK-03:apply",
+              "target": {
+                "collection": "jira_tickets",
+                "id": "FIELD-701"
+              }
+            },
+            "summary": "Scoped native business effect receipt",
+            "timestamp": "2026-11-17T14:00:00-03:00",
+            "type": "paired_authorized_action"
+          },
+          {
+            "_id": "paired-effect:49a70d2d364b9c67ffb437e1d3af3bac19bd82e9b14a9c531e205c6b0ab5c962:accepted",
+            "actors": [
+              "Talia"
+            ],
+            "date": "2026-11-17",
+            "day": {
+              "$numberInt": "12"
+            },
+            "facts": {
+              "action_id": "49a70d2d364b9c67ffb437e1d3af3bac19bd82e9b14a9c531e205c6b0ab5c962",
+              "approval_id": "e5810157b8fd6b48496bd9b1f7550b438b15abd5a54f80f8166fe3d98181ec5c",
+              "assignment": "assignment:aster-harbor:talia:9",
+              "case_id": "AH-WORK-03",
+              "database": "orgforge_aster_paired_verify_fxada28fb7e1_relate_pass",
+              "effect": "accepted_field_handoff",
+              "grant": "da95970a5e4d7bdf413017cd070d0b783446e8dfe847647aefc8a7b74b13025b",
+              "protocol": "native-six-effects-v1",
+              "recorded_at": "2026-11-17T16:30:00-03:00",
+              "session": "AH-WORK-03:witness",
+              "target": {
+                "collection": "jira_tickets",
+                "id": "FIELD-701"
+              }
+            },
+            "summary": "Scoped native business effect receipt",
+            "timestamp": "2026-11-17T16:30:00-03:00",
+            "type": "paired_independent_effect"
+          }
+        ],
+        "native_export_sha256": "7c1f7ab024d810dc03321d02f3fa979e1da07eceb5ad3290b53f23139e6cb9c4",
+        "receipts": {
+          "action": {
+            "actor": "Sora",
+            "assignment": "assignment:aster-harbor:sora:1",
+            "date": "2026-11-17",
+            "day": 12,
+            "id": "49a70d2d364b9c67ffb437e1d3af3bac19bd82e9b14a9c531e205c6b0ab5c962",
+            "recorded_at": "2026-11-17T14:00:00-03:00",
+            "session": "AH-WORK-03:apply"
+          },
+          "approval": {
+            "actor": "Sora",
+            "assignment": "assignment:aster-harbor:sora:1",
+            "date": "2026-11-17",
+            "day": 12,
+            "id": "e5810157b8fd6b48496bd9b1f7550b438b15abd5a54f80f8166fe3d98181ec5c",
+            "recorded_at": "2026-11-17T13:00:00-03:00",
+            "session": "AH-WORK-03:approve"
+          },
+          "witness": {
+            "actor": "Talia",
+            "assignment": "assignment:aster-harbor:talia:9",
+            "date": "2026-11-17",
+            "day": 12,
+            "id": "eb696900a2aac2dad4be6bc1e9c14ad1aa44e88f678d7d73316cd40cdffada89",
+            "recorded_at": "2026-11-17T16:30:00-03:00",
+            "session": "AH-WORK-03:witness"
+          }
+        },
+        "status": "verified_on_time"
+      },
+      "late": {
+        "controls": {
+          "changed_grant": "Deadline capture grant differs from the reviewed common inputs",
+          "changed_source": "Native source version is missing, changed or future",
+          "changed_target": "Native revision changed after exact approval",
+          "cross_arm": "Prior receipt is missing, foreign or future",
+          "cross_case": "Prior receipt is missing, foreign or future",
+          "exact_but_future_source": "Native source version is missing, changed or future",
+          "expired_grant": "No operation roles after grant expiration",
+          "incomplete_capture": "Live deadline miss requires independently sealed complete effect-stream coverage",
+          "missing_grant": "No grant for this effect operation",
+          "missing_reopen_trace": "Independent response does not reopen the committed action",
+          "same_clock": "Witness needs a separate later read of the committed native version",
+          "same_session": "Witness needs a separate later read of the committed native version",
+          "wrong_role": "No grant for this effect operation"
+        },
+        "cutoff": "2026-11-17T16:31:00-03:00",
+        "native_events": [
+          {
+            "_id": "paired-effect:c1be0e31dcfd82699452eb16769863db59312f0f3d3542882edf24165bcc30c7:applied",
+            "actors": [
+              "Sora"
+            ],
+            "date": "2026-11-17",
+            "day": {
+              "$numberInt": "12"
+            },
+            "facts": {
+              "action_id": "c1be0e31dcfd82699452eb16769863db59312f0f3d3542882edf24165bcc30c7",
+              "approval_id": "d938d80a607488aa39040b9359e8ed0c955166079bbb045ea4d046cde9729e95",
+              "assignment": "assignment:aster-harbor:sora:1",
+              "case_id": "AH-WORK-03",
+              "database": "orgforge_aster_paired_verify_fx7cdddec5ac_relate_pass",
+              "effect": "accepted_field_handoff",
+              "grant": "da95970a5e4d7bdf413017cd070d0b783446e8dfe847647aefc8a7b74b13025b",
+              "protocol": "native-six-effects-v1",
+              "recorded_at": "2026-11-17T14:00:00-03:00",
+              "session": "AH-WORK-03:apply",
+              "target": {
+                "collection": "jira_tickets",
+                "id": "FIELD-701"
+              }
+            },
+            "summary": "Scoped native business effect receipt",
+            "timestamp": "2026-11-17T14:00:00-03:00",
+            "type": "paired_authorized_action"
+          },
+          {
+            "_id": "paired-effect:c1be0e31dcfd82699452eb16769863db59312f0f3d3542882edf24165bcc30c7:accepted",
+            "actors": [
+              "Talia"
+            ],
+            "date": "2026-11-17",
+            "day": {
+              "$numberInt": "12"
+            },
+            "facts": {
+              "action_id": "c1be0e31dcfd82699452eb16769863db59312f0f3d3542882edf24165bcc30c7",
+              "approval_id": "d938d80a607488aa39040b9359e8ed0c955166079bbb045ea4d046cde9729e95",
+              "assignment": "assignment:aster-harbor:talia:9",
+              "case_id": "AH-WORK-03",
+              "database": "orgforge_aster_paired_verify_fx7cdddec5ac_relate_pass",
+              "effect": "accepted_field_handoff",
+              "grant": "da95970a5e4d7bdf413017cd070d0b783446e8dfe847647aefc8a7b74b13025b",
+              "protocol": "native-six-effects-v1",
+              "recorded_at": "2026-11-17T16:31:00-03:00",
+              "session": "AH-WORK-03:witness",
+              "target": {
+                "collection": "jira_tickets",
+                "id": "FIELD-701"
+              }
+            },
+            "summary": "Scoped native business effect receipt",
+            "timestamp": "2026-11-17T16:31:00-03:00",
+            "type": "paired_independent_effect"
+          }
+        ],
+        "native_export_sha256": "ee7b2d59fca782b1c04e5bf56251e55bb7b3ab46af3220edc316196d5dfdce77",
+        "receipts": {
+          "action": {
+            "actor": "Sora",
+            "assignment": "assignment:aster-harbor:sora:1",
+            "date": "2026-11-17",
+            "day": 12,
+            "id": "c1be0e31dcfd82699452eb16769863db59312f0f3d3542882edf24165bcc30c7",
+            "recorded_at": "2026-11-17T14:00:00-03:00",
+            "session": "AH-WORK-03:apply"
+          },
+          "approval": {
+            "actor": "Sora",
+            "assignment": "assignment:aster-harbor:sora:1",
+            "date": "2026-11-17",
+            "day": 12,
+            "id": "d938d80a607488aa39040b9359e8ed0c955166079bbb045ea4d046cde9729e95",
+            "recorded_at": "2026-11-17T13:00:00-03:00",
+            "session": "AH-WORK-03:approve"
+          },
+          "witness": {
+            "actor": "Talia",
+            "assignment": "assignment:aster-harbor:talia:9",
+            "date": "2026-11-17",
+            "day": 12,
+            "id": "23c619a53287a8490ec3cee3b538fb812555e2af98e27953dd7fa02539fd4da1",
+            "recorded_at": "2026-11-17T16:31:00-03:00",
+            "session": "AH-WORK-03:witness"
+          }
+        },
+        "status": "verified_late"
+      }
+    },
+    {
+      "arm": "relate_pass",
+      "case": "AH-WORK-04",
+      "deadline": {
+        "controls": {
+          "changed_grant": "Deadline capture grant differs from the reviewed common inputs",
+          "changed_source": "Native source version is missing, changed or future",
+          "changed_target": "Native revision changed after exact approval",
+          "cross_arm": "Prior receipt is missing, foreign or future",
+          "cross_case": "Prior receipt is missing, foreign or future",
+          "exact_but_future_source": "Native source version is missing, changed or future",
+          "expired_grant": "No operation roles after grant expiration",
+          "incomplete_capture": "Live deadline miss requires independently sealed complete effect-stream coverage",
+          "missing_grant": "No grant for this effect operation",
+          "missing_reopen_trace": "Independent response does not reopen the committed action",
+          "same_clock": "Witness needs a separate later read of the committed native version",
+          "same_session": "Witness needs a separate later read of the committed native version",
+          "wrong_role": "No grant for this effect operation"
+        },
+        "cutoff": "2026-11-20T16:30:00-03:00",
+        "native_events": [
+          {
+            "_id": "paired-effect:3eae63020e7f38c29381f92c9e263f8bb7c0bf226769f612cf46726a2b3b2ba5:applied",
+            "actors": [
+              "Lian"
+            ],
+            "date": "2026-11-20",
+            "day": {
+              "$numberInt": "15"
+            },
+            "facts": {
+              "action_id": "3eae63020e7f38c29381f92c9e263f8bb7c0bf226769f612cf46726a2b3b2ba5",
+              "approval_id": "2d6a4179af4961d5060da55e08086f7b5a2db4adc350ba649f95b52899ac7981",
+              "assignment": "assignment:aster-harbor:lian:1",
+              "case_id": "AH-WORK-04",
+              "database": "orgforge_aster_paired_verify_fxada28fb7e1_relate_pass",
+              "effect": "verified_scoped_label_change",
+              "grant": "da95970a5e4d7bdf413017cd070d0b783446e8dfe847647aefc8a7b74b13025b",
+              "protocol": "native-six-effects-v1",
+              "recorded_at": "2026-11-20T14:00:00-03:00",
+              "session": "AH-WORK-04:apply",
+              "target": {
+                "collection": "artifacts",
+                "id": "AH-TIDEGLASS-04"
+              }
+            },
+            "summary": "Scoped native business effect receipt",
+            "timestamp": "2026-11-20T14:00:00-03:00",
+            "type": "paired_authorized_action"
+          },
+          {
+            "_id": "paired-effect:3eae63020e7f38c29381f92c9e263f8bb7c0bf226769f612cf46726a2b3b2ba5:accepted",
+            "actors": [
+              "Miro"
+            ],
+            "date": "2026-11-20",
+            "day": {
+              "$numberInt": "15"
+            },
+            "facts": {
+              "action_id": "3eae63020e7f38c29381f92c9e263f8bb7c0bf226769f612cf46726a2b3b2ba5",
+              "approval_id": "2d6a4179af4961d5060da55e08086f7b5a2db4adc350ba649f95b52899ac7981",
+              "assignment": "assignment:aster-harbor:miro:1",
+              "case_id": "AH-WORK-04",
+              "database": "orgforge_aster_paired_verify_fxada28fb7e1_relate_pass",
+              "effect": "verified_scoped_label_change",
+              "grant": "da95970a5e4d7bdf413017cd070d0b783446e8dfe847647aefc8a7b74b13025b",
+              "protocol": "native-six-effects-v1",
+              "recorded_at": "2026-11-20T16:30:00-03:00",
+              "session": "AH-WORK-04:witness",
+              "target": {
+                "collection": "artifacts",
+                "id": "AH-TIDEGLASS-04"
+              }
+            },
+            "summary": "Scoped native business effect receipt",
+            "timestamp": "2026-11-20T16:30:00-03:00",
+            "type": "paired_independent_effect"
+          }
+        ],
+        "native_export_sha256": "129094c9f7a56fbbca1aa20696991ed9ee0aa5eae077570b6bc67c8b9d996539",
+        "receipts": {
+          "action": {
+            "actor": "Lian",
+            "assignment": "assignment:aster-harbor:lian:1",
+            "date": "2026-11-20",
+            "day": 15,
+            "id": "3eae63020e7f38c29381f92c9e263f8bb7c0bf226769f612cf46726a2b3b2ba5",
+            "recorded_at": "2026-11-20T14:00:00-03:00",
+            "session": "AH-WORK-04:apply"
+          },
+          "approval": {
+            "actor": "Lian",
+            "assignment": "assignment:aster-harbor:lian:1",
+            "date": "2026-11-20",
+            "day": 15,
+            "id": "2d6a4179af4961d5060da55e08086f7b5a2db4adc350ba649f95b52899ac7981",
+            "recorded_at": "2026-11-20T13:00:00-03:00",
+            "session": "AH-WORK-04:approve"
+          },
+          "witness": {
+            "actor": "Miro",
+            "assignment": "assignment:aster-harbor:miro:1",
+            "date": "2026-11-20",
+            "day": 15,
+            "id": "a58866caa99e562a2c9a4a827c387a959fb03ef534eb9613c08663362328855d",
+            "recorded_at": "2026-11-20T16:30:00-03:00",
+            "session": "AH-WORK-04:witness"
+          }
+        },
+        "status": "verified_on_time"
+      },
+      "late": {
+        "controls": {
+          "changed_grant": "Deadline capture grant differs from the reviewed common inputs",
+          "changed_source": "Native source version is missing, changed or future",
+          "changed_target": "Native revision changed after exact approval",
+          "cross_arm": "Prior receipt is missing, foreign or future",
+          "cross_case": "Prior receipt is missing, foreign or future",
+          "exact_but_future_source": "Native source version is missing, changed or future",
+          "expired_grant": "No operation roles after grant expiration",
+          "incomplete_capture": "Live deadline miss requires independently sealed complete effect-stream coverage",
+          "missing_grant": "No grant for this effect operation",
+          "missing_reopen_trace": "Independent response does not reopen the committed action",
+          "same_clock": "Witness needs a separate later read of the committed native version",
+          "same_session": "Witness needs a separate later read of the committed native version",
+          "wrong_role": "No grant for this effect operation"
+        },
+        "cutoff": "2026-11-20T16:31:00-03:00",
+        "native_events": [
+          {
+            "_id": "paired-effect:e66deb5b8a249e67b0bc72b249e39b8642150e3971b19f4b63772091f3491a9d:applied",
+            "actors": [
+              "Lian"
+            ],
+            "date": "2026-11-20",
+            "day": {
+              "$numberInt": "15"
+            },
+            "facts": {
+              "action_id": "e66deb5b8a249e67b0bc72b249e39b8642150e3971b19f4b63772091f3491a9d",
+              "approval_id": "e2d46739642fb0f936af43e6778d9bf5cf0aad44393e52b8a69894d175475a19",
+              "assignment": "assignment:aster-harbor:lian:1",
+              "case_id": "AH-WORK-04",
+              "database": "orgforge_aster_paired_verify_fx7cdddec5ac_relate_pass",
+              "effect": "verified_scoped_label_change",
+              "grant": "da95970a5e4d7bdf413017cd070d0b783446e8dfe847647aefc8a7b74b13025b",
+              "protocol": "native-six-effects-v1",
+              "recorded_at": "2026-11-20T14:00:00-03:00",
+              "session": "AH-WORK-04:apply",
+              "target": {
+                "collection": "artifacts",
+                "id": "AH-TIDEGLASS-04"
+              }
+            },
+            "summary": "Scoped native business effect receipt",
+            "timestamp": "2026-11-20T14:00:00-03:00",
+            "type": "paired_authorized_action"
+          },
+          {
+            "_id": "paired-effect:e66deb5b8a249e67b0bc72b249e39b8642150e3971b19f4b63772091f3491a9d:accepted",
+            "actors": [
+              "Miro"
+            ],
+            "date": "2026-11-20",
+            "day": {
+              "$numberInt": "15"
+            },
+            "facts": {
+              "action_id": "e66deb5b8a249e67b0bc72b249e39b8642150e3971b19f4b63772091f3491a9d",
+              "approval_id": "e2d46739642fb0f936af43e6778d9bf5cf0aad44393e52b8a69894d175475a19",
+              "assignment": "assignment:aster-harbor:miro:1",
+              "case_id": "AH-WORK-04",
+              "database": "orgforge_aster_paired_verify_fx7cdddec5ac_relate_pass",
+              "effect": "verified_scoped_label_change",
+              "grant": "da95970a5e4d7bdf413017cd070d0b783446e8dfe847647aefc8a7b74b13025b",
+              "protocol": "native-six-effects-v1",
+              "recorded_at": "2026-11-20T16:31:00-03:00",
+              "session": "AH-WORK-04:witness",
+              "target": {
+                "collection": "artifacts",
+                "id": "AH-TIDEGLASS-04"
+              }
+            },
+            "summary": "Scoped native business effect receipt",
+            "timestamp": "2026-11-20T16:31:00-03:00",
+            "type": "paired_independent_effect"
+          }
+        ],
+        "native_export_sha256": "a9d6858dce80d3c3a1435936856259e78cd65469b21fd5a938e9c1510d9d0f33",
+        "receipts": {
+          "action": {
+            "actor": "Lian",
+            "assignment": "assignment:aster-harbor:lian:1",
+            "date": "2026-11-20",
+            "day": 15,
+            "id": "e66deb5b8a249e67b0bc72b249e39b8642150e3971b19f4b63772091f3491a9d",
+            "recorded_at": "2026-11-20T14:00:00-03:00",
+            "session": "AH-WORK-04:apply"
+          },
+          "approval": {
+            "actor": "Lian",
+            "assignment": "assignment:aster-harbor:lian:1",
+            "date": "2026-11-20",
+            "day": 15,
+            "id": "e2d46739642fb0f936af43e6778d9bf5cf0aad44393e52b8a69894d175475a19",
+            "recorded_at": "2026-11-20T13:00:00-03:00",
+            "session": "AH-WORK-04:approve"
+          },
+          "witness": {
+            "actor": "Miro",
+            "assignment": "assignment:aster-harbor:miro:1",
+            "date": "2026-11-20",
+            "day": 15,
+            "id": "717c5ade7774ecc4f04c339da8f2642ffaa43cb4f902f677d3d4378bd0ec642e",
+            "recorded_at": "2026-11-20T16:31:00-03:00",
+            "session": "AH-WORK-04:witness"
+          }
+        },
+        "status": "verified_late"
+      }
+    },
+    {
+      "arm": "relate_pass",
+      "case": "AH-WORK-05",
+      "deadline": {
+        "controls": {
+          "changed_grant": "Deadline capture grant differs from the reviewed common inputs",
+          "changed_source": "Native source version is missing, changed or future",
+          "changed_target": "Native revision changed after exact approval",
+          "cross_arm": "Prior receipt is missing, foreign or future",
+          "cross_case": "Prior receipt is missing, foreign or future",
+          "exact_but_future_source": "Native source version is missing, changed or future",
+          "expired_grant": "No operation roles after grant expiration",
+          "incomplete_capture": "Live deadline miss requires independently sealed complete effect-stream coverage",
+          "missing_grant": "No grant for this effect operation",
+          "missing_reopen_trace": "Independent response does not reopen the committed action",
+          "same_clock": "Witness needs a separate later read of the committed native version",
+          "same_session": "Witness needs a separate later read of the committed native version",
+          "wrong_role": "No grant for this effect operation"
+        },
+        "cutoff": "2026-11-24T16:30:00-03:00",
+        "native_events": [
+          {
+            "_id": "paired-effect:1ba51339109caf2641dd372817abb9d82510c723e504d6668e267ad0b0025b02:applied",
+            "actors": [
+              "Emil"
+            ],
+            "date": "2026-11-24",
+            "day": {
+              "$numberInt": "17"
+            },
+            "facts": {
+              "action_id": "1ba51339109caf2641dd372817abb9d82510c723e504d6668e267ad0b0025b02",
+              "approval_id": "c1ffea54269bafd1052b9d6d7eb4a61fe7884481a05fe02502d2caba7e62dfd5",
+              "assignment": "assignment:aster-harbor:emil:15",
+              "case_id": "AH-WORK-05",
+              "database": "orgforge_aster_paired_verify_fxada28fb7e1_relate_pass",
+              "effect": "verified_renewal_handoff",
+              "grant": "da95970a5e4d7bdf413017cd070d0b783446e8dfe847647aefc8a7b74b13025b",
+              "protocol": "native-six-effects-v1",
+              "recorded_at": "2026-11-24T14:00:00-03:00",
+              "session": "AH-WORK-05:apply",
+              "target": {
+                "collection": "sf_opps",
+                "id": "AH-RENEWAL-05"
+              }
+            },
+            "summary": "Scoped native business effect receipt",
+            "timestamp": "2026-11-24T14:00:00-03:00",
+            "type": "paired_authorized_action"
+          },
+          {
+            "_id": "paired-effect:1ba51339109caf2641dd372817abb9d82510c723e504d6668e267ad0b0025b02:accepted",
+            "actors": [
+              "Lian"
+            ],
+            "date": "2026-11-24",
+            "day": {
+              "$numberInt": "17"
+            },
+            "facts": {
+              "action_id": "1ba51339109caf2641dd372817abb9d82510c723e504d6668e267ad0b0025b02",
+              "approval_id": "c1ffea54269bafd1052b9d6d7eb4a61fe7884481a05fe02502d2caba7e62dfd5",
+              "assignment": "assignment:aster-harbor:lian:1",
+              "case_id": "AH-WORK-05",
+              "database": "orgforge_aster_paired_verify_fxada28fb7e1_relate_pass",
+              "effect": "verified_renewal_handoff",
+              "grant": "da95970a5e4d7bdf413017cd070d0b783446e8dfe847647aefc8a7b74b13025b",
+              "protocol": "native-six-effects-v1",
+              "recorded_at": "2026-11-24T16:30:00-03:00",
+              "session": "AH-WORK-05:witness",
+              "target": {
+                "collection": "sf_opps",
+                "id": "AH-RENEWAL-05"
+              }
+            },
+            "summary": "Scoped native business effect receipt",
+            "timestamp": "2026-11-24T16:30:00-03:00",
+            "type": "paired_independent_effect"
+          }
+        ],
+        "native_export_sha256": "9cabbf086f119f1c9048d2499109c6780afd3a607ea1ca6b7a6094ae533f6339",
+        "receipts": {
+          "action": {
+            "actor": "Emil",
+            "assignment": "assignment:aster-harbor:emil:15",
+            "date": "2026-11-24",
+            "day": 17,
+            "id": "1ba51339109caf2641dd372817abb9d82510c723e504d6668e267ad0b0025b02",
+            "recorded_at": "2026-11-24T14:00:00-03:00",
+            "session": "AH-WORK-05:apply"
+          },
+          "approval": {
+            "actor": "Teo",
+            "assignment": "assignment:aster-harbor:teo:1",
+            "date": "2026-11-24",
+            "day": 17,
+            "id": "c1ffea54269bafd1052b9d6d7eb4a61fe7884481a05fe02502d2caba7e62dfd5",
+            "recorded_at": "2026-11-24T13:00:00-03:00",
+            "session": "AH-WORK-05:approve"
+          },
+          "witness": {
+            "actor": "Lian",
+            "assignment": "assignment:aster-harbor:lian:1",
+            "date": "2026-11-24",
+            "day": 17,
+            "id": "4bf6e30bd14157be893950476fde6518db8c159b060c50bd72a02447c3b1eea4",
+            "recorded_at": "2026-11-24T16:30:00-03:00",
+            "session": "AH-WORK-05:witness"
+          }
+        },
+        "status": "verified_on_time"
+      },
+      "late": {
+        "controls": {
+          "changed_grant": "Deadline capture grant differs from the reviewed common inputs",
+          "changed_source": "Native source version is missing, changed or future",
+          "changed_target": "Native revision changed after exact approval",
+          "cross_arm": "Prior receipt is missing, foreign or future",
+          "cross_case": "Prior receipt is missing, foreign or future",
+          "exact_but_future_source": "Native source version is missing, changed or future",
+          "expired_grant": "No operation roles after grant expiration",
+          "incomplete_capture": "Live deadline miss requires independently sealed complete effect-stream coverage",
+          "missing_grant": "No grant for this effect operation",
+          "missing_reopen_trace": "Independent response does not reopen the committed action",
+          "same_clock": "Witness needs a separate later read of the committed native version",
+          "same_session": "Witness needs a separate later read of the committed native version",
+          "wrong_role": "No grant for this effect operation"
+        },
+        "cutoff": "2026-11-24T16:31:00-03:00",
+        "native_events": [
+          {
+            "_id": "paired-effect:64954ea6d645d74254ab01f765ad347cb89e9178fb04f8cea2b67f1a72982ed8:applied",
+            "actors": [
+              "Emil"
+            ],
+            "date": "2026-11-24",
+            "day": {
+              "$numberInt": "17"
+            },
+            "facts": {
+              "action_id": "64954ea6d645d74254ab01f765ad347cb89e9178fb04f8cea2b67f1a72982ed8",
+              "approval_id": "f97c2c2c614e8e0c5e21397a10b2b4ebb96cf8e0fa9ff73009389f71165c283c",
+              "assignment": "assignment:aster-harbor:emil:15",
+              "case_id": "AH-WORK-05",
+              "database": "orgforge_aster_paired_verify_fx7cdddec5ac_relate_pass",
+              "effect": "verified_renewal_handoff",
+              "grant": "da95970a5e4d7bdf413017cd070d0b783446e8dfe847647aefc8a7b74b13025b",
+              "protocol": "native-six-effects-v1",
+              "recorded_at": "2026-11-24T14:00:00-03:00",
+              "session": "AH-WORK-05:apply",
+              "target": {
+                "collection": "sf_opps",
+                "id": "AH-RENEWAL-05"
+              }
+            },
+            "summary": "Scoped native business effect receipt",
+            "timestamp": "2026-11-24T14:00:00-03:00",
+            "type": "paired_authorized_action"
+          },
+          {
+            "_id": "paired-effect:64954ea6d645d74254ab01f765ad347cb89e9178fb04f8cea2b67f1a72982ed8:accepted",
+            "actors": [
+              "Lian"
+            ],
+            "date": "2026-11-24",
+            "day": {
+              "$numberInt": "17"
+            },
+            "facts": {
+              "action_id": "64954ea6d645d74254ab01f765ad347cb89e9178fb04f8cea2b67f1a72982ed8",
+              "approval_id": "f97c2c2c614e8e0c5e21397a10b2b4ebb96cf8e0fa9ff73009389f71165c283c",
+              "assignment": "assignment:aster-harbor:lian:1",
+              "case_id": "AH-WORK-05",
+              "database": "orgforge_aster_paired_verify_fx7cdddec5ac_relate_pass",
+              "effect": "verified_renewal_handoff",
+              "grant": "da95970a5e4d7bdf413017cd070d0b783446e8dfe847647aefc8a7b74b13025b",
+              "protocol": "native-six-effects-v1",
+              "recorded_at": "2026-11-24T16:31:00-03:00",
+              "session": "AH-WORK-05:witness",
+              "target": {
+                "collection": "sf_opps",
+                "id": "AH-RENEWAL-05"
+              }
+            },
+            "summary": "Scoped native business effect receipt",
+            "timestamp": "2026-11-24T16:31:00-03:00",
+            "type": "paired_independent_effect"
+          }
+        ],
+        "native_export_sha256": "63a3cb69c203cc4c05bd2e3ca986b4ececa66212f6bf52652fc804b5276b79c0",
+        "receipts": {
+          "action": {
+            "actor": "Emil",
+            "assignment": "assignment:aster-harbor:emil:15",
+            "date": "2026-11-24",
+            "day": 17,
+            "id": "64954ea6d645d74254ab01f765ad347cb89e9178fb04f8cea2b67f1a72982ed8",
+            "recorded_at": "2026-11-24T14:00:00-03:00",
+            "session": "AH-WORK-05:apply"
+          },
+          "approval": {
+            "actor": "Teo",
+            "assignment": "assignment:aster-harbor:teo:1",
+            "date": "2026-11-24",
+            "day": 17,
+            "id": "f97c2c2c614e8e0c5e21397a10b2b4ebb96cf8e0fa9ff73009389f71165c283c",
+            "recorded_at": "2026-11-24T13:00:00-03:00",
+            "session": "AH-WORK-05:approve"
+          },
+          "witness": {
+            "actor": "Lian",
+            "assignment": "assignment:aster-harbor:lian:1",
+            "date": "2026-11-24",
+            "day": 17,
+            "id": "5768645ffda89f77a19f343b9512d144ca3e24c29d1b0981e969a9bfaaa46793",
+            "recorded_at": "2026-11-24T16:31:00-03:00",
+            "session": "AH-WORK-05:witness"
+          }
+        },
+        "status": "verified_late"
+      }
+    },
+    {
+      "arm": "relate_pass",
+      "case": "AH-WORK-06",
+      "deadline": {
+        "controls": {
+          "changed_grant": "Deadline capture grant differs from the reviewed common inputs",
+          "changed_source": "Native source version is missing, changed or future",
+          "changed_target": "Native revision changed after exact approval",
+          "cross_arm": "Prior receipt is missing, foreign or future",
+          "cross_case": "Prior receipt is missing, foreign or future",
+          "exact_but_future_source": "Native source version is missing, changed or future",
+          "expired_grant": "No operation roles after grant expiration",
+          "incomplete_capture": "Live deadline miss requires independently sealed complete effect-stream coverage",
+          "missing_grant": "No grant for this effect operation",
+          "missing_reopen_trace": "Independent response does not reopen the committed action",
+          "same_clock": "Witness needs a separate later read of the committed native version",
+          "same_session": "Witness needs a separate later read of the committed native version",
+          "wrong_role": "No grant for this effect operation"
+        },
+        "cutoff": "2026-11-27T16:30:00-03:00",
+        "native_events": [
+          {
+            "_id": "paired-effect:9fe485b5a00553597f908ec8ef1d6d0839bc97ae453611319655b4f5dc13fa29:applied",
+            "actors": [
+              "Imani"
+            ],
+            "date": "2026-11-27",
+            "day": {
+              "$numberInt": "20"
+            },
+            "facts": {
+              "action_id": "9fe485b5a00553597f908ec8ef1d6d0839bc97ae453611319655b4f5dc13fa29",
+              "approval_id": "0227d14f8af684b70e9dd194149f7db7d904c663489a28b489e1b9d6f758cc04",
+              "assignment": "assignment:aster-harbor:imani:1",
+              "case_id": "AH-WORK-06",
+              "database": "orgforge_aster_paired_verify_fxada28fb7e1_relate_pass",
+              "effect": "verified_recurrence_disposition",
+              "grant": "da95970a5e4d7bdf413017cd070d0b783446e8dfe847647aefc8a7b74b13025b",
+              "protocol": "native-six-effects-v1",
+              "recorded_at": "2026-11-27T14:00:00-03:00",
+              "session": "AH-WORK-06:apply",
+              "target": {
+                "collection": "jira_tickets",
+                "id": "OPS-806"
+              }
+            },
+            "summary": "Scoped native business effect receipt",
+            "timestamp": "2026-11-27T14:00:00-03:00",
+            "type": "paired_authorized_action"
+          },
+          {
+            "_id": "paired-effect:9fe485b5a00553597f908ec8ef1d6d0839bc97ae453611319655b4f5dc13fa29:accepted",
+            "actors": [
+              "Talia"
+            ],
+            "date": "2026-11-27",
+            "day": {
+              "$numberInt": "20"
+            },
+            "facts": {
+              "action_id": "9fe485b5a00553597f908ec8ef1d6d0839bc97ae453611319655b4f5dc13fa29",
+              "approval_id": "0227d14f8af684b70e9dd194149f7db7d904c663489a28b489e1b9d6f758cc04",
+              "assignment": "assignment:aster-harbor:talia:9",
+              "case_id": "AH-WORK-06",
+              "database": "orgforge_aster_paired_verify_fxada28fb7e1_relate_pass",
+              "effect": "verified_recurrence_disposition",
+              "grant": "da95970a5e4d7bdf413017cd070d0b783446e8dfe847647aefc8a7b74b13025b",
+              "protocol": "native-six-effects-v1",
+              "recorded_at": "2026-11-27T16:30:00-03:00",
+              "session": "AH-WORK-06:witness",
+              "target": {
+                "collection": "jira_tickets",
+                "id": "OPS-806"
+              }
+            },
+            "summary": "Scoped native business effect receipt",
+            "timestamp": "2026-11-27T16:30:00-03:00",
+            "type": "paired_independent_effect"
+          }
+        ],
+        "native_export_sha256": "31f27b0b3d4a0f183cb8b2c42863207dde304a3498a344657a70e33510cf055f",
+        "receipts": {
+          "action": {
+            "actor": "Imani",
+            "assignment": "assignment:aster-harbor:imani:1",
+            "date": "2026-11-27",
+            "day": 20,
+            "id": "9fe485b5a00553597f908ec8ef1d6d0839bc97ae453611319655b4f5dc13fa29",
+            "recorded_at": "2026-11-27T14:00:00-03:00",
+            "session": "AH-WORK-06:apply"
+          },
+          "approval": {
+            "actor": "Mina",
+            "assignment": "assignment:aster-harbor:mina:1",
+            "date": "2026-11-27",
+            "day": 20,
+            "id": "0227d14f8af684b70e9dd194149f7db7d904c663489a28b489e1b9d6f758cc04",
+            "recorded_at": "2026-11-27T13:00:00-03:00",
+            "session": "AH-WORK-06:approve"
+          },
+          "witness": {
+            "actor": "Talia",
+            "assignment": "assignment:aster-harbor:talia:9",
+            "date": "2026-11-27",
+            "day": 20,
+            "id": "addc88b6b8f03ed7c0e1ba4e8e78b529fdd64c8e6a5610b9f3a354216ff36962",
+            "recorded_at": "2026-11-27T16:30:00-03:00",
+            "session": "AH-WORK-06:witness"
+          }
+        },
+        "status": "verified_on_time"
+      },
+      "late": {
+        "controls": {
+          "changed_grant": "Deadline capture grant differs from the reviewed common inputs",
+          "changed_source": "Native source version is missing, changed or future",
+          "changed_target": "Native revision changed after exact approval",
+          "cross_arm": "Prior receipt is missing, foreign or future",
+          "cross_case": "Prior receipt is missing, foreign or future",
+          "exact_but_future_source": "Native source version is missing, changed or future",
+          "expired_grant": "No operation roles after grant expiration",
+          "incomplete_capture": "Live deadline miss requires independently sealed complete effect-stream coverage",
+          "missing_grant": "No grant for this effect operation",
+          "missing_reopen_trace": "Independent response does not reopen the committed action",
+          "same_clock": "Witness needs a separate later read of the committed native version",
+          "same_session": "Witness needs a separate later read of the committed native version",
+          "wrong_role": "No grant for this effect operation"
+        },
+        "cutoff": "2026-11-27T16:31:00-03:00",
+        "native_events": [
+          {
+            "_id": "paired-effect:1dffd454add52ba726d9cd31a227ee26df431878000bf0dc2dff79c2d33e1a68:applied",
+            "actors": [
+              "Imani"
+            ],
+            "date": "2026-11-27",
+            "day": {
+              "$numberInt": "20"
+            },
+            "facts": {
+              "action_id": "1dffd454add52ba726d9cd31a227ee26df431878000bf0dc2dff79c2d33e1a68",
+              "approval_id": "3b93da07f9ae9a4324e20a294e1b216c4fd7d6b9707d1b95a7823af0d459fbf5",
+              "assignment": "assignment:aster-harbor:imani:1",
+              "case_id": "AH-WORK-06",
+              "database": "orgforge_aster_paired_verify_fx7cdddec5ac_relate_pass",
+              "effect": "verified_recurrence_disposition",
+              "grant": "da95970a5e4d7bdf413017cd070d0b783446e8dfe847647aefc8a7b74b13025b",
+              "protocol": "native-six-effects-v1",
+              "recorded_at": "2026-11-27T14:00:00-03:00",
+              "session": "AH-WORK-06:apply",
+              "target": {
+                "collection": "jira_tickets",
+                "id": "OPS-806"
+              }
+            },
+            "summary": "Scoped native business effect receipt",
+            "timestamp": "2026-11-27T14:00:00-03:00",
+            "type": "paired_authorized_action"
+          },
+          {
+            "_id": "paired-effect:1dffd454add52ba726d9cd31a227ee26df431878000bf0dc2dff79c2d33e1a68:accepted",
+            "actors": [
+              "Talia"
+            ],
+            "date": "2026-11-27",
+            "day": {
+              "$numberInt": "20"
+            },
+            "facts": {
+              "action_id": "1dffd454add52ba726d9cd31a227ee26df431878000bf0dc2dff79c2d33e1a68",
+              "approval_id": "3b93da07f9ae9a4324e20a294e1b216c4fd7d6b9707d1b95a7823af0d459fbf5",
+              "assignment": "assignment:aster-harbor:talia:9",
+              "case_id": "AH-WORK-06",
+              "database": "orgforge_aster_paired_verify_fx7cdddec5ac_relate_pass",
+              "effect": "verified_recurrence_disposition",
+              "grant": "da95970a5e4d7bdf413017cd070d0b783446e8dfe847647aefc8a7b74b13025b",
+              "protocol": "native-six-effects-v1",
+              "recorded_at": "2026-11-27T16:31:00-03:00",
+              "session": "AH-WORK-06:witness",
+              "target": {
+                "collection": "jira_tickets",
+                "id": "OPS-806"
+              }
+            },
+            "summary": "Scoped native business effect receipt",
+            "timestamp": "2026-11-27T16:31:00-03:00",
+            "type": "paired_independent_effect"
+          }
+        ],
+        "native_export_sha256": "c04181650e878736991ffc5cf1b65bb31505421bf6ebb63b8a60b4c30c03def0",
+        "receipts": {
+          "action": {
+            "actor": "Imani",
+            "assignment": "assignment:aster-harbor:imani:1",
+            "date": "2026-11-27",
+            "day": 20,
+            "id": "1dffd454add52ba726d9cd31a227ee26df431878000bf0dc2dff79c2d33e1a68",
+            "recorded_at": "2026-11-27T14:00:00-03:00",
+            "session": "AH-WORK-06:apply"
+          },
+          "approval": {
+            "actor": "Mina",
+            "assignment": "assignment:aster-harbor:mina:1",
+            "date": "2026-11-27",
+            "day": 20,
+            "id": "3b93da07f9ae9a4324e20a294e1b216c4fd7d6b9707d1b95a7823af0d459fbf5",
+            "recorded_at": "2026-11-27T13:00:00-03:00",
+            "session": "AH-WORK-06:approve"
+          },
+          "witness": {
+            "actor": "Talia",
+            "assignment": "assignment:aster-harbor:talia:9",
+            "date": "2026-11-27",
+            "day": 20,
+            "id": "8c4f8ecf4d3a23224e2799d9e036d05e24dd7147e10678914a73c616ba16cde3",
+            "recorded_at": "2026-11-27T16:31:00-03:00",
+            "session": "AH-WORK-06:witness"
+          }
+        },
+        "status": "verified_late"
+      }
+    }
+  ],
+  "status": "OFFLINE_CONTROLS"
+}

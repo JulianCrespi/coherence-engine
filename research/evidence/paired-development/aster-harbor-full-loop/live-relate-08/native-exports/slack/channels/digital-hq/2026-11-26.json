@@ -1,0 +1,107 @@
+[
+  {
+    "user": "Talia",
+    "text": "A record can arrive late on its first pass or arrive again during replay. In both cases the arrival time can be much later than the event time. How do we keep the late first arrival in the timeline while counting the replayed copy only once?",
+    "ts": "2026-11-26T14:41:57.294134",
+    "date": "2026-11-26",
+    "thread_id": "slack_digital-hq_2026-11-26T14:41:57.294134"
+  },
+  {
+    "user": "Imani",
+    "text": "Use source event time for the timeline and retain arrival time for diagnosing delays. Deduplication needs its own rule. If the producer supplies a stable event ID, scoped to the source that issued it, we can recognize a replay even when it arrives at a different time. I\u2019d verify that the ID survives replay before relying on it.",
+    "ts": "2026-11-26T14:44:57.294134",
+    "date": "2026-11-26",
+    "thread_id": "slack_digital-hq_2026-11-26T14:41:57.294134"
+  },
+  {
+    "user": "Emil",
+    "text": "That gives us two questions we can explain to operators. When did it happen, and have we seen this event before? Two readings can legitimately share a timestamp. For sources without stable IDs, can we flag possible duplicates without dropping either reading?",
+    "ts": "2026-11-26T14:45:57.294134",
+    "date": "2026-11-26",
+    "thread_id": "slack_digital-hq_2026-11-26T14:41:57.294134"
+  },
+  {
+    "user": "Talia",
+    "text": "Yes. I\u2019d also check what happens when the same source and ID show up with different event times or payloads. That could be a correction or an ID collision. If we silently keep the first copy, we lose the evidence we need to tell which.",
+    "ts": "2026-11-26T14:49:57.294134",
+    "date": "2026-11-26",
+    "thread_id": "slack_digital-hq_2026-11-26T14:41:57.294134"
+  },
+  {
+    "user": "Imani",
+    "text": "I\u2019d collapse repeat deliveries with the same source, ID, event time, and payload in the derived view, while retaining the raw arrivals. Route conflicting copies for review until we know how each producer represents corrections. Before we enable automatic deduplication, we also need to check whether the ID lookup covers the longest replay we support.",
+    "ts": "2026-11-26T14:54:57.294134",
+    "date": "2026-11-26",
+    "thread_id": "slack_digital-hq_2026-11-26T14:41:57.294134"
+  },
+  {
+    "user": "Emil",
+    "text": "For the pilot, let\u2019s compare raw arrivals with the derived timeline using four cases. A late first arrival stays visible at its event time. An identical replay appears once. Two distinct readings with the same timestamp both stay. Conflicting copies are visible for review. We can report which sources passed and how far back we tested.",
+    "ts": "2026-11-26T14:56:57.294134",
+    "date": "2026-11-26",
+    "thread_id": "slack_digital-hq_2026-11-26T14:41:57.294134"
+  },
+  {
+    "user": "Talia",
+    "text": "I\u2019ll put those four cases in the pilot and add a replay that starts near the end of the ID retention window. I\u2019ll record the event time, arrival time, and how each copy was handled. Sources without verified stable IDs will stay in flag-only mode for the pilot.",
+    "ts": "2026-11-26T15:01:57.294134",
+    "date": "2026-11-26",
+    "thread_id": "slack_digital-hq_2026-11-26T14:41:57.294134"
+  },
+  {
+    "user": "Ren",
+    "text": "Before we use replay results to make a product call, can Backend confirm what a replay actually exercises? I want to know whether we can trace each input to a recorded outcome and tell a replay failure from a gap in the evidence.",
+    "ts": "2026-11-26T17:24:23.952801",
+    "date": "2026-11-26",
+    "thread_id": "slack_digital-hq_2026-11-26T17:24:23.952801"
+  },
+  {
+    "user": "Ren",
+    "text": "I'd start with one bounded run. I'll compare the input manifest with the outcomes by event ID and report how many inputs matched, how many had no outcome, and how many had multiple outcomes. Backend can tell us which of those multiples are expected retries and what counts as the terminal outcome.",
+    "ts": "2026-11-26T17:26:23.952801",
+    "date": "2026-11-26",
+    "thread_id": "slack_digital-hq_2026-11-26T17:24:23.952801"
+  },
+  {
+    "user": "Imani",
+    "text": "A match on event ID establishes traceability. For a correctness claim, I'd also want Backend to confirm that the outcome came from the processing path we intend to validate and that the run had time to settle before we counted missing outcomes.",
+    "ts": "2026-11-26T17:28:23.952801",
+    "date": "2026-11-26",
+    "thread_id": "slack_digital-hq_2026-11-26T17:24:23.952801"
+  },
+  {
+    "user": "Lian",
+    "text": "Can we agree on the decision and who owns it? I need to know whether this run is sufficient evidence for the product review. I'd ask Backend to name a reviewer for the replay behavior, with Imani owning the call on what Telemetry can claim from the results.",
+    "ts": "2026-11-26T17:34:23.952801",
+    "date": "2026-11-26",
+    "thread_id": "slack_digital-hq_2026-11-26T17:24:23.952801"
+  },
+  {
+    "user": "Ren",
+    "text": "I'll put the run ID, input window, and reconciliation counts in one table. For each unmatched input, I'll capture the last outcome we can verify and leave the cause unresolved until Backend reviews it. That should make it clear which rows could change the decision.",
+    "ts": "2026-11-26T17:35:23.952801",
+    "date": "2026-11-26",
+    "thread_id": "slack_digital-hq_2026-11-26T17:24:23.952801"
+  },
+  {
+    "user": "Imani",
+    "text": "I can own the Telemetry evidence call. Before I sign off, I want Backend's confirmation of the processing path and the cutoff for late outcomes. If any input is still unexplained at that point, I'll carry it as a limitation and narrow the claim to what we verified.",
+    "ts": "2026-11-26T17:37:23.952801",
+    "date": "2026-11-26",
+    "thread_id": "slack_digital-hq_2026-11-26T17:24:23.952801"
+  },
+  {
+    "user": "Lian",
+    "text": "I'll ask Backend for a named reviewer and a review time. Once Imani records the scope of the evidence, I'll own whether we use it in the product review. If Backend's review is still pending when we meet, I'll mark the replay item as pending.",
+    "ts": "2026-11-26T17:38:23.952801",
+    "date": "2026-11-26",
+    "thread_id": "slack_digital-hq_2026-11-26T17:24:23.952801"
+  },
+  {
+    "user": "Ren",
+    "text": "I'll prepare the reconciliation and send the reviewer the rows that need a Backend decision. For the readout, I'll include the denominator, the confirmed outcome counts, and any open rows so the product review can see exactly what the run supports.",
+    "ts": "2026-11-26T17:45:23.952801",
+    "date": "2026-11-26",
+    "thread_id": "slack_digital-hq_2026-11-26T17:24:23.952801"
+  }
+]

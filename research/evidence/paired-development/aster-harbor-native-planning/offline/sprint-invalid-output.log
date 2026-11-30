@@ -1,0 +1,157 @@
+test_product_engineering_and_department_native_handoff (test_sprint_runtime.NativeSprint.test_product_engineering_and_department_native_handoff) ... <frozen importlib._bootstrap>:1342: ImportWarning: Cannot set an attribute on 'crewai.rag' for child module 'embeddings'
+INFO     2026-11-28 17:01:18 - INFO - [patch] crewAI Bedrock stopSequences patch
+         applied                                                                
+INFO     2026-11-28 17:01:18 - INFO - [patch] crewAI Bedrock tool arguments     
+         patch applied                                                          
+INFO     2026-11-28 17:01:18 - INFO - [config] planner →                        
+         codex_account/gpt-6.2-sol                                              
+INFO     2026-11-28 17:01:18 - INFO - [config] worker →                         
+         codex_account/gpt-6.2-sol                                              
+INFO     2026-11-28 17:01:19 - INFO - [memory] Created search index             
+         confluence_search on confluence_pages.                                 
+INFO     2026-11-28 17:01:19 - INFO - [memory] Created search index             
+         event_text_search on events.                                           
+INFO     2026-11-28 17:01:19 - INFO - [memory] Created $text index on events    
+         collection.                                                            
+INFO     2026-11-28 17:01:19 - INFO - [crm] CRMSystem online — SF=on ZD=on      
+INFO     2026-11-28 17:01:19 - INFO - [registry] Seeded 0 CONF + 0 JIRA IDs.    
+INFO     2026-11-28 17:01:19 - INFO - [dim]Memory: artifacts=4 events=8         
+         MongoDB=✓[/dim]                                                        
+INFO     2026-11-28 17:01:19 - INFO -   [bold blue]📋 Sprint #1 Planning        
+         (LLM-driven)[/bold blue]                                               
+local-artifact/core.py:357: DeprecationWarning: function_calling_llm is deprecated and will be removed in a future release.
+  if self.function_calling_llm and not isinstance(
+local-artifact/core.py:365: DeprecationWarning: deprecated
+  if self.allow_code_execution:
+local-artifact/core.py:376: DeprecationWarning: deprecated
+  if self.reasoning and self.planning_config is None:
+local-artifact/crew.py:574: DeprecationWarning: function_calling_llm is deprecated and will be removed in a future release.
+  if self.function_calling_llm and not isinstance(self.function_calling_llm, LLM):
+local-artifact/utils.py:368: DeprecationWarning: function_calling_llm is deprecated and will be removed in a future release.
+  crew.function_calling_llm,
+local-artifact/utils.py:104: DeprecationWarning: function_calling_llm is deprecated and will be removed in a future release.
+  if not agent.function_calling_llm:  # type: ignore[attr-defined]
+local-artifact/core.py:1066: DeprecationWarning: function_calling_llm is deprecated and will be removed in a future release.
+  function_calling_llm=self.function_calling_llm,
+local-artifact/crew.py:1556: DeprecationWarning: deprecated
+  if hasattr(agent, "allow_code_execution") and getattr(
+local-artifact/crew.py:1563: DeprecationWarning: deprecated
+  and hasattr(agent, "multimodal")
+local-artifact/crew.py:1564: DeprecationWarning: deprecated
+  and getattr(agent, "multimodal", False)
+/opt/homebrew/Cellar/python@3.13/3.13.5/Frameworks/Python.framework/Versions/3.13/lib/python3.13/copy.py:221: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x11d4f6110>
+  for key, value in x.items():
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/homebrew/Cellar/python@3.13/3.13.5/Frameworks/Python.framework/Versions/3.13/lib/python3.13/copy.py:221: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x11d5c0b80>
+  for key, value in x.items():
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+INFO     2026-11-28 17:01:19 - INFO -     [cyan]🎯 Sprint theme:[/cyan] Verify  
+         Tideglass replay after a reconnect.                                    
+
+
+╭────────────────────────── Tracing Preference Saved ──────────────────────────╮
+│                                                                              │
+│  Info: Tracing has been disabled.                                            │
+│                                                                              │
+│  Your preference has been saved. Future Crew/Flow executions will not        │
+│  collect traces.                                                             │
+│                                                                              │
+│  To enable tracing later, do any one of these:                               │
+│  • Set tracing=True in your Crew/Flow code                                   │
+│  • Set CREWAI_TRACING_ENABLED=true in your project's .env file               │
+│  • Run: crewai traces enable                                                 │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+local-artifact/_known_annotated_metadata.py:106: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x11d5c0d60>
+  def expand_grouped_metadata(annotations: Iterable[Any]) -> Iterable[Any]:
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+local-artifact/_known_annotated_metadata.py:106: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x11d5c0b80>
+  def expand_grouped_metadata(annotations: Iterable[Any]) -> Iterable[Any]:
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+local-artifact/_known_annotated_metadata.py:106: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x11d5c15d0>
+  def expand_grouped_metadata(annotations: Iterable[Any]) -> Iterable[Any]:
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+local-artifact/_known_annotated_metadata.py:106: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x11d5c16c0>
+  def expand_grouped_metadata(annotations: Iterable[Any]) -> Iterable[Any]:
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+local-artifact/_known_annotated_metadata.py:106: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x11d5c3d30>
+  def expand_grouped_metadata(annotations: Iterable[Any]) -> Iterable[Any]:
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+local-artifact/_known_annotated_metadata.py:106: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x11d5c3880>
+  def expand_grouped_metadata(annotations: Iterable[Any]) -> Iterable[Any]:
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+local-artifact/_known_annotated_metadata.py:106: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x11d5c3790>
+  def expand_grouped_metadata(annotations: Iterable[Any]) -> Iterable[Any]:
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/homebrew/Cellar/python@3.13/3.13.5/Frameworks/Python.framework/Versions/3.13/lib/python3.13/inspect.py:2434: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x11d8706d0>
+  for offset, name in enumerate(positional[non_default_count:]):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/homebrew/Cellar/python@3.13/3.13.5/Frameworks/Python.framework/Versions/3.13/lib/python3.13/inspect.py:2434: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x11d5c16c0>
+  for offset, name in enumerate(positional[non_default_count:]):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/homebrew/Cellar/python@3.13/3.13.5/Frameworks/Python.framework/Versions/3.13/lib/python3.13/inspect.py:2434: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x11d5c3970>
+  for offset, name in enumerate(positional[non_default_count:]):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+local-artifact/sprint_runtime.py:172: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x11d5c3b50>
+  def render(self, messages, agent, task, *, plan_id):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+local-artifact/sprint_runtime.py:172: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x11d870b80>
+  def render(self, messages, agent, task, *, plan_id):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+local-artifact/sprint_runtime.py:172: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x11d871c60>
+  def render(self, messages, agent, task, *, plan_id):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+local-artifact/sprint_runtime.py:172: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x11d5c3d30>
+  def render(self, messages, agent, task, *, plan_id):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+local-artifact/sprint_runtime.py:172: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x11d8725c0>
+  def render(self, messages, agent, task, *, plan_id):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+FAIL
+
+======================================================================
+FAIL: test_product_engineering_and_department_native_handoff (test_sprint_runtime.NativeSprint.test_product_engineering_and_department_native_handoff)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "research/pilots/orgforge-paired/sprint_runtime.py", line 222, in call_model
+    proposed = json.loads(output)
+  File "/opt/homebrew/Cellar/python@3.13/3.13.5/Frameworks/Python.framework/Versions/3.13/lib/python3.13/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "/opt/homebrew/Cellar/python@3.13/3.13.5/Frameworks/Python.framework/Versions/3.13/lib/python3.13/json/decoder.py", line 345, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.13/3.13.5/Frameworks/Python.framework/Versions/3.13/lib/python3.13/json/decoder.py", line 363, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "research/pilots/orgforge-paired/account_runtime.py", line 268, in call
+    response = transport.call_model(
+        messages=packet, model=MODEL, reasoning_effort=EFFORT, session_id=principal.session_id,
+    ...<4 lines>...
+                 "cutoff": principal.cutoff.isoformat(), "admission": admission},
+    )
+  File "research/pilots/orgforge-paired/sprint_runtime.py", line 240, in call_model
+    raise SchedulerAbort(str(exc)) from exc
+scheduler_runtime.SchedulerAbort: Expecting value: line 1 column 1 (char 0)
+
+The above exception was the direct cause of the following exception:
+
+account_runtime.RunAborted: Expecting value: line 1 column 1 (char 0)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "research/pilots/orgforge-paired/test_sprint_runtime.py", line 104, in test_product_engineering_and_department_native_handoff
+    with self.assertRaisesRegex(RunAborted, "must|failed"):
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: "must|failed" does not match "Expecting value: line 1 column 1 (char 0)"
+
+----------------------------------------------------------------------
+Ran 1 test in 6.979s
+
+FAILED (failures=1)

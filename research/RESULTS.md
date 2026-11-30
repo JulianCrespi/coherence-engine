@@ -2,6 +2,10 @@
 
 ## Six-effect study
 
+See the [complete paired readout](pilots/orgforge-paired/LIVE-SIX-EFFECTS-02.md)
+and the [receiver replay](pilots/orgforge-paired/RECEIVER-READBACK.md) for
+case-level evidence and timing.
+
 Both arms completed 20 business days with the same six due cases.
 The independent verifier recorded these on-time effects:
 

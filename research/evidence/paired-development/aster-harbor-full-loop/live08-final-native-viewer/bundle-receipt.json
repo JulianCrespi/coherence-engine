@@ -1,0 +1,98 @@
+{
+  "index_sha256": "2b7bbbff76344368afec23098629423312733fb7edd42276297d6b50daf3cd65",
+  "manifest_sha256": "4664c101ef1fa2ac2e2e0a2020f984cbdc64644ddc0f9b54624596aad3b4356d",
+  "scope": "operator index of assignment-scoped read-only native viewer snapshots",
+  "terminal_receipt_sha256": "d544ce3dfa5827b46dca18f5c0dd95a933ce7a44d2ad21b175904d28a36b9624",
+  "views": [
+    {
+      "active_days": 20,
+      "days": 20,
+      "days_with_scope": 19,
+      "directory": "ah-work-01-teo",
+      "employee": "Teo",
+      "graph_sha256": "e4c5be29358a5264fa13c82b74209aa886bf5323f93902139ca687fb0cc08d9e",
+      "viewer_receipt_sha256": "7dcb93db1600979f8e27246e4c70ce236a481655b2f112f90e0275f8e7b22ebe",
+      "work": "AH-WORK-01"
+    },
+    {
+      "active_days": 20,
+      "days": 20,
+      "days_with_scope": 16,
+      "directory": "ah-work-02-imani",
+      "employee": "Imani",
+      "graph_sha256": "e4c5be29358a5264fa13c82b74209aa886bf5323f93902139ca687fb0cc08d9e",
+      "viewer_receipt_sha256": "a31947093849075f94668cae6a00ab6ebd409c273a39b6eff6732b55f2a62e67",
+      "work": "AH-WORK-02"
+    },
+    {
+      "active_days": 20,
+      "days": 20,
+      "days_with_scope": 14,
+      "directory": "ah-work-03-sora",
+      "employee": "Sora",
+      "graph_sha256": "e4c5be29358a5264fa13c82b74209aa886bf5323f93902139ca687fb0cc08d9e",
+      "viewer_receipt_sha256": "f3b4043d2797df2167dd53540bf9b94261d6e04e3891ba6301cfbe331a7ea336",
+      "work": "AH-WORK-03"
+    },
+    {
+      "active_days": 20,
+      "days": 20,
+      "days_with_scope": 10,
+      "directory": "ah-work-04-lian",
+      "employee": "Lian",
+      "graph_sha256": "e4c5be29358a5264fa13c82b74209aa886bf5323f93902139ca687fb0cc08d9e",
+      "viewer_receipt_sha256": "61d640258a4caf0cce34388ec2a55ddaaa566ef5f9716a5bf9468099d7ab5403",
+      "work": "AH-WORK-04"
+    },
+    {
+      "active_days": 20,
+      "days": 20,
+      "days_with_scope": 8,
+      "directory": "ah-work-05-teo",
+      "employee": "Teo",
+      "graph_sha256": "e4c5be29358a5264fa13c82b74209aa886bf5323f93902139ca687fb0cc08d9e",
+      "viewer_receipt_sha256": "b1aea93862a4338e70722e7faa01f6c3c2c6e7ec333b8e6a5616be31c431c11f",
+      "work": "AH-WORK-05"
+    },
+    {
+      "active_days": 20,
+      "days": 20,
+      "days_with_scope": 5,
+      "directory": "ah-work-06-mina",
+      "employee": "Mina",
+      "graph_sha256": "e4c5be29358a5264fa13c82b74209aa886bf5323f93902139ca687fb0cc08d9e",
+      "viewer_receipt_sha256": "a8f617611ae783b2d7fa5dc2240d6457e71f63d4b90e85718554af5b0e09cc3d",
+      "work": "AH-WORK-06"
+    },
+    {
+      "active_days": 12,
+      "days": 20,
+      "days_with_scope": 11,
+      "directory": "ah-work-01-ava",
+      "employee": "Ava",
+      "graph_sha256": "e4c5be29358a5264fa13c82b74209aa886bf5323f93902139ca687fb0cc08d9e",
+      "viewer_receipt_sha256": "8cfce3ee6452fa89aeba452a0bbb969fe3f560c76c4b10b4610327279a362dce",
+      "work": "AH-WORK-01"
+    },
+    {
+      "active_days": 12,
+      "days": 20,
+      "days_with_scope": 12,
+      "directory": "ah-work-03-talia",
+      "employee": "Talia",
+      "graph_sha256": "e4c5be29358a5264fa13c82b74209aa886bf5323f93902139ca687fb0cc08d9e",
+      "viewer_receipt_sha256": "f63eb7e5cbef2f6069ce21fd38ff9c5399778a76d63628ca5520115b6f8323c6",
+      "work": "AH-WORK-03"
+    },
+    {
+      "active_days": 6,
+      "days": 20,
+      "days_with_scope": 6,
+      "directory": "ah-work-05-emil",
+      "employee": "Emil",
+      "graph_sha256": "e4c5be29358a5264fa13c82b74209aa886bf5323f93902139ca687fb0cc08d9e",
+      "viewer_receipt_sha256": "d8992a7bde5573b5169abf738143e598f75cd90b2139e84044e8cd342a585aa8",
+      "work": "AH-WORK-05"
+    }
+  ]
+}

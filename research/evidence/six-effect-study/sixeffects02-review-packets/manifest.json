@@ -1,0 +1,27 @@
+{
+  "checkpoints": {
+    "day-01.json": "08b5e7c900c070d8eb9e8587ef1c9f8f6005ffa007c2f8348fdd70fa3a338295",
+    "day-02.json": "00bbbda31e8d9bd8fe91a4ccb08250e33241b1a31be2c9caa374b82a0f724063",
+    "day-03.json": "82fb288e2db97b996b612176309da5582d1eee4bf12377768f74b5acc8541183",
+    "day-04.json": "c8119ae1cb717be872e5d670678212f82449298564ddbddd5038138704858dc3",
+    "day-05.json": "9d63e52c4bdc8aea42041509b145a8f2291bf8ff52b0ffc12540eba781fa7994",
+    "day-06.json": "73afc9df43f316f91888230a1e326056a4c4e46100565954350e69ee95646c19",
+    "day-07.json": "52339b5aab0bed7b26f4bb23dd26c8afec806df2295b3301d55c869ce5c7c843",
+    "day-08.json": "d03bcbaef5911c67ebf81acf3d10c69679069c2f0a38d359c6948acafc4b30e1",
+    "day-09.json": "013760db8e804b2dda9fe84e84ac470e80350aeb35a2cd274650aad85acfe54a",
+    "day-10.json": "5f004e12fd549b9bdc26e2af13925cbb1cad521988b7b378b8fd84e94e0d1c71",
+    "day-11.json": "175f8bc1597568b89f044e576d194fee7807bb31e788d99c0d9ee6313a5b4af4",
+    "day-12.json": "a25fd65ca639c13d6999f81fa0a7fbdcde9f4577180be3faf2b705411c24b339",
+    "day-13.json": "9bc2de492366a56f94fd15f354f2e3c70636056a3ff54ae1f3bb3381ec74ffd5",
+    "day-14.json": "0e2a1acc7f4fec0516dfbee02bc5affc8ca8dba57450c57eccd499181fda0541",
+    "day-15.json": "5b6d0d9c1e263b1fe0be1d5058db519ebe498eaaa390c25c93eafd1d63e44211",
+    "day-16.json": "676e3ec7cc11d575f0e61c20d4840ed7eecc5fd787ab8b8b19e9d81da66b58af",
+    "day-17.json": "f08ddbbd1299c49caae1f83274684eafb863bdde192344fe8a14940b208b248b",
+    "day-18.json": "8d1e601837ebb44f7cb452dfcdf215d4f10b6b98427282f1374982c9a529e735",
+    "day-19.json": "297e322c3a68625b6dc8dab847b4579661d58a4c959f7c23c61a16a05947b6af",
+    "day-20.json": "541d62e9c11c5378bd4c1757a7288798557afc9512449c73fa8cdaed23bb9531"
+  },
+  "pair_id": "aster4w_v3",
+  "plan_sha256": "040a233692220910a47d993fe3931b7b94ff0c09eb661548772a05392d761ded",
+  "scope": "independent evaluator read packets"
+}

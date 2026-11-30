@@ -1,0 +1,44 @@
+[
+  {
+    "user": "Ava",
+    "text": "I want to align the Flint Pier clause before it goes into the renewal draft. The wording needs to distinguish what we commit to deliver from what we agree to discuss. If both appear under the same verb, the customer could reasonably read both as commitments.",
+    "ts": "2026-11-05T17:30:00",
+    "date": "2026-11-05",
+    "thread_id": "slack_sales_marketing_2026-11-05T17:30:00"
+  },
+  {
+    "user": "Ava",
+    "text": "I'd keep Flint Pier's terms where we have them and give each obligation its own sentence. If a phrase could mean either giving notice or getting approval, let's resolve that explicitly. Those are different rights even if the sentences look almost identical.",
+    "ts": "2026-11-05T17:38:00",
+    "date": "2026-11-05",
+    "thread_id": "slack_sales_marketing_2026-11-05T17:30:00"
+  },
+  {
+    "user": "Teo",
+    "text": "Two sentences work. For renewal timing, I'd settle the verbs first and keep the rest of the draft moving. Is there a specific phrase that needs a customer answer before we can circulate it?",
+    "ts": "2026-11-05T17:40:00",
+    "date": "2026-11-05",
+    "thread_id": "slack_sales_marketing_2026-11-05T17:30:00"
+  },
+  {
+    "user": "Ava",
+    "text": "The phrase I'd check is anything that makes a change 'subject to review.' If the change needs approval, say whose approval is required. If the obligation is to give notice and discuss the change, say that directly. I\u2019d carry both readings in the internal draft until we know which one reflects the agreement.",
+    "ts": "2026-11-05T17:44:00",
+    "date": "2026-11-05",
+    "thread_id": "slack_sales_marketing_2026-11-05T17:30:00"
+  },
+  {
+    "user": "Teo",
+    "text": "Let\u2019s keep both readings in the internal draft and put one question to Flint Pier if their wording leaves it open. We can move the rest of the renewal forward while that answer comes in.",
+    "ts": "2026-11-05T17:47:00",
+    "date": "2026-11-05",
+    "thread_id": "slack_sales_marketing_2026-11-05T17:30:00"
+  },
+  {
+    "user": "Ava",
+    "text": "Agreed. If their wording leaves it open, I\u2019ll ask whether they expect advance notice and a chance to discuss the change, or whether the change requires their approval. Then I\u2019ll use the answer to choose the clause wording for the renewal draft.",
+    "ts": "2026-11-05T17:53:00",
+    "date": "2026-11-05",
+    "thread_id": "slack_sales_marketing_2026-11-05T17:30:00"
+  }
+]

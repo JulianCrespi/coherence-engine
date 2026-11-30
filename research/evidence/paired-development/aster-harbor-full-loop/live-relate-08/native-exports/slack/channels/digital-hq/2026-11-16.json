@@ -1,0 +1,86 @@
+[
+  {
+    "user": "Talia",
+    "text": "A replay can reproduce a symptom without telling us where it started. I want one evidence format that shows what each run actually exercised and where the first observable divergence appeared. What do we need to capture so someone else can review the finding?",
+    "ts": "2026-11-16T16:22:17.521686",
+    "date": "2026-11-16",
+    "thread_id": "slack_digital-hq_2026-11-16T16:22:17.521686"
+  },
+  {
+    "user": "Imani",
+    "text": "Start with the source capture reference and the replay window, then pin the replay build and config. Record the expected and observed result at the same checkpoint. If the clocks can\u2019t be aligned, use an event ID where we have one and leave the timing comparison unresolved.",
+    "ts": "2026-11-16T16:29:17.521686",
+    "date": "2026-11-16",
+    "thread_id": "slack_digital-hq_2026-11-16T16:22:17.521686"
+  },
+  {
+    "user": "Inez",
+    "text": "Record the source capture date and the replay date separately, with the timezone on both. Give each unresolved comparison a follow-up owner and a review date. The next person should be able to pick it up without reconstructing the handoff from chat.",
+    "ts": "2026-11-16T16:30:17.521686",
+    "date": "2026-11-16",
+    "thread_id": "slack_digital-hq_2026-11-16T16:22:17.521686"
+  },
+  {
+    "user": "Talia",
+    "text": "I\u2019d keep the required record to one row per run, with a link to the first checkpoint that differs. If an earlier checkpoint is missing, mark that gap on the row. That tells the reviewer how far back the evidence goes without making them open every trace.",
+    "ts": "2026-11-16T16:38:17.521686",
+    "date": "2026-11-16",
+    "thread_id": "slack_digital-hq_2026-11-16T16:22:17.521686"
+  },
+  {
+    "user": "Imani",
+    "text": "One row works if the result says whether the symptom was reproduced under the recorded conditions or the run was inconclusive. A run with no symptom supports a stronger statement only if we verified that it exercised the relevant path. I\u2019d keep any operational status decision separate from the replay result.",
+    "ts": "2026-11-16T16:43:17.521686",
+    "date": "2026-11-16",
+    "thread_id": "slack_digital-hq_2026-11-16T16:22:17.521686"
+  },
+  {
+    "user": "Inez",
+    "text": "Let\u2019s try it on the next replay. Whoever runs it can record the replay date and name the reviewer at handoff. The reviewer can set a follow-up date for any gap they can\u2019t resolve during the review.",
+    "ts": "2026-11-16T16:50:17.521686",
+    "date": "2026-11-16",
+    "thread_id": "slack_digital-hq_2026-11-16T16:22:17.521686"
+  },
+  {
+    "user": "Talia",
+    "text": "I\u2019ll draft the row and use it on the next replay. I\u2019ll link the checkpoint evidence and mark any limits on what we can conclude. After review, we can trim any fields that didn\u2019t help the reviewer verify the finding or pick up the follow-up.",
+    "ts": "2026-11-16T16:53:17.521686",
+    "date": "2026-11-16",
+    "thread_id": "slack_digital-hq_2026-11-16T16:22:17.521686"
+  },
+  {
+    "user": "Teo",
+    "text": "Quick check for the Flint Pier renewal. The replayed reading just landed. Can I call it current on the call?",
+    "ts": "2026-11-16T17:30:00",
+    "date": "2026-11-16",
+    "thread_id": "slack_digital-hq_2026-11-16T17:30:00"
+  },
+  {
+    "user": "Imani",
+    "text": "Hold that wording for now. I\u2019m still checking which console field shows when the reading was taken. I need its age and Flint Pier\u2019s signed freshness terms before I can clear \u201ccurrent.\u201d",
+    "ts": "2026-11-16T17:31:00",
+    "date": "2026-11-16",
+    "thread_id": "slack_digital-hq_2026-11-16T17:30:00"
+  },
+  {
+    "user": "Teo",
+    "text": "Got it. I\u2019m finishing the renewal notes now. I\u2019ll pull the signed terms and send them over. Can I say we received the replay while you check?",
+    "ts": "2026-11-16T17:34:00",
+    "date": "2026-11-16",
+    "thread_id": "slack_digital-hq_2026-11-16T17:30:00"
+  },
+  {
+    "user": "Imani",
+    "text": "Yes. \u201cWe received the replayed reading\u201d is accurate. Send the signed terms when you have them and I\u2019ll check the reading\u2019s age against them once I\u2019ve verified the console fields.",
+    "ts": "2026-11-16T17:36:00",
+    "date": "2026-11-16",
+    "thread_id": "slack_digital-hq_2026-11-16T17:30:00"
+  },
+  {
+    "user": "Teo",
+    "text": "I\u2019ll use \u201cwe received the replayed reading\u201d on the call and leave \u201ccurrent\u201d out unless you clear it. I\u2019ll send the signed terms as soon as I have them.",
+    "ts": "2026-11-16T17:40:00",
+    "date": "2026-11-16",
+    "thread_id": "slack_digital-hq_2026-11-16T17:30:00"
+  }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "user": "Teo",
+    "text": "Ava, let\u2019s rehearse the reconnect before the renewal call. I\u2019ll interrupt the demo connection and restore it. What should the customer see that tells them they can get back to work?",
+    "ts": "2026-11-06T10:04:00",
+    "date": "2026-11-06",
+    "thread_id": "slack_sales_marketing_2026-11-06T10:04:00"
+  },
+  {
+    "user": "Ava",
+    "text": "Show two things separately. First, the connection comes back. Then, reopen the record we had on screen and check that the last saved change is there. If we test an unsaved edit, call it out explicitly. A customer may hear \u201cyou\u2019re back where you left off\u201d as a promise that their draft survived.",
+    "ts": "2026-11-06T10:11:00",
+    "date": "2026-11-06",
+    "thread_id": "slack_sales_marketing_2026-11-06T10:04:00"
+  },
+  {
+    "user": "Teo",
+    "text": "Let\u2019s keep the main run short. I\u2019ll save a visible change, drop the connection, restore it, and verify the change from the same record. Then we\u2019ll rehearse the unsaved-edit question once so we have a precise answer ready for the renewal call.",
+    "ts": "2026-11-06T10:16:00",
+    "date": "2026-11-06",
+    "thread_id": "slack_sales_marketing_2026-11-06T10:04:00"
+  },
+  {
+    "user": "Ava",
+    "text": "That works. I\u2019ll play the customer and ask, \u201cDo I have to sign in again, and what happens to what I was typing?\u201d We can answer each from what we see. If the record takes a while to load after reconnecting, give it a beat before saying they can resume.",
+    "ts": "2026-11-06T10:24:00",
+    "date": "2026-11-06",
+    "thread_id": "slack_sales_marketing_2026-11-06T10:04:00"
+  },
+  {
+    "user": "Teo",
+    "text": "I\u2019ll run it now. Once the record loads, I\u2019ll point to the saved change and say, \u201cThe connection is back, and this saved change is still here.\u201d Then give me the sign-in and draft questions. If I claim more than we observed, stop me there.",
+    "ts": "2026-11-06T10:30:00",
+    "date": "2026-11-06",
+    "thread_id": "slack_sales_marketing_2026-11-06T10:04:00"
+  }
+]

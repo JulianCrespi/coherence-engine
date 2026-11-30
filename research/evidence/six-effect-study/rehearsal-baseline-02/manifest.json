@@ -1,0 +1,61 @@
+{
+  "arm": "baseline",
+  "common_inputs_sha256": "e3310827710cb980ac39ddd14e67186faf7e9fd7c3d015bf8197f69679a2b2dc",
+  "database": "orgforge_aster_paired_aster4w_v3_verify_effecta02_baseline",
+  "deadline_capture": {
+    "path": "research/evidence/six-effect-study/controls-02/operational-sources.json",
+    "sha256": "da95970a5e4d7bdf413017cd070d0b783446e8dfe847647aefc8a7b74b13025b"
+  },
+  "execution_mode": "fixture",
+  "files": {
+    "FULL-REHEARSAL-AUDIT.md": "3bec8d5a304f3a697c04688648799fda65f724b74076dd8d984cb6adee506c41",
+    "account_runtime.py": "5b0672c1f7f27d6f735d6fc01d9691a67660ed8d194699d9a1e4187e9d805f2e",
+    "business_runtime.py": "c2b5ed6c439b73a1215a3493011dbe65d03a3ccb399c53650dc22760115e1305",
+    "case_sessions.py": "03650269db516d06d801b5b28a534b276af3b191cd1670da935a3340b8fbcd3e",
+    "case_tool_server.py": "c5518606d30c713fdc0e02a7dcb7c8e5d185c82e3d79d32c60770fb8144f4d12",
+    "ceremony_routes.py": "a8e513958d1ade13d9e2454c38dcc0b9607a843da9834caa5dfdb2095aa854e3",
+    "conversation_routes.py": "c22907ba064238573858a541a6c375d7db9bf90ed6f292c30a7f790056d4d20a",
+    "deadline_capture.py": "9ac42b3b60ec7b39e79ad0cefd0aa06fede8b0fe83211f38b43caffa74a7b056",
+    "live_night.py": "063822c8bd5a35f53976e1f50128dcf48c8c418d3330b3e902c6ef5484701a9f",
+    "native_actor.py": "a7e2d95e87db33908ed962841d4b106e2ea5de1f63d5c37f207db5585ef91968",
+    "native_case_records.py": "7dae535d0be34a0263ff496c41762eb9bb1ac334587858a29a5d97cc97da483e",
+    "native_stage.py": "e9b230a425df73a1f4b0ca592027627d42166f58db1aa533a1082e265a084969",
+    "native_world.py": "4b9a618c8d53baa0acea0fe418c8abd41b6a134d99f52a22e002fb42b637fbb0",
+    "paired_arm_runtime.py": "116acb25f72f195edfa1f315cafadedd6500e39a2500c823ff9fd7b6b12bf6ba",
+    "paired_clock.py": "0f8fcba288b0909e09ed108583fb79e1d8b0cf19c6988582c57e734c1a404b6a",
+    "paired_journal.py": "ff536d9859d16095d9cc7a4980f725c413305389c0266d3680e7563faee1f5b9",
+    "paired_rehearsal.py": "34e7d2f0ef51b293863d6d5254114e1ce56845dff8235683da75c338ff37c8a3",
+    "planner_evidence.py": "6eabac91b8bcbd2198457518090df722e0be5bc0ae74022edc8318806525e724",
+    "planner_rehearsal.py": "3ce5b206611416dc82e4d85366da8420c1f14c843c9fd21453971b4bd31cdd89",
+    "planner_renderers.py": "0e26a0f1697e32bffbe891b2a867f97f905e5ba0043e0c1e92b681746bf070d3",
+    "records_routes.py": "b0a2ca45f094c9d8e3a7bd61a9a263aca0a30f224c323eccdb59145c01f02551",
+    "relate_arm.py": "34f73912700f39fe6a9e84af12961c5b06ad3724d91e5da5aac47de14d018171",
+    "scheduler_runtime.py": "54248736800c23daadb74546120820f9d6f01e04c3ecb3f919f7bced66ca5cee",
+    "scope_check.py": "d30d83baea1f6793f445fae31ada36ea579e15234dd96317543031c2796a5b54",
+    "shared_genesis.py": "6e86e6d3f7de7e539dea324c91c668e354c29b835573ebb167bc95fdf0ee240d",
+    "six_effects.py": "5aa6aced3a81e6ba58eb430c681ff75162d7f27c8a2d00278b4206c78060a574",
+    "sprint_runtime.py": "0d4dbd772239b0137bef45b8e4c7889d5016294b1c7fa3c8384c9f864a54af4b",
+    "study.py": "bc67365a50b6d469c2a8515ae05b028940c4f0bd3ddf384987f1be92f3af6a91",
+    "theme_renderer.py": "26b6ef367796b815f46f8944590fcd5937de29c5f6946aa5582be33475cbe0e8",
+    "work_routes.py": "80d4a503d577c6673c3cecbf91f07d6122d04b6a62568a240000f45444493e5c"
+  },
+  "genesis_snapshot_sha256": "0b10cfdc18346ef1638e4123e994f848dbf87aabd980c578dcb32c443a986389",
+  "max_peer_sessions": 80,
+  "max_sessions": 1600,
+  "model": "gpt-6.2-sol",
+  "operating_references": {
+    "path": "research/evidence/paired-development/aster-harbor-full-loop/follow-up-qualifications/genesis-case-source-fixture/case-operating-references.json",
+    "sha256": "55cbfc04afbe72c9d07f7fbed856dc9aaa51d9170b8ca003846f29f3cfdb5014"
+  },
+  "original": "local-artifact/src",
+  "output": "research/evidence/six-effect-study/rehearsal-baseline-02",
+  "python_sha256": "427e28ecb3bc50bdb33b106c996d0d19b6effbf7a4021b7043c2965e3b186b6c",
+  "reasoning_effort": "low",
+  "relate_sha256": "c532fa25b0ea92d5c79f40fb552beb586d145316c0b0e616819bb6e61aaefeaf",
+  "run_id": "effecta02",
+  "runtime_dependencies": {
+    "PyYAML": "6.0.3",
+    "crewai": "1.14.5",
+    "pymongo": "4.17.0"
+  }
+}

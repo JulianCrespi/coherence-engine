@@ -1,0 +1,13 @@
+test_atomic_replacement_and_duplicates (test_heal.NightlyHeal.test_atomic_replacement_and_duplicates) ... ok
+test_first_batch_failure_and_convergence (test_heal.NightlyHeal.test_first_batch_failure_and_convergence) ... ok
+test_named_record_survives_ranking_and_time_controls (test_heal.NightlyHeal.test_named_record_survives_ranking_and_time_controls) ... ok
+test_sleep_or_login_uses_one_slot (test_heal.NightlyHeal.test_sleep_or_login_uses_one_slot) ... ok
+test_interrupted_slot_does_not_publish_twice_and_bad_data_blocks (test_pitstop.PitstopTests.test_interrupted_slot_does_not_publish_twice_and_bad_data_blocks) ... ok
+test_marker_without_receipt_is_unverified_and_noop_receipt_recovers (test_pitstop.PitstopTests.test_marker_without_receipt_is_unverified_and_noop_receipt_recovers) ... ok
+test_viewer_temporal_drift_is_a_separate_failure (test_pitstop.PitstopTests.test_viewer_temporal_drift_is_a_separate_failure) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 16.583s
+
+OK
+{"batches": [{"mutations": 50, "status": "published"}, {"mutations": 50, "status": "published"}, {"mutations": 50, "status": "published"}, {"mutations": 36, "status": "published"}], "rerun": "no_changes", "simulated_writer_failure_kept_generation": true, "unresolved_reference_ids": 2}

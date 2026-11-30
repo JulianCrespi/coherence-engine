@@ -1,0 +1,65 @@
+[
+  {
+    "user": "Lian",
+    "text": "Who can confirm account freshness and uptime, and what thresholds should we use? Ren, can you propose how to measure both so we can ask the right owner to make the call?",
+    "ts": "2026-11-05T15:22:00",
+    "date": "2026-11-05",
+    "thread_id": "slack_product_2026-11-05T15:22:00"
+  },
+  {
+    "user": "Ren",
+    "text": "Can we confirm which accounts and service are in scope? For freshness, I\u2019d measure time since each account\u2019s last successful refresh. For uptime, I\u2019d use the share of successful availability checks over an agreed window. Once we have the scope, I can check which data is available and propose thresholds for the owner to approve.",
+    "ts": "2026-11-05T15:25:00",
+    "date": "2026-11-05",
+    "thread_id": "slack_product_2026-11-05T15:22:00"
+  },
+  {
+    "user": "Ren",
+    "text": "The comprehension check needs to tell us whether an operator can use the screen to make a decision. I\u2019d ask three things in order: What\u2019s happening right now? What would you do next, if anything? What on the screen led you to that choice? We can score the state, the action, and the supporting cue separately.",
+    "ts": "2026-11-05T15:39:00",
+    "date": "2026-11-05",
+    "thread_id": "slack_product_2026-11-05T15:39:00"
+  },
+  {
+    "user": "Lian",
+    "text": "Let\u2019s decide whether we\u2019re testing what someone can infer on their own or what they can explain after a facilitator prompt. Can you own the script and make that distinction explicit? Otherwise, each team may run the same questions differently.",
+    "ts": "2026-11-05T15:44:00",
+    "date": "2026-11-05",
+    "thread_id": "slack_product_2026-11-05T15:39:00"
+  },
+  {
+    "user": "Ren",
+    "text": "I\u2019ll own the script. The facilitator will record the first answer to each question before probing. If the operator asks for clarification, the facilitator can repeat the question verbatim. Any answer after a follow-up goes in a separate field so we can see where the operator needed help.",
+    "ts": "2026-11-05T15:46:00",
+    "date": "2026-11-05",
+    "thread_id": "slack_product_2026-11-05T15:39:00"
+  },
+  {
+    "user": "Lian",
+    "text": "I\u2019d include a scenario where waiting is the right call. Even with 'if anything,' a set of scenarios that all require action can teach people to intervene. Who decides which answers count when more than one response is reasonable?",
+    "ts": "2026-11-05T15:48:00",
+    "date": "2026-11-05",
+    "thread_id": "slack_product_2026-11-05T15:39:00"
+  },
+  {
+    "user": "Ren",
+    "text": "Could you own confirming the acceptable actions with Operations before the pilot? I\u2019ll put those actions and their supporting cues in the scoring guide. For a wait scenario, I\u2019ll ask what change would make the operator act, after recording the initial answer. That gives us a way to distinguish deliberate waiting from uncertainty.",
+    "ts": "2026-11-05T15:55:00",
+    "date": "2026-11-05",
+    "thread_id": "slack_product_2026-11-05T15:39:00"
+  },
+  {
+    "user": "Lian",
+    "text": "I\u2019ll own that decision with Operations. Let\u2019s also agree on what would send a question back for revision. If a facilitator has to explain what the question is asking, I want us to see that in the pilot notes alongside any confusion about the screen.",
+    "ts": "2026-11-05T15:59:00",
+    "date": "2026-11-05",
+    "thread_id": "slack_product_2026-11-05T15:39:00"
+  },
+  {
+    "user": "Ren",
+    "text": "I\u2019ll add a field for wording clarification and keep the operator\u2019s first answer verbatim. If a facilitator has to explain a prompt, we\u2019ll review that wording before using the response to judge the screen. For the pilot readout, I\u2019ll show first-pass results for state, action, and cue separately, with the number of responses behind each.",
+    "ts": "2026-11-05T16:03:00",
+    "date": "2026-11-05",
+    "thread_id": "slack_product_2026-11-05T15:39:00"
+  }
+]

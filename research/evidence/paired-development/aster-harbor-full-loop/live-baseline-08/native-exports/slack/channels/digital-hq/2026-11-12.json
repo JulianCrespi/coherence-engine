@@ -1,0 +1,107 @@
+[
+  {
+    "user": "Talia",
+    "text": "When a field device scans a receipt offline, it can check the signature with a cached key. It can\u2019t tell whether the receipt was revoked or used on another device since the last sync. What should the app tell the technician, and what work can they continue before we know the server\u2019s answer?",
+    "ts": "2026-11-12T17:04:51.256810",
+    "date": "2026-11-12",
+    "thread_id": "slack_digital-hq_2026-11-12T17:04:51.256810"
+  },
+  {
+    "user": "Talia",
+    "text": "I\u2019d show \u201cSignature verified \u00b7 sync pending\u201d when the signature checks out with a current cached key. A missing or expired key should give \u201cCan\u2019t verify offline.\u201d A failed signature should give \u201cInvalid receipt.\u201d The first two states should let technicians save their work and pick it up after sync.",
+    "ts": "2026-11-12T17:07:51.256810",
+    "date": "2026-11-12",
+    "thread_id": "slack_digital-hq_2026-11-12T17:04:51.256810"
+  },
+  {
+    "user": "Lian",
+    "text": "Can we agree that technicians can save work offline, with final acceptance reserved for the server? Sora, can Field Client own the status labels and the sync queue? I\u2019ll own the product decision on which actions require final acceptance and get agreement from the receipts team on the responses the client needs.",
+    "ts": "2026-11-12T17:08:51.256810",
+    "date": "2026-11-12",
+    "thread_id": "slack_digital-hq_2026-11-12T17:04:51.256810"
+  },
+  {
+    "user": "Sora",
+    "text": "Field Client can own that. The queue has to survive an app restart, and every retry needs to carry the same submission ID. If the server rejects a receipt after sync, keep the technician\u2019s notes and show the reason on the job screen. That\u2019s where they\u2019ll go to figure out what to do next.",
+    "ts": "2026-11-12T17:14:51.256810",
+    "date": "2026-11-12",
+    "thread_id": "slack_digital-hq_2026-11-12T17:04:51.256810"
+  },
+  {
+    "user": "Talia",
+    "text": "I\u2019ll verify the full handoff in a field run. I\u2019ll scan offline, restart the app, and reconnect after the same receipt is used on another device. I\u2019ll check that the first device shows the server\u2019s conflict, keeps the notes, and doesn\u2019t submit the job twice if the connection drops during sync.",
+    "ts": "2026-11-12T17:22:51.256810",
+    "date": "2026-11-12",
+    "thread_id": "slack_digital-hq_2026-11-12T17:04:51.256810"
+  },
+  {
+    "user": "Ren",
+    "text": "Marketing needs preview questions that tell us what to clarify before the renewal conversation. I\u2019d measure two things separately: whether customers understand what the preview shows and whether they see a use for it in their own workflow. If we ask about both at once, we won\u2019t know which one drove the answer.",
+    "ts": "2026-11-12T17:07:00",
+    "date": "2026-11-12",
+    "thread_id": "slack_digital-hq_2026-11-12T17:07:00"
+  },
+  {
+    "user": "Ren",
+    "text": "I\u2019d start with \u201cIn your own words, what does this preview show?\u201d Then ask \u201cWhere, if anywhere, would this fit in your current workflow?\u201d Let\u2019s use the same wording and order across calls and capture a short quote for each answer.",
+    "ts": "2026-11-12T17:12:00",
+    "date": "2026-11-12",
+    "thread_id": "slack_digital-hq_2026-11-12T17:07:00"
+  },
+  {
+    "user": "Teo",
+    "text": "I can fit two questions into a renewal call. Can we also find out what the customer needs answered before their decision? That\u2019s what I need to plan the follow-up.",
+    "ts": "2026-11-12T17:13:00",
+    "date": "2026-11-12",
+    "thread_id": "slack_digital-hq_2026-11-12T17:07:00"
+  },
+  {
+    "user": "Ren",
+    "text": "Yes. Let\u2019s add an optional closer when there\u2019s a renewal decision coming up: \u201cWhat, if anything, would you need to clarify about the preview before that decision?\u201d We can record that separately so the renewal context doesn\u2019t shape the first two answers.",
+    "ts": "2026-11-12T17:18:00",
+    "date": "2026-11-12",
+    "thread_id": "slack_digital-hq_2026-11-12T17:07:00"
+  },
+  {
+    "user": "Teo",
+    "text": "Good. If they name an open question, I\u2019ll confirm when they need an answer and put that date in the account notes. That gives us a deadline for the follow-up.",
+    "ts": "2026-11-12T17:20:00",
+    "date": "2026-11-12",
+    "thread_id": "slack_digital-hq_2026-11-12T17:07:00"
+  },
+  {
+    "user": "Ren",
+    "text": "I\u2019ll draft the call card for Marketing. For each conversation I\u2019ll capture whether the description matches what was shown, any workflow the customer names, and any open question with its due date. If we skip a prompt, I\u2019ll mark it as unasked so it doesn\u2019t get counted as a blank answer.",
+    "ts": "2026-11-12T17:21:00",
+    "date": "2026-11-12",
+    "thread_id": "slack_digital-hq_2026-11-12T17:07:00"
+  },
+  {
+    "user": "Teo",
+    "text": "Send me the draft before the next renewal call and I\u2019ll check how it sounds out loud. If we\u2019re short on time, I\u2019ll keep the two core questions and save the closer for accounts with a decision coming up.",
+    "ts": "2026-11-12T17:29:00",
+    "date": "2026-11-12",
+    "thread_id": "slack_digital-hq_2026-11-12T17:07:00"
+  },
+  {
+    "user": "Ren",
+    "text": "I\u2019ll share the draft with you and Marketing before that call. After the first few conversations, I\u2019ll report how many customers answered each question and include sample quotes. We can use those to decide which parts of the preview copy need clarification.",
+    "ts": "2026-11-12T17:31:00",
+    "date": "2026-11-12",
+    "thread_id": "slack_digital-hq_2026-11-12T17:07:00"
+  },
+  {
+    "user": "Inez",
+    "text": "Who should be listed as the primary and backup owners for the support handoff? Sora, can you confirm who can cover from Field Client Engineering and when they can take over? If coverage is still open, let\u2019s check in on Friday, November 13.",
+    "ts": "2026-11-12T17:30:00",
+    "date": "2026-11-12",
+    "thread_id": "slack_digital-hq_2026-11-12T17:30:00"
+  },
+  {
+    "user": "Sora",
+    "text": "Field coverage is still open. What date and time does support need us to take over? I\u2019ll check who can cover as primary and backup and bring an update on Friday, November 13.",
+    "ts": "2026-11-12T17:33:00",
+    "date": "2026-11-12",
+    "thread_id": "slack_digital-hq_2026-11-12T17:30:00"
+  }
+]

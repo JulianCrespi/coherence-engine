@@ -1,0 +1,17 @@
+{
+  "error": null,
+  "model": "gpt-6.2-sol",
+  "output_text": "QA-100 is still To Do. I’ll check device time, delivery time, and displayed data age during HarborQueue replay. For QA-101, I’ll test whether Support uses the freshness escalation route when connectivity returns but the reading still exceeds the account’s data-age threshold. For QA-102, I’ll review whether the customer wording makes clear that a recently delivered reading can be old, with any use of “current” pending cross-team agreement and a check of the account’s freshness terms.",
+  "reasoning_effort": "low",
+  "response_id": "01a2240e-ba60-7c20-b0b7-8ed129e6077c",
+  "seconds": 6.312,
+  "session_id": "arm-baseline-04:day-3:call-91",
+  "status": "completed",
+  "usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 9856,
+    "input_tokens": 15703,
+    "output_tokens": 104,
+    "reasoning_output_tokens": 0
+  }
+}

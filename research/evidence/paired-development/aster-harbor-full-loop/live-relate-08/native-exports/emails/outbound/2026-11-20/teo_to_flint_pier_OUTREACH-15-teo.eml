@@ -1,0 +1,23 @@
+Content-Type: multipart/alternative; boundary="===============0317066350465422798=="
+MIME-Version: 1.0
+From: Teo <teo@asterharbor.example>
+To: Flint Pier <elena.varela@flintpier.example>
+Subject: Checking Tideglass readings after an outage
+Date: 2026-11-20T17:30:00
+X-OrgForge-Direction: outbound
+
+--===============0317066350465422798==
+Content-Type: text/plain; charset="utf-8"
+MIME-Version: 1.0
+Content-Transfer-Encoding: base64
+
+SGkgRmxpbnQgUGllciB0ZWFtLAoKV2hlbiBhIGRldmljZSByZWNvbm5lY3RzLCBUaWRlZ2xhc3Mg
+Y2FuIHNob3cgYSByZWNlbnRseSBkZWxpdmVyZWQgdGVtcGVyYXR1cmUgcmVhZGluZyB0aGF0IHdh
+cyBtZWFzdXJlZCBkdXJpbmcgdGhlIG91dGFnZS4gV2XigJlkIGxpa2UgdG8gd2FsayB0aHJvdWdo
+IHRoZSBkZXZpY2UgdGltZSwgZGVsaXZlcnkgdGltZSwgYW5kIGRhdGEgYWdlIGluIHRoZSBjb25z
+b2xlIHNvIHlvdXIgb3BlcmF0b3JzIGNhbiB0ZWxsIHdoZW4gYSByZWFkaW5nIHdhcyB0YWtlbi4g
+V2hhdCBkZWNpc2lvbiBkb2VzIHlvdXIgdGVhbSBuZWVkIHRvIG1ha2UgYWZ0ZXIgcmVjb25uZWN0
+aW5nLCBhbmQgaG93IG9sZCBjYW4gYSByZWFkaW5nIGJlIGZvciB0aGF0IGRlY2lzaW9uPwoKQmVz
+dCwKVGVvClNhbGVzICYgTWFya2V0aW5n
+
+--===============0317066350465422798==--

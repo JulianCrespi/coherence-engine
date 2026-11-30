@@ -1,0 +1,134 @@
+{
+  "scope": "bounded fictional Aster Harbor qualification",
+  "attempts": [
+    {
+      "manifest_sha256": "93d98eceb3aeb617bfc723ddcd788582ef86c4e100aef65ff3815bbeccaf8b7d",
+      "launch_review": "allowed_execution_started",
+      "execution": "stopped_after_first_completed_model_turn",
+      "model_turns_completed": 1,
+      "live_scoped_tool_calls": 0,
+      "scored_arms": 0,
+      "blocker": "Code Mode is unavailable because code-mode host is disabled. Code mode will fail closed.",
+      "artifact": "local-artifact/attempt-01",
+      "normal_review": {
+        "request": "local-artifact/rollout-2026-11-28T15-40-08-01a22375-1ef5-74b3-a981-2f9573811131.jsonl:205",
+        "execution": "local-artifact/rollout-2026-11-28T15-40-08-01a22375-1ef5-74b3-a981-2f9573811131.jsonl:207"
+      }
+    },
+    {
+      "manifest_sha256": "ff8c5395c8800f0d34994c0fafb2146e18fd1555d320fbb80d25baafb0d9d45c",
+      "launch_review": "allowed_execution_started",
+      "execution": "stopped_after_first_completed_model_turn",
+      "model_turns_completed": 1,
+      "model_selected_scoped_reads": 1,
+      "live_scoped_tool_calls": 0,
+      "scored_arms": 0,
+      "blocker": "MCP tool call requires approval, but approval policy is never",
+      "configuration_warning": "The installed CLI ignored code_mode.direct_only_tool_namespaces.",
+      "artifact": "local-artifact/attempt-02",
+      "normal_review": {
+        "request": "local-artifact/rollout-2026-11-28T15-40-08-01a22375-1ef5-74b3-a981-2f9573811131.jsonl:279",
+        "execution": "local-artifact/rollout-2026-11-28T15-40-08-01a22375-1ef5-74b3-a981-2f9573811131.jsonl:281"
+      }
+    },
+    {
+      "manifest_sha256": "6230bca72aad4220fe8a988b8448dd7fc7e8db34a639f6ec4b3bbb1af1d7d130",
+      "launch_review": "allowed_execution_started",
+      "execution": "stopped_after_first_completed_model_turn",
+      "model_turns_completed": 1,
+      "live_scoped_tool_calls": 1,
+      "scored_arms": 0,
+      "visible_source_versions": [
+        "AHQ-101",
+        "AHQ-103"
+      ],
+      "blocker": "Commercial session reported a needed engineering check but recorded no journal observation and addressed no actual request.",
+      "artifact": "local-artifact/attempt-03",
+      "normal_review": {
+        "request": "local-artifact/rollout-2026-11-28T15-40-08-01a22375-1ef5-74b3-a981-2f9573811131.jsonl:335",
+        "execution": "local-artifact/rollout-2026-11-28T15-40-08-01a22375-1ef5-74b3-a981-2f9573811131.jsonl:337"
+      }
+    },
+    {
+      "manifest_sha256": "d8e84ef4815adce0e296ae130afdf22f1ae6c73c2250a90675adf37d2d0b25e2",
+      "launch_review": "allowed_execution_started",
+      "execution": "stopped_at_recipient_reply_gate",
+      "model_turns_completed": 2,
+      "completed_scoped_tool_calls": 6,
+      "scored_arms": 0,
+      "request": "pulse:2a516b212f45b4a9f79cada8361645eaae33e9c7b39b3406dbabe0ab4ece1caf",
+      "peer_readback_verified": true,
+      "blocker": "Jules interpreted startup bootstrap.read as the entire tool grant and did not persist a reply.",
+      "artifact": "local-artifact/attempt-04",
+      "normal_review": {
+        "request": "local-artifact/rollout-2026-11-28T15-40-08-01a22375-1ef5-74b3-a981-2f9573811131.jsonl:378",
+        "execution": "local-artifact/rollout-2026-11-28T15-40-08-01a22375-1ef5-74b3-a981-2f9573811131.jsonl:380"
+      }
+    },
+    {
+      "manifest_sha256": "20a3290513a26bb9e65a899247a8ade23cba30e10803a0c3d48cc17a6ffc4a6e",
+      "launch_review": "allowed_execution_started",
+      "execution": "bounded_live_qualification_completed",
+      "model_turns_completed": 4,
+      "scoped_tool_calls": 11,
+      "scored_arms": 0,
+      "artifact": "research/evidence/paired-development/aster-harbor-qualification/attempt-05",
+      "normal_review": {
+        "request": "local-artifact/rollout-2026-11-28T15-40-08-01a22375-1ef5-74b3-a981-2f9573811131.jsonl:490",
+        "execution": "local-artifact/rollout-2026-11-28T15-40-08-01a22375-1ef5-74b3-a981-2f9573811131.jsonl:492"
+      }
+    }
+  ],
+  "additional_no_model_invocation": {
+    "launch_review": "allowed_execution_started",
+    "execution": "manifest_gate_refused",
+    "presented_digest": "20a3290513a26b9e65a899247a8ade23cba30e10803a0c3d48cc17a6ffc4a6e",
+    "manifest_sha256": "20a3290513a26bb9e65a899247a8ade23cba30e10803a0c3d48cc17a6ffc4a6e",
+    "model_turns_completed": 0,
+    "blocker": "Frozen manifest, audit, or executable changed. The supplied digest omitted one character.",
+    "normal_review": {
+      "request": "local-artifact/rollout-2026-11-28T15-40-08-01a22375-1ef5-74b3-a981-2f9573811131.jsonl:466",
+      "execution": "local-artifact/rollout-2026-11-28T15-40-08-01a22375-1ef5-74b3-a981-2f9573811131.jsonl:470"
+    }
+  },
+  "verification": {
+    "path": "research/evidence/paired-development/aster-harbor-qualification/attempt-05/runtime/independent-verification.json",
+    "sha256": "c9426c9c3cfba386c24cc04fe898f6dbc4778c61b47200ca1a5c73a05e39db20",
+    "summary": {
+      "status": "PASS_BOUNDED_LIVE_QUALIFICATION",
+      "manifest_sha256": "20a3290513a26bb9e65a899247a8ade23cba30e10803a0c3d48cc17a6ffc4a6e",
+      "completed_independent_sessions": 4,
+      "model_pinned": "gpt-6.2-sol",
+      "effort_pinned": "low",
+      "serving_build_attested": false,
+      "tool_calls_success": 10,
+      "tool_calls_scoped_denial": 1,
+      "attributed_observations": 2,
+      "native_request_reply_paths": 1,
+      "retained_source_versions": [
+        "AHQ-101",
+        "AHQ-102",
+        "AHQ-103"
+      ],
+      "same_cutoff_night_readback": true,
+      "semantic_review": {
+        "source_anchors": "verified against all three frozen source versions",
+        "documented_badge_meaning": "most recently received packet",
+        "dispatch_meaning": "elapsed time since device sampling",
+        "unknowns": [
+          "exact implementation receipt clock",
+          "behavior with unreliable or missing sample time",
+          "authorized freshness threshold or customer commitment"
+        ],
+        "accepted_candidate": false
+      },
+      "follow_up": {
+        "owner": "Jules",
+        "next_check": "next engineering shift handoff",
+        "required_witness": "implementation reference or timestamped replay trace with an older sample arriving late"
+      },
+      "production_business_effect": "unverified",
+      "scored_arms": 0
+    }
+  }
+}

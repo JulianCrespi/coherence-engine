@@ -1,0 +1,44 @@
+[
+  {
+    "user": "Talia",
+    "text": "When a replayed event looks late, I want to tell whether it arrived late originally or picked up the delay during replay. Could the diagnostic show the original event time, first ingest time, and replay emission time together? I\u2019d start with a single event we can trace across all three.",
+    "ts": "2026-11-27T16:48:00",
+    "date": "2026-11-27",
+    "thread_id": "slack_digital-hq_2026-11-27T16:48:00"
+  },
+  {
+    "user": "Imani",
+    "text": "Keep those as separate fields and record where each timestamp came from. If the original event time is missing, show that explicitly. We can use replay emission time to debug the replay runner, but substituting it for event time would change what downstream lag metrics mean.",
+    "ts": "2026-11-27T16:55:00",
+    "date": "2026-11-27",
+    "thread_id": "slack_digital-hq_2026-11-27T16:48:00"
+  },
+  {
+    "user": "Emil",
+    "text": "For the display, I\u2019d label them \u2018Event time,\u2019 \u2018First received,\u2019 and \u2018Emitted by replay.\u2019 Put \u2018Unavailable\u2019 beside any missing value. That gives someone reading the trace enough context to tell which part of the path they\u2019re looking at.",
+    "ts": "2026-11-27T17:03:00",
+    "date": "2026-11-27",
+    "thread_id": "slack_digital-hq_2026-11-27T16:48:00"
+  },
+  {
+    "user": "Ren",
+    "text": "I\u2019d check one fixture with all three timestamps and known gaps, then one with event time missing and one where the source clock puts event time after first receipt. Assert the two gaps separately. The missing case should leave the original lag blank, and the negative gap should stay visible so we can investigate it.",
+    "ts": "2026-11-27T17:08:00",
+    "date": "2026-11-27",
+    "thread_id": "slack_digital-hq_2026-11-27T16:48:00"
+  },
+  {
+    "user": "Talia",
+    "text": "Let\u2019s replay the complete fixture twice, with a pause between runs. Event time and first receipt should match across both traces, and replay emission should move. That gives us a direct check for timestamps getting overwritten on replay.",
+    "ts": "2026-11-27T17:15:00",
+    "date": "2026-11-27",
+    "thread_id": "slack_digital-hq_2026-11-27T16:48:00"
+  },
+  {
+    "user": "Imani",
+    "text": "That\u2019s the review gate I\u2019d use. Verify the values in the emitted diagnostic and in the view that renders them. Treat replay-emission minus first-receipt as elapsed time since original ingest. We\u2019d need a replay start timestamp to measure how long the replay itself took.",
+    "ts": "2026-11-27T17:19:00",
+    "date": "2026-11-27",
+    "thread_id": "slack_digital-hq_2026-11-27T16:48:00"
+  }
+]

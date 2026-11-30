@@ -1,0 +1,23 @@
+[
+  {
+    "user": "Mina",
+    "text": "I\u2019d make the printer say which tray is empty. I spent half my afternoon opening every drawer at the library.",
+    "ts": "2026-11-04T16:09:00",
+    "date": "2026-11-04",
+    "thread_id": "slack_dm_mina_miro_2026-11-04T16:09:00"
+  },
+  {
+    "user": "Miro",
+    "text": "Yeah, give me \u2018Add A4 to the bottom drawer.\u2019 I\u2019m standing there with a stack of paper. \u2018Tray 2\u2019 just gives me another thing to look for.",
+    "ts": "2026-11-04T16:10:00",
+    "date": "2026-11-04",
+    "thread_id": "slack_dm_mina_miro_2026-11-04T16:09:00"
+  },
+  {
+    "user": "Mina",
+    "text": "And once I shut the drawer, tell me my pages are printing. I always wait for the first sheet before I trust it.",
+    "ts": "2026-11-04T16:12:00",
+    "date": "2026-11-04",
+    "thread_id": "slack_dm_mina_miro_2026-11-04T16:09:00"
+  }
+]

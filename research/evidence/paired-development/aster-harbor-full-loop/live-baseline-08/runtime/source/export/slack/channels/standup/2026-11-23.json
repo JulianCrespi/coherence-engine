@@ -1,0 +1,74 @@
+[
+  {
+    "user": "Ren",
+    "text": "PROD-101 is in progress. I\u2019ll check HarborQueue replay ordering and verify that the console\u2019s device time matches the source timestamp. Pilot acceptance is still open. After reconnect, I\u2019ll check data age against the account\u2019s freshness terms and track network uptime separately. PROD-104 and PROD-105 are still to do. I\u2019ll draft prompts and rehearse them with Teo to see whether operators can distinguish a buffered reading from a new measurement. PROD-107 is still proposed.",
+    "ts": "2026-11-23T09:45:00",
+    "thread_ts": "2026-11-23T09:45:00",
+    "day": 16,
+    "date": "2026-11-23",
+    "thread_id": "slack_standup_2026-11-23T09:45:00"
+  },
+  {
+    "user": "Mina",
+    "text": "Today I\u2019ll use a HarborQueue replay example to verify device time, delivery time, and data age (QA-100), then check that freshness and connectivity issues reach the right escalation routes (QA-101). I\u2019ll review Support\u2019s outage wording (QA-102) and check when it can call a reconnect reading \u201ccurrent\u201d under the signed account terms (QA-103, QA-104). The checks are still pending, so whether the replayed reading qualifies as current is open.",
+    "ts": "2026-11-23T09:45:00",
+    "thread_ts": "2026-11-23T09:45:00",
+    "day": 16,
+    "date": "2026-11-23",
+    "thread_id": "slack_standup_2026-11-23T09:45:00"
+  },
+  {
+    "user": "Nerea",
+    "text": "I don\u2019t have any assigned tickets on my list. Today I\u2019ll focus on getting teams aligned on when a Tideglass reading delivered after an outage can be called current. A buffered reading can arrive just after reconnect, so we\u2019ll check its device time and data age against the account\u2019s freshness terms and track network uptime separately. We still need to confirm how those terms apply before making any account-specific commitments.",
+    "ts": "2026-11-23T09:45:00",
+    "thread_ts": "2026-11-23T09:45:00",
+    "day": 16,
+    "date": "2026-11-23",
+    "thread_id": "slack_standup_2026-11-23T09:45:00"
+  },
+  {
+    "user": "Sora",
+    "text": "I\u2019m continuing ENG-103 on HarborQueue replay ordering and offline receipts, and ENG-105 on the depot drill for freshness and connectivity escalation. I\u2019ll compare device time, delivery time, and data age in the recovered stream. Whether a replayed reading qualifies as current still depends on the account\u2019s freshness terms. ENG-104 is still queued to verify source timestamp mapping and duplicate suppression after reconnect.",
+    "ts": "2026-11-23T09:45:00",
+    "thread_ts": "2026-11-23T09:45:00",
+    "day": 16,
+    "date": "2026-11-23",
+    "thread_id": "slack_standup_2026-11-23T09:45:00"
+  },
+  {
+    "user": "Inez",
+    "text": "Today I\u2019ll start HR-103, the Sprint 2 freshness handoff, with guidance on checking device time and data age against account terms and routing connectivity issues separately. HR-100, the Sprint 1 handoff, is still To Do. I\u2019ll check primary and backup reviewer availability for HR-101 and outline a Support onboarding exercise for HR-102 where a buffered reading arrives just after reconnect. Reviewer coverage and agreement on when to call a reading current are still unconfirmed.",
+    "ts": "2026-11-23T09:45:00",
+    "thread_ts": "2026-11-23T09:45:00",
+    "day": 16,
+    "date": "2026-11-23",
+    "thread_id": "slack_standup_2026-11-23T09:45:00"
+  },
+  {
+    "user": "Emil",
+    "text": "Today I\u2019ll align with Product, Field Engineering, Backend, and Support on when we can call a Tideglass reading current after an outage. The demo will show a buffered reading arriving after reconnect, then a newly measured reading, using device time, delivery time, and data age to explain the difference. We still need to confirm the freshness terms for each account before making commitments. I\u2019ll keep network uptime separate in the account discussion.",
+    "ts": "2026-11-23T09:45:00",
+    "thread_ts": "2026-11-23T09:45:00",
+    "day": 16,
+    "date": "2026-11-23",
+    "thread_id": "slack_standup_2026-11-23T09:45:00"
+  },
+  {
+    "user": "Teo",
+    "text": "SALES-100 and SALES-102 are in progress. I\u2019m reviewing Flint Pier\u2019s renewal freshness clauses and piloting the Tideglass walkthrough with depot and terminal accounts. In the preview, I\u2019ll compare a buffered reading with a newly measured one using device time, delivery time, and data age, then ask operators how old a reading can be for their decision. When we can call a replayed reading \u201ccurrent\u201d still needs cross-team agreement (SALES-103). Flint Pier\u2019s freshness and network uptime wording still needs separate checks against the signed terms (SALES-104).",
+    "ts": "2026-11-23T09:45:00",
+    "thread_ts": "2026-11-23T09:45:00",
+    "day": 16,
+    "date": "2026-11-23",
+    "thread_id": "slack_standup_2026-11-23T09:45:00"
+  },
+  {
+    "user": "Talia",
+    "text": "Today I\u2019ll trace one buffered depot reading through offline receipt validation and reconnect replay (ENG-113), then use it to check the ingestion handoff (ENG-115). I\u2019ll compare the source timestamp with the console\u2019s device time and check whether duplicate suppression handled the replay as expected (ENG-123). The cause is still open. I\u2019ll use the verified data age and the account\u2019s freshness terms to assess whether the reading is current, with network recovery tracked separately.",
+    "ts": "2026-11-23T09:45:00",
+    "thread_ts": "2026-11-23T09:45:00",
+    "day": 16,
+    "date": "2026-11-23",
+    "thread_id": "slack_standup_2026-11-23T09:45:00"
+  }
+]

@@ -1,0 +1,128 @@
+[
+  {
+    "user": "Talia",
+    "text": "If telemetry goes quiet and then arrives in a burst, the dashboard alone can\u2019t tell me whether the device stopped collecting or kept collecting while delivery stalled. Can we make the diagnostic show when samples were collected, when they arrived, and whether any are still missing after the buffer drains?",
+    "ts": "2026-11-20T17:30:00",
+    "date": "2026-11-20",
+    "thread_id": "slack_digital-hq_2026-11-20T17:30:00"
+  },
+  {
+    "user": "Imani",
+    "text": "Use sample sequence numbers to check continuity where the device provides them. Keep the device timestamp and server receipt time visible, but treat the difference as uncertain if we can\u2019t verify the device clock. I\u2019d also want a buffer depth or drain signal before we call the replay complete.",
+    "ts": "2026-11-20T17:32:00",
+    "date": "2026-11-20",
+    "thread_id": "slack_digital-hq_2026-11-20T17:30:00"
+  },
+  {
+    "user": "Talia",
+    "text": "Let\u2019s check that with two runs. In the first, interrupt delivery while collection continues. In the second, do the same thing but omit one sample from the replay. Both runs should show late arrivals. Only the second should show a missing sample once the drain is confirmed.",
+    "ts": "2026-11-20T17:37:00",
+    "date": "2026-11-20",
+    "thread_id": "slack_digital-hq_2026-11-20T17:30:00"
+  },
+  {
+    "user": "Imani",
+    "text": "Add a duplicate and an out-of-order arrival to the first run. Count each device, boot session, and sequence number once, and keep gaps provisional while replay is underway. If we can\u2019t verify that the buffer drained, report that completeness is unknown. Even a confirmed gap tells us only that a sample is missing from what we received.",
+    "ts": "2026-11-20T17:45:00",
+    "date": "2026-11-20",
+    "thread_id": "slack_digital-hq_2026-11-20T17:30:00"
+  },
+  {
+    "user": "Talia",
+    "text": "I\u2019ll write those into the field checks. Each result will show the last sample received before the interruption, the sequence ranges that arrived during replay, and any gaps still open after a confirmed drain. I\u2019ll include a run with no drain signal to verify that the diagnostic leaves completeness unknown.",
+    "ts": "2026-11-20T17:51:00",
+    "date": "2026-11-20",
+    "thread_id": "slack_digital-hq_2026-11-20T17:30:00"
+  },
+  {
+    "user": "Emil",
+    "text": "Let's rehearse what an operator would ask when a reading looks wrong. Pick a window and walk me through what the operator could see at the time, what the replay shows now, and what we'd check before acting on a discrepancy.",
+    "ts": "2026-11-20T17:30:00",
+    "date": "2026-11-20",
+    "thread_id": "slack_digital-hq_2026-11-20T17:30:00"
+  },
+  {
+    "user": "Emil",
+    "text": "Here's the first question I'd ask from the console. \u201cI saw a gap from 14:03 to 14:05. Can you tell me whether the instrument stopped reporting, the data arrived late, or the display missed it?\u201d If the evidence only gets us partway, say how far it gets us and show me the next check.",
+    "ts": "2026-11-20T17:32:00",
+    "date": "2026-11-20",
+    "thread_id": "slack_digital-hq_2026-11-20T17:30:00"
+  },
+  {
+    "user": "Imani",
+    "text": "I'd start by checking which timestamps and records the replay actually exposes. If we have a sample timestamp and a receipt timestamp, we can check for late arrival. To say what appeared on the console, we'd need evidence from the display path. If all we have is a missing sample in the replay, I'd leave the cause open.",
+    "ts": "2026-11-20T17:33:00",
+    "date": "2026-11-20",
+    "thread_id": "slack_digital-hq_2026-11-20T17:30:00"
+  },
+  {
+    "user": "Teo",
+    "text": "For the renewal conversation, can we show one example where replay answers the question and one where the operator still needs to investigate? I want to be able to describe both in a sentence.",
+    "ts": "2026-11-20T17:35:00",
+    "date": "2026-11-20",
+    "thread_id": "slack_digital-hq_2026-11-20T17:30:00"
+  },
+  {
+    "user": "Emil",
+    "text": "Yes. I'd use late arrival for the first example if we can verify both timestamps. For the second, I'd ask, \u201cWhat should I do next if the cause is still open?\u201d Let's have the operator point to the next check so we can see whether the handoff is clear.",
+    "ts": "2026-11-20T17:41:00",
+    "date": "2026-11-20",
+    "thread_id": "slack_digital-hq_2026-11-20T17:30:00"
+  },
+  {
+    "user": "Imani",
+    "text": "Let's also ask, \u201cIf I replay this tomorrow, could the answer change?\u201d If late data can appear in a later run, the operator needs to know which view they're looking at. Before we use the example, I'd verify whether replay preserves the earlier view or rebuilds the window from the data it has now.",
+    "ts": "2026-11-20T17:47:00",
+    "date": "2026-11-20",
+    "thread_id": "slack_digital-hq_2026-11-20T17:30:00"
+  },
+  {
+    "user": "Teo",
+    "text": "I'll keep the renewal wording tied to what we show. If the timestamp example checks out, we can say the operator used replay to verify a late arrival. For the open case, I'll describe the next check the operator identified.",
+    "ts": "2026-11-20T17:51:00",
+    "date": "2026-11-20",
+    "thread_id": "slack_digital-hq_2026-11-20T17:30:00"
+  },
+  {
+    "user": "Emil",
+    "text": "Let's run it with someone who hasn't seen the examples. I'll ask what they can verify, which view they're looking at, and what they'd check next. We'll capture their answers before we explain anything and use their wording to tighten the demo.",
+    "ts": "2026-11-20T17:52:00",
+    "date": "2026-11-20",
+    "thread_id": "slack_digital-hq_2026-11-20T17:30:00"
+  },
+  {
+    "user": "Inez",
+    "text": "Who takes the first freshness escalation, and who covers if they don\u2019t acknowledge it? I don\u2019t have confirmed names for either role as of Friday, November 20. Can we also pin down the handoff window?",
+    "ts": "2026-11-20T17:30:00",
+    "date": "2026-11-20",
+    "thread_id": "slack_digital-hq_2026-11-20T17:30:00"
+  },
+  {
+    "user": "Imani",
+    "text": "I can verify the Telemetry Platform handoff once we know which alert and hours are in scope. Please send the alert name and coverage window so I can check where it routes and when it rolls to backup.",
+    "ts": "2026-11-20T17:34:00",
+    "date": "2026-11-20",
+    "thread_id": "slack_digital-hq_2026-11-20T17:30:00"
+  },
+  {
+    "user": "Mina",
+    "text": "Once Imani has the route, I\u2019ll check that the primary and backup can both receive the alert and know who should acknowledge it. I\u2019ll keep coverage open until we have both confirmations.",
+    "ts": "2026-11-20T17:36:00",
+    "date": "2026-11-20",
+    "thread_id": "slack_digital-hq_2026-11-20T17:30:00"
+  },
+  {
+    "user": "Sora",
+    "text": "What should Field do if a client reports stale data before the alert fires? I need one contact for that case and a clear point at which to call the backup.",
+    "ts": "2026-11-20T17:38:00",
+    "date": "2026-11-20",
+    "thread_id": "slack_digital-hq_2026-11-20T17:30:00"
+  },
+  {
+    "user": "Inez",
+    "text": "Let\u2019s check back Monday, November 23. I\u2019ll capture the coverage hours, primary and backup, and the acknowledgment window once they\u2019re confirmed. We\u2019ll also settle where Field should route client reports that arrive before an alert.",
+    "ts": "2026-11-20T17:40:00",
+    "date": "2026-11-20",
+    "thread_id": "slack_digital-hq_2026-11-20T17:30:00"
+  }
+]

@@ -1,0 +1,124 @@
+{
+  "scope": "Day 1 native planner qualification",
+  "native_business_days_completed": 0,
+  "scored_arms": 0,
+  "offline": {
+    "manifest.json": {
+      "path": "research/evidence/paired-development/aster-harbor-native-planning/offline/manifest.json",
+      "sha256": "affc796b36ca4a12cc686bb88f80072872f41037d4021477599a62063b2e5990"
+    },
+    "qualification.json": {
+      "path": "research/evidence/paired-development/aster-harbor-native-planning/offline/qualification.json",
+      "sha256": "de7242ec60e4a91851aecc6422587813bb089a61694d92882265f20ca1ea5ec3"
+    },
+    "staged-native-night-fixture.json": {
+      "path": "research/evidence/paired-development/aster-harbor-native-planning/offline/staged-native-night-fixture.json",
+      "sha256": "ee181f807529e112f97fb7392d784c54dbb167cd8cfd68a0d9674efb3ff4d7a6"
+    },
+    "exact-schedule-night-fixture.json": {
+      "path": "research/evidence/paired-development/aster-harbor-native-planning/offline/exact-schedule-night-fixture.json",
+      "sha256": "54e6101ffa47658b6aa51c776e50e533c3319bfacf3c8b4a250ad1b62ceb2832"
+    },
+    "unit-qualification.log": {
+      "path": "research/evidence/paired-development/aster-harbor-native-planning/offline/unit-qualification.log",
+      "sha256": "499f1d41acd618eab875a8cb011af7ab3eac0e836495be462e5633322d5a7874"
+    },
+    "repaired-sprint-manifest.json": {
+      "path": "research/evidence/paired-development/aster-harbor-native-planning/offline/repaired-sprint-manifest.json",
+      "sha256": "b00e1463c16da1ae6b106df4f70042ff02af1c5d2a855431e8d53424ac952c92"
+    },
+    "repaired-sprint-qualification.json": {
+      "path": "research/evidence/paired-development/aster-harbor-native-planning/offline/repaired-sprint-qualification.json",
+      "sha256": "01c935beccb995e10e481c08f40602409ae6795528e9647492addf74d200ab3f"
+    },
+    "combined-sprint-qualification-a3.log": {
+      "path": "research/evidence/paired-development/aster-harbor-native-planning/offline/combined-sprint-qualification-a3.log",
+      "sha256": "06feb64ad617ce28814f5d0510fc620ceac59dd29ff7c8094bed0219ac899806"
+    },
+    "unit-qualification-final.log": {
+      "path": "research/evidence/paired-development/aster-harbor-native-planning/offline/unit-qualification-final.log",
+      "sha256": "3c59bd65919640a1acd057533b8b68b7602df5c7700792e7038fe85253432010"
+    },
+    "sprint-invalid-output-a2.log": {
+      "path": "research/evidence/paired-development/aster-harbor-native-planning/offline/sprint-invalid-output-a2.log",
+      "sha256": "2f12bcd5df33fe1d243c49f1f28b93674571894dfc7b5cd8dba23769d810e452"
+    },
+    "combined-sprint-qualification.log": {
+      "path": "research/evidence/paired-development/aster-harbor-native-planning/offline/combined-sprint-qualification.log",
+      "sha256": "7a85d095ed3baa56d32225e8403ccdad19c7e74214956640f69c27a3f7fba3bd"
+    },
+    "sprint-invalid-output.log": {
+      "path": "research/evidence/paired-development/aster-harbor-native-planning/offline/sprint-invalid-output.log",
+      "sha256": "8bd7c4ce80a1cf3dc595d2dfad7d11564f3cc9e7f1c5fcd271d6eb34418f25c8"
+    }
+  },
+  "live": {
+    "manifest.json": {
+      "path": "research/evidence/paired-development/aster-harbor-native-planning/live/manifest.json",
+      "sha256": "2ece993003507e0e2291190b563f91d5b649148a12110bc5a44ab0cf9770669c"
+    },
+    "qualification.json": {
+      "path": "research/evidence/paired-development/aster-harbor-native-planning/live/qualification.json",
+      "sha256": "b9c8be73d11c4263da99520d721e0208bffe751c974790f82a148cdda534c5af"
+    },
+    "model-qualification-ledger.json": {
+      "path": "research/evidence/paired-development/aster-harbor-native-planning/live/model-qualification-ledger.json",
+      "sha256": "1c3ddbe638f1d2363bb9d384cf7a6abc4073a766ae2590f839493b260145fc2f"
+    },
+    "launch-disposition.json": {
+      "path": "research/evidence/paired-development/aster-harbor-native-planning/live/launch-disposition.json",
+      "sha256": "b4dafc8a1e03b25012d1a9f394dc922a34ae46e67cdf06bfbfad7931f4ebbb97"
+    }
+  },
+  "live_routes": {
+    "day_planner.py:1173": 1,
+    "day_planner.py:331": 7,
+    "day_planner.py:860": 1
+  },
+  "live_calls": 9,
+  "sprint_live_stopped": {
+    "manifest.json": {
+      "path": "research/evidence/paired-development/aster-harbor-native-planning/sprint-live-stopped-01/manifest.json",
+      "sha256": "0e0ee3f4716e9e228f233e39bfd4d6a4d4e909ee5242c9511fa379edcee39788"
+    },
+    "refusal.json": {
+      "path": "research/evidence/paired-development/aster-harbor-native-planning/sprint-live-stopped-01/refusal.json",
+      "sha256": "e4540a57cebb30b9cb00b545649e26200603834bcaeda32e1ebb8f9db5f006ba"
+    },
+    "launch-disposition.json": {
+      "path": "research/evidence/paired-development/aster-harbor-native-planning/sprint-live-stopped-01/launch-disposition.json",
+      "sha256": "c2cb6536a3c051abbf9d0ea364bec39c12e1fa029d6e8aa9e1d0e4fb89097392"
+    }
+  },
+  "sprint_live": {
+    "routes": {
+      "day_planner.py:1173": 1,
+      "day_planner.py:331": 7,
+      "day_planner.py:860": 1,
+      "flow.py:1160": 1,
+      "flow.py:1186": 1,
+      "flow.py:1250": 7
+    },
+    "live_calls": 18,
+    "native_jira_tickets": 21,
+    "native_sprint_events": 22,
+    "receipts": {
+      "manifest.json": {
+        "path": "research/evidence/paired-development/aster-harbor-native-planning/sprint-live/manifest.json",
+        "sha256": "65bd6820486210aa6e594c8ea54cd45560fb4aa230c2d0304ef0137f479ec993"
+      },
+      "launch-disposition.json": {
+        "path": "research/evidence/paired-development/aster-harbor-native-planning/sprint-live/launch-disposition.json",
+        "sha256": "11dae9f0587db4dbf9c4d2db223b6cc8e792b1571d97a8ca251303b963c2c772"
+      },
+      "qualification.json": {
+        "path": "research/evidence/paired-development/aster-harbor-native-planning/sprint-live/qualification.json",
+        "sha256": "b4da543b6a23f1f0690acaace3bad9d6a985b3013070cd51dd4b5b2068702801"
+      },
+      "model-qualification-ledger.json": {
+        "path": "research/evidence/paired-development/aster-harbor-native-planning/sprint-live/model-qualification-ledger.json",
+        "sha256": "00b60252089e4018784686daff9e62051bc7f54cfcb16486bd13e5c517549745"
+      }
+    }
+  }
+}

@@ -1,0 +1,23 @@
+[
+  {
+    "user": "Ren",
+    "text": "I finally kept my basil alive for a full week. Counted six new leaves this morning.",
+    "ts": "2026-11-20T17:30:00",
+    "date": "2026-11-20",
+    "thread_id": "slack_dm_lian_ren_2026-11-20T17:30:00"
+  },
+  {
+    "user": "Lian",
+    "text": "Six! So what\u2019s the call, pesto or pizza? Who gets first dibs?",
+    "ts": "2026-11-20T17:34:00",
+    "date": "2026-11-20",
+    "thread_id": "slack_dm_lian_ren_2026-11-20T17:30:00"
+  },
+  {
+    "user": "Ren",
+    "text": "Pizza. I get first dibs, but I\u2019m taking exactly two leaves. The other four earned their weekend.",
+    "ts": "2026-11-20T17:37:00",
+    "date": "2026-11-20",
+    "thread_id": "slack_dm_lian_ren_2026-11-20T17:30:00"
+  }
+]

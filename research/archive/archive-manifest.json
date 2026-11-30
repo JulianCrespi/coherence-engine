@@ -1,0 +1,1674 @@
+{
+  "archive_sha256": "65ec31c668685fd7b3d1924ef00484fd7b37b9614fea6fc45255863309f81263",
+  "files": {
+    "aster-harbor-four-weeks/corpus-manifest.json": {
+      "sha256": "736a353dd088330ff2f988da510961d95f0c306230f10963f337bb0c60f553d3",
+      "source_sha256": "736a353dd088330ff2f988da510961d95f0c306230f10963f337bb0c60f553d3"
+    },
+    "aster-harbor-four-weeks/corpus/confluence/general/CONF-DESIGN-001.md": {
+      "sha256": "c52e2952dbebce5143400abc937e88264947255705ece198a1ae2daca5deae26",
+      "source_sha256": "c52e2952dbebce5143400abc937e88264947255705ece198a1ae2daca5deae26"
+    },
+    "aster-harbor-four-weeks/corpus/confluence/general/CONF-ENG-001.md": {
+      "sha256": "2cedd1f0e5a497b51313d6b6afcd3f7b812b10d2b90ffffae801e3221e15a8bf",
+      "source_sha256": "2cedd1f0e5a497b51313d6b6afcd3f7b812b10d2b90ffffae801e3221e15a8bf"
+    },
+    "aster-harbor-four-weeks/corpus/confluence/general/CONF-ENG-002.md": {
+      "sha256": "cdb8831c8f9382a1198a4a53c668a0081e44640f1d3fb70b98c4f4cd571b07f1",
+      "source_sha256": "cdb8831c8f9382a1198a4a53c668a0081e44640f1d3fb70b98c4f4cd571b07f1"
+    },
+    "aster-harbor-four-weeks/corpus/confluence/general/CONF-ENG-003.md": {
+      "sha256": "f83c1a9e13452b5b177ad86ac2c944a5b24ba631eea1c2ef6284850f7d903a1c",
+      "source_sha256": "f83c1a9e13452b5b177ad86ac2c944a5b24ba631eea1c2ef6284850f7d903a1c"
+    },
+    "aster-harbor-four-weeks/corpus/confluence/general/CONF-ENG-004.md": {
+      "sha256": "db530754accf0395b56375b0032572d2dc41ab115849ef1a027cf5b7f4bda638",
+      "source_sha256": "db530754accf0395b56375b0032572d2dc41ab115849ef1a027cf5b7f4bda638"
+    },
+    "aster-harbor-four-weeks/corpus/confluence/general/CONF-ENG-005.md": {
+      "sha256": "ef0473815bf8efa403f64d2b437d32e6c13c86079e3b417144e5d6e744d6beca",
+      "source_sha256": "ef0473815bf8efa403f64d2b437d32e6c13c86079e3b417144e5d6e744d6beca"
+    },
+    "aster-harbor-four-weeks/corpus/confluence/general/CONF-ENG-006.md": {
+      "sha256": "bed1f9c06d55f49d77e2c1f54d5b7070548bfd59a669679096369aa3812a61e4",
+      "source_sha256": "bed1f9c06d55f49d77e2c1f54d5b7070548bfd59a669679096369aa3812a61e4"
+    },
+    "aster-harbor-four-weeks/corpus/confluence/general/CONF-ENG-007.md": {
+      "sha256": "9942c5b49b6ab95ecb88add6c22cd26403fc61b8209a632286d02e08ddbbfc06",
+      "source_sha256": "9942c5b49b6ab95ecb88add6c22cd26403fc61b8209a632286d02e08ddbbfc06"
+    },
+    "aster-harbor-four-weeks/corpus/confluence/general/CONF-ENG-008.md": {
+      "sha256": "a4b0eb6c93385cb4cd8859643a04f1ee7466db3b6aba27f42803635c4f6bd5d9",
+      "source_sha256": "a4b0eb6c93385cb4cd8859643a04f1ee7466db3b6aba27f42803635c4f6bd5d9"
+    },
+    "aster-harbor-four-weeks/corpus/confluence/general/CONF-ENG-009.md": {
+      "sha256": "4e3ad13415f82425ebb6015a1fece1eccc1b01b33a5a61686b54fcb05cc8714f",
+      "source_sha256": "4e3ad13415f82425ebb6015a1fece1eccc1b01b33a5a61686b54fcb05cc8714f"
+    },
+    "aster-harbor-four-weeks/corpus/confluence/general/CONF-ENG-010.md": {
+      "sha256": "1f24e42f3941d6359da3d2f6f3be2f7bf13828023666429dd66e7ecdc0bc514c",
+      "source_sha256": "1f24e42f3941d6359da3d2f6f3be2f7bf13828023666429dd66e7ecdc0bc514c"
+    },
+    "aster-harbor-four-weeks/corpus/confluence/general/CONF-ENG-011.md": {
+      "sha256": "e0c437c42599acda63f64c27ca7f61643bc9d1b46fc208a87bc4a6e0c9fc4093",
+      "source_sha256": "e0c437c42599acda63f64c27ca7f61643bc9d1b46fc208a87bc4a6e0c9fc4093"
+    },
+    "aster-harbor-four-weeks/corpus/confluence/general/CONF-ENG-012.md": {
+      "sha256": "0687908d2fc57b0ed1f8a9a03ec48b34b6424700f0950c4548ce0732ed842ff1",
+      "source_sha256": "0687908d2fc57b0ed1f8a9a03ec48b34b6424700f0950c4548ce0732ed842ff1"
+    },
+    "aster-harbor-four-weeks/corpus/confluence/general/CONF-ENG-013.md": {
+      "sha256": "cdd9546120fc982210e5d163a72f4443cf883bf9e25ebe771a0eb16e49fe72b2",
+      "source_sha256": "cdd9546120fc982210e5d163a72f4443cf883bf9e25ebe771a0eb16e49fe72b2"
+    },
+    "aster-harbor-four-weeks/corpus/confluence/general/CONF-ENG-014.md": {
+      "sha256": "03049dac6cee6df06c9dc1ad8e56ece51cc1bc114c4b49155218e7ccb2841f90",
+      "source_sha256": "03049dac6cee6df06c9dc1ad8e56ece51cc1bc114c4b49155218e7ccb2841f90"
+    },
+    "aster-harbor-four-weeks/corpus/confluence/general/CONF-ENG-015.md": {
+      "sha256": "904c2eb8548c36f1b77802c0345ffcf23ba06bf5788cdfc2de26710c7e8ea06a",
+      "source_sha256": "904c2eb8548c36f1b77802c0345ffcf23ba06bf5788cdfc2de26710c7e8ea06a"
+    },
+    "aster-harbor-four-weeks/corpus/confluence/general/CONF-ENG-016.md": {
+      "sha256": "471d1fad8a7aa4e1edbaea2d3fee5150a1a5b7a4d853f768e21a5d8cd23698e0",
+      "source_sha256": "471d1fad8a7aa4e1edbaea2d3fee5150a1a5b7a4d853f768e21a5d8cd23698e0"
+    },
+    "aster-harbor-four-weeks/corpus/confluence/general/CONF-ENG-017.md": {
+      "sha256": "4b876df89eaf730aea01bea1cb21bc5edd736b9f3d71dc9d7bbc30c442b9b954",
+      "source_sha256": "4b876df89eaf730aea01bea1cb21bc5edd736b9f3d71dc9d7bbc30c442b9b954"
+    },
+    "aster-harbor-four-weeks/corpus/confluence/general/CONF-ENG-018.md": {
+      "sha256": "0e3cfc851961f276f3ca8a37cd396c29a67e381ab3912ffd83f1a69cbb9e395a",
+      "source_sha256": "0e3cfc851961f276f3ca8a37cd396c29a67e381ab3912ffd83f1a69cbb9e395a"
+    },
+    "aster-harbor-four-weeks/corpus/confluence/general/CONF-ENG-019.md": {
+      "sha256": "78f27e5e619b828821254232a53a18be3389c0dd1ebb9160957eeafd6c573933",
+      "source_sha256": "78f27e5e619b828821254232a53a18be3389c0dd1ebb9160957eeafd6c573933"
+    },
+    "aster-harbor-four-weeks/corpus/confluence/general/CONF-ENG-020.md": {
+      "sha256": "2123560bfb6cd06a8d7f0c33a56c39cc6083be8c39f5f5fccfde838431e2c5ad",
+      "source_sha256": "2123560bfb6cd06a8d7f0c33a56c39cc6083be8c39f5f5fccfde838431e2c5ad"
+    },
+    "aster-harbor-four-weeks/corpus/confluence/general/CONF-ENG-021.md": {
+      "sha256": "8132a9f7dda161915a236c46040ccaa06501a32c007c175327ec377b05ee624b",
+      "source_sha256": "8132a9f7dda161915a236c46040ccaa06501a32c007c175327ec377b05ee624b"
+    },
+    "aster-harbor-four-weeks/corpus/confluence/general/CONF-ENG-022.md": {
+      "sha256": "1613d4aae2c135776417256e47a44784c73d633a66ddf2311a22fc270fdf037c",
+      "source_sha256": "1613d4aae2c135776417256e47a44784c73d633a66ddf2311a22fc270fdf037c"
+    },
+    "aster-harbor-four-weeks/corpus/confluence/general/CONF-ENG-023.md": {
+      "sha256": "c3bd7c99d4b13de410ae79523173fba0375b085437d9d1d8affdb5dad86ffc42",
+      "source_sha256": "c3bd7c99d4b13de410ae79523173fba0375b085437d9d1d8affdb5dad86ffc42"
+    },
+    "aster-harbor-four-weeks/corpus/confluence/general/CONF-ENG-024.md": {
+      "sha256": "f1cdff8d5ef9ff77b2cd914cb605f92da9a6e84ac8a1547d3b83e313245c5375",
+      "source_sha256": "f1cdff8d5ef9ff77b2cd914cb605f92da9a6e84ac8a1547d3b83e313245c5375"
+    },
+    "aster-harbor-four-weeks/corpus/confluence/general/CONF-ENG-025.md": {
+      "sha256": "9765df7fc054bee80495b29d9ff785dcd76ae9edd1b59893bac427b14aaed682",
+      "source_sha256": "9765df7fc054bee80495b29d9ff785dcd76ae9edd1b59893bac427b14aaed682"
+    },
+    "aster-harbor-four-weeks/corpus/confluence/general/CONF-ENG-026.md": {
+      "sha256": "b6a08e16be99686ab71053f3afcbb137b923cb0b38a78c54a647469de4e5acea",
+      "source_sha256": "b6a08e16be99686ab71053f3afcbb137b923cb0b38a78c54a647469de4e5acea"
+    },
+    "aster-harbor-four-weeks/corpus/confluence/general/CONF-ENG-027.md": {
+      "sha256": "96375e2bdaff02713aca52f777298cd29b6f17e6b1ac2520180c6ecb3f239bcb",
+      "source_sha256": "96375e2bdaff02713aca52f777298cd29b6f17e6b1ac2520180c6ecb3f239bcb"
+    },
+    "aster-harbor-four-weeks/corpus/confluence/general/CONF-ENG-028.md": {
+      "sha256": "d7c90c53239d9aca6c02f8bd104654101cb95e0a9846588ccf9b09828534149f",
+      "source_sha256": "d7c90c53239d9aca6c02f8bd104654101cb95e0a9846588ccf9b09828534149f"
+    },
+    "aster-harbor-four-weeks/corpus/confluence/general/CONF-ENG-029.md": {
+      "sha256": "3dd8f6280c7475e23fdd81a0caffedcfe893e2fc5ddb418d4c3eebbed768c421",
+      "source_sha256": "3dd8f6280c7475e23fdd81a0caffedcfe893e2fc5ddb418d4c3eebbed768c421"
+    },
+    "aster-harbor-four-weeks/corpus/confluence/general/CONF-ENG-030.md": {
+      "sha256": "9a5348733b97b927479b75942cbab8cdedf8148e65c2d5d9025be1fbb78fc27f",
+      "source_sha256": "9a5348733b97b927479b75942cbab8cdedf8148e65c2d5d9025be1fbb78fc27f"
+    },
+    "aster-harbor-four-weeks/corpus/confluence/general/CONF-ENG-031.md": {
+      "sha256": "06bd86517298d91ce6264b9434063b907fa19c6c62879e27c603ada11804279d",
+      "source_sha256": "06bd86517298d91ce6264b9434063b907fa19c6c62879e27c603ada11804279d"
+    },
+    "aster-harbor-four-weeks/corpus/confluence/general/CONF-ENG-032.md": {
+      "sha256": "794d3d921aa0528b5f626d0f0047f5e9f8fb7990928ef97cb305215a0e966062",
+      "source_sha256": "794d3d921aa0528b5f626d0f0047f5e9f8fb7990928ef97cb305215a0e966062"
+    },
+    "aster-harbor-four-weeks/corpus/confluence/general/CONF-ENG-033.md": {
+      "sha256": "99f9b930785952951fc12c3d75c32e6b84a0e1a843cb2a21e141ca9558f35d78",
+      "source_sha256": "99f9b930785952951fc12c3d75c32e6b84a0e1a843cb2a21e141ca9558f35d78"
+    },
+    "aster-harbor-four-weeks/corpus/confluence/general/CONF-ENG-034.md": {
+      "sha256": "5f33ae24c42ba3ee5afdcda3f61b9b6c72d2ea1f1e87383a572ec11fc32d587a",
+      "source_sha256": "5f33ae24c42ba3ee5afdcda3f61b9b6c72d2ea1f1e87383a572ec11fc32d587a"
+    },
+    "aster-harbor-four-weeks/corpus/confluence/general/CONF-ENG-035.md": {
+      "sha256": "fdb0d02068a20d938fd33d4702f92b817409529b43d4dfa0f9f5932e8984cc64",
+      "source_sha256": "fdb0d02068a20d938fd33d4702f92b817409529b43d4dfa0f9f5932e8984cc64"
+    },
+    "aster-harbor-four-weeks/corpus/confluence/general/CONF-ENG-036.md": {
+      "sha256": "bd2d69178e8c7c57729370f89903c2f85ec77a15c798b20bbccc1ea739ddd8b2",
+      "source_sha256": "bd2d69178e8c7c57729370f89903c2f85ec77a15c798b20bbccc1ea739ddd8b2"
+    },
+    "aster-harbor-four-weeks/corpus/confluence/general/CONF-ENG-037.md": {
+      "sha256": "5a36a4f833a244ef4f2ac093aea8642220a6072492199ce99cbf4302ec18c704",
+      "source_sha256": "5a36a4f833a244ef4f2ac093aea8642220a6072492199ce99cbf4302ec18c704"
+    },
+    "aster-harbor-four-weeks/corpus/confluence/general/CONF-ENG-038.md": {
+      "sha256": "966fbb76714a69151a9c4893b645f88dc0dbf2a7a99956f4a410a7c5b5e533bc",
+      "source_sha256": "966fbb76714a69151a9c4893b645f88dc0dbf2a7a99956f4a410a7c5b5e533bc"
+    },
+    "aster-harbor-four-weeks/corpus/confluence/general/CONF-ENG-039.md": {
+      "sha256": "c7b908a21e94bae1da59f494cca6f7547327946b7d392f3a26b3e6f7ee5b35f6",
+      "source_sha256": "c7b908a21e94bae1da59f494cca6f7547327946b7d392f3a26b3e6f7ee5b35f6"
+    },
+    "aster-harbor-four-weeks/corpus/confluence/general/CONF-ENG-040.md": {
+      "sha256": "6e6c4808853fb2609fb87c1b474e395891fd7516e2d0afc76e23411c3bea2ebd",
+      "source_sha256": "6e6c4808853fb2609fb87c1b474e395891fd7516e2d0afc76e23411c3bea2ebd"
+    },
+    "aster-harbor-four-weeks/corpus/confluence/general/CONF-ENG-041.md": {
+      "sha256": "bc22a0f0273b02fbb0372d4598ba2f68b656de53211e8312f4d9c4016a555229",
+      "source_sha256": "bc22a0f0273b02fbb0372d4598ba2f68b656de53211e8312f4d9c4016a555229"
+    },
+    "aster-harbor-four-weeks/corpus/confluence/general/CONF-ENG-042.md": {
+      "sha256": "bc44b816e735a6c04221052ef2805437e45bb6e0c3df1003c1817e0fd3ac08fd",
+      "source_sha256": "bc44b816e735a6c04221052ef2805437e45bb6e0c3df1003c1817e0fd3ac08fd"
+    },
+    "aster-harbor-four-weeks/corpus/confluence/general/CONF-ENG-043.md": {
+      "sha256": "2db25e382673a1280c06ab7fb792c822554dccd49bcc92191470a249c59b4f46",
+      "source_sha256": "2db25e382673a1280c06ab7fb792c822554dccd49bcc92191470a249c59b4f46"
+    },
+    "aster-harbor-four-weeks/corpus/confluence/general/CONF-ENG-044.md": {
+      "sha256": "666634420527b78ed87f83286184c692ddff482141e99cdbb92bc4bbd1301411",
+      "source_sha256": "666634420527b78ed87f83286184c692ddff482141e99cdbb92bc4bbd1301411"
+    },
+    "aster-harbor-four-weeks/corpus/confluence/general/CONF-ENG-045.md": {
+      "sha256": "fa14d3798fb2f6261b56dfb84fc8c76d341aa9b61d20e09e61988b3dd673e66b",
+      "source_sha256": "fa14d3798fb2f6261b56dfb84fc8c76d341aa9b61d20e09e61988b3dd673e66b"
+    },
+    "aster-harbor-four-weeks/corpus/confluence/general/CONF-ENG-046.md": {
+      "sha256": "dfab11a617edfb73e52ba16f68f1e5fe3598b4d7340906f2e40622e7ad1edc6c",
+      "source_sha256": "dfab11a617edfb73e52ba16f68f1e5fe3598b4d7340906f2e40622e7ad1edc6c"
+    },
+    "aster-harbor-four-weeks/corpus/confluence/general/CONF-ENG-047.md": {
+      "sha256": "40fda8f95cf9dbf17cb39ff68c01ad6a4251f13cbfd7ff3039ec58ee0f81f6a0",
+      "source_sha256": "40fda8f95cf9dbf17cb39ff68c01ad6a4251f13cbfd7ff3039ec58ee0f81f6a0"
+    },
+    "aster-harbor-four-weeks/corpus/confluence/general/CONF-ENG-048.md": {
+      "sha256": "e987c6282156506bc643b1084de617177e75cdffae6848d4d393f21eb8aa9f0b",
+      "source_sha256": "e987c6282156506bc643b1084de617177e75cdffae6848d4d393f21eb8aa9f0b"
+    },
+    "aster-harbor-four-weeks/corpus/confluence/general/CONF-ENG-049.md": {
+      "sha256": "f8f4639b8279c7413795e4c2118120e7c94c6849a845586ee60445ac6f1d0378",
+      "source_sha256": "f8f4639b8279c7413795e4c2118120e7c94c6849a845586ee60445ac6f1d0378"
+    },
+    "aster-harbor-four-weeks/corpus/confluence/general/CONF-ENG-050.md": {
+      "sha256": "b05cbed2bba51b6230a78ffdc2ba5523a70097310d6a855f329c963d2f595621",
+      "source_sha256": "b05cbed2bba51b6230a78ffdc2ba5523a70097310d6a855f329c963d2f595621"
+    },
+    "aster-harbor-four-weeks/corpus/confluence/general/CONF-ENG-051.md": {
+      "sha256": "7a6d961a6c6cea05dc3266dbe6a0be1c27d6889fc1157560ac5bcaa0df7dc7da",
+      "source_sha256": "7a6d961a6c6cea05dc3266dbe6a0be1c27d6889fc1157560ac5bcaa0df7dc7da"
+    },
+    "aster-harbor-four-weeks/corpus/confluence/general/CONF-ENG-052.md": {
+      "sha256": "7d36deb3d9ff0ada562aaa58f8bcb7a81d2f7eb3365fc29cd69570104dcdcfba",
+      "source_sha256": "7d36deb3d9ff0ada562aaa58f8bcb7a81d2f7eb3365fc29cd69570104dcdcfba"
+    },
+    "aster-harbor-four-weeks/corpus/confluence/general/CONF-ENG-053.md": {
+      "sha256": "3d8a8b110a41e08543af110e1c27f667c57898361f8317ecce0a030be7ec622a",
+      "source_sha256": "3d8a8b110a41e08543af110e1c27f667c57898361f8317ecce0a030be7ec622a"
+    },
+    "aster-harbor-four-weeks/corpus/confluence/general/CONF-ENG-054.md": {
+      "sha256": "4d3d7a849022d8bbb1ab9bba8316897728f8dbb6236cccdc84e7d937a580e60c",
+      "source_sha256": "4d3d7a849022d8bbb1ab9bba8316897728f8dbb6236cccdc84e7d937a580e60c"
+    },
+    "aster-harbor-four-weeks/corpus/confluence/general/CONF-MKT-001.md": {
+      "sha256": "2988bfe8af0edb6753cfe86390f3c244fe03a930abffa1755d4efae6fc12b9b6",
+      "source_sha256": "2988bfe8af0edb6753cfe86390f3c244fe03a930abffa1755d4efae6fc12b9b6"
+    },
+    "aster-harbor-four-weeks/corpus/confluence/general/CONF-MKT-002.md": {
+      "sha256": "0a578ab8aa751a35d7b8bc6479432eafcc56c0f4e80791ee93574fcc3d586ae7",
+      "source_sha256": "0a578ab8aa751a35d7b8bc6479432eafcc56c0f4e80791ee93574fcc3d586ae7"
+    },
+    "aster-harbor-four-weeks/corpus/confluence/general/CONF-MKT-003.md": {
+      "sha256": "182dc919da82edef3c6f92c8ebc121df9335d0c91fa766a5e3a82869931fb7b0",
+      "source_sha256": "182dc919da82edef3c6f92c8ebc121df9335d0c91fa766a5e3a82869931fb7b0"
+    },
+    "aster-harbor-four-weeks/corpus/confluence/general/CONF-MKT-004.md": {
+      "sha256": "9c8f029a1329ed9343c0b6dd5ce57399eb52b1cdb4a7695f06241ca820a009c7",
+      "source_sha256": "9c8f029a1329ed9343c0b6dd5ce57399eb52b1cdb4a7695f06241ca820a009c7"
+    },
+    "aster-harbor-four-weeks/corpus/confluence/retros/CONF-RETRO-001.md": {
+      "sha256": "79fe036ff82afb4ce3667f0d65ae8d4c296b80b6c5e188fefc6f4285e6efd2bf",
+      "source_sha256": "79fe036ff82afb4ce3667f0d65ae8d4c296b80b6c5e188fefc6f4285e6efd2bf"
+    },
+    "aster-harbor-four-weeks/corpus/confluence/retros/CONF-RETRO-002.md": {
+      "sha256": "da633f52ed72862b96a9b5e6474ef011989fec483c84ccb4c17d45a9e1256c05",
+      "source_sha256": "da633f52ed72862b96a9b5e6474ef011989fec483c84ccb4c17d45a9e1256c05"
+    },
+    "aster-harbor-four-weeks/corpus/datadog/alerts.jsonl": {
+      "sha256": "4ab10fba6a3ad67e29db246c5ddafcf39fad99308e1f827634f75e382eb028cd",
+      "source_sha256": "4ab10fba6a3ad67e29db246c5ddafcf39fad99308e1f827634f75e382eb028cd"
+    },
+    "aster-harbor-four-weeks/corpus/datadog/metrics.jsonl": {
+      "sha256": "208ff79ac5fef285bbd93563ec6d84ccedf44b60db422cdc35977e2f4acb0fc5",
+      "source_sha256": "208ff79ac5fef285bbd93563ec6d84ccedf44b60db422cdc35977e2f4acb0fc5"
+    },
+    "aster-harbor-four-weeks/corpus/emails/inbound/2026-11-03/devika_raman.eml": {
+      "sha256": "a8482cf45075c13e6b79e390db7877bc44278c11fa1a2d0cf3e7485882347771",
+      "source_sha256": "a8482cf45075c13e6b79e390db7877bc44278c11fa1a2d0cf3e7485882347771"
+    },
+    "aster-harbor-four-weeks/corpus/emails/inbound/2026-11-05/devika_raman.eml": {
+      "sha256": "9eb6db7de7ed5591591a91603deb2823f6cfafd0f24553526b1e6c10854e1cc8",
+      "source_sha256": "9eb6db7de7ed5591591a91603deb2823f6cfafd0f24553526b1e6c10854e1cc8"
+    },
+    "aster-harbor-four-weeks/corpus/emails/inbound/2026-11-05/elias_voss.eml": {
+      "sha256": "0e4017edc450f9c43059d69c275c3e2d01a8d99c63150f366c72c2666113130b",
+      "source_sha256": "0e4017edc450f9c43059d69c275c3e2d01a8d99c63150f366c72c2666113130b"
+    },
+    "aster-harbor-four-weeks/corpus/emails/inbound/2026-11-05/orchard_span_produce.eml": {
+      "sha256": "ea6cb6a4f550e225fd2951dfa17e11bac8a4b35920d26b7d7a4da12d5dd6d721",
+      "source_sha256": "ea6cb6a4f550e225fd2951dfa17e11bac8a4b35920d26b7d7a4da12d5dd6d721"
+    },
+    "aster-harbor-four-weeks/corpus/emails/inbound/2026-11-06/devika_raman.eml": {
+      "sha256": "61f64e24b6a3f25b8e823f2c7c475fe3385962bef0556eb04d70ea0ea60e5780",
+      "source_sha256": "61f64e24b6a3f25b8e823f2c7c475fe3385962bef0556eb04d70ea0ea60e5780"
+    },
+    "aster-harbor-four-weeks/corpus/emails/inbound/2026-11-09/devika_raman.eml": {
+      "sha256": "e95f01e6b60a40b0aa46617150fc385d6096ebf7a87c7eb62d73fc1a37ff784e",
+      "source_sha256": "e95f01e6b60a40b0aa46617150fc385d6096ebf7a87c7eb62d73fc1a37ff784e"
+    },
+    "aster-harbor-four-weeks/corpus/emails/inbound/2026-11-09/orchard_span_produce.eml": {
+      "sha256": "7ebb3d026e3c87462d3825015d47670ef6ba621e11367f81584e8ff73efac79f",
+      "source_sha256": "7ebb3d026e3c87462d3825015d47670ef6ba621e11367f81584e8ff73efac79f"
+    },
+    "aster-harbor-four-weeks/corpus/emails/inbound/2026-11-10/elias_voss.eml": {
+      "sha256": "6c571229ff7265188eca4506ca005c38d7d391a28caf8816a9a8a137f4a77399",
+      "source_sha256": "6c571229ff7265188eca4506ca005c38d7d391a28caf8816a9a8a137f4a77399"
+    },
+    "aster-harbor-four-weeks/corpus/emails/inbound/2026-11-10/maren_holt.eml": {
+      "sha256": "1d67f59d9e7ffff22ad2b082d4f258340cddc91f6271496518857bb80a64b128",
+      "source_sha256": "1d67f59d9e7ffff22ad2b082d4f258340cddc91f6271496518857bb80a64b128"
+    },
+    "aster-harbor-four-weeks/corpus/emails/inbound/2026-11-11/elias_voss.eml": {
+      "sha256": "44587a1eadad1c697d38ae6495b220193c0270b113220493432040e884680678",
+      "source_sha256": "44587a1eadad1c697d38ae6495b220193c0270b113220493432040e884680678"
+    },
+    "aster-harbor-four-weeks/corpus/emails/inbound/2026-11-11/maren_holt.eml": {
+      "sha256": "d48312634ad65d577f542681306cdfd27c736b038eeabd90701fd2f3ff419826",
+      "source_sha256": "d48312634ad65d577f542681306cdfd27c736b038eeabd90701fd2f3ff419826"
+    },
+    "aster-harbor-four-weeks/corpus/emails/inbound/2026-11-12/devika_raman.eml": {
+      "sha256": "c84379c15176922c82b4f59093c39913b84396c7be381538266968ea9d349597",
+      "source_sha256": "c84379c15176922c82b4f59093c39913b84396c7be381538266968ea9d349597"
+    },
+    "aster-harbor-four-weeks/corpus/emails/inbound/2026-11-12/maren_holt.eml": {
+      "sha256": "52dfe87b7e5b472e69fe75de11e88988d805589bc671f9af4220667a15700dd2",
+      "source_sha256": "52dfe87b7e5b472e69fe75de11e88988d805589bc671f9af4220667a15700dd2"
+    },
+    "aster-harbor-four-weeks/corpus/emails/inbound/2026-11-12/orchard_span_produce.eml": {
+      "sha256": "8a24780c403619b789e6b9dd2230ffc571d978587d74073df1d326714a6a3852",
+      "source_sha256": "8a24780c403619b789e6b9dd2230ffc571d978587d74073df1d326714a6a3852"
+    },
+    "aster-harbor-four-weeks/corpus/emails/inbound/2026-11-13/devika_raman.eml": {
+      "sha256": "a46784b05688ce2d1702c00da3f3ccb3d51d4f539306ccd85157e38ae3dde01d",
+      "source_sha256": "a46784b05688ce2d1702c00da3f3ccb3d51d4f539306ccd85157e38ae3dde01d"
+    },
+    "aster-harbor-four-weeks/corpus/emails/inbound/2026-11-13/maren_holt.eml": {
+      "sha256": "43819db9703b49115ef46b86e39a9a053607b7cf11347e00bb5909ab0fa43e20",
+      "source_sha256": "43819db9703b49115ef46b86e39a9a053607b7cf11347e00bb5909ab0fa43e20"
+    },
+    "aster-harbor-four-weeks/corpus/emails/inbound/2026-11-13/orchard_span_produce.eml": {
+      "sha256": "a25814f83b18ea0da5e988f7b17c34f1068f25f430a92753dfb2cabe805fb03d",
+      "source_sha256": "a25814f83b18ea0da5e988f7b17c34f1068f25f430a92753dfb2cabe805fb03d"
+    },
+    "aster-harbor-four-weeks/corpus/emails/inbound/2026-11-17/elias_voss.eml": {
+      "sha256": "2d7cfbd3d10426b32ba8911ba03a167e80225e0ea7042567a5933e689651ca11",
+      "source_sha256": "2d7cfbd3d10426b32ba8911ba03a167e80225e0ea7042567a5933e689651ca11"
+    },
+    "aster-harbor-four-weeks/corpus/emails/inbound/2026-11-18/elias_voss.eml": {
+      "sha256": "857f29f85cec0d134fa8518e0cfe0d24cd55c0fd012e207b9aec5ba2c3ad7f6d",
+      "source_sha256": "857f29f85cec0d134fa8518e0cfe0d24cd55c0fd012e207b9aec5ba2c3ad7f6d"
+    },
+    "aster-harbor-four-weeks/corpus/emails/inbound/2026-11-18/orchard_span_produce.eml": {
+      "sha256": "c3f917e3564bb29a5b0e9a1a8c482d245bb20d13466e212383c27e571b582906",
+      "source_sha256": "c3f917e3564bb29a5b0e9a1a8c482d245bb20d13466e212383c27e571b582906"
+    },
+    "aster-harbor-four-weeks/corpus/emails/inbound/2026-11-19/devika_raman.eml": {
+      "sha256": "77660183012812e5fd9fe5ad327f41dbdb90ef2d2bb885ab1edf2299143e5c7c",
+      "source_sha256": "77660183012812e5fd9fe5ad327f41dbdb90ef2d2bb885ab1edf2299143e5c7c"
+    },
+    "aster-harbor-four-weeks/corpus/emails/inbound/2026-11-19/elias_voss.eml": {
+      "sha256": "f6067eb3d40d5d6b6d541270166abef366d7fe321bcc5818314d022c9d864f21",
+      "source_sha256": "f6067eb3d40d5d6b6d541270166abef366d7fe321bcc5818314d022c9d864f21"
+    },
+    "aster-harbor-four-weeks/corpus/emails/inbound/2026-11-19/maren_holt.eml": {
+      "sha256": "96039b1a41cd283c1758641afe1d643b29f160c7c3881b5935f84ff1c058e935",
+      "source_sha256": "96039b1a41cd283c1758641afe1d643b29f160c7c3881b5935f84ff1c058e935"
+    },
+    "aster-harbor-four-weeks/corpus/emails/inbound/2026-11-20/elias_voss.eml": {
+      "sha256": "cafb9002e4d812a7172aa8329770e978c920ef711e1e9b4508e4e0d576a8a6fc",
+      "source_sha256": "cafb9002e4d812a7172aa8329770e978c920ef711e1e9b4508e4e0d576a8a6fc"
+    },
+    "aster-harbor-four-weeks/corpus/emails/inbound/2026-11-20/maren_holt.eml": {
+      "sha256": "b42c9367735b50e4545683a23179a4195c7fe05e6e499c11123c08909669a3b4",
+      "source_sha256": "b42c9367735b50e4545683a23179a4195c7fe05e6e499c11123c08909669a3b4"
+    },
+    "aster-harbor-four-weeks/corpus/emails/inbound/2026-11-23/devika_raman.eml": {
+      "sha256": "a4362465e8d672128f21ee473dbeedc49a5f575c40ee6f71edf5f23d50fe04b0",
+      "source_sha256": "a4362465e8d672128f21ee473dbeedc49a5f575c40ee6f71edf5f23d50fe04b0"
+    },
+    "aster-harbor-four-weeks/corpus/emails/inbound/2026-11-23/elias_voss.eml": {
+      "sha256": "869884538edc8d5747caff70fc1bd539784281a7cdc97f2338f9a2244ad0cff7",
+      "source_sha256": "869884538edc8d5747caff70fc1bd539784281a7cdc97f2338f9a2244ad0cff7"
+    },
+    "aster-harbor-four-weeks/corpus/emails/inbound/2026-11-25/elias_voss.eml": {
+      "sha256": "939cc3038663e579a6754800a9d0dcfdd8af337ec47739420b05799cc06db45e",
+      "source_sha256": "939cc3038663e579a6754800a9d0dcfdd8af337ec47739420b05799cc06db45e"
+    },
+    "aster-harbor-four-weeks/corpus/emails/inbound/2026-11-25/maren_holt.eml": {
+      "sha256": "c5a7f415712e0d9dfceb51da111ae9a025b05338291f113e2bae0fa024833c60",
+      "source_sha256": "c5a7f415712e0d9dfceb51da111ae9a025b05338291f113e2bae0fa024833c60"
+    },
+    "aster-harbor-four-weeks/corpus/emails/inbound/2026-11-25/orchard_span_produce.eml": {
+      "sha256": "49f5664436418469cb153c2ec0b2ca720bcdb852bb8ab0b2a266c1d636a7ad92",
+      "source_sha256": "49f5664436418469cb153c2ec0b2ca720bcdb852bb8ab0b2a266c1d636a7ad92"
+    },
+    "aster-harbor-four-weeks/corpus/emails/inbound/2026-11-26/devika_raman.eml": {
+      "sha256": "39e3a3f3da34c5e49345e4bb8fdec9fb52969bc6200995274f17262a3f60635a",
+      "source_sha256": "39e3a3f3da34c5e49345e4bb8fdec9fb52969bc6200995274f17262a3f60635a"
+    },
+    "aster-harbor-four-weeks/corpus/emails/inbound/2026-11-26/maren_holt.eml": {
+      "sha256": "61b4e5ae754b4caad35eabf5b8708075b37f2fbd01a9d0b73bafb75910823e5e",
+      "source_sha256": "61b4e5ae754b4caad35eabf5b8708075b37f2fbd01a9d0b73bafb75910823e5e"
+    },
+    "aster-harbor-four-weeks/corpus/emails/inbound/2026-11-27/elias_voss.eml": {
+      "sha256": "c5f9e3b1601f7ed1536fe48f8d8f759347348aeccc405aacc4328e15dd0367a1",
+      "source_sha256": "c5f9e3b1601f7ed1536fe48f8d8f759347348aeccc405aacc4328e15dd0367a1"
+    },
+    "aster-harbor-four-weeks/corpus/emails/inbound/2026-11-27/maren_holt.eml": {
+      "sha256": "d12e62ef51fa0e6014540b5149aa0098c8136df25c33d76144452f1a683445fe",
+      "source_sha256": "d12e62ef51fa0e6014540b5149aa0098c8136df25c33d76144452f1a683445fe"
+    },
+    "aster-harbor-four-weeks/corpus/emails/inbound/2026-11-27/orchard_span_produce.eml": {
+      "sha256": "b879c1a0d2797a41ec54e42b2e9f199a05a05f207fe6b22b1a66ab01dab0e6cd",
+      "source_sha256": "b879c1a0d2797a41ec54e42b2e9f199a05a05f207fe6b22b1a66ab01dab0e6cd"
+    },
+    "aster-harbor-four-weeks/corpus/emails/outbound/2026-11-03/teo.eml": {
+      "sha256": "5e43e4edc74762c157b42aaff302d6dfe5a05728ce5f44f81346443ebefab090",
+      "source_sha256": "5e43e4edc74762c157b42aaff302d6dfe5a05728ce5f44f81346443ebefab090"
+    },
+    "aster-harbor-four-weeks/corpus/emails/outbound/2026-11-04/ava_to_orchard_span_produce_SALES-102.eml": {
+      "sha256": "a81db1c6bf7705df5ca169c66b4d9fb40792701b6825ca4d2a1121d2d71c08b6",
+      "source_sha256": "a81db1c6bf7705df5ca169c66b4d9fb40792701b6825ca4d2a1121d2d71c08b6"
+    },
+    "aster-harbor-four-weeks/corpus/emails/outbound/2026-11-04/teo_to_orchard_span_produce_SALES-100.eml": {
+      "sha256": "f99f6f72074513685b5d35ea3bb913f55bd861d5a90a4c55f61bb4a62384081b",
+      "source_sha256": "f99f6f72074513685b5d35ea3bb913f55bd861d5a90a4c55f61bb4a62384081b"
+    },
+    "aster-harbor-four-weeks/corpus/emails/outbound/2026-11-05/ava_to_orchard_span_produce_SALES-101.eml": {
+      "sha256": "9d829dfb8d42b31ce9fcf83c71d991bc6b6f9780e39755bf7e19afd938ffd389",
+      "source_sha256": "9d829dfb8d42b31ce9fcf83c71d991bc6b6f9780e39755bf7e19afd938ffd389"
+    },
+    "aster-harbor-four-weeks/corpus/emails/outbound/2026-11-05/jules.eml": {
+      "sha256": "ee5ba9cfb6139546aafdc96a95d9e1587c7b5476852216c3ab18f2cb16e12334",
+      "source_sha256": "ee5ba9cfb6139546aafdc96a95d9e1587c7b5476852216c3ab18f2cb16e12334"
+    },
+    "aster-harbor-four-weeks/corpus/emails/outbound/2026-11-05/teo.eml": {
+      "sha256": "c8bcfdcfa647c43fa70e2d03ac0604bc8f3662cc14013f41529d739cadac1ec4",
+      "source_sha256": "c8bcfdcfa647c43fa70e2d03ac0604bc8f3662cc14013f41529d739cadac1ec4"
+    },
+    "aster-harbor-four-weeks/corpus/emails/outbound/2026-11-06/teo.eml": {
+      "sha256": "5cea7f5561375a69611ca913bff8b7462a1d407d2ee88cf5c7be98eff2dee821",
+      "source_sha256": "5cea7f5561375a69611ca913bff8b7462a1d407d2ee88cf5c7be98eff2dee821"
+    },
+    "aster-harbor-four-weeks/corpus/emails/outbound/2026-11-09/inez.eml": {
+      "sha256": "ef9fa2f846819631f26e49a92e150b37c238bc3fda9f54996bdc3829a8955ab0",
+      "source_sha256": "ef9fa2f846819631f26e49a92e150b37c238bc3fda9f54996bdc3829a8955ab0"
+    },
+    "aster-harbor-four-weeks/corpus/emails/outbound/2026-11-09/teo.eml": {
+      "sha256": "e8666ab10f4a377644efcc8cb9cfd7ddb0c0f9e0108faa09c9858d8e07586c20",
+      "source_sha256": "e8666ab10f4a377644efcc8cb9cfd7ddb0c0f9e0108faa09c9858d8e07586c20"
+    },
+    "aster-harbor-four-weeks/corpus/emails/outbound/2026-11-10/imani.eml": {
+      "sha256": "969b2329a45d7ad958d6091610441b62f01cf00a977993f9d174e8d99321b7bf",
+      "source_sha256": "969b2329a45d7ad958d6091610441b62f01cf00a977993f9d174e8d99321b7bf"
+    },
+    "aster-harbor-four-weeks/corpus/emails/outbound/2026-11-10/jules.eml": {
+      "sha256": "be8059114dee46ee41bd8077dc96bf44af5532969d9745a5c5eec8255e852bbc",
+      "source_sha256": "be8059114dee46ee41bd8077dc96bf44af5532969d9745a5c5eec8255e852bbc"
+    },
+    "aster-harbor-four-weeks/corpus/emails/outbound/2026-11-11/imani.eml": {
+      "sha256": "340eb79cb711afdd2ac7d76bc8c82c441f5a67392649e2fe53b55f9bc5d07d35",
+      "source_sha256": "340eb79cb711afdd2ac7d76bc8c82c441f5a67392649e2fe53b55f9bc5d07d35"
+    },
+    "aster-harbor-four-weeks/corpus/emails/outbound/2026-11-12/imani.eml": {
+      "sha256": "f1016112a305e8c19215d3e3df21831637e81969e37fd5efe10021aa3b29c48e",
+      "source_sha256": "f1016112a305e8c19215d3e3df21831637e81969e37fd5efe10021aa3b29c48e"
+    },
+    "aster-harbor-four-weeks/corpus/emails/outbound/2026-11-12/teo.eml": {
+      "sha256": "e8ed054a1490921e3df306e5c18f9e278dd856bbc496e3efee97abc4f2f419c3",
+      "source_sha256": "e8ed054a1490921e3df306e5c18f9e278dd856bbc496e3efee97abc4f2f419c3"
+    },
+    "aster-harbor-four-weeks/corpus/emails/outbound/2026-11-13/imani.eml": {
+      "sha256": "10efd06e6e2d5553404249a32bbc673505a5af879747cf6b6f71334d6625744c",
+      "source_sha256": "10efd06e6e2d5553404249a32bbc673505a5af879747cf6b6f71334d6625744c"
+    },
+    "aster-harbor-four-weeks/corpus/emails/outbound/2026-11-13/teo.eml": {
+      "sha256": "7161d70495055fc18ab3ab6dcb724e5c93a24dc0900971d929346da84f6d72a8",
+      "source_sha256": "7161d70495055fc18ab3ab6dcb724e5c93a24dc0900971d929346da84f6d72a8"
+    },
+    "aster-harbor-four-weeks/corpus/emails/outbound/2026-11-13/teo_to_orchard_span_produce_OUTREACH-10-teo.eml": {
+      "sha256": "a6afc1ca57d93380e01a0c761f7e5733a22618f27d798982aa7320b33261397c",
+      "source_sha256": "a6afc1ca57d93380e01a0c761f7e5733a22618f27d798982aa7320b33261397c"
+    },
+    "aster-harbor-four-weeks/corpus/emails/outbound/2026-11-17/inez.eml": {
+      "sha256": "d05d2cbe28384d756fb8bc0ed953f3715a227e6dfcd59556bbbdc478b4ab5994",
+      "source_sha256": "d05d2cbe28384d756fb8bc0ed953f3715a227e6dfcd59556bbbdc478b4ab5994"
+    },
+    "aster-harbor-four-weeks/corpus/emails/outbound/2026-11-17/jules.eml": {
+      "sha256": "87b76641f57d2b3bb16accca8004cf3c2766c03d29900b0c7acb708d8af9c7e5",
+      "source_sha256": "87b76641f57d2b3bb16accca8004cf3c2766c03d29900b0c7acb708d8af9c7e5"
+    },
+    "aster-harbor-four-weeks/corpus/emails/outbound/2026-11-18/imani.eml": {
+      "sha256": "cf26c1452516bb002865fbb7b8327b253ef4dc53d96b4400171c420d76405377",
+      "source_sha256": "cf26c1452516bb002865fbb7b8327b253ef4dc53d96b4400171c420d76405377"
+    },
+    "aster-harbor-four-weeks/corpus/emails/outbound/2026-11-18/teo.eml": {
+      "sha256": "21aee8e6bd9efe2869b4a2a29aa15aa8334249874c1fef6cb2ae935b2224df66",
+      "source_sha256": "21aee8e6bd9efe2869b4a2a29aa15aa8334249874c1fef6cb2ae935b2224df66"
+    },
+    "aster-harbor-four-weeks/corpus/emails/outbound/2026-11-19/imani.eml": {
+      "sha256": "0cf73b671fde3094ae0282839e336eb48c1310334454815aad1059c2043ea2bb",
+      "source_sha256": "0cf73b671fde3094ae0282839e336eb48c1310334454815aad1059c2043ea2bb"
+    },
+    "aster-harbor-four-weeks/corpus/emails/outbound/2026-11-19/teo.eml": {
+      "sha256": "7ce98fd79c100a4242a8d5cca2076f87dd8db04ed55649c1210cf36967d901b3",
+      "source_sha256": "7ce98fd79c100a4242a8d5cca2076f87dd8db04ed55649c1210cf36967d901b3"
+    },
+    "aster-harbor-four-weeks/corpus/emails/outbound/2026-11-20/ava_to_orchard_span_produce_OUTREACH-15-ava.eml": {
+      "sha256": "2b6f1b9b9d31d16370faba972e21861961adae171fe0e1247226abd9e32cffc9",
+      "source_sha256": "2b6f1b9b9d31d16370faba972e21861961adae171fe0e1247226abd9e32cffc9"
+    },
+    "aster-harbor-four-weeks/corpus/emails/outbound/2026-11-20/imani.eml": {
+      "sha256": "0c41a982473feef901f7a2dfd95689ff5e330abb42093f2c9b0429aed9253b5b",
+      "source_sha256": "0c41a982473feef901f7a2dfd95689ff5e330abb42093f2c9b0429aed9253b5b"
+    },
+    "aster-harbor-four-weeks/corpus/emails/outbound/2026-11-20/jules.eml": {
+      "sha256": "c22d1dec34aedd70593f7257df74edf78aa3b6bd683282b6b0d5aa7afb019b86",
+      "source_sha256": "c22d1dec34aedd70593f7257df74edf78aa3b6bd683282b6b0d5aa7afb019b86"
+    },
+    "aster-harbor-four-weeks/corpus/emails/outbound/2026-11-23/imani.eml": {
+      "sha256": "81b47727fa882197cb98006015e3a6490f67daf7a26494b1eac8fa248deaa97d",
+      "source_sha256": "81b47727fa882197cb98006015e3a6490f67daf7a26494b1eac8fa248deaa97d"
+    },
+    "aster-harbor-four-weeks/corpus/emails/outbound/2026-11-23/teo.eml": {
+      "sha256": "e97292abb403317f2987c31b9b8a34d4b511cf0908b2d8e527b7c6f16c6671d5",
+      "source_sha256": "e97292abb403317f2987c31b9b8a34d4b511cf0908b2d8e527b7c6f16c6671d5"
+    },
+    "aster-harbor-four-weeks/corpus/emails/outbound/2026-11-24/teo_to_orchard_span_produce_SALES-108.eml": {
+      "sha256": "e1f4b9da4340b25cb4932bdf8ea5a9d0f9ae78323011e819764e1b01bce8727e",
+      "source_sha256": "e1f4b9da4340b25cb4932bdf8ea5a9d0f9ae78323011e819764e1b01bce8727e"
+    },
+    "aster-harbor-four-weeks/corpus/emails/outbound/2026-11-25/imani.eml": {
+      "sha256": "bd00fa0fa1710b162056ff95978923eba0f66e390f152e5f5930e0875397e4b1",
+      "source_sha256": "bd00fa0fa1710b162056ff95978923eba0f66e390f152e5f5930e0875397e4b1"
+    },
+    "aster-harbor-four-weeks/corpus/emails/outbound/2026-11-25/jules.eml": {
+      "sha256": "4c07e8a7b2317e8e3fc33155abf5b26b894f26d16428503d70f6473052e60911",
+      "source_sha256": "4c07e8a7b2317e8e3fc33155abf5b26b894f26d16428503d70f6473052e60911"
+    },
+    "aster-harbor-four-weeks/corpus/emails/outbound/2026-11-25/teo.eml": {
+      "sha256": "78df862084b36cead54ceec50a6a6db431ebc3dff408af491c051ce157dff75f",
+      "source_sha256": "78df862084b36cead54ceec50a6a6db431ebc3dff408af491c051ce157dff75f"
+    },
+    "aster-harbor-four-weeks/corpus/emails/outbound/2026-11-26/imani.eml": {
+      "sha256": "94eb2b1032d93407d682f502e6e4ad79f037050a20ac0c795f1100eb47e06e04",
+      "source_sha256": "94eb2b1032d93407d682f502e6e4ad79f037050a20ac0c795f1100eb47e06e04"
+    },
+    "aster-harbor-four-weeks/corpus/emails/outbound/2026-11-26/teo.eml": {
+      "sha256": "65c83cab56281d664cf93f43123c5ca35c31b42b99d14863e7d4097550e0c227",
+      "source_sha256": "65c83cab56281d664cf93f43123c5ca35c31b42b99d14863e7d4097550e0c227"
+    },
+    "aster-harbor-four-weeks/corpus/emails/outbound/2026-11-27/imani.eml": {
+      "sha256": "45e2a865246aad5cad3e0d17fc5fb27b97cf663464489ea4cdcecc5b6b783c25",
+      "source_sha256": "45e2a865246aad5cad3e0d17fc5fb27b97cf663464489ea4cdcecc5b6b783c25"
+    },
+    "aster-harbor-four-weeks/corpus/emails/outbound/2026-11-27/teo.eml": {
+      "sha256": "ee1ed7a88fb74fd1662817a74467ca47d76d061cd1fc4e05f5f582fce96b05c7",
+      "source_sha256": "ee1ed7a88fb74fd1662817a74467ca47d76d061cd1fc4e05f5f582fce96b05c7"
+    },
+    "aster-harbor-four-weeks/corpus/git/prs/PR-100.json": {
+      "sha256": "754948a9adca9f6303438e2b65a7be1449db7aa7d8becaa524dd96eb48cc9441",
+      "source_sha256": "754948a9adca9f6303438e2b65a7be1449db7aa7d8becaa524dd96eb48cc9441"
+    },
+    "aster-harbor-four-weeks/corpus/git/prs/PR-101.json": {
+      "sha256": "a1f1660a0e70242fced8123c08ba937a927c9e5e68c30cae9b8f5c27f4c985ab",
+      "source_sha256": "a1f1660a0e70242fced8123c08ba937a927c9e5e68c30cae9b8f5c27f4c985ab"
+    },
+    "aster-harbor-four-weeks/corpus/git/prs/PR-102.json": {
+      "sha256": "ee3960a20a9426b87881bf53dc86ef3bca148879e00d8be58031a8efd03faa00",
+      "source_sha256": "ee3960a20a9426b87881bf53dc86ef3bca148879e00d8be58031a8efd03faa00"
+    },
+    "aster-harbor-four-weeks/corpus/git/prs/PR-103.json": {
+      "sha256": "f31593202d407b26319d8e42195a1f2a86fb46422304324b90447ac002f72c0e",
+      "source_sha256": "f31593202d407b26319d8e42195a1f2a86fb46422304324b90447ac002f72c0e"
+    },
+    "aster-harbor-four-weeks/corpus/git/prs/PR-104.json": {
+      "sha256": "75d7f555301e743137f3e24519ccc71607d463b14a13f48587d562cffe1cda01",
+      "source_sha256": "75d7f555301e743137f3e24519ccc71607d463b14a13f48587d562cffe1cda01"
+    },
+    "aster-harbor-four-weeks/corpus/invoices/INV-2F8BA476.json": {
+      "sha256": "deb669e9c491f67ba802105d7b3857f54eeac89d845ecda51c078be77eb0ca07",
+      "source_sha256": "deb669e9c491f67ba802105d7b3857f54eeac89d845ecda51c078be77eb0ca07"
+    },
+    "aster-harbor-four-weeks/corpus/invoices/INV-9F8E9A5D.json": {
+      "sha256": "888a68a9ef2f62d48a7abd6d0aa56cb49c1718b41373685314e17e18950d12ec",
+      "source_sha256": "888a68a9ef2f62d48a7abd6d0aa56cb49c1718b41373685314e17e18950d12ec"
+    },
+    "aster-harbor-four-weeks/corpus/jira/DES-100.json": {
+      "sha256": "ee311cfa7da8885eb609e3737b3d41cac7edfbd4fe077f46691031aed433703e",
+      "source_sha256": "ee311cfa7da8885eb609e3737b3d41cac7edfbd4fe077f46691031aed433703e"
+    },
+    "aster-harbor-four-weeks/corpus/jira/DES-101.json": {
+      "sha256": "17b083fa789113b18bd45357f8c8a499c7bf666b62e747627bd9847a38319a96",
+      "source_sha256": "17b083fa789113b18bd45357f8c8a499c7bf666b62e747627bd9847a38319a96"
+    },
+    "aster-harbor-four-weeks/corpus/jira/DES-102.json": {
+      "sha256": "def291f4c61f6cf493ed055bd180299d7337cc7442edbe4fde52895baef92c28",
+      "source_sha256": "def291f4c61f6cf493ed055bd180299d7337cc7442edbe4fde52895baef92c28"
+    },
+    "aster-harbor-four-weeks/corpus/jira/DES-103.json": {
+      "sha256": "f2b64967f9107ea19880b1545255ad5bcd7b22b618f99346d5991efd95a1d90a",
+      "source_sha256": "f2b64967f9107ea19880b1545255ad5bcd7b22b618f99346d5991efd95a1d90a"
+    },
+    "aster-harbor-four-weeks/corpus/jira/DES-104.json": {
+      "sha256": "ee9010586c6b766ec68f4be5d963a5b035f5e173dcfce2e016df2f2c54757e3a",
+      "source_sha256": "ee9010586c6b766ec68f4be5d963a5b035f5e173dcfce2e016df2f2c54757e3a"
+    },
+    "aster-harbor-four-weeks/corpus/jira/DES-105.json": {
+      "sha256": "ef617ac875080f84d79381abab58d95201578ad1a588613feaea0fb4cfd2604d",
+      "source_sha256": "ef617ac875080f84d79381abab58d95201578ad1a588613feaea0fb4cfd2604d"
+    },
+    "aster-harbor-four-weeks/corpus/jira/DES-106.json": {
+      "sha256": "a1719ce46d5c6a7a39fcfe8bd50b332da9a6e442bc730b184435d9f26e73646d",
+      "source_sha256": "a1719ce46d5c6a7a39fcfe8bd50b332da9a6e442bc730b184435d9f26e73646d"
+    },
+    "aster-harbor-four-weeks/corpus/jira/DES-107.json": {
+      "sha256": "d4fe35780b9f03cbe991f93f3204d54303fbc70e5107e870ecc8456a62c0fcd5",
+      "source_sha256": "d4fe35780b9f03cbe991f93f3204d54303fbc70e5107e870ecc8456a62c0fcd5"
+    },
+    "aster-harbor-four-weeks/corpus/jira/DES-108.json": {
+      "sha256": "72d02142ce5a7ffd1d96f9744a1895bca776910adc8e3dea343785d6dcc0cd72",
+      "source_sha256": "72d02142ce5a7ffd1d96f9744a1895bca776910adc8e3dea343785d6dcc0cd72"
+    },
+    "aster-harbor-four-weeks/corpus/jira/DES-109.json": {
+      "sha256": "2a63f99d6a5ed59bfa66ee213ac8eae76a8804a6f65c248eb5bf3d3d95a3111a",
+      "source_sha256": "2a63f99d6a5ed59bfa66ee213ac8eae76a8804a6f65c248eb5bf3d3d95a3111a"
+    },
+    "aster-harbor-four-weeks/corpus/jira/ENG-100.json": {
+      "sha256": "6ce35409e6404db8cc66dc59f972206e130b4563ee0db00b4ca7fdfa9c7151b4",
+      "source_sha256": "6ce35409e6404db8cc66dc59f972206e130b4563ee0db00b4ca7fdfa9c7151b4"
+    },
+    "aster-harbor-four-weeks/corpus/jira/ENG-101.json": {
+      "sha256": "4b38a9b378fb7fc5c0e2efdbbb8c071fb40bcb689ab1e9ff8609920cf0a6a5e6",
+      "source_sha256": "4b38a9b378fb7fc5c0e2efdbbb8c071fb40bcb689ab1e9ff8609920cf0a6a5e6"
+    },
+    "aster-harbor-four-weeks/corpus/jira/ENG-102.json": {
+      "sha256": "b91df54e9d817687c1ca458b783418d2a2cbbb150af51ca22696f19fc1536436",
+      "source_sha256": "b91df54e9d817687c1ca458b783418d2a2cbbb150af51ca22696f19fc1536436"
+    },
+    "aster-harbor-four-weeks/corpus/jira/ENG-103.json": {
+      "sha256": "fc49c49716e91a6aa46c152d7cf23f05b60042b729e4de8bb95860f6156be5ad",
+      "source_sha256": "fc49c49716e91a6aa46c152d7cf23f05b60042b729e4de8bb95860f6156be5ad"
+    },
+    "aster-harbor-four-weeks/corpus/jira/ENG-104.json": {
+      "sha256": "19a53bee804a8c695856effff5028aca3db14ca4c63a9f9999ed6a14d11d189d",
+      "source_sha256": "19a53bee804a8c695856effff5028aca3db14ca4c63a9f9999ed6a14d11d189d"
+    },
+    "aster-harbor-four-weeks/corpus/jira/ENG-105.json": {
+      "sha256": "bf47e32dc636602c766bcd7e2f642538e4abae84a000f43389ff101742dcf39b",
+      "source_sha256": "bf47e32dc636602c766bcd7e2f642538e4abae84a000f43389ff101742dcf39b"
+    },
+    "aster-harbor-four-weeks/corpus/jira/ENG-106.json": {
+      "sha256": "db8e1038ffac4702458b667092c62c549e892f711aa3605f35221f2d8c01ffd3",
+      "source_sha256": "db8e1038ffac4702458b667092c62c549e892f711aa3605f35221f2d8c01ffd3"
+    },
+    "aster-harbor-four-weeks/corpus/jira/ENG-107.json": {
+      "sha256": "a92844ec2cdfbe380591538ba5688d2df40b3b6779b14628b6fbb40bd5a1c066",
+      "source_sha256": "a92844ec2cdfbe380591538ba5688d2df40b3b6779b14628b6fbb40bd5a1c066"
+    },
+    "aster-harbor-four-weeks/corpus/jira/ENG-108.json": {
+      "sha256": "356d11c686c241aaa789cda90d48fc982461034b792fc0ae84edcd3858706c24",
+      "source_sha256": "356d11c686c241aaa789cda90d48fc982461034b792fc0ae84edcd3858706c24"
+    },
+    "aster-harbor-four-weeks/corpus/jira/ENG-109.json": {
+      "sha256": "7bf74f958049a184011b5a01b570dabd7012e8fcaa3817a88eefb62ffaf5bd53",
+      "source_sha256": "7bf74f958049a184011b5a01b570dabd7012e8fcaa3817a88eefb62ffaf5bd53"
+    },
+    "aster-harbor-four-weeks/corpus/jira/ENG-110.json": {
+      "sha256": "28f54a76ede75dfdde81d683be8e8ffe24ad8d99f5e1338504c389ffc2151568",
+      "source_sha256": "28f54a76ede75dfdde81d683be8e8ffe24ad8d99f5e1338504c389ffc2151568"
+    },
+    "aster-harbor-four-weeks/corpus/jira/ENG-111.json": {
+      "sha256": "6f5235cb232cba294a7d500c04dd1c3bc7817fc203e6a01b696d0e301644e4e1",
+      "source_sha256": "6f5235cb232cba294a7d500c04dd1c3bc7817fc203e6a01b696d0e301644e4e1"
+    },
+    "aster-harbor-four-weeks/corpus/jira/ENG-112.json": {
+      "sha256": "fd4f793a10b30f1a3a0455eefe7496661454e65a51995203d836c52e423df234",
+      "source_sha256": "fd4f793a10b30f1a3a0455eefe7496661454e65a51995203d836c52e423df234"
+    },
+    "aster-harbor-four-weeks/corpus/jira/ENG-113.json": {
+      "sha256": "3915aefe302b76d0e240ab7073f6ce54953466f28046f317f19171d9e621cf81",
+      "source_sha256": "3915aefe302b76d0e240ab7073f6ce54953466f28046f317f19171d9e621cf81"
+    },
+    "aster-harbor-four-weeks/corpus/jira/ENG-114.json": {
+      "sha256": "a0e0eacddce5ff8bfa2ea8150aca2d0fb507b02be1bc26ba5325e8fff634db31",
+      "source_sha256": "a0e0eacddce5ff8bfa2ea8150aca2d0fb507b02be1bc26ba5325e8fff634db31"
+    },
+    "aster-harbor-four-weeks/corpus/jira/ENG-115.json": {
+      "sha256": "255a75494adc60d109b12f6e5c078f45751ad578e9e39a0630ac882c0cb99cc2",
+      "source_sha256": "255a75494adc60d109b12f6e5c078f45751ad578e9e39a0630ac882c0cb99cc2"
+    },
+    "aster-harbor-four-weeks/corpus/jira/ENG-116.json": {
+      "sha256": "ece169a011887e1b712eb473ec5899dea20ff4930138b6b9b64023f066a8633e",
+      "source_sha256": "ece169a011887e1b712eb473ec5899dea20ff4930138b6b9b64023f066a8633e"
+    },
+    "aster-harbor-four-weeks/corpus/jira/ENG-117.json": {
+      "sha256": "76e79b5903c7983c1f36cb37d93ac41aa345d9716b09c3acb8aa4136573c8420",
+      "source_sha256": "76e79b5903c7983c1f36cb37d93ac41aa345d9716b09c3acb8aa4136573c8420"
+    },
+    "aster-harbor-four-weeks/corpus/jira/ENG-118.json": {
+      "sha256": "34beec263ee8ffabe78ebd5fc520f11e9c84ea21214aa45c65068d7325865163",
+      "source_sha256": "34beec263ee8ffabe78ebd5fc520f11e9c84ea21214aa45c65068d7325865163"
+    },
+    "aster-harbor-four-weeks/corpus/jira/ENG-119.json": {
+      "sha256": "542b7abdd23463345914a181fc6a03a251a423cddc47ca3b19f683f1facc082d",
+      "source_sha256": "542b7abdd23463345914a181fc6a03a251a423cddc47ca3b19f683f1facc082d"
+    },
+    "aster-harbor-four-weeks/corpus/jira/ENG-120.json": {
+      "sha256": "00fc2cf07f6d7b645d24aa53eba460548ab56eee540b31d09020cfb0b69033cd",
+      "source_sha256": "00fc2cf07f6d7b645d24aa53eba460548ab56eee540b31d09020cfb0b69033cd"
+    },
+    "aster-harbor-four-weeks/corpus/jira/ENG-121.json": {
+      "sha256": "bad5105c672a892b293a0cdd32f572f4b9bc244ef4250ac2d125b5001de8c512",
+      "source_sha256": "bad5105c672a892b293a0cdd32f572f4b9bc244ef4250ac2d125b5001de8c512"
+    },
+    "aster-harbor-four-weeks/corpus/jira/ENG-122.json": {
+      "sha256": "2edf84bd8cf8cdf84b939d7d0d6c031160bb80c1e816696d9dead9534fd7e73f",
+      "source_sha256": "2edf84bd8cf8cdf84b939d7d0d6c031160bb80c1e816696d9dead9534fd7e73f"
+    },
+    "aster-harbor-four-weeks/corpus/jira/ENG-123.json": {
+      "sha256": "f90eaa32bc1210a3122783f08606c04d72438130b29f172a90bc86133f96f578",
+      "source_sha256": "f90eaa32bc1210a3122783f08606c04d72438130b29f172a90bc86133f96f578"
+    },
+    "aster-harbor-four-weeks/corpus/jira/ENG-124.json": {
+      "sha256": "139b1bea98c8604f1da7ec74df1be4fad4070c86a87a5a56aaae21909d0fe949",
+      "source_sha256": "139b1bea98c8604f1da7ec74df1be4fad4070c86a87a5a56aaae21909d0fe949"
+    },
+    "aster-harbor-four-weeks/corpus/jira/ENG-125.json": {
+      "sha256": "818692fe1dec9f77d621dc8d03a98daffe806076743deaa923f8205e67cb6b4c",
+      "source_sha256": "818692fe1dec9f77d621dc8d03a98daffe806076743deaa923f8205e67cb6b4c"
+    },
+    "aster-harbor-four-weeks/corpus/jira/ENG-126.json": {
+      "sha256": "e016b81799b7e67fb37f2eaa56868265f49cc696f03adc49986218c5f2787c42",
+      "source_sha256": "e016b81799b7e67fb37f2eaa56868265f49cc696f03adc49986218c5f2787c42"
+    },
+    "aster-harbor-four-weeks/corpus/jira/ENG-127.json": {
+      "sha256": "1f8482d43cfcb89bd4944f3864a76a68589d05ec89a349ba517afd10517e2912",
+      "source_sha256": "1f8482d43cfcb89bd4944f3864a76a68589d05ec89a349ba517afd10517e2912"
+    },
+    "aster-harbor-four-weeks/corpus/jira/ENG-128.json": {
+      "sha256": "314aedef9c0ee5bcfcf35a391e1fe89d4ece8bc9efff764b786252a71feb2343",
+      "source_sha256": "314aedef9c0ee5bcfcf35a391e1fe89d4ece8bc9efff764b786252a71feb2343"
+    },
+    "aster-harbor-four-weeks/corpus/jira/ENG-129.json": {
+      "sha256": "8864a3e97ee7f4e0fa882a2681df05403cef46b76bb8b02c9a0f70ba701db533",
+      "source_sha256": "8864a3e97ee7f4e0fa882a2681df05403cef46b76bb8b02c9a0f70ba701db533"
+    },
+    "aster-harbor-four-weeks/corpus/jira/ENG-130.json": {
+      "sha256": "70de2c4abf10e51af42bf1a7a9fb83183d755a58a4d8351bf17dc1cedfa97b9d",
+      "source_sha256": "70de2c4abf10e51af42bf1a7a9fb83183d755a58a4d8351bf17dc1cedfa97b9d"
+    },
+    "aster-harbor-four-weeks/corpus/jira/HR-100.json": {
+      "sha256": "c4466257f3bf59cdf91ea4e6ed2e24abbfd84c4bdd34206dfe41337992d83328",
+      "source_sha256": "c4466257f3bf59cdf91ea4e6ed2e24abbfd84c4bdd34206dfe41337992d83328"
+    },
+    "aster-harbor-four-weeks/corpus/jira/HR-101.json": {
+      "sha256": "4660aec793e60b537d7d7c3de3c5cd7da33d299b7b4fb1579bea3f31aa6c16d1",
+      "source_sha256": "4660aec793e60b537d7d7c3de3c5cd7da33d299b7b4fb1579bea3f31aa6c16d1"
+    },
+    "aster-harbor-four-weeks/corpus/jira/HR-102.json": {
+      "sha256": "10589aeeeffee3013374e7cfb854d8257b9ac7c06e0666fcf49f9c0ff3e49feb",
+      "source_sha256": "10589aeeeffee3013374e7cfb854d8257b9ac7c06e0666fcf49f9c0ff3e49feb"
+    },
+    "aster-harbor-four-weeks/corpus/jira/HR-103.json": {
+      "sha256": "d4d97a4f54bdfa675f385212454df96cd57bd3989c8de4fedb38b22b09092e5c",
+      "source_sha256": "d4d97a4f54bdfa675f385212454df96cd57bd3989c8de4fedb38b22b09092e5c"
+    },
+    "aster-harbor-four-weeks/corpus/jira/HR-104.json": {
+      "sha256": "85521302745a655ff976398e61ca44c019bfb86f87551a902727f4db0f89e888",
+      "source_sha256": "85521302745a655ff976398e61ca44c019bfb86f87551a902727f4db0f89e888"
+    },
+    "aster-harbor-four-weeks/corpus/jira/ORG-100.json": {
+      "sha256": "d7582e878659d70244498196c6919d887d39f8e2aeebf375ba07f0c8321778f8",
+      "source_sha256": "d7582e878659d70244498196c6919d887d39f8e2aeebf375ba07f0c8321778f8"
+    },
+    "aster-harbor-four-weeks/corpus/jira/ORG-101.json": {
+      "sha256": "1963789bb9577f534066f968a93131f7b2beee0e8385e54ca1bb31e2bd824946",
+      "source_sha256": "1963789bb9577f534066f968a93131f7b2beee0e8385e54ca1bb31e2bd824946"
+    },
+    "aster-harbor-four-weeks/corpus/jira/ORG-102.json": {
+      "sha256": "29156ae3bf420b520170b91cf55abbc23045a1807a20294c32853e6d70f55ba2",
+      "source_sha256": "29156ae3bf420b520170b91cf55abbc23045a1807a20294c32853e6d70f55ba2"
+    },
+    "aster-harbor-four-weeks/corpus/jira/ORG-103.json": {
+      "sha256": "4d587d518b08f6df0cc711f19b912e89f1e929380f800e9deb230a007d39190c",
+      "source_sha256": "4d587d518b08f6df0cc711f19b912e89f1e929380f800e9deb230a007d39190c"
+    },
+    "aster-harbor-four-weeks/corpus/jira/ORG-104.json": {
+      "sha256": "acd96bc1934c9392f415e5b306bf3bb7dab566d5d7707e1bc2bdfacfc49f6e3b",
+      "source_sha256": "acd96bc1934c9392f415e5b306bf3bb7dab566d5d7707e1bc2bdfacfc49f6e3b"
+    },
+    "aster-harbor-four-weeks/corpus/jira/ORG-105.json": {
+      "sha256": "c595cab885731021187e9d2ef297a6edfeae250c5dc501a33477c91f71e1b2eb",
+      "source_sha256": "c595cab885731021187e9d2ef297a6edfeae250c5dc501a33477c91f71e1b2eb"
+    },
+    "aster-harbor-four-weeks/corpus/jira/ORG-106.json": {
+      "sha256": "80beb44152a192850e1ea4ec2666f59eb7e15ecd7e38c12673482cba6bc4e422",
+      "source_sha256": "80beb44152a192850e1ea4ec2666f59eb7e15ecd7e38c12673482cba6bc4e422"
+    },
+    "aster-harbor-four-weeks/corpus/jira/ORG-107.json": {
+      "sha256": "f5bb42ab9540b4f3eeb72d3fee332f4b79533c2006b1bd0945ac657066b40e3c",
+      "source_sha256": "f5bb42ab9540b4f3eeb72d3fee332f4b79533c2006b1bd0945ac657066b40e3c"
+    },
+    "aster-harbor-four-weeks/corpus/jira/PROD-100.json": {
+      "sha256": "6051ca0385578e0f681288d0692e5a5554cd7bfbc65d960269521fe8b27ae21e",
+      "source_sha256": "6051ca0385578e0f681288d0692e5a5554cd7bfbc65d960269521fe8b27ae21e"
+    },
+    "aster-harbor-four-weeks/corpus/jira/PROD-101.json": {
+      "sha256": "c7f1bf7b862a9af28941bbfd3ac26e7797e6efefd6a5342329bc14599a20ef58",
+      "source_sha256": "c7f1bf7b862a9af28941bbfd3ac26e7797e6efefd6a5342329bc14599a20ef58"
+    },
+    "aster-harbor-four-weeks/corpus/jira/PROD-102.json": {
+      "sha256": "4bd6a1f4981f741fd9ee60e18ba5bac0380130ecbad60338b86b8c3fa8205eac",
+      "source_sha256": "4bd6a1f4981f741fd9ee60e18ba5bac0380130ecbad60338b86b8c3fa8205eac"
+    },
+    "aster-harbor-four-weeks/corpus/jira/PROD-103.json": {
+      "sha256": "a6c3ea503f00bf5f45d2c2b0c2b5739ceb2d97376e732c0f0c4a46a37c9e7e53",
+      "source_sha256": "a6c3ea503f00bf5f45d2c2b0c2b5739ceb2d97376e732c0f0c4a46a37c9e7e53"
+    },
+    "aster-harbor-four-weeks/corpus/jira/PROD-104.json": {
+      "sha256": "afdea6e28b6580e65168b509d3ef04d8484ebff069b7109ffbe997607a6e9b95",
+      "source_sha256": "afdea6e28b6580e65168b509d3ef04d8484ebff069b7109ffbe997607a6e9b95"
+    },
+    "aster-harbor-four-weeks/corpus/jira/PROD-105.json": {
+      "sha256": "ca25ac7f4eb8c756ef6ba96212ce1eddd12276ca42d30d7d91ace8a062f6bfd9",
+      "source_sha256": "ca25ac7f4eb8c756ef6ba96212ce1eddd12276ca42d30d7d91ace8a062f6bfd9"
+    },
+    "aster-harbor-four-weeks/corpus/jira/PROD-106.json": {
+      "sha256": "f57556b9ad206548df2afecff9b10b694bf9701edff6656261f9284b7a465c92",
+      "source_sha256": "f57556b9ad206548df2afecff9b10b694bf9701edff6656261f9284b7a465c92"
+    },
+    "aster-harbor-four-weeks/corpus/jira/PROD-107.json": {
+      "sha256": "dc39541b3cb990b2e1a8460c9c633d5d43985d64a18bc985a165f70f66efdade",
+      "source_sha256": "dc39541b3cb990b2e1a8460c9c633d5d43985d64a18bc985a165f70f66efdade"
+    },
+    "aster-harbor-four-weeks/corpus/jira/PROD-108.json": {
+      "sha256": "877ad85e4c50e82955e1819b1dfa0de6daba4b97998f6bdf4df3ea485bd289e5",
+      "source_sha256": "877ad85e4c50e82955e1819b1dfa0de6daba4b97998f6bdf4df3ea485bd289e5"
+    },
+    "aster-harbor-four-weeks/corpus/jira/PROD-109.json": {
+      "sha256": "bf990d184384ac6c730731543b5c7ca2938ae6cdfad33c69a520a2057d9354e2",
+      "source_sha256": "bf990d184384ac6c730731543b5c7ca2938ae6cdfad33c69a520a2057d9354e2"
+    },
+    "aster-harbor-four-weeks/corpus/jira/PROD-110.json": {
+      "sha256": "1dc2b554a22f0835f8a66a6789414c60de94e12c288719e524548538f6c5b9ad",
+      "source_sha256": "1dc2b554a22f0835f8a66a6789414c60de94e12c288719e524548538f6c5b9ad"
+    },
+    "aster-harbor-four-weeks/corpus/jira/PROD-111.json": {
+      "sha256": "b6a2febf02d4545813214778d1c8b2375a4731fad2a07f641f995a47443d9f7d",
+      "source_sha256": "b6a2febf02d4545813214778d1c8b2375a4731fad2a07f641f995a47443d9f7d"
+    },
+    "aster-harbor-four-weeks/corpus/jira/PROD-112.json": {
+      "sha256": "e7780c34100780604df3c1f2fefda95934c2d373bd43528c5471cd64e133ecae",
+      "source_sha256": "e7780c34100780604df3c1f2fefda95934c2d373bd43528c5471cd64e133ecae"
+    },
+    "aster-harbor-four-weeks/corpus/jira/PROD-113.json": {
+      "sha256": "25b96c8e49ed9b6d1f70f962f4d764affbe8c930f3ed626264e233fa7c9084f8",
+      "source_sha256": "25b96c8e49ed9b6d1f70f962f4d764affbe8c930f3ed626264e233fa7c9084f8"
+    },
+    "aster-harbor-four-weeks/corpus/jira/PROD-114.json": {
+      "sha256": "1d23d4d41a20d346f6bfbf9c04def9fd08a30b9a98e473146e347094eaec71d3",
+      "source_sha256": "1d23d4d41a20d346f6bfbf9c04def9fd08a30b9a98e473146e347094eaec71d3"
+    },
+    "aster-harbor-four-weeks/corpus/jira/PROD-115.json": {
+      "sha256": "f712dcce21fe90612491a12c280804aa50edc06e40dde9048777e93f58f42b29",
+      "source_sha256": "f712dcce21fe90612491a12c280804aa50edc06e40dde9048777e93f58f42b29"
+    },
+    "aster-harbor-four-weeks/corpus/jira/PROD-116.json": {
+      "sha256": "08a278f0b7df2236c628ac3e76cdaa313088bc68d9faf8a2d6c604dccd2fb98c",
+      "source_sha256": "08a278f0b7df2236c628ac3e76cdaa313088bc68d9faf8a2d6c604dccd2fb98c"
+    },
+    "aster-harbor-four-weeks/corpus/jira/PROD-117.json": {
+      "sha256": "ed89e3fd396adb52abd2913bf386316b54eefed6c894ec4dd1c5617c79b73e9c",
+      "source_sha256": "ed89e3fd396adb52abd2913bf386316b54eefed6c894ec4dd1c5617c79b73e9c"
+    },
+    "aster-harbor-four-weeks/corpus/jira/QA-100.json": {
+      "sha256": "5dd11be3b0a45a06d63236db5b7deed2e7f17791b6d8d7b3ec97c92beac6e6f2",
+      "source_sha256": "5dd11be3b0a45a06d63236db5b7deed2e7f17791b6d8d7b3ec97c92beac6e6f2"
+    },
+    "aster-harbor-four-weeks/corpus/jira/QA-101.json": {
+      "sha256": "66777938b85d45e0f73c718546f70b06944374d437cda824068c51b1f6d64f8a",
+      "source_sha256": "66777938b85d45e0f73c718546f70b06944374d437cda824068c51b1f6d64f8a"
+    },
+    "aster-harbor-four-weeks/corpus/jira/QA-102.json": {
+      "sha256": "0f231c8a32207ed262fbd5dc4d24ab520638476c40abaabf356af2199eb8de9f",
+      "source_sha256": "0f231c8a32207ed262fbd5dc4d24ab520638476c40abaabf356af2199eb8de9f"
+    },
+    "aster-harbor-four-weeks/corpus/jira/QA-103.json": {
+      "sha256": "19854b2baced8f74a49f58ea8583c60229ef229162a2d9e62c9b8b44e1f40d1c",
+      "source_sha256": "19854b2baced8f74a49f58ea8583c60229ef229162a2d9e62c9b8b44e1f40d1c"
+    },
+    "aster-harbor-four-weeks/corpus/jira/QA-104.json": {
+      "sha256": "18a3422bd70e8ef8c9b6001806ff403bda9de44490d4aaede44d3b7bc5de0029",
+      "source_sha256": "18a3422bd70e8ef8c9b6001806ff403bda9de44490d4aaede44d3b7bc5de0029"
+    },
+    "aster-harbor-four-weeks/corpus/jira/QA-105.json": {
+      "sha256": "d6bf3456b3876a0c2d4701a6854db22413bc191812e9d6e3dc2a57cf5c2aa081",
+      "source_sha256": "d6bf3456b3876a0c2d4701a6854db22413bc191812e9d6e3dc2a57cf5c2aa081"
+    },
+    "aster-harbor-four-weeks/corpus/jira/QA-106.json": {
+      "sha256": "60675d8758d418bab144ae46caa426bdfe3d161ba40c14a3cf512879cb1a0324",
+      "source_sha256": "60675d8758d418bab144ae46caa426bdfe3d161ba40c14a3cf512879cb1a0324"
+    },
+    "aster-harbor-four-weeks/corpus/jira/SALES-100.json": {
+      "sha256": "2971b2ceaf9dfcec502909c225c78c0af75800538b4f8cf32fa519d9c89a3b7a",
+      "source_sha256": "2971b2ceaf9dfcec502909c225c78c0af75800538b4f8cf32fa519d9c89a3b7a"
+    },
+    "aster-harbor-four-weeks/corpus/jira/SALES-101.json": {
+      "sha256": "8a8d2d8586f43553b6b8abb3e7b3440fa959fb0c7b0e61ca4aed4cc1990a5ff2",
+      "source_sha256": "8a8d2d8586f43553b6b8abb3e7b3440fa959fb0c7b0e61ca4aed4cc1990a5ff2"
+    },
+    "aster-harbor-four-weeks/corpus/jira/SALES-102.json": {
+      "sha256": "2523080a24e6da35d953a00da7b2fcc17c0dc45256a791e815ad252ad57ee625",
+      "source_sha256": "2523080a24e6da35d953a00da7b2fcc17c0dc45256a791e815ad252ad57ee625"
+    },
+    "aster-harbor-four-weeks/corpus/jira/SALES-103.json": {
+      "sha256": "0ba193d3a073689533afd0e2012371d574dae8f2ca04660749c85c9d16feb1b5",
+      "source_sha256": "0ba193d3a073689533afd0e2012371d574dae8f2ca04660749c85c9d16feb1b5"
+    },
+    "aster-harbor-four-weeks/corpus/jira/SALES-104.json": {
+      "sha256": "3468e71fd3dd898f37f0416c9a060d28f5710431bc3fe102fe1a5c4482397790",
+      "source_sha256": "3468e71fd3dd898f37f0416c9a060d28f5710431bc3fe102fe1a5c4482397790"
+    },
+    "aster-harbor-four-weeks/corpus/jira/SALES-105.json": {
+      "sha256": "be33d171421c710290e5e34b0c059b955dad2ef7b475448ce7282db17e39d3b3",
+      "source_sha256": "be33d171421c710290e5e34b0c059b955dad2ef7b475448ce7282db17e39d3b3"
+    },
+    "aster-harbor-four-weeks/corpus/jira/SALES-106.json": {
+      "sha256": "46f02b44395696e49d2ced53522ec82006d0de2bda6b0218edfba1bbe1e906d8",
+      "source_sha256": "46f02b44395696e49d2ced53522ec82006d0de2bda6b0218edfba1bbe1e906d8"
+    },
+    "aster-harbor-four-weeks/corpus/jira/SALES-107.json": {
+      "sha256": "b0b358b45def153096d5684f48d9f1a913eddcd218a6f5bb2f3bf01f990355a2",
+      "source_sha256": "b0b358b45def153096d5684f48d9f1a913eddcd218a6f5bb2f3bf01f990355a2"
+    },
+    "aster-harbor-four-weeks/corpus/jira/SALES-108.json": {
+      "sha256": "fe065113c7e04aeb24af4e851660c3734db9a760fc039d58b60348e8ade3384b",
+      "source_sha256": "fe065113c7e04aeb24af4e851660c3734db9a760fc039d58b60348e8ade3384b"
+    },
+    "aster-harbor-four-weeks/corpus/jira/SALES-109.json": {
+      "sha256": "b3c56d60815ad9ff7f426cbbf1ab91d51efb2f19f81c130ed69dcf4a64ecf546",
+      "source_sha256": "b3c56d60815ad9ff7f426cbbf1ab91d51efb2f19f81c130ed69dcf4a64ecf546"
+    },
+    "aster-harbor-four-weeks/corpus/jira/SALES-110.json": {
+      "sha256": "7b350e6af619d1dd340cc9577ceb3dc218f65b661536d35231831427fc8b3894",
+      "source_sha256": "7b350e6af619d1dd340cc9577ceb3dc218f65b661536d35231831427fc8b3894"
+    },
+    "aster-harbor-four-weeks/corpus/jira/SALES-111.json": {
+      "sha256": "b1d1c2711ea3419312e4dfd7e232fd8189fffef91f64fd8a15f1a97f27b774aa",
+      "source_sha256": "b1d1c2711ea3419312e4dfd7e232fd8189fffef91f64fd8a15f1a97f27b774aa"
+    },
+    "aster-harbor-four-weeks/corpus/jira/SALES-112.json": {
+      "sha256": "02fd1946119b999ff02ba215a4732498377e87b5431ce23d7d8226cd4db6cb15",
+      "source_sha256": "02fd1946119b999ff02ba215a4732498377e87b5431ce23d7d8226cd4db6cb15"
+    },
+    "aster-harbor-four-weeks/corpus/nps/summary.json": {
+      "sha256": "fae5cff2e5c4d288cf477a948e046a38f5fff0ba93624a3f21cb6f4f8a306c14",
+      "source_sha256": "fae5cff2e5c4d288cf477a948e046a38f5fff0ba93624a3f21cb6f4f8a306c14"
+    },
+    "aster-harbor-four-weeks/corpus/salesforce/accounts/ACC-FLINTPIERTERMINAL.json": {
+      "sha256": "81418893ddaa9e6892c2000c18accee278a9cefd07b6e13c79f199b07b84d327",
+      "source_sha256": "81418893ddaa9e6892c2000c18accee278a9cefd07b6e13c79f199b07b84d327"
+    },
+    "aster-harbor-four-weeks/corpus/salesforce/accounts/ACC-ORCHARDSPANPRODUCE.json": {
+      "sha256": "4f1f214dd386ab3a0a847288d42d196214528b78b47fbdb9a9a75fe4f406367e",
+      "source_sha256": "4f1f214dd386ab3a0a847288d42d196214528b78b47fbdb9a9a75fe4f406367e"
+    },
+    "aster-harbor-four-weeks/corpus/salesforce/opportunities/OPP-1001.json": {
+      "sha256": "aa653fdd9eeb64fdc9b468a6d6ebc4c2ee9b0d28b8d70f3a575b11e550e6c60a",
+      "source_sha256": "aa653fdd9eeb64fdc9b468a6d6ebc4c2ee9b0d28b8d70f3a575b11e550e6c60a"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/design/2026-11-27.json": {
+      "sha256": "dc28aa65a7248c2986d4a0a973d5d1a40ce82692ea4279788664a2cd50f99362",
+      "source_sha256": "dc28aa65a7248c2986d4a0a973d5d1a40ce82692ea4279788664a2cd50f99362"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/digital-hq/2026-11-02.json": {
+      "sha256": "bb79971de73717589d41d547d308dc78386cbda587301e28ddb73fcda42021f0",
+      "source_sha256": "bb79971de73717589d41d547d308dc78386cbda587301e28ddb73fcda42021f0"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/digital-hq/2026-11-03.json": {
+      "sha256": "23ca20e3ccfe4f5b5ce31cbd1deb552f9fc30c5677c33cad43550b4343b8d800",
+      "source_sha256": "23ca20e3ccfe4f5b5ce31cbd1deb552f9fc30c5677c33cad43550b4343b8d800"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/digital-hq/2026-11-04.json": {
+      "sha256": "9c052f9bca0af74ba38579788959628e00df8269ddc69b8ee9110852c3c895ad",
+      "source_sha256": "9c052f9bca0af74ba38579788959628e00df8269ddc69b8ee9110852c3c895ad"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/digital-hq/2026-11-05.json": {
+      "sha256": "fbeb095a65be5a562efb582313905a9ac6d179eb5fec265e4fa68a8384ee2154",
+      "source_sha256": "fbeb095a65be5a562efb582313905a9ac6d179eb5fec265e4fa68a8384ee2154"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/digital-hq/2026-11-06.json": {
+      "sha256": "96d85649cc91b59f18b0181554deae80f8d03a15723e0ff354a21bf396823aca",
+      "source_sha256": "96d85649cc91b59f18b0181554deae80f8d03a15723e0ff354a21bf396823aca"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/digital-hq/2026-11-09.json": {
+      "sha256": "3f53e71f26d3812529ebf5a92817ecd07207da33a14c30eeea62e9cc624fd053",
+      "source_sha256": "3f53e71f26d3812529ebf5a92817ecd07207da33a14c30eeea62e9cc624fd053"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/digital-hq/2026-11-10.json": {
+      "sha256": "375d66a8099520f03b213f057b3370456cdec48696555868e10f88621eac1e07",
+      "source_sha256": "375d66a8099520f03b213f057b3370456cdec48696555868e10f88621eac1e07"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/digital-hq/2026-11-11.json": {
+      "sha256": "323d32fbc0f23bcef85f389f11f8a4b7d618ef79350d4d42e7415c805a2f30bc",
+      "source_sha256": "323d32fbc0f23bcef85f389f11f8a4b7d618ef79350d4d42e7415c805a2f30bc"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/digital-hq/2026-11-12.json": {
+      "sha256": "0299f31cc36f918bd7bb7ecdd0e1f5a378d6f91a743971069876d78100da90ea",
+      "source_sha256": "0299f31cc36f918bd7bb7ecdd0e1f5a378d6f91a743971069876d78100da90ea"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/digital-hq/2026-11-13.json": {
+      "sha256": "ca5b8a1eead13c3dab6e769ab5c9632b1bbbc81eda0f708f2cf792911dbf7f47",
+      "source_sha256": "ca5b8a1eead13c3dab6e769ab5c9632b1bbbc81eda0f708f2cf792911dbf7f47"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/digital-hq/2026-11-16.json": {
+      "sha256": "e42c763461ea92d62198bc6b6d94684fde2db078379662fff413d4ea04ca39e6",
+      "source_sha256": "e42c763461ea92d62198bc6b6d94684fde2db078379662fff413d4ea04ca39e6"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/digital-hq/2026-11-17.json": {
+      "sha256": "f6aa194ed84741256b3d3072621e30c43e63a4d235a4ed52426bba7667cc53fb",
+      "source_sha256": "f6aa194ed84741256b3d3072621e30c43e63a4d235a4ed52426bba7667cc53fb"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/digital-hq/2026-11-18.json": {
+      "sha256": "ba29b524b186c233af357a36efa560c04ff4fdf9c2b73ff407437e448adbf729",
+      "source_sha256": "ba29b524b186c233af357a36efa560c04ff4fdf9c2b73ff407437e448adbf729"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/digital-hq/2026-11-19.json": {
+      "sha256": "99e5b654965898c2e08dd965cde2e7f5a2a66e8da43fd736bd3166c1ec170ff4",
+      "source_sha256": "99e5b654965898c2e08dd965cde2e7f5a2a66e8da43fd736bd3166c1ec170ff4"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/digital-hq/2026-11-20.json": {
+      "sha256": "099a96f89e33448252e858492ad3651bac50b99a653bd673ed48fd9936e92041",
+      "source_sha256": "099a96f89e33448252e858492ad3651bac50b99a653bd673ed48fd9936e92041"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/digital-hq/2026-11-23.json": {
+      "sha256": "74d26b99094b9b2ea8f94f88f81d30f33d8dbae09bed4f44cf920fe7e3c06a7a",
+      "source_sha256": "74d26b99094b9b2ea8f94f88f81d30f33d8dbae09bed4f44cf920fe7e3c06a7a"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/digital-hq/2026-11-24.json": {
+      "sha256": "db3efe956876ed1815211f1ee60c40b78ad15c5a260dc95f667b2320780342a6",
+      "source_sha256": "db3efe956876ed1815211f1ee60c40b78ad15c5a260dc95f667b2320780342a6"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/digital-hq/2026-11-25.json": {
+      "sha256": "909a3e3ae79ceecd2e3540c24132f35beb558a570e6b5f8ffd7227c4e0fb1abf",
+      "source_sha256": "909a3e3ae79ceecd2e3540c24132f35beb558a570e6b5f8ffd7227c4e0fb1abf"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/digital-hq/2026-11-26.json": {
+      "sha256": "b21097c32d376445445510e83dacfe14353ba1556ee35c8e64ffd24a07b5579b",
+      "source_sha256": "b21097c32d376445445510e83dacfe14353ba1556ee35c8e64ffd24a07b5579b"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/digital-hq/2026-11-27.json": {
+      "sha256": "cb5701fb2ac358685117089e632b5b437497ab250f2b4991c3b89138ed41484d",
+      "source_sha256": "cb5701fb2ac358685117089e632b5b437497ab250f2b4991c3b89138ed41484d"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/dm_ava_imani_teo/2026-11-13.json": {
+      "sha256": "80151cd8f0e8098c72d6b486f822343505ef99a5bd30b3194d66ae4d2c095ca6",
+      "source_sha256": "80151cd8f0e8098c72d6b486f822343505ef99a5bd30b3194d66ae4d2c095ca6"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/dm_ava_inez_teo/2026-11-16.json": {
+      "sha256": "97aa439dcf8a5e2dc5a50e58deca72b8f8c493d0803060d4cb21c586a0d50cb9",
+      "source_sha256": "97aa439dcf8a5e2dc5a50e58deca72b8f8c493d0803060d4cb21c586a0d50cb9"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/dm_ava_teo/2026-11-11.json": {
+      "sha256": "de38f8de30897e935ba255a913135928a1032e7764005759e48983fafba467e1",
+      "source_sha256": "de38f8de30897e935ba255a913135928a1032e7764005759e48983fafba467e1"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/dm_bram_lian_mina/2026-11-06.json": {
+      "sha256": "eb8eb75fbece5e7a4d349e67dc3311e49c97af8cd1e173f81d153efd494fb939",
+      "source_sha256": "eb8eb75fbece5e7a4d349e67dc3311e49c97af8cd1e173f81d153efd494fb939"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/dm_bram_ren_teo/2026-11-04.json": {
+      "sha256": "0b1ffaec9fbb82867c9f3b622e01b797187d0368feb4e384bcc8c16a5361b027",
+      "source_sha256": "0b1ffaec9fbb82867c9f3b622e01b797187d0368feb4e384bcc8c16a5361b027"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/dm_devika raman_teo/2026-11-24.json": {
+      "sha256": "2c3692a826ec0b09df8fdee0068e0bd1e8e93efe8ba3e6d535bf16917becddd8",
+      "source_sha256": "2c3692a826ec0b09df8fdee0068e0bd1e8e93efe8ba3e6d535bf16917becddd8"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/dm_emil_inez/2026-11-20.json": {
+      "sha256": "5475ecbd0c140d0dc0c292160f21129fd62a8813fda9bb0fe2e97d3e9f1c0c10",
+      "source_sha256": "5475ecbd0c140d0dc0c292160f21129fd62a8813fda9bb0fe2e97d3e9f1c0c10"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/dm_emil_inez/2026-11-26.json": {
+      "sha256": "74ecb435ceb44e928f48dfdc44cdea8c6b06faad2ad835dd19b284ac655add8a",
+      "source_sha256": "74ecb435ceb44e928f48dfdc44cdea8c6b06faad2ad835dd19b284ac655add8a"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/dm_emil_mina/2026-11-26.json": {
+      "sha256": "c15130268e4de6720bc06333db441b363f752f225db860de0c86736cbe2cf428",
+      "source_sha256": "c15130268e4de6720bc06333db441b363f752f225db860de0c86736cbe2cf428"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/dm_emil_talia/2026-11-20.json": {
+      "sha256": "da07d8cd23281c4ef8d8b413cb19a179b294300347bac62ed6ace2b30b2db109",
+      "source_sha256": "da07d8cd23281c4ef8d8b413cb19a179b294300347bac62ed6ace2b30b2db109"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/dm_emil_teo/2026-11-23.json": {
+      "sha256": "5d0671d7c2ee6d8b09ac785aff1c390888c985af6aa41a6a53294c5309da9846",
+      "source_sha256": "5d0671d7c2ee6d8b09ac785aff1c390888c985af6aa41a6a53294c5309da9846"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/dm_emil_teo/2026-11-24.json": {
+      "sha256": "c1b926bd55ac34692fc5e9fbcb66aa21f7590a92bef5a1bcbc6f97663bc57aa8",
+      "source_sha256": "c1b926bd55ac34692fc5e9fbcb66aa21f7590a92bef5a1bcbc6f97663bc57aa8"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/dm_emil_teo/2026-11-25.json": {
+      "sha256": "c8c04ebf0db6d239a7b7d418b12b7945aff2c011b922092ea898cb48e7d08992",
+      "source_sha256": "c8c04ebf0db6d239a7b7d418b12b7945aff2c011b922092ea898cb48e7d08992"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/dm_emil_teo/2026-11-26.json": {
+      "sha256": "99784b44c42e43fb72e2b899dc53259838e74d4f95e213850aa6a78aaa5107aa",
+      "source_sha256": "99784b44c42e43fb72e2b899dc53259838e74d4f95e213850aa6a78aaa5107aa"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/dm_emil_teo/2026-11-27.json": {
+      "sha256": "4a77462fbe92ef0873429a74d60b0cee647c214d92070929223633cf44adcaf1",
+      "source_sha256": "4a77462fbe92ef0873429a74d60b0cee647c214d92070929223633cf44adcaf1"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/dm_imani_jules/2026-11-05.json": {
+      "sha256": "851923548372fbddc42d2e65d7eac69007c124c74897c93b935cad6ae70f9d30",
+      "source_sha256": "851923548372fbddc42d2e65d7eac69007c124c74897c93b935cad6ae70f9d30"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/dm_imani_jules/2026-11-17.json": {
+      "sha256": "de292ee55c7d88410d4f55b19a72fb3c4843c6c7abeb1bf94e19e0c7b604bf76",
+      "source_sha256": "de292ee55c7d88410d4f55b19a72fb3c4843c6c7abeb1bf94e19e0c7b604bf76"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/dm_imani_jules/2026-11-18.json": {
+      "sha256": "9c230905b502daada6852fec018f143ae0c0fe80cc80d2ba37ca121b769ff1d7",
+      "source_sha256": "9c230905b502daada6852fec018f143ae0c0fe80cc80d2ba37ca121b769ff1d7"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/dm_imani_jules/2026-11-27.json": {
+      "sha256": "ce4ddd78a85ca2f33304289f34a7230710982451da7c06cf8b330e072a893e1a",
+      "source_sha256": "ce4ddd78a85ca2f33304289f34a7230710982451da7c06cf8b330e072a893e1a"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/dm_imani_jules_lian/2026-11-23.json": {
+      "sha256": "2c7d71c50c7639439ddbbbae606192d2e2fbf4f6a975dc5aa6e768f4a62c9046",
+      "source_sha256": "2c7d71c50c7639439ddbbbae606192d2e2fbf4f6a975dc5aa6e768f4a62c9046"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/dm_imani_lian_miro/2026-11-10.json": {
+      "sha256": "8aa00614c4a26f710621099ef81ec080613d5004931543725d49e52edddf64fa",
+      "source_sha256": "8aa00614c4a26f710621099ef81ec080613d5004931543725d49e52edddf64fa"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/dm_imani_mina_teo/2026-11-20.json": {
+      "sha256": "7613b4436df659edc5d09ef596d16a529648081d79105735dca582fcd2b4275c",
+      "source_sha256": "7613b4436df659edc5d09ef596d16a529648081d79105735dca582fcd2b4275c"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/dm_imani_miro/2026-11-24.json": {
+      "sha256": "75cfe94d715875c030b9b74d3d2fceb7180b12663b997a1064c32167c66b92cf",
+      "source_sha256": "75cfe94d715875c030b9b74d3d2fceb7180b12663b997a1064c32167c66b92cf"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/dm_imani_sora/2026-11-03.json": {
+      "sha256": "e8f1ef1caf870363b6e39eaadd3672483c229f33d2266c906a24e8a3004638be",
+      "source_sha256": "e8f1ef1caf870363b6e39eaadd3672483c229f33d2266c906a24e8a3004638be"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/dm_imani_teo/2026-11-04.json": {
+      "sha256": "f8df1d7722f6013068577399285e17fed085a94423db2d7b6e15c6bbd77ad3f1",
+      "source_sha256": "f8df1d7722f6013068577399285e17fed085a94423db2d7b6e15c6bbd77ad3f1"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/dm_inez_ren/2026-11-19.json": {
+      "sha256": "83c9f896fd5bc60878b6c1c9a2545f2026b495dc84e60368956def7ed173638b",
+      "source_sha256": "83c9f896fd5bc60878b6c1c9a2545f2026b495dc84e60368956def7ed173638b"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/dm_inez_talia/2026-11-12.json": {
+      "sha256": "da38602f7ae4bfdd21ea3b1d564303dea84c6b8305be3b9689597d9b925d1228",
+      "source_sha256": "da38602f7ae4bfdd21ea3b1d564303dea84c6b8305be3b9689597d9b925d1228"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/dm_inez_talia/2026-11-13.json": {
+      "sha256": "ea6d3ef2356e523369cc066456f96f8406c3fbb6128e6b64f14978ca4759c891",
+      "source_sha256": "ea6d3ef2356e523369cc066456f96f8406c3fbb6128e6b64f14978ca4759c891"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/dm_inez_talia/2026-11-16.json": {
+      "sha256": "65df22dc75550765cee7d01e1d85c5132b58dcfa92b91144cb7f62645deeaeff",
+      "source_sha256": "65df22dc75550765cee7d01e1d85c5132b58dcfa92b91144cb7f62645deeaeff"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/dm_inez_talia/2026-11-19.json": {
+      "sha256": "33c7c641b41af4667faad04fc8f625b07e4d98a127d80ab3f47de7e449c364f5",
+      "source_sha256": "33c7c641b41af4667faad04fc8f625b07e4d98a127d80ab3f47de7e449c364f5"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/dm_inez_talia/2026-11-27.json": {
+      "sha256": "2a532da57010759706ceb9368fa25a735458ee1cb7e7e05a6bba38f5ea753c83",
+      "source_sha256": "2a532da57010759706ceb9368fa25a735458ee1cb7e7e05a6bba38f5ea753c83"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/dm_jules_lian_miro/2026-11-09.json": {
+      "sha256": "0affd45c0e83a9f8d1d2d6540e95e0d0370e28986d222b3e0f0cf1ee05fcbd13",
+      "source_sha256": "0affd45c0e83a9f8d1d2d6540e95e0d0370e28986d222b3e0f0cf1ee05fcbd13"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/dm_jules_teo/2026-11-23.json": {
+      "sha256": "573b1e6ec7a7c5dc68b29d1f114c961a1112a1e530276a79cf9ab36b8e7b8240",
+      "source_sha256": "573b1e6ec7a7c5dc68b29d1f114c961a1112a1e530276a79cf9ab36b8e7b8240"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/dm_lian_miro/2026-11-03.json": {
+      "sha256": "6e96853d49f12d70827f4a4d868d7b106f5080a3ec104abab1526403ec0758d7",
+      "source_sha256": "6e96853d49f12d70827f4a4d868d7b106f5080a3ec104abab1526403ec0758d7"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/dm_lian_talia/2026-11-19.json": {
+      "sha256": "5557cf892f1900edd0b121c84ca54eac1451a089034f910858e351421a0c615b",
+      "source_sha256": "5557cf892f1900edd0b121c84ca54eac1451a089034f910858e351421a0c615b"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/dm_lian_teo/2026-11-02.json": {
+      "sha256": "2d9b528bd3717ed429fe881e4ab627902c44d0421201a01311786835592ea4fd",
+      "source_sha256": "2d9b528bd3717ed429fe881e4ab627902c44d0421201a01311786835592ea4fd"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/dm_mina_miro/2026-11-11.json": {
+      "sha256": "243614604b22feb80dc0730865d0cbb9295ec053960e50b3b1c49666a1f874ba",
+      "source_sha256": "243614604b22feb80dc0730865d0cbb9295ec053960e50b3b1c49666a1f874ba"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/dm_mina_miro/2026-11-23.json": {
+      "sha256": "a84d5fda098457360bf8cefcdb13601805c79f4bfe1ef40c7b731a8e42ec23ab",
+      "source_sha256": "a84d5fda098457360bf8cefcdb13601805c79f4bfe1ef40c7b731a8e42ec23ab"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/dm_mina_miro/2026-11-26.json": {
+      "sha256": "446f812d74602061dbe32a53a9f3c8222e7923b52da98101d155896662db5982",
+      "source_sha256": "446f812d74602061dbe32a53a9f3c8222e7923b52da98101d155896662db5982"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/dm_miro_sora_teo/2026-11-17.json": {
+      "sha256": "5cd92f1b695bc80f798aa1c878c8ad3d30ae0ef31a43a156d971d43b32264fed",
+      "source_sha256": "5cd92f1b695bc80f798aa1c878c8ad3d30ae0ef31a43a156d971d43b32264fed"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/dm_ren_talia/2026-11-24.json": {
+      "sha256": "a6c52104a89461d40c37a3d4b3118cd8839332ae1d0e17e9ff37c4e4206b5850",
+      "source_sha256": "a6c52104a89461d40c37a3d4b3118cd8839332ae1d0e17e9ff37c4e4206b5850"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/dm_ren_teo/2026-11-19.json": {
+      "sha256": "d21bd49b35283f99278f59d23f23d031dc61ce1e209398a9c1df3f93fffcff52",
+      "source_sha256": "d21bd49b35283f99278f59d23f23d031dc61ce1e209398a9c1df3f93fffcff52"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/dm_sora_talia/2026-11-12.json": {
+      "sha256": "74dfdf795fc75d0b13dcf779e2ed508f59b1bd131178b7f2454c42e536acf6fc",
+      "source_sha256": "74dfdf795fc75d0b13dcf779e2ed508f59b1bd131178b7f2454c42e536acf6fc"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/dm_sora_talia/2026-11-13.json": {
+      "sha256": "a57d5d1c517c94cb1b9505f27c3e62d7bfc40c78643b55acd45bad26fae8f176",
+      "source_sha256": "a57d5d1c517c94cb1b9505f27c3e62d7bfc40c78643b55acd45bad26fae8f176"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/dm_sora_talia/2026-11-16.json": {
+      "sha256": "e3a41a046fc07fc7524e753a3a5d6aab8ee5b1acbbad5efee78f287d57eadd2e",
+      "source_sha256": "e3a41a046fc07fc7524e753a3a5d6aab8ee5b1acbbad5efee78f287d57eadd2e"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/dm_sora_talia/2026-11-17.json": {
+      "sha256": "802cde63e6ab796234e54a58fdf500051d4fa4f2cbe4bd47e54b69962450a945",
+      "source_sha256": "802cde63e6ab796234e54a58fdf500051d4fa4f2cbe4bd47e54b69962450a945"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/dm_sora_talia/2026-11-18.json": {
+      "sha256": "e7f6fc5842e3d3131741351e1fb2db6bd6a29c7c2fa06fb3b6777243329ad44a",
+      "source_sha256": "e7f6fc5842e3d3131741351e1fb2db6bd6a29c7c2fa06fb3b6777243329ad44a"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/dm_sora_talia/2026-11-20.json": {
+      "sha256": "71a714d11b39e29def85b3bf967fa2d48f642b1521921e48ad1f5c3329f31613",
+      "source_sha256": "71a714d11b39e29def85b3bf967fa2d48f642b1521921e48ad1f5c3329f31613"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/dm_sora_talia/2026-11-23.json": {
+      "sha256": "4fc444b07e6c9a05078c748e3933829fbaabfc6ab23b56fb0f6725a2e30b4fac",
+      "source_sha256": "4fc444b07e6c9a05078c748e3933829fbaabfc6ab23b56fb0f6725a2e30b4fac"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/dm_sora_talia/2026-11-24.json": {
+      "sha256": "07860d1f7ef2db4ace2b9fcb15f23dde10f400a90aae7affb2f836053766472a",
+      "source_sha256": "07860d1f7ef2db4ace2b9fcb15f23dde10f400a90aae7affb2f836053766472a"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/dm_sora_talia/2026-11-25.json": {
+      "sha256": "7841522ef8891f8bec8f551a728351844fce0a4fea7294e8d0af29c0a2448aa1",
+      "source_sha256": "7841522ef8891f8bec8f551a728351844fce0a4fea7294e8d0af29c0a2448aa1"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/dm_sora_talia/2026-11-26.json": {
+      "sha256": "86f4d72e0370c4fc0c3a4c34369bbee22f26ecb039c41f66dded722afb0a4342",
+      "source_sha256": "86f4d72e0370c4fc0c3a4c34369bbee22f26ecb039c41f66dded722afb0a4342"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/dm_sora_talia/2026-11-27.json": {
+      "sha256": "e582983afe38c7bc3762644228891a588dbc515802e9310a85fc1856c2ffd419",
+      "source_sha256": "e582983afe38c7bc3762644228891a588dbc515802e9310a85fc1856c2ffd419"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/engineering/2026-11-06.json": {
+      "sha256": "8bf37c18881c788f0abbcb9afda9d6eefa55b348353a567be565f42555ca1850",
+      "source_sha256": "8bf37c18881c788f0abbcb9afda9d6eefa55b348353a567be565f42555ca1850"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/engineering/2026-11-10.json": {
+      "sha256": "cdf355f86df6409d90349a12e40a2a0f35a29574b8e5857514421dd68bb55e42",
+      "source_sha256": "cdf355f86df6409d90349a12e40a2a0f35a29574b8e5857514421dd68bb55e42"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/engineering/2026-11-12.json": {
+      "sha256": "9b325d6cb174ee45ed54b8b04a0afe4f72ede1a68ad9dd8838ef73d199cdab53",
+      "source_sha256": "9b325d6cb174ee45ed54b8b04a0afe4f72ede1a68ad9dd8838ef73d199cdab53"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/engineering/2026-11-13.json": {
+      "sha256": "2667a43b28b735856df0d36346a88e9ff188bd7ea85c8ee4dc33782ce1ac4ac9",
+      "source_sha256": "2667a43b28b735856df0d36346a88e9ff188bd7ea85c8ee4dc33782ce1ac4ac9"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/engineering/2026-11-17.json": {
+      "sha256": "5148acbb87183ae33497682a33c648688eff1b9c22607ca53661beb1238a2fb5",
+      "source_sha256": "5148acbb87183ae33497682a33c648688eff1b9c22607ca53661beb1238a2fb5"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/engineering/2026-11-18.json": {
+      "sha256": "3b4d2163e118aaf17f2833e88e480e6b8d272dae13b3eeec474e861d9ff6e3a9",
+      "source_sha256": "3b4d2163e118aaf17f2833e88e480e6b8d272dae13b3eeec474e861d9ff6e3a9"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/engineering/2026-11-23.json": {
+      "sha256": "c6a87a09d0edccf9690026bf2ae02c66bcc567a6d25608723d371403c6b1f08d",
+      "source_sha256": "c6a87a09d0edccf9690026bf2ae02c66bcc567a6d25608723d371403c6b1f08d"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/engineering/2026-11-25.json": {
+      "sha256": "07cd63124bc5e88b875c81b0382179e796c3600672a49a8d03898edeef621748",
+      "source_sha256": "07cd63124bc5e88b875c81b0382179e796c3600672a49a8d03898edeef621748"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/engineering/2026-11-26.json": {
+      "sha256": "5406cf8de07cfea7cc737df870fcf7ce0bed64a5e6f6ff1b936862b687d791a1",
+      "source_sha256": "5406cf8de07cfea7cc737df870fcf7ce0bed64a5e6f6ff1b936862b687d791a1"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/engineering/2026-11-27.json": {
+      "sha256": "d07a04b3aa1858a7d4bfd63b8384adeef0efc047455704f8bff2b2e6b081f317",
+      "source_sha256": "d07a04b3aa1858a7d4bfd63b8384adeef0efc047455704f8bff2b2e6b081f317"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/engineering_backend/2026-11-02.json": {
+      "sha256": "cb0c7b8379aff3a25760b93822f7b1056e9d0e5101b81a2f6247dab7d73cf3ea",
+      "source_sha256": "cb0c7b8379aff3a25760b93822f7b1056e9d0e5101b81a2f6247dab7d73cf3ea"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/engineering_backend/2026-11-03.json": {
+      "sha256": "cce40cdb1e5d6fc32fed07994cae7f8f87b9e35ec12482e319c1846a3a0b6dfd",
+      "source_sha256": "cce40cdb1e5d6fc32fed07994cae7f8f87b9e35ec12482e319c1846a3a0b6dfd"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/engineering_backend/2026-11-10.json": {
+      "sha256": "8fbc3d3a6d3e23810923ca31057974a6cdc6b16a6f736a2541fc3707ab8cced5",
+      "source_sha256": "8fbc3d3a6d3e23810923ca31057974a6cdc6b16a6f736a2541fc3707ab8cced5"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/engineering_backend/2026-11-23.json": {
+      "sha256": "0c425deaa650542cc9d51c5498b3e11cf7b1f6d1eeceed38a41a21ae2d320d36",
+      "source_sha256": "0c425deaa650542cc9d51c5498b3e11cf7b1f6d1eeceed38a41a21ae2d320d36"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/engineering_backend/2026-11-24.json": {
+      "sha256": "4be633e9a974961c9ff951390da7b982f3751e61ad877ff27e71a3ddafcf09f9",
+      "source_sha256": "4be633e9a974961c9ff951390da7b982f3751e61ad877ff27e71a3ddafcf09f9"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/engineering_backend/2026-11-27.json": {
+      "sha256": "ee4c1cb9c3aa2b9645f2719ed36e23c918a73b26d0c45cc43b28fc57b86eb874",
+      "source_sha256": "ee4c1cb9c3aa2b9645f2719ed36e23c918a73b26d0c45cc43b28fc57b86eb874"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/engineering_mobile/2026-11-03.json": {
+      "sha256": "0e9c3297c275eb712c315c0c71c161dc4752dcdbb88c49693fec66b3dd649a63",
+      "source_sha256": "0e9c3297c275eb712c315c0c71c161dc4752dcdbb88c49693fec66b3dd649a63"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/engineering_mobile/2026-11-04.json": {
+      "sha256": "8c973687732ce4f7993296f2b6997709d5eb50d6f141a28e84df48c42cb00003",
+      "source_sha256": "8c973687732ce4f7993296f2b6997709d5eb50d6f141a28e84df48c42cb00003"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/incidents/2026-11-09.json": {
+      "sha256": "bfb6e7548d607dcb469c0e2e53f05ce37ed93bd6869bc1d543ff09805af0190b",
+      "source_sha256": "bfb6e7548d607dcb469c0e2e53f05ce37ed93bd6869bc1d543ff09805af0190b"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/incidents/2026-11-10.json": {
+      "sha256": "d5747f36e05d11688dc18f83d04d70be934e20af7b186df2d077ca7d77754661",
+      "source_sha256": "d5747f36e05d11688dc18f83d04d70be934e20af7b186df2d077ca7d77754661"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/incidents/2026-11-16.json": {
+      "sha256": "084c420e020995d376bb3548412bd76a418899b402bb38d009aa4116df1dc628",
+      "source_sha256": "084c420e020995d376bb3548412bd76a418899b402bb38d009aa4116df1dc628"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/incidents/2026-11-17.json": {
+      "sha256": "0976351fcf591be42aee3bd3660259b3a7cc6400df3845288feb369cd706bc22",
+      "source_sha256": "0976351fcf591be42aee3bd3660259b3a7cc6400df3845288feb369cd706bc22"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/incidents/2026-11-24.json": {
+      "sha256": "35f0d613d028139dd65f771dd3af68b7e3cd0ea3e8aea78f4ae0d95ce62986a0",
+      "source_sha256": "35f0d613d028139dd65f771dd3af68b7e3cd0ea3e8aea78f4ae0d95ce62986a0"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/incidents/2026-11-25.json": {
+      "sha256": "d09eabd86d73e1c7081a4d2c155c591f7ee74fb5637780b651d646d98b75be19",
+      "source_sha256": "d09eabd86d73e1c7081a4d2c155c591f7ee74fb5637780b651d646d98b75be19"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/product/2026-11-02.json": {
+      "sha256": "0c26472a4ea890c388ea72ebc38ad527aa85275b2af160d9822870123cbad737",
+      "source_sha256": "0c26472a4ea890c388ea72ebc38ad527aa85275b2af160d9822870123cbad737"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/product/2026-11-03.json": {
+      "sha256": "9b169c29f854304a48880b0a9e6ceab746aa063c4ecc1054fea908d660742717",
+      "source_sha256": "9b169c29f854304a48880b0a9e6ceab746aa063c4ecc1054fea908d660742717"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/product/2026-11-04.json": {
+      "sha256": "e56396039c41f06ff4e7d814d7fb79d0d744d80639da14c570ac05d30ecfd9df",
+      "source_sha256": "e56396039c41f06ff4e7d814d7fb79d0d744d80639da14c570ac05d30ecfd9df"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/product/2026-11-05.json": {
+      "sha256": "37418177f54b2c3428442f236cc36658c1cbe9cd8e02b463d4521ac213cbd090",
+      "source_sha256": "37418177f54b2c3428442f236cc36658c1cbe9cd8e02b463d4521ac213cbd090"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/product/2026-11-06.json": {
+      "sha256": "a28fa7d9f9138f8013ae723cc7067dd1cab152ad9aa6f175797bc9d5d4c03a5b",
+      "source_sha256": "a28fa7d9f9138f8013ae723cc7067dd1cab152ad9aa6f175797bc9d5d4c03a5b"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/product/2026-11-17.json": {
+      "sha256": "b126ada53b49467ac438d24352b5c169b6db92de13a58c98a6b7a854da73337d",
+      "source_sha256": "b126ada53b49467ac438d24352b5c169b6db92de13a58c98a6b7a854da73337d"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/product/2026-11-23.json": {
+      "sha256": "132b6a680d9b743ce9b1b5d49be9857e5dc4c0b078088a0619cfa222a5d3fafc",
+      "source_sha256": "132b6a680d9b743ce9b1b5d49be9857e5dc4c0b078088a0619cfa222a5d3fafc"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/product/2026-11-27.json": {
+      "sha256": "b109097d3261cffa488d3ff635657cff2561de2ba44aa15ef59dd360c34f468f",
+      "source_sha256": "b109097d3261cffa488d3ff635657cff2561de2ba44aa15ef59dd360c34f468f"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/qa-support/2026-11-04.json": {
+      "sha256": "05d894a555bc9c4069f060df4bf8ec768c7377c12abfa9f5e106f48dca786486",
+      "source_sha256": "05d894a555bc9c4069f060df4bf8ec768c7377c12abfa9f5e106f48dca786486"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/qa_support/2026-11-24.json": {
+      "sha256": "f40e84007969d1550ff57c080fe2ba66f5c2a424c4f7329d5cb0e14df0a6d11e",
+      "source_sha256": "f40e84007969d1550ff57c080fe2ba66f5c2a424c4f7329d5cb0e14df0a6d11e"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/sales-marketing/2026-11-06.json": {
+      "sha256": "25cf6efe1e182753b35dbd1ec02958a60dc7ad6b0c747ec7c1a6ecf6fbe65a1f",
+      "source_sha256": "25cf6efe1e182753b35dbd1ec02958a60dc7ad6b0c747ec7c1a6ecf6fbe65a1f"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/sales-marketing/2026-11-13.json": {
+      "sha256": "c8372ed849fe24bcbdcaee9a49f405e3508ad577bf4fb5b6250f3e1423d83878",
+      "source_sha256": "c8372ed849fe24bcbdcaee9a49f405e3508ad577bf4fb5b6250f3e1423d83878"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/sales_marketing/2026-11-02.json": {
+      "sha256": "a821481a3e6cff50da7b3504245dd66dbfd101685bdd2181ce1f221cce4750c6",
+      "source_sha256": "a821481a3e6cff50da7b3504245dd66dbfd101685bdd2181ce1f221cce4750c6"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/sales_marketing/2026-11-04.json": {
+      "sha256": "9978fc5036d9f14673051a8bc4df3df79c0b60b84daa205889cafdd1ca5766ca",
+      "source_sha256": "9978fc5036d9f14673051a8bc4df3df79c0b60b84daa205889cafdd1ca5766ca"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/sales_marketing/2026-11-05.json": {
+      "sha256": "da5b4b3c566e2c77fb799ada3aeaf58ecd1ffbbe39fddf901aa3258c21915605",
+      "source_sha256": "da5b4b3c566e2c77fb799ada3aeaf58ecd1ffbbe39fddf901aa3258c21915605"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/sales_marketing/2026-11-12.json": {
+      "sha256": "cfa2349846d79ed5e32961dc822f2bab013de9c1e04f5b42a8f771d515f34185",
+      "source_sha256": "cfa2349846d79ed5e32961dc822f2bab013de9c1e04f5b42a8f771d515f34185"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/sales_marketing/2026-11-13.json": {
+      "sha256": "897b8b3141d1bae17bf26061ca481c6bc0561d63719f8e9435002cd2af0150c7",
+      "source_sha256": "897b8b3141d1bae17bf26061ca481c6bc0561d63719f8e9435002cd2af0150c7"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/standup/2026-11-04.json": {
+      "sha256": "cc279050cfd58a73785a725c182a627f6af83459f8b3c2383ddbca6e0097f12f",
+      "source_sha256": "cc279050cfd58a73785a725c182a627f6af83459f8b3c2383ddbca6e0097f12f"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/standup/2026-11-06.json": {
+      "sha256": "9977dcaff8d5e4553b25adbe91c0af0f3c83c256d1648b891aaa2fb56ead7c03",
+      "source_sha256": "9977dcaff8d5e4553b25adbe91c0af0f3c83c256d1648b891aaa2fb56ead7c03"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/standup/2026-11-09.json": {
+      "sha256": "405d3f5569c3a44f702cc5e04b71c1e4605ff78f8594e960521f82715b752942",
+      "source_sha256": "405d3f5569c3a44f702cc5e04b71c1e4605ff78f8594e960521f82715b752942"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/standup/2026-11-11.json": {
+      "sha256": "7fb2f672210685f7aa661e1866e72d213608602cf78ae6c47bc7e8d1a871ecee",
+      "source_sha256": "7fb2f672210685f7aa661e1866e72d213608602cf78ae6c47bc7e8d1a871ecee"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/standup/2026-11-13.json": {
+      "sha256": "c2a50356f75e7b491088dd928e29cbd1f3f81454f2c08b12ba3b09f896461e10",
+      "source_sha256": "c2a50356f75e7b491088dd928e29cbd1f3f81454f2c08b12ba3b09f896461e10"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/standup/2026-11-18.json": {
+      "sha256": "46e1369e3634c8aebd8e1786a5c578b7ccfe0bc7e6a59c4df76fe884a025bf48",
+      "source_sha256": "46e1369e3634c8aebd8e1786a5c578b7ccfe0bc7e6a59c4df76fe884a025bf48"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/standup/2026-11-20.json": {
+      "sha256": "8ed94d2053bb55f089397dcb81599fa8cadace2b9c67ddbb018ca69ea65afd5e",
+      "source_sha256": "8ed94d2053bb55f089397dcb81599fa8cadace2b9c67ddbb018ca69ea65afd5e"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/standup/2026-11-23.json": {
+      "sha256": "ade89c9bed9fce89302cd4822fb0949f64da6f3c85af08c5c8c506cc93433b31",
+      "source_sha256": "ade89c9bed9fce89302cd4822fb0949f64da6f3c85af08c5c8c506cc93433b31"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/standup/2026-11-25.json": {
+      "sha256": "b0a29b184edb40b30adc8eb7e02f83c0c8c12184df58d5b1ef8e012edaa71364",
+      "source_sha256": "b0a29b184edb40b30adc8eb7e02f83c0c8c12184df58d5b1ef8e012edaa71364"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/standup/2026-11-27.json": {
+      "sha256": "d115bd07da96513551cb3cad9281bba3b2c92fa308ad84d3213e17e1202bfc3b",
+      "source_sha256": "d115bd07da96513551cb3cad9281bba3b2c92fa308ad84d3213e17e1202bfc3b"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/system-alerts/2026-11-04.json": {
+      "sha256": "c701123ef0767c068c8513bebd84bb9909b181ff62604af04b8a19e18ec89ecd",
+      "source_sha256": "c701123ef0767c068c8513bebd84bb9909b181ff62604af04b8a19e18ec89ecd"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/system-alerts/2026-11-09.json": {
+      "sha256": "b3fadc89f0f7a1dfda662d9e6c49a8157a361d600af38ce4164380d9e85a1d08",
+      "source_sha256": "b3fadc89f0f7a1dfda662d9e6c49a8157a361d600af38ce4164380d9e85a1d08"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/system-alerts/2026-11-16.json": {
+      "sha256": "907686e81423b8814d5dd0cb28cf640dc707cfa2378aee3f403053ecea185f03",
+      "source_sha256": "907686e81423b8814d5dd0cb28cf640dc707cfa2378aee3f403053ecea185f03"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/system-alerts/2026-11-17.json": {
+      "sha256": "42f0e4901d537ae76c0a28ab07a9d2353b721021ecbee259b70f4dfaf019a71d",
+      "source_sha256": "42f0e4901d537ae76c0a28ab07a9d2353b721021ecbee259b70f4dfaf019a71d"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/system-alerts/2026-11-24.json": {
+      "sha256": "1a39cd3dcdb164e8f439a19a6175720fd371bc0c564057a3abf6643d9cb5e9ae",
+      "source_sha256": "1a39cd3dcdb164e8f439a19a6175720fd371bc0c564057a3abf6643d9cb5e9ae"
+    },
+    "aster-harbor-four-weeks/corpus/slack/channels/system-alerts/2026-11-26.json": {
+      "sha256": "224682c346eced7f2f619769f950f7d8fa2c83909247aebdad3d21b793d4daa6",
+      "source_sha256": "224682c346eced7f2f619769f950f7d8fa2c83909247aebdad3d21b793d4daa6"
+    },
+    "aster-harbor-four-weeks/corpus/zoom/2026-11-05/zoom_2026-11-05_40a73313.md": {
+      "sha256": "ee2dad6ddebbf6d270f71955ce529ac4f527f057d97e066992696b6524d9653e",
+      "source_sha256": "ee2dad6ddebbf6d270f71955ce529ac4f527f057d97e066992696b6524d9653e"
+    },
+    "aster-harbor-four-weeks/corpus/zoom/2026-11-06/zoom_2026-11-06_5592e9be.md": {
+      "sha256": "bccaadf2b040f2e58f90e67d6027cc74786e671533eac9ec026a839dd286fa91",
+      "source_sha256": "bccaadf2b040f2e58f90e67d6027cc74786e671533eac9ec026a839dd286fa91"
+    },
+    "aster-harbor-four-weeks/corpus/zoom/2026-11-06/zoom_2026-11-06_cb6202e9.md": {
+      "sha256": "f5c04b5bdea1533eabd566cfa502d5f6a12d9c31c967818a2cd3db240bbf7561",
+      "source_sha256": "f5c04b5bdea1533eabd566cfa502d5f6a12d9c31c967818a2cd3db240bbf7561"
+    },
+    "aster-harbor-four-weeks/corpus/zoom/2026-11-06/zoom_2026-11-06_ef608e90.md": {
+      "sha256": "eabf71ca8c2f3088a83001317515c7ab4ba53fd656e1d3769988bca0d2c5cc8b",
+      "source_sha256": "eabf71ca8c2f3088a83001317515c7ab4ba53fd656e1d3769988bca0d2c5cc8b"
+    },
+    "aster-harbor-four-weeks/corpus/zoom/2026-11-09/zoom_2026-11-09_cc8bc479.md": {
+      "sha256": "053a4727b295c74c6eacc4ad26b7b8b5a0ec57bc4a978b40d91290bdc7197226",
+      "source_sha256": "053a4727b295c74c6eacc4ad26b7b8b5a0ec57bc4a978b40d91290bdc7197226"
+    },
+    "aster-harbor-four-weeks/corpus/zoom/2026-11-10/zoom_2026-11-10_63b6a889.md": {
+      "sha256": "82acec9ae5d2fc75b9000d2f7e896890f5756f425f551abfe2776534c68a11a1",
+      "source_sha256": "82acec9ae5d2fc75b9000d2f7e896890f5756f425f551abfe2776534c68a11a1"
+    },
+    "aster-harbor-four-weeks/corpus/zoom/2026-11-11/zoom_2026-11-11_4671eba7.md": {
+      "sha256": "058de65692a7e41fa7f7a76da1f8c335c92d2a98a86d3ddb75e74e9c4b1bbb2c",
+      "source_sha256": "058de65692a7e41fa7f7a76da1f8c335c92d2a98a86d3ddb75e74e9c4b1bbb2c"
+    },
+    "aster-harbor-four-weeks/corpus/zoom/2026-11-12/zoom_2026-11-12_af78ff9d.md": {
+      "sha256": "95f0fc63170e3535c14d4e9e517390f6de650ced2a5bcf52b67c8b0a2f3058c0",
+      "source_sha256": "95f0fc63170e3535c14d4e9e517390f6de650ced2a5bcf52b67c8b0a2f3058c0"
+    },
+    "aster-harbor-four-weeks/corpus/zoom/2026-11-13/zoom_2026-11-13_2338c7f8.md": {
+      "sha256": "25f4a64adc259082b452e46dc56f720702c05e22b825bbfeb6dcd0e9c6a4563f",
+      "source_sha256": "25f4a64adc259082b452e46dc56f720702c05e22b825bbfeb6dcd0e9c6a4563f"
+    },
+    "aster-harbor-four-weeks/corpus/zoom/2026-11-13/zoom_2026-11-13_48d59188.md": {
+      "sha256": "d174fe05fc172f09c48dd5da9edf52c04a483b3f0eba368ae959aca6b5121220",
+      "source_sha256": "d174fe05fc172f09c48dd5da9edf52c04a483b3f0eba368ae959aca6b5121220"
+    },
+    "aster-harbor-four-weeks/corpus/zoom/2026-11-13/zoom_2026-11-13_7110cdd2.md": {
+      "sha256": "a2eb6b1eea1425c9ccfb190c757fcd2bf055bb83e2d26d1525ce6e1c983a4ee9",
+      "source_sha256": "a2eb6b1eea1425c9ccfb190c757fcd2bf055bb83e2d26d1525ce6e1c983a4ee9"
+    },
+    "aster-harbor-four-weeks/corpus/zoom/2026-11-16/zoom_2026-11-16_11f1c497.md": {
+      "sha256": "b3c05ae34acc9a8562c8ed857fc2198948960c5265f431441e657df5945beaa5",
+      "source_sha256": "b3c05ae34acc9a8562c8ed857fc2198948960c5265f431441e657df5945beaa5"
+    },
+    "aster-harbor-four-weeks/corpus/zoom/2026-11-16/zoom_2026-11-16_12023acb.md": {
+      "sha256": "a6891572f4a54ef8abca2c1daf91a3a99e6d6c783d62ce3f8f1ab50c3444f5d0",
+      "source_sha256": "a6891572f4a54ef8abca2c1daf91a3a99e6d6c783d62ce3f8f1ab50c3444f5d0"
+    },
+    "aster-harbor-four-weeks/corpus/zoom/2026-11-16/zoom_2026-11-16_903f57fc.md": {
+      "sha256": "34d4309de6d3465893bf283ff2991d38838339b8f96fea0501b34e0097723a20",
+      "source_sha256": "34d4309de6d3465893bf283ff2991d38838339b8f96fea0501b34e0097723a20"
+    },
+    "aster-harbor-four-weeks/corpus/zoom/2026-11-16/zoom_2026-11-16_fd42d15d.md": {
+      "sha256": "ad0f49df3106e12fe2828669d4b40d4df08d1d0bd0f9947f5c1b49d6d5ada275",
+      "source_sha256": "ad0f49df3106e12fe2828669d4b40d4df08d1d0bd0f9947f5c1b49d6d5ada275"
+    },
+    "aster-harbor-four-weeks/corpus/zoom/2026-11-17/zoom_2026-11-17_0487e06d.md": {
+      "sha256": "1b0c1443c4be47d4176dcbde8149b3aeacacc26ec5c4b82147b600c9d67eda4d",
+      "source_sha256": "1b0c1443c4be47d4176dcbde8149b3aeacacc26ec5c4b82147b600c9d67eda4d"
+    },
+    "aster-harbor-four-weeks/corpus/zoom/2026-11-17/zoom_2026-11-17_efe3cdad.md": {
+      "sha256": "8ba067419b366a8b4ef597e599faae3e3bc84f100a51f7f31b929c7d0e88c11d",
+      "source_sha256": "8ba067419b366a8b4ef597e599faae3e3bc84f100a51f7f31b929c7d0e88c11d"
+    },
+    "aster-harbor-four-weeks/corpus/zoom/2026-11-18/zoom_2026-11-18_0c039136.md": {
+      "sha256": "e367abc4e94dfc97ddac4376cb0126ed1ee32c379c99e042ca55e82d40413efd",
+      "source_sha256": "e367abc4e94dfc97ddac4376cb0126ed1ee32c379c99e042ca55e82d40413efd"
+    },
+    "aster-harbor-four-weeks/corpus/zoom/2026-11-19/zoom_2026-11-19_022bb6b5.md": {
+      "sha256": "86d66fc047569fb934672b182171dfd6e89260b7b54e69057cef021a46ce21b0",
+      "source_sha256": "86d66fc047569fb934672b182171dfd6e89260b7b54e69057cef021a46ce21b0"
+    },
+    "aster-harbor-four-weeks/corpus/zoom/2026-11-19/zoom_2026-11-19_4c668753.md": {
+      "sha256": "b7c90271adc800ba3f90777bc4aaf7ca2237f8a4d3a6d988b160346b0096b6b9",
+      "source_sha256": "b7c90271adc800ba3f90777bc4aaf7ca2237f8a4d3a6d988b160346b0096b6b9"
+    },
+    "aster-harbor-four-weeks/corpus/zoom/2026-11-19/zoom_2026-11-19_d60b5011.md": {
+      "sha256": "16734a57cf3c292c246f298887ccf213c6c728b5b7d615149d4112f55a8a4eb1",
+      "source_sha256": "16734a57cf3c292c246f298887ccf213c6c728b5b7d615149d4112f55a8a4eb1"
+    },
+    "aster-harbor-four-weeks/corpus/zoom/2026-11-20/zoom_2026-11-20_0a473b02.md": {
+      "sha256": "4d9d46d9a2becd94a734fe035239845f05d1137a7bc346a11ac522e39ba2a199",
+      "source_sha256": "4d9d46d9a2becd94a734fe035239845f05d1137a7bc346a11ac522e39ba2a199"
+    },
+    "aster-harbor-four-weeks/corpus/zoom/2026-11-23/zoom_2026-11-23_3e1447d6.md": {
+      "sha256": "9799ab5b17d0943264b07b4cd3424ee205f52a8a83b0795d91f815967b4f0c04",
+      "source_sha256": "9799ab5b17d0943264b07b4cd3424ee205f52a8a83b0795d91f815967b4f0c04"
+    },
+    "aster-harbor-four-weeks/corpus/zoom/2026-11-23/zoom_2026-11-23_4225e2c3.md": {
+      "sha256": "8e7eac1d28e60f4e200eed8bf5de677c02eee608d4f514bf999ca8b0492f6fe4",
+      "source_sha256": "8e7eac1d28e60f4e200eed8bf5de677c02eee608d4f514bf999ca8b0492f6fe4"
+    },
+    "aster-harbor-four-weeks/corpus/zoom/2026-11-23/zoom_2026-11-23_84adfaa8.md": {
+      "sha256": "7c7eb41734bd3aa2c7ac0d54a0eb7eb6a760cf9a525c5472c6be663de1f981a4",
+      "source_sha256": "7c7eb41734bd3aa2c7ac0d54a0eb7eb6a760cf9a525c5472c6be663de1f981a4"
+    },
+    "aster-harbor-four-weeks/corpus/zoom/2026-11-24/zoom_2026-11-24_524da336.md": {
+      "sha256": "d1c0aaf39957d2c539c9de4fd7928641bee5344691c6cbca4f6dd490543299cf",
+      "source_sha256": "d1c0aaf39957d2c539c9de4fd7928641bee5344691c6cbca4f6dd490543299cf"
+    },
+    "aster-harbor-four-weeks/corpus/zoom/2026-11-25/zoom_2026-11-25_3fced0ac.md": {
+      "sha256": "3db8ca8ebec39c86d00c649d90f3e118a916365cc23f6fe3377fecaedca8d94c",
+      "source_sha256": "3db8ca8ebec39c86d00c649d90f3e118a916365cc23f6fe3377fecaedca8d94c"
+    },
+    "aster-harbor-four-weeks/corpus/zoom/2026-11-26/zoom_2026-11-26_187708b0.md": {
+      "sha256": "f2fe1e23e341c3fa4921ad3c9c6cc75a577f5f67398b78b3870cc3a90c77aeec",
+      "source_sha256": "f2fe1e23e341c3fa4921ad3c9c6cc75a577f5f67398b78b3870cc3a90c77aeec"
+    },
+    "aster-harbor-four-weeks/direct-export-verification.json": {
+      "sha256": "876ece07d4e556ea327a0ae262be645e58ffb37729d7225dc90897559ec5e31f",
+      "source_sha256": "876ece07d4e556ea327a0ae262be645e58ffb37729d7225dc90897559ec5e31f"
+    },
+    "aster-harbor-four-weeks/evaluator/checkpoints.json": {
+      "sha256": "970fbd16783ebfa1f345953a3495c42ff30bfdd7a4b21e27474220dc4efe4974",
+      "source_sha256": "970fbd16783ebfa1f345953a3495c42ff30bfdd7a4b21e27474220dc4efe4974"
+    },
+    "aster-harbor-four-weeks/evaluator/events.json": {
+      "sha256": "bfc009e3e26e5a56688ae4faf48a0d4a5724f8ee010be6b37ef064a51e2044fa",
+      "source_sha256": "1812d76fa2a60999a6bc036227bcb8cb2f4dd7a0f5957a966bc642286e49ee63"
+    },
+    "aster-harbor-four-weeks/evaluator/incidents.json": {
+      "sha256": "ffc6ead2874866dcff505d8a16d8335e38f2a15839289f18e28dc13d08972166",
+      "source_sha256": "ffc6ead2874866dcff505d8a16d8335e38f2a15839289f18e28dc13d08972166"
+    },
+    "aster-harbor-four-weeks/evaluator/native-export-supplement.json": {
+      "sha256": "73493a39f5e8b9ed0a2ea42bf27d2c8217d31f07e42fca4dfc854c229a6cf492",
+      "source_sha256": "5ba66fc640e2f5cbf290b65a9b7114ccef949c71bbee2c7d36570e7eece3a083"
+    },
+    "aster-harbor-four-weeks/evaluator/simulation_snapshot.json": {
+      "sha256": "b1847b29be91fc41e3e8f448fe981433be4cdc77b4ed6df34f7d60a2ba90e1c1",
+      "source_sha256": "d4c833f35e1ba15844ed073c5cc0a5cfbf04cd54c7755a54be1bcf464c3905e5"
+    },
+    "aster-harbor-four-weeks/evaluator/staffing.json": {
+      "sha256": "e0451e3f49ba58b58f235e352d77ed76e887cc2c2ea426e5ff058c12f0723ac4",
+      "source_sha256": "e0451e3f49ba58b58f235e352d77ed76e887cc2c2ea426e5ff058c12f0723ac4"
+    },
+    "aster-harbor-four-weeks/receipt.json": {
+      "sha256": "1a59f9f55276511bb126eb9edc170af53e9dd01bb51642a577d38aea208b7281",
+      "source_sha256": "1a59f9f55276511bb126eb9edc170af53e9dd01bb51642a577d38aea208b7281"
+    },
+    "aster-harbor-four-weeks/run-config.yaml": {
+      "sha256": "d2523d179639f27a9c10fa0f5d7fac069511bd65555d931d56241fc1be236304",
+      "source_sha256": "cb54ab9e8beb22a3c2c3a3cfeac6075fa4ac695a0562166dfbad1e0a210df2ed"
+    },
+    "aster-harbor-four-weeks/run-manifest.json": {
+      "sha256": "a21904d92e44e447ab54c525fe2ecbf020c7397fc029d7d031632d2085bcad48",
+      "source_sha256": "a21904d92e44e447ab54c525fe2ecbf020c7397fc029d7d031632d2085bcad48"
+    },
+    "aster-harbor-four-weeks/staffing-verification.json": {
+      "sha256": "ea93ea147fd9c9bccda658fea2f19f0f57c258a715049da532beb88e770940a8",
+      "source_sha256": "ea93ea147fd9c9bccda658fea2f19f0f57c258a715049da532beb88e770940a8"
+    },
+    "aster-harbor-four-weeks/verification.json": {
+      "sha256": "f07363d403dab6894d78d9a7751c1f2d9ac37598f396f2413c39e0fc2215330a",
+      "source_sha256": "f07363d403dab6894d78d9a7751c1f2d9ac37598f396f2413c39e0fc2215330a"
+    },
+    "aster-harbor-relate/aster-harbor-pbc.rl": {
+      "sha256": "fc61678e8189aa5be73cada8b4536d50ac987334ccae451b5bd01db39121f3e4",
+      "source_sha256": "fc61678e8189aa5be73cada8b4536d50ac987334ccae451b5bd01db39121f3e4"
+    },
+    "aster-harbor-relate/communities.json": {
+      "sha256": "2060cdd0b1327fe6e2a9c9f59fd7bc60921caeead6a9e4dfe81d86af236ff7cd",
+      "source_sha256": "2060cdd0b1327fe6e2a9c9f59fd7bc60921caeead6a9e4dfe81d86af236ff7cd"
+    },
+    "aster-harbor-relate/graph.json": {
+      "sha256": "791597d6a1ddfc74623672b8f03f2389961dafbfdcbd6ec238f49d8bd0afbe76",
+      "source_sha256": "791597d6a1ddfc74623672b8f03f2389961dafbfdcbd6ec238f49d8bd0afbe76"
+    },
+    "aster-harbor-relate/nightly/state/current.json": {
+      "sha256": "d64b1f25c4afc6bb12b063fde3894a7a22baf1f79bd3423cb0ade63fb8689017",
+      "source_sha256": "d64b1f25c4afc6bb12b063fde3894a7a22baf1f79bd3423cb0ade63fb8689017"
+    },
+    "aster-harbor-relate/nightly/state/generations/20261129T011504494908Z-bf225526/graph.rl": {
+      "sha256": "5187685b576d598f29866f4de3a33492f2f4951c2e28a710464cfaeea00866a1",
+      "source_sha256": "5187685b576d598f29866f4de3a33492f2f4951c2e28a710464cfaeea00866a1"
+    },
+    "aster-harbor-relate/nightly/state/generations/20261129T011504494908Z-bf225526/patch.json": {
+      "sha256": "593acdc82201890e0e6a49095f5fa1c015789c6f71fd5be2a93bb20fcda21a08",
+      "source_sha256": "593acdc82201890e0e6a49095f5fa1c015789c6f71fd5be2a93bb20fcda21a08"
+    },
+    "aster-harbor-relate/nightly/state/generations/20261129T011504494908Z-bf225526/verification.json": {
+      "sha256": "3de592195944419b7e4888c902b1aa4d4f4cf9f217637f888097f5b9a18bb04b",
+      "source_sha256": "3de592195944419b7e4888c902b1aa4d4f4cf9f217637f888097f5b9a18bb04b"
+    },
+    "aster-harbor-relate/pulse-replay.json": {
+      "sha256": "a5a25d4fad129e419327a3d621c0d5c87de914260ad5b7cbe71ca602f8ee969c",
+      "source_sha256": "a5a25d4fad129e419327a3d621c0d5c87de914260ad5b7cbe71ca602f8ee969c"
+    }
+  },
+  "generation": "20261129T011504494908Z-bf225526"
+}

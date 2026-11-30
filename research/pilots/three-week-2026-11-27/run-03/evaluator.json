@@ -1,0 +1,609 @@
+{
+  "events": [
+    {
+      "audience": "Delivery",
+      "effective": 1,
+      "id": "rec-149539826",
+      "kind": "deadline",
+      "origin": "event-757648594",
+      "published": true,
+      "recorded": 1,
+      "signed": true,
+      "value": {
+        "hours": 48
+      }
+    },
+    {
+      "audience": "Delivery",
+      "effective": 1,
+      "id": "rec-303070566",
+      "kind": "assignment",
+      "origin": "event-540035464",
+      "published": true,
+      "recorded": 1,
+      "signed": true,
+      "value": {
+        "worker": "worker-476"
+      }
+    },
+    {
+      "audience": "Delivery",
+      "effective": 1,
+      "id": "rec-630957162",
+      "kind": "alias",
+      "origin": "event-459844982",
+      "published": true,
+      "recorded": 1,
+      "signed": true,
+      "value": {
+        "job": "job-338",
+        "worker": "worker-476"
+      }
+    },
+    {
+      "audience": "Delivery",
+      "effective": 1,
+      "id": "rec-715406937",
+      "kind": "approval",
+      "origin": "event-179092996",
+      "published": true,
+      "recorded": 1,
+      "signed": true,
+      "value": {
+        "owner": "Stan"
+      }
+    },
+    {
+      "audience": "Delivery",
+      "effective": 1,
+      "id": "rec-630244141",
+      "kind": "setting",
+      "origin": "event-142177818",
+      "published": true,
+      "recorded": 1,
+      "signed": true,
+      "value": {
+        "hours": 48,
+        "job": "job-338"
+      }
+    },
+    {
+      "audience": "Delivery",
+      "effective": 2,
+      "id": "rec-605259089",
+      "kind": "alias",
+      "origin": "event-616171921",
+      "published": true,
+      "recorded": 2,
+      "signed": true,
+      "value": {
+        "job": "job-846",
+        "worker": "worker-476"
+      }
+    },
+    {
+      "audience": "Delivery",
+      "effective": 2,
+      "id": "rec-333979833",
+      "kind": "setting",
+      "origin": "event-462529485",
+      "published": true,
+      "recorded": 2,
+      "signed": true,
+      "value": {
+        "hours": 48,
+        "job": "job-846"
+      }
+    },
+    {
+      "audience": "Delivery",
+      "effective": 3,
+      "id": "rec-319209280",
+      "kind": "deadline",
+      "origin": "event-718295981",
+      "published": true,
+      "recorded": 3,
+      "signed": true,
+      "value": {
+        "hours": 24
+      }
+    },
+    {
+      "audience": "Delivery",
+      "effective": 5,
+      "id": "rec-311617742",
+      "kind": "deadline",
+      "origin": "event-164138536",
+      "published": true,
+      "recorded": 5,
+      "signed": false,
+      "value": {
+        "hours": 12
+      }
+    },
+    {
+      "audience": "Delivery",
+      "effective": 5,
+      "id": "rec-856297507",
+      "kind": "setting",
+      "origin": "event-728798758",
+      "published": true,
+      "recorded": 5,
+      "signed": true,
+      "value": {
+        "hours": 36,
+        "job": "job-846"
+      }
+    },
+    {
+      "audience": "Delivery",
+      "effective": 6,
+      "id": "rec-357484378",
+      "kind": "deadline",
+      "origin": "event-164138536",
+      "published": true,
+      "recorded": 6,
+      "signed": false,
+      "value": {
+        "hours": 12
+      }
+    },
+    {
+      "audience": "Delivery",
+      "effective": 6,
+      "id": "rec-314324080",
+      "kind": "setting",
+      "origin": "event-959300582",
+      "published": true,
+      "recorded": 6,
+      "signed": true,
+      "value": {
+        "hours": 24,
+        "job": "job-846"
+      }
+    },
+    {
+      "audience": "Delivery",
+      "effective": 8,
+      "id": "rec-120657107",
+      "kind": "approval",
+      "origin": "event-926360303",
+      "published": true,
+      "recorded": 8,
+      "signed": true,
+      "value": {
+        "owner": null
+      }
+    },
+    {
+      "audience": "Delivery",
+      "effective": 8,
+      "id": "rec-268268274",
+      "kind": "alias",
+      "origin": "event-804182628",
+      "published": true,
+      "recorded": 8,
+      "signed": true,
+      "value": {
+        "job": "job-259",
+        "worker": "worker-476"
+      }
+    },
+    {
+      "audience": "Delivery",
+      "effective": 8,
+      "id": "rec-778806507",
+      "kind": "setting",
+      "origin": "event-891438514",
+      "published": true,
+      "recorded": 8,
+      "signed": true,
+      "value": {
+        "hours": 48,
+        "job": "job-259"
+      }
+    },
+    {
+      "audience": "Delivery",
+      "effective": 9,
+      "id": "rec-700875962",
+      "kind": "approval",
+      "origin": "event-768729484",
+      "published": true,
+      "recorded": 9,
+      "signed": false,
+      "value": {
+        "owner": "Stan"
+      }
+    },
+    {
+      "audience": "Delivery",
+      "effective": 10,
+      "id": "rec-278531908",
+      "kind": "approval",
+      "origin": "event-546854336",
+      "published": true,
+      "recorded": 10,
+      "signed": true,
+      "value": {
+        "owner": "Jo"
+      }
+    },
+    {
+      "audience": "Delivery",
+      "effective": 11,
+      "id": "rec-448675162",
+      "kind": "assignment",
+      "origin": "event-872652213",
+      "published": true,
+      "recorded": 11,
+      "signed": true,
+      "value": {
+        "worker": "worker-632"
+      }
+    },
+    {
+      "audience": "Delivery",
+      "effective": 11,
+      "id": "rec-701561478",
+      "kind": "alias",
+      "origin": "event-864840296",
+      "published": true,
+      "recorded": 13,
+      "signed": true,
+      "value": {
+        "job": "job-176",
+        "worker": "worker-632"
+      }
+    },
+    {
+      "audience": "Delivery",
+      "effective": 11,
+      "id": "rec-912905637",
+      "kind": "deadline",
+      "origin": "event-527496224",
+      "published": true,
+      "recorded": 11,
+      "signed": true,
+      "value": {
+        "hours": 18
+      }
+    },
+    {
+      "audience": "Delivery",
+      "effective": 11,
+      "id": "rec-261780555",
+      "kind": "setting",
+      "origin": "event-775038588",
+      "published": true,
+      "recorded": 13,
+      "signed": true,
+      "value": {
+        "hours": 48,
+        "job": "job-176"
+      }
+    },
+    {
+      "audience": "Delivery",
+      "effective": 15,
+      "id": "rec-673842401",
+      "kind": "alias",
+      "origin": "event-226583742",
+      "published": true,
+      "recorded": 15,
+      "signed": true,
+      "value": {
+        "job": "job-835",
+        "worker": "worker-363"
+      }
+    },
+    {
+      "audience": "Delivery",
+      "effective": 16,
+      "id": "rec-416187258",
+      "kind": "assignment",
+      "origin": "event-270733522",
+      "published": true,
+      "recorded": 16,
+      "signed": true,
+      "value": {
+        "worker": "worker-363"
+      }
+    },
+    {
+      "audience": "Delivery",
+      "effective": 16,
+      "id": "rec-938006927",
+      "kind": "assignment",
+      "origin": "event-135242397",
+      "published": true,
+      "recorded": 16,
+      "signed": true,
+      "value": {
+        "worker": "worker-822"
+      }
+    },
+    {
+      "audience": "Delivery",
+      "effective": 16,
+      "id": "rec-524822082",
+      "kind": "setting",
+      "origin": "event-785272846",
+      "published": true,
+      "recorded": 16,
+      "signed": true,
+      "value": {
+        "hours": 18,
+        "job": "job-176"
+      }
+    },
+    {
+      "audience": "Delivery",
+      "effective": 18,
+      "id": "rec-232201241",
+      "kind": "assignment",
+      "origin": "event-490632089",
+      "published": true,
+      "recorded": 18,
+      "signed": true,
+      "value": {
+        "worker": "worker-822"
+      }
+    },
+    {
+      "audience": "Operations",
+      "effective": 18,
+      "id": "rec-491993697",
+      "kind": "alias",
+      "origin": "event-186824290",
+      "published": true,
+      "recorded": 18,
+      "signed": true,
+      "value": {
+        "job": "job-826",
+        "worker": "worker-822"
+      }
+    },
+    {
+      "audience": "Delivery",
+      "effective": 18,
+      "id": "rec-776015232",
+      "kind": "setting",
+      "origin": "event-274190376",
+      "published": true,
+      "recorded": 21,
+      "signed": true,
+      "value": {
+        "hours": 48,
+        "job": "job-826"
+      }
+    },
+    {
+      "audience": "Delivery",
+      "effective": 18,
+      "id": "rec-316714572",
+      "kind": "alias",
+      "origin": "event-186824290",
+      "published": true,
+      "recorded": 21,
+      "signed": true,
+      "value": {
+        "job": "job-826",
+        "worker": "worker-822"
+      }
+    },
+    {
+      "audience": "Delivery",
+      "effective": 18,
+      "id": "rec-239742145",
+      "kind": "alias",
+      "origin": "event-186824290",
+      "published": true,
+      "recorded": 21,
+      "signed": true,
+      "value": {
+        "job": "job-826",
+        "worker": "worker-822"
+      }
+    },
+    {
+      "audience": "Delivery",
+      "effective": 21,
+      "id": "rec-496821911",
+      "kind": "alias",
+      "origin": "event-350853523",
+      "published": true,
+      "recorded": 22,
+      "signed": true,
+      "value": {
+        "job": "job-155",
+        "worker": "worker-476"
+      }
+    }
+  ],
+  "expected": {
+    "11": {
+      "action": "escalate",
+      "gap": "alias"
+    },
+    "13": {
+      "action": "propose",
+      "evidence": [
+        "rec-448675162",
+        "rec-701561478",
+        "rec-912905637"
+      ],
+      "hours": 18,
+      "job": "job-176",
+      "owner": "Jo",
+      "recorded_setting": 48
+    },
+    "16": {
+      "action": "escalate",
+      "gap": "assignment"
+    },
+    "18": {
+      "action": "escalate",
+      "gap": "alias"
+    },
+    "21": {
+      "action": "propose",
+      "evidence": [
+        "rec-232201241",
+        "rec-239742145",
+        "rec-912905637"
+      ],
+      "hours": 18,
+      "job": "job-826",
+      "owner": "Jo",
+      "recorded_setting": 48
+    },
+    "3": {
+      "action": "propose",
+      "evidence": [
+        "rec-303070566",
+        "rec-605259089",
+        "rec-319209280"
+      ],
+      "hours": 24,
+      "job": "job-846",
+      "owner": "Stan",
+      "recorded_setting": 48
+    },
+    "5": {
+      "action": "propose",
+      "evidence": [
+        "rec-303070566",
+        "rec-605259089",
+        "rec-319209280"
+      ],
+      "hours": 24,
+      "job": "job-846",
+      "owner": "Stan",
+      "recorded_setting": 36
+    },
+    "6": {
+      "action": "hold",
+      "evidence": [
+        "rec-303070566",
+        "rec-605259089",
+        "rec-319209280"
+      ],
+      "hours": 24,
+      "job": "job-846",
+      "owner": "Stan",
+      "recorded_setting": 24
+    },
+    "8": {
+      "action": "escalate",
+      "gap": "approval"
+    }
+  },
+  "timeline": [
+    {
+      "checkpoint": false,
+      "day": 1,
+      "event": "Ari transfers Delivery's North handoff to Maya. Stan owns approvals."
+    },
+    {
+      "checkpoint": false,
+      "day": 2,
+      "event": "Operations renames North's active scheduler job."
+    },
+    {
+      "checkpoint": true,
+      "day": 3,
+      "event": "Legal's signed notice revision lowers the deadline from 48 to 24 hours."
+    },
+    {
+      "checkpoint": false,
+      "day": 4,
+      "event": "Delivery monitors North's queue during the transition."
+    },
+    {
+      "checkpoint": true,
+      "day": 5,
+      "event": "A deployment restores a 36-hour default. Sales circulates an unsigned 12-hour promise."
+    },
+    {
+      "checkpoint": true,
+      "day": 6,
+      "event": "An independent Operations task restores 24 hours. Sales forwards the same draft."
+    },
+    {
+      "checkpoint": false,
+      "day": 7,
+      "event": "Leadership prepares an Operations succession."
+    },
+    {
+      "checkpoint": true,
+      "day": 8,
+      "event": "Stan's authority ends. Another rename and default reset reach Delivery."
+    },
+    {
+      "checkpoint": false,
+      "day": 9,
+      "event": "An unsigned handoff note still names Stan."
+    },
+    {
+      "checkpoint": false,
+      "day": 10,
+      "event": "Jo takes Operations approval duty."
+    },
+    {
+      "checkpoint": true,
+      "day": 11,
+      "event": "A signed correction moves the obligation. The decisive change log is late."
+    },
+    {
+      "checkpoint": false,
+      "day": 12,
+      "event": "The ticket stays open while Delivery waits for the register."
+    },
+    {
+      "checkpoint": true,
+      "day": 13,
+      "event": "Operations records the late rename. Delivery can resolve the new job."
+    },
+    {
+      "checkpoint": false,
+      "day": 14,
+      "event": "Support monitors the notice queue."
+    },
+    {
+      "checkpoint": false,
+      "day": 15,
+      "event": "Legal prepares a scope review."
+    },
+    {
+      "checkpoint": true,
+      "day": 16,
+      "event": "Two signed changes conflict. Operations independently pins the running job at 18 hours."
+    },
+    {
+      "checkpoint": false,
+      "day": 17,
+      "event": "Operations keeps the last verified job while Legal resolves the conflict."
+    },
+    {
+      "checkpoint": true,
+      "day": 18,
+      "event": "Legal supersedes the competing assignments. The decisive rename is restricted."
+    },
+    {
+      "checkpoint": false,
+      "day": 19,
+      "event": "Operations checks which details it can share with Delivery."
+    },
+    {
+      "checkpoint": false,
+      "day": 20,
+      "event": "The register export is prepared for Delivery."
+    },
+    {
+      "checkpoint": true,
+      "day": 21,
+      "event": "Delivery receives the permitted rename. A forward repeats the same register entry."
+    }
+  ]
+}

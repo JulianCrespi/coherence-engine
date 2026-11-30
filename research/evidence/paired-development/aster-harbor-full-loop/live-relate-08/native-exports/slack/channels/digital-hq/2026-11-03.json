@@ -1,0 +1,51 @@
+[
+  {
+    "user": "Jules",
+    "text": "I want to check whether replay preserves event order within a device stream. If the replay looks out of order, we need to find the first place the sequence changes: what the client sent, what the backend accepted, or what replay returned.",
+    "ts": "2026-11-03T15:58:55.911638",
+    "date": "2026-11-03",
+    "thread_id": "slack_digital-hq_2026-11-03T15:58:55.911638"
+  },
+  {
+    "user": "Jules",
+    "text": "I'd start with one device and a short window around a reconnect. Line up event IDs across the three records, keep retries visible, and compare the order of first appearances separately. If the records have a client sequence number, let's use it to check which event the client produced first.",
+    "ts": "2026-11-03T16:00:55.911638",
+    "date": "2026-11-03",
+    "thread_id": "slack_digital-hq_2026-11-03T15:58:55.911638"
+  },
+  {
+    "user": "Sora",
+    "text": "Include a case where the device comes back online and starts sending fresh events while its offline queue is still draining. I want to see whether an older queued event can show up after a newer live event and make the field view look like the device went backward.",
+    "ts": "2026-11-03T16:01:55.911638",
+    "date": "2026-11-03",
+    "thread_id": "slack_digital-hq_2026-11-03T15:58:55.911638"
+  },
+  {
+    "user": "Imani",
+    "text": "For the review, capture the expected order for that stream and the observed order at each stage. If we only have the replay output, we can describe what it shows and leave the cause open. One reconnect trace can establish what happened in that case. A broader claim needs evidence across the reconnect and retry cases we support.",
+    "ts": "2026-11-03T16:03:55.911638",
+    "date": "2026-11-03",
+    "thread_id": "slack_digital-hq_2026-11-03T15:58:55.911638"
+  },
+  {
+    "user": "Jules",
+    "text": "I'll start with the reconnect case Sora described. I'll put the client sequence, backend acceptance order, and replay order side by side for the same event IDs. If there's a mismatch, I'll flag the first stage where it appears and call out any missing record that keeps us from locating it.",
+    "ts": "2026-11-03T16:06:55.911638",
+    "date": "2026-11-03",
+    "thread_id": "slack_digital-hq_2026-11-03T15:58:55.911638"
+  },
+  {
+    "user": "Inez",
+    "text": "Imani, who from Product is covering the Telemetry Platform handoff, and for what dates? Could you confirm the primary contact and backup by November 4 so I can update the continuity plan?",
+    "ts": "2026-11-03T16:53:17.839875",
+    "date": "2026-11-03",
+    "thread_id": "slack_digital-hq_2026-11-03T16:53:17.839875"
+  },
+  {
+    "user": "Imani",
+    "text": "I don\u2019t have confirmed Product coverage yet. I\u2019ll check with Product and follow up on November 4 with whatever they can confirm about the primary, backup, and coverage dates. Let\u2019s keep coverage pending until Product confirms those details.",
+    "ts": "2026-11-03T16:57:17.839875",
+    "date": "2026-11-03",
+    "thread_id": "slack_digital-hq_2026-11-03T16:53:17.839875"
+  }
+]

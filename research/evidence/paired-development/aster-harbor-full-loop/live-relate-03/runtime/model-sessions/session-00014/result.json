@@ -1,0 +1,17 @@
+{
+  "error": null,
+  "model": "gpt-6.2-sol",
+  "output_text": "[\n  {\n    \"title\": \"Show device time, delivery time, and data age together\",\n    \"story_points\": 3,\n    \"description\": \"In the Tideglass reading detail, label device time as when the sensor measured the temperature, delivery time as when the console received it, and data age as how old the measurement is. Verify with a reconnect example that an operator can distinguish a buffered reading with a recent delivery time and an older device time from a newly measured reading in the same view.\"\n  },\n  {\n    \"title\": \"Make post-reconnect freshness labels account-aware and accessible\",\n    \"story_points\": 5,\n    \"description\": \"Design a text label for reading freshness that uses displayed data age and the applicable account’s freshness terms, with separate labels for network status and reading freshness. Review with Product, Field Engineering, Backend, and Support what the console should display when the link is back but a reading exceeds the account threshold or its device time still needs verification, and confirm that screen readers announce both statuses distinctly.\"\n  },\n  {\n    \"title\": \"Prototype the support handoff for unclear recovery readings\",\n    \"story_points\": 3,\n    \"description\": \"Prototype a console handoff that includes the account, device time, delivery time, and displayed data age, with independently selectable freshness and connectivity escalation routes. Walk through a suspected replay and a source timestamp mismatch with Support, confirming that Field Engineering can identify what to check in replay ordering and offline receipts and Backend can identify what to check in timestamp mapping and duplicate suppression.\"\n  }\n]",
+  "reasoning_effort": "low",
+  "response_id": "01a223fb-6c69-7981-b2e1-ca153c501d52",
+  "seconds": 14.221,
+  "session_id": "arm-relate-03:day-1:call-14",
+  "status": "completed",
+  "usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 9856,
+    "input_tokens": 15400,
+    "output_tokens": 323,
+    "reasoning_output_tokens": 0
+  }
+}

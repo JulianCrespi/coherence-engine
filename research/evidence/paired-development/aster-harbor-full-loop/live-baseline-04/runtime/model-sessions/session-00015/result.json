@@ -1,0 +1,17 @@
+{
+  "error": null,
+  "model": "gpt-6.2-sol",
+  "output_text": "[\n  {\n    \"title\": \"Verify HarborQueue replay order and offline receipts after reconnect\",\n    \"story_points\": 5,\n    \"description\": \"Use a depot sensor to capture a normal reading, buffer readings during a link outage, reconnect, and capture a new reading. Compare the firmware buffer and offline receipts with HarborQueue delivery order, then record the console device time, delivery time, and data age for the replayed and newly measured readings.\"\n  },\n  {\n    \"title\": \"Trace replay timestamps and duplicate readings from firmware to ingestion\",\n    \"story_points\": 3,\n    \"description\": \"Capture the firmware source timestamp and receipt for a buffered reading, then replay a reading that Backend confirms it already ingested. Verify with Backend that ingestion preserves the source timestamp as device time and suppresses the duplicate, and attach any discrepancies to the ticket.\"\n  },\n  {\n    \"title\": \"Validate freshness escalation after terminal connectivity recovers\",\n    \"story_points\": 3,\n    \"description\": \"Use a terminal reconnect walkthrough to compare a recently delivered buffered reading with a new measurement, using device time, delivery time, and data age to apply the account's verified freshness clause. Confirm with Product, Backend, and Support when each reading can be called current and verify that Support records the account and all three fields, routing freshness and connectivity issues separately.\"\n  }\n]",
+  "reasoning_effort": "low",
+  "response_id": "01a22404-e3f3-7891-b235-5a60f66b9ee7",
+  "seconds": 10.494,
+  "session_id": "arm-baseline-04:day-1:call-16",
+  "status": "completed",
+  "usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 9856,
+    "input_tokens": 15423,
+    "output_tokens": 283,
+    "reasoning_output_tokens": 0
+  }
+}

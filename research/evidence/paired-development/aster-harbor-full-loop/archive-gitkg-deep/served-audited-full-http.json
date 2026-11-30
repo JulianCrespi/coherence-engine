@@ -1,0 +1,31 @@
+{
+  "url": "http://127.0.0.1:8768",
+  "generation": "20261129T011504494908Z-bf225526",
+  "native_archive_sizes": {
+    "archive": [
+      40369,
+      73189
+    ],
+    "week": [
+      10857,
+      19811
+    ],
+    "month": [
+      40169,
+      72102
+    ],
+    "all": [
+      2322,
+      3683
+    ]
+  },
+  "native_queries_match_canvas_counts": true,
+  "window_parameters": {
+    "total": 10458
+  },
+  "query_row_limit": 100,
+  "invalid_queries_refused": 5,
+  "foreign_origin_refused": true,
+  "archive_search": 662,
+  "operator_assets_present": true
+}

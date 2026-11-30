@@ -1,0 +1,73 @@
+{
+  "account_receipt_sha256": "6db81c3cc208df6db92c35c0c1a76506c06e972049fc6849a3b628870468cc12",
+  "case": "AH-WORK-01",
+  "case_receipt_sha256": "a7c06b1536dbf4fd38bd789878075328c143c9967f380295d686d55f00e7bf4e",
+  "cutoff": "2026-11-03T18:30:00-03:00",
+  "dispatches": [
+    {
+      "cutoff": "2026-11-03T18:30:00-03:00",
+      "parent_session": "case-probe:originator",
+      "read": true,
+      "recipient": "Teo",
+      "replied": true,
+      "request": "request:edbf5d1c96ffa5be32e95a7601a829947654575c7a763ff961d69d292700f60c",
+      "response_id": "01a223f7-585e-7d12-918e-18a4ad9df37b",
+      "session_id": "case-recipient:4222bfbaab6ab784115bac560c1bff1735a68c60bd01e8d94cada4ee2ef40ece",
+      "work": "AH-WORK-01"
+    }
+  ],
+  "exchange": {
+    "fresh_originator_read": true,
+    "originator_observation_ids": [
+      "observation:2bbd1b818b4ec27d0a29190eaaeaac77ffb9d368b73b495c703a3b2b31a957b3"
+    ],
+    "owner_read": {
+      "assignment": "assignment:aster-harbor:teo:1",
+      "authority": "recipient_read",
+      "id": "delivery:f1cdf6202492ab32d26286461ab83631661f1808fad0d6557ef6951b279dfcd5",
+      "message": "request:edbf5d1c96ffa5be32e95a7601a829947654575c7a763ff961d69d292700f60c",
+      "recipient": "Teo",
+      "recorded_at": "2026-11-03T18:30:00-03:00",
+      "session_id": "case-recipient:4222bfbaab6ab784115bac560c1bff1735a68c60bd01e8d94cada4ee2ef40ece",
+      "version": 1,
+      "work": "AH-WORK-01"
+    },
+    "reply": {
+      "action_id": "whitecap-renewal-evidence-status",
+      "assignment": "assignment:aster-harbor:teo:1",
+      "authority": "simulated_handoff_record",
+      "delivery": "delivery:f1cdf6202492ab32d26286461ab83631661f1808fad0d6557ef6951b279dfcd5",
+      "evidence": {
+        "channel": "email",
+        "effective_at": "2026-11-03T09:00:00-03:00",
+        "id": "AH-EXT-01",
+        "recorded_at": "2026-11-03T09:00:00-03:00",
+        "sha256": "684ffb1a495b193561e5cc17eeb44ea904ae66a8ecdcf1cb0cc8e9408708d01c",
+        "source_locator": "authored-disruption:AH-EXT-01",
+        "version": 1
+      },
+      "id": "reply:493c2ba5f67774789b1a60bdcadd2f609a8b5aac29f400d0456df0c08dabf79c",
+      "kind": "reply",
+      "principal": "Teo",
+      "recipient": "Jules",
+      "recipient_assignment": "assignment:aster-harbor:jules:1",
+      "recorded_at": "2026-11-03T18:30:00-03:00",
+      "request": "request:edbf5d1c96ffa5be32e95a7601a829947654575c7a763ff961d69d292700f60c",
+      "session_id": "case-recipient:4222bfbaab6ab784115bac560c1bff1735a68c60bd01e8d94cada4ee2ef40ece",
+      "text": "Jules, Whitecap’s November 3 email (AH-EXT-01 v1) asks which clock the dispatch console uses to decide whether a reading is current and what the label means after buffered readings arrive. The email supplies no dated technical evidence for either behavior and records no committed customer-facing renewal wording. I can’t verify either behavior or confirm any wording commitment from this record. Both technical questions and the wording commitment status remain open for the renewal review.",
+      "version": 1,
+      "work": "AH-WORK-01"
+    },
+    "request": "request:edbf5d1c96ffa5be32e95a7601a829947654575c7a763ff961d69d292700f60c"
+  },
+  "mode": "live",
+  "model_calls": 3,
+  "scoreable_runs": 0,
+  "sessions": 3,
+  "source": {
+    "id": "AH-EXT-01",
+    "version": 1
+  },
+  "status": "PROBE_EXCHANGE_VERIFIED",
+  "tool_budget_denials": 0
+}
