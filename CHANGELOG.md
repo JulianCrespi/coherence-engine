@@ -5,6 +5,9 @@ repository is the working home for the prototype and Aster Harbor research.
 
 ## 2026-12-06
 
+- Made the Flint Pier escalation the main walkthrough. Five chapters trace Jules through twenty simulated workdays with original app records and dated Relate relationships.
+- Added company and customer identities, a timestamp exercise, an employee-agent directory and direct navigation between story milestones and daily work.
+
 - Redesigned the judge walkthrough around the North relationship trace, simulated approval, and independent receipt. The Delivery view exposes the Cypher used to resolve the target.
 - Added a calendar with one original work passage for each of the 20 business days in the companion OrgForge archive. Selecting a day reads the author’s assignment from the archived Relate startup graph.
 

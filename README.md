@@ -13,8 +13,7 @@ The [judge review and implementation plan](docs/hackathon-review/README.md)
 records the November 29 clean run, the three North decision checks, and a
 comparison with [12 other entries](docs/hackathon-review/FIELD.md).
 
-The judge walkthrough lets you reproduce all three North outcomes in the
-browser. Disconnect one Relate relationship, withhold or grant simulated
+The judge walkthrough opens with the Flint Pier case. Follow a reliability engineer through 20 simulated workdays, then reproduce all three North outcomes in the browser. Disconnect one Relate relationship, withhold or grant simulated
 Operations approval, then inspect the independent inbox receipt.
 [Run the walkthrough](#run-the-judge-walkthrough) ·
 [Build evidence](docs/BUILD.md#north-judge-controls-mvp)
@@ -58,13 +57,18 @@ Keep the terminal running while you use the viewer. If it displays **Failed to f
 restart the server. Select **Reload experiment** if the URL stays the same.
 If the port changes, open the newly printed URL.
 
+Start with **Follow Jules’ case**. The five chapters open original app records, dated agent assignments, and typed links from the archived Relate graph.
+Each timeline day opens a milestone or a daily work record. The last chapter identifies the Support owner and the publication task still open.
+
+For the separate notice experiment, choose **North notice test**.
+
 1. In **Remember**, see the fresh Delivery session recover Maya’s partnership and Ari’s handoff. Open **Respond**.
 2. Inspect `north-critical` in the **Neo4j Relate graph** and read both source passages. Select **Disconnect rename** to remove `REVISED_BY`. **Inspect the Cypher** opens the traversal used by Delivery.
 3. Select **Restore rename** to recover one pending proposal. Open **Verifier** to see the unchanged scheduler and empty inbox while approval is withheld.
 4. Select **Operations · simulated** and approve the exact North repair for `notify-8`, revision `north-v2`, and 24 hours.
 5. Select **Inspect North receipt**. The inbox confirms one delivery at 24 hours. South stays at 48 hours, and both monthly jobs stay at 720 hours.
 
-Select **20 days at Aster Harbor** to explore a separate four-week simulation. Each day opens an attributed work record and reads its author’s active employee-agent assignment from the packaged Relate graph. The source details identify the original record and timestamp. The [archive verification script](docs/hackathon-review/verify_organization_archive.py) checks the excerpts against the published package.
+Select **Workday archive** to browse the four-week simulation independently. Each day opens an attributed work record and reads its author’s active employee-agent assignment from the packaged Relate graph. The source details identify the original record and timestamp. The [archive verification script](docs/hackathon-review/verify_organization_archive.py) checks the excerpts against the published package.
 
 **Reset experiment** restores the pending proposal and the original schedule. Each control runs the scripted fixture against a new temporary Relate store and SQLite simulator.
 Approval reruns the fixture through approval and verification in one execution. **Verifier** displays the independent readback already produced by that run.

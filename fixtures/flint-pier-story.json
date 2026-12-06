@@ -1,0 +1,353 @@
+[
+  {
+    "day": 1,
+    "title": "Jules separates arrival from freshness",
+    "summary": "A sensor can reconnect and deliver an old temperature reading. Jules writes down what Support needs to know. Teo asks what Sales can promise Flint Pier.",
+    "decision": "Jules calls for device time, delivery time and the customer’s freshness clause before anyone calls the reading current.",
+    "people": [
+      "Jules",
+      "Teo"
+    ],
+    "evidence": [
+      {
+        "node": "observation:record:confluence/general/CONF-ENG-001.md:3ef839a375c79688",
+        "app": "Confluence",
+        "title": "Working hypotheses",
+        "author": "Jules",
+        "quote": "If the timestamp or clause is unresolved, report the known delivery and connectivity facts and leave freshness unconfirmed.",
+        "path": "confluence/general/CONF-ENG-001.md"
+      },
+      {
+        "node": "observation:slack:slack/channels/sales_marketing/2026-11-02.json:0:d8cd65cac6372248",
+        "app": "Slack",
+        "title": "Flint Pier renewal question",
+        "author": "Teo",
+        "quote": "Can I call it current if it just landed, or does it still have to meet Flint Pier’s data-age clause?",
+        "path": "slack/channels/sales_marketing/2026-11-02.json",
+        "pointer": 0
+      }
+    ],
+    "graph": {
+      "nodes": [
+        {
+          "id": "person:Jules",
+          "label": "Jules"
+        },
+        {
+          "id": "record:confluence/general/CONF-ENG-001.md",
+          "label": "Working hypotheses"
+        },
+        {
+          "id": "observation:record:confluence/general/CONF-ENG-001.md:3ef839a375c79688",
+          "label": "Outage recovery guidance"
+        },
+        {
+          "id": "source:corpus/confluence/general/CONF-ENG-001.md#L14",
+          "label": "Confluence passage"
+        }
+      ],
+      "edges": [
+        [
+          "person:Jules",
+          "AUTHORED",
+          "record:confluence/general/CONF-ENG-001.md"
+        ],
+        [
+          "record:confluence/general/CONF-ENG-001.md",
+          "HAS_OBSERVATION",
+          "observation:record:confluence/general/CONF-ENG-001.md:3ef839a375c79688"
+        ],
+        [
+          "observation:record:confluence/general/CONF-ENG-001.md:3ef839a375c79688",
+          "EVIDENCED_BY",
+          "source:corpus/confluence/general/CONF-ENG-001.md#L14"
+        ]
+      ]
+    }
+  },
+  {
+    "day": 6,
+    "title": "Flint Pier sees old readings marked current",
+    "summary": "Imani reports the failure Jules had described. HarborQueue, the system that delivers readings after an outage, sent an old sample. The console treated its arrival time as the measurement time.",
+    "decision": "Engineering now has a concrete check. Replay an old sample and see whether the console marks it stale.",
+    "people": [
+      "Imani"
+    ],
+    "evidence": [
+      {
+        "node": "observation:slack:slack/channels/incidents/2026-11-09.json:1:6a3db251b422eee7",
+        "app": "Slack",
+        "title": "Flint Pier incident report",
+        "author": "Imani",
+        "quote": "Buffered Tideglass readings appeared current after reconnection even though they exceeded Flint Pier’s contractual freshness limit. Maren Holt confirmed that the console calculated data age from HarborQueue’s replay delivery time instead of the device timestamp (ENG-110).",
+        "path": "slack/channels/incidents/2026-11-09.json",
+        "pointer": 1
+      }
+    ],
+    "graph": {
+      "nodes": [
+        {
+          "id": "person:Imani",
+          "label": "Imani"
+        },
+        {
+          "id": "slack:slack/channels/incidents/2026-11-09.json:1",
+          "label": "Incident channel"
+        },
+        {
+          "id": "observation:slack:slack/channels/incidents/2026-11-09.json:1:6a3db251b422eee7",
+          "label": "Stale reading report"
+        },
+        {
+          "id": "record:jira/ENG-110.json",
+          "label": "Jira ENG-110"
+        }
+      ],
+      "edges": [
+        [
+          "person:Imani",
+          "AUTHORED",
+          "slack:slack/channels/incidents/2026-11-09.json:1"
+        ],
+        [
+          "slack:slack/channels/incidents/2026-11-09.json:1",
+          "HAS_OBSERVATION",
+          "observation:slack:slack/channels/incidents/2026-11-09.json:1:6a3db251b422eee7"
+        ],
+        [
+          "observation:slack:slack/channels/incidents/2026-11-09.json:1:6a3db251b422eee7",
+          "REFERS_TO_RECORD",
+          "record:jira/ENG-110.json"
+        ]
+      ]
+    }
+  },
+  {
+    "day": 14,
+    "title": "The escalation route is still a proposal",
+    "summary": "Imani replies to HarborQueue about who will take the call. Support needs the original sample time and the terms that apply to Flint Pier.",
+    "decision": "Imani is checking the proposed ownership split. This message records the investigation, before anyone accepts the Support handoff.",
+    "people": [
+      "Imani"
+    ],
+    "evidence": [
+      {
+        "node": "observation:record:emails/outbound/2026-11-19/imani.eml:0b38739a538a00d0",
+        "app": "Email",
+        "title": "Reply to HarborQueue about escalation ownership",
+        "author": "Imani",
+        "quote": "I received your note on HarborQueue replay escalation and am investigating the proposed ownership split and contact coverage. I’m using each reading’s source timestamp and the applicable account terms, including Flint Pier’s, to check how Support should assess freshness.",
+        "path": "emails/outbound/2026-11-19/imani.eml"
+      }
+    ],
+    "graph": {
+      "nodes": [
+        {
+          "id": "person:Imani",
+          "label": "Imani"
+        },
+        {
+          "id": "record:emails/outbound/2026-11-19/imani.eml",
+          "label": "Escalation email"
+        },
+        {
+          "id": "party:elias.voss@harborqueue.example",
+          "label": "Elias at HarborQueue"
+        },
+        {
+          "id": "observation:record:emails/outbound/2026-11-19/imani.eml:0b38739a538a00d0",
+          "label": "Ownership under review"
+        }
+      ],
+      "edges": [
+        [
+          "person:Imani",
+          "SENT",
+          "record:emails/outbound/2026-11-19/imani.eml"
+        ],
+        [
+          "party:elias.voss@harborqueue.example",
+          "NAMED_AS_RECIPIENT",
+          "record:emails/outbound/2026-11-19/imani.eml"
+        ],
+        [
+          "record:emails/outbound/2026-11-19/imani.eml",
+          "HAS_OBSERVATION",
+          "observation:record:emails/outbound/2026-11-19/imani.eml:0b38739a538a00d0"
+        ]
+      ]
+    }
+  },
+  {
+    "day": 19,
+    "title": "Jules takes the Support handoff",
+    "summary": "Lian, the Product lead, asks who will take the next report of an old reading. Jules accepts responsibility and tells Support to keep duplicate deliveries in one case.",
+    "decision": "Jules owns the case. Imani will check timestamp mapping and renewal wording. Lian commits to publishing the route.",
+    "people": [
+      "Jules",
+      "Imani",
+      "Lian"
+    ],
+    "evidence": [
+      {
+        "node": "observation:meeting:zoom_2026-11-26_187708b0:3ad71988931ea1f0",
+        "app": "Zoom",
+        "title": "Jules accepts the escalation",
+        "author": "Jules",
+        "quote": "Yeah, I'll own it. If the same buffered reading comes in twice, attach both deliveries to the same case.",
+        "path": "zoom/2026-11-26/zoom_2026-11-26_187708b0.md",
+        "pointer": "L20"
+      },
+      {
+        "node": "observation:meeting:zoom_2026-11-26_187708b0:70fc24d06178b8b0",
+        "app": "Zoom",
+        "title": "Imani takes the evidence checks",
+        "author": "Imani",
+        "quote": "I'll verify the Flint Pier timestamp mapping and check the renewal wording with Product.",
+        "path": "zoom/2026-11-26/zoom_2026-11-26_187708b0.md",
+        "pointer": "L24"
+      },
+      {
+        "node": "observation:meeting:zoom_2026-11-26_187708b0:f8ec0e35fee24c8b",
+        "app": "Zoom",
+        "title": "Lian confirms the decision",
+        "author": "Lian",
+        "quote": "Jules owns Flint Pier freshness escalations from Support through resolution, and Imani owns the timestamp and renewal clause checks.",
+        "path": "zoom/2026-11-26/zoom_2026-11-26_187708b0.md",
+        "pointer": "L26"
+      }
+    ],
+    "graph": {
+      "nodes": [
+        {
+          "id": "person:Jules",
+          "label": "Jules"
+        },
+        {
+          "id": "observation:meeting:zoom_2026-11-26_187708b0:3ad71988931ea1f0",
+          "label": "Accepts Support handoff"
+        },
+        {
+          "id": "meeting:zoom_2026-11-26_187708b0",
+          "label": "Flint Pier meeting"
+        },
+        {
+          "id": "observation:meeting:zoom_2026-11-26_187708b0:f8ec0e35fee24c8b",
+          "label": "Confirms the owners"
+        },
+        {
+          "id": "person:Lian",
+          "label": "Lian"
+        }
+      ],
+      "edges": [
+        [
+          "person:Jules",
+          "SAID",
+          "observation:meeting:zoom_2026-11-26_187708b0:3ad71988931ea1f0"
+        ],
+        [
+          "meeting:zoom_2026-11-26_187708b0",
+          "HAS_OBSERVATION",
+          "observation:meeting:zoom_2026-11-26_187708b0:3ad71988931ea1f0"
+        ],
+        [
+          "meeting:zoom_2026-11-26_187708b0",
+          "HAS_OBSERVATION",
+          "observation:meeting:zoom_2026-11-26_187708b0:f8ec0e35fee24c8b"
+        ],
+        [
+          "person:Lian",
+          "SAID",
+          "observation:meeting:zoom_2026-11-26_187708b0:f8ec0e35fee24c8b"
+        ]
+      ]
+    }
+  },
+  {
+    "day": 20,
+    "title": "Operators get temporary coverage",
+    "summary": "Inez, the People Operations lead, takes calls from operators while they wait for the handoff date and freshness check. The Jira export still lists Lian’s task to publish the agreed route as To Do.",
+    "decision": "Support has a named owner and operators have temporary cover. The archived records leave publication and a resolved customer case unverified.",
+    "people": [
+      "Inez",
+      "Lian"
+    ],
+    "evidence": [
+      {
+        "node": "observation:slack:slack/channels/dm_inez_talia/2026-11-27.json:2:73f8a19c45e31bd3",
+        "app": "Slack",
+        "title": "Temporary coverage for operators",
+        "author": "Inez",
+        "quote": "I’ll coordinate Flint Pier operator escalations starting today, Day 20, until the Day 10 freshness check is complete and the incoming owner’s effective date is confirmed.",
+        "path": "slack/channels/dm_inez_talia/2026-11-27.json",
+        "pointer": 2
+      },
+      {
+        "node": "record:jira/PROD-116.json",
+        "app": "Jira",
+        "title": "PROD-116 · To Do",
+        "author": "Lian",
+        "quote": "Confirm the Flint Pier freshness escalation owner and record the agreed route on the pilot acceptance page",
+        "path": "jira/PROD-116.json",
+        "pointer": "title",
+        "attribution": "Assignee"
+      }
+    ],
+    "graph": {
+      "nodes": [
+        {
+          "id": "person:Inez",
+          "label": "Inez"
+        },
+        {
+          "id": "slack:slack/channels/dm_inez_talia/2026-11-27.json:2",
+          "label": "Operator coverage message"
+        },
+        {
+          "id": "observation:slack:slack/channels/dm_inez_talia/2026-11-27.json:2:73f8a19c45e31bd3",
+          "label": "Temporary coverage"
+        },
+        {
+          "id": "concept:Escalation ownership",
+          "label": "Escalation ownership"
+        },
+        {
+          "id": "observation:record:jira/PROD-116.json:ed7ff2eafca6a39b",
+          "label": "Publication task snapshot"
+        },
+        {
+          "id": "record:jira/PROD-116.json",
+          "label": "Jira PROD-116"
+        }
+      ],
+      "edges": [
+        [
+          "person:Inez",
+          "AUTHORED",
+          "slack:slack/channels/dm_inez_talia/2026-11-27.json:2"
+        ],
+        [
+          "slack:slack/channels/dm_inez_talia/2026-11-27.json:2",
+          "HAS_OBSERVATION",
+          "observation:slack:slack/channels/dm_inez_talia/2026-11-27.json:2:73f8a19c45e31bd3"
+        ],
+        [
+          "observation:slack:slack/channels/dm_inez_talia/2026-11-27.json:2:73f8a19c45e31bd3",
+          "MENTIONS_CONCEPT",
+          "concept:Escalation ownership"
+        ],
+        [
+          "observation:record:jira/PROD-116.json:ed7ff2eafca6a39b",
+          "MENTIONS_CONCEPT",
+          "concept:Escalation ownership"
+        ],
+        [
+          "record:jira/PROD-116.json",
+          "HAS_OBSERVATION",
+          "observation:record:jira/PROD-116.json:ed7ff2eafca6a39b"
+        ]
+      ]
+    }
+  }
+]

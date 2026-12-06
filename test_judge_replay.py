@@ -12,6 +12,7 @@ from archive_roster import ArchiveRoster
 from judge_replay import RECORDING, ReplayMismatch, create_server, replay
 from judge_view import build_views
 from north_judge_controls import run_north_scenario
+from story_case import StoryCase
 
 
 class JudgeReplayTest(unittest.TestCase):
@@ -83,6 +84,8 @@ class NorthControlHTTPTest(unittest.TestCase):
         # Feed HTTP requests through the real handler without binding a test port.
         self.roster = ArchiveRoster(Path(__file__).resolve().parent)
         self.addCleanup(self.roster.close)
+        self.story = StoryCase(Path(__file__).resolve().parent)
+        self.addCleanup(self.story.close)
         with patch("judge_replay.JudgeServer", side_effect=lambda address, handler: handler):
             self.handler = create_server(build_views(replay(say=lambda _: None)), 0)
 
@@ -98,7 +101,7 @@ class NorthControlHTTPTest(unittest.TestCase):
         stream = io.BytesIO(request.encode() + b"\r\n" + body)
         client = SimpleNamespace(makefile=lambda *_: stream, sendall=output.write)
         with patch.object(self.handler, "log_message"):
-            self.handler(client, ("127.0.0.1", 0), SimpleNamespace(server_port=8765, roster=self.roster))
+            self.handler(client, ("127.0.0.1", 0), SimpleNamespace(server_port=8765, roster=self.roster, story=self.story))
         head, data = output.getvalue().split(b"\r\n\r\n", 1)
         return int(head.split()[1]), json.loads(data)
 
@@ -106,6 +109,18 @@ class NorthControlHTTPTest(unittest.TestCase):
         return self.request("/api/north-control", {
             "action": action, "role": role, "run_id": current["run_id"], **fields,
         })
+
+    def test_decision_chapter_serves_readback_and_refuses_invalid_selectors(self):
+        code, chapter = self.request("/api/story?chapter=4")
+        self.assertEqual((code, chapter["day"], chapter["evidence"][0]["author"]), (200, 19, "Jules"))
+        for query in ("", "chapter=0", "chapter=6", "chapter=abc", "chapter=1&chapter=3",
+                      "chapter=4&owner=Jules", "chapter=04"):
+            with self.subTest(query=query):
+                self.assertEqual(self.request("/api/story?" + query)[0], 400)
+        with patch.object(self.story, "read", side_effect=ValueError("internal source path")):
+            code, unavailable = self.request("/api/story?chapter=2")
+            self.assertEqual(code, 503)
+            self.assertNotIn("internal source path", str(unavailable))
 
     def test_organization_day_queries_the_archive_independently_of_north(self):
         _, before = self.request("/api/north-control")

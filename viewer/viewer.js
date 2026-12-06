@@ -208,6 +208,11 @@ async function loadView(action = null, focus = "") {
       map.removeAttribute("aria-busy");
       updateNavigation();
       renderNorth();
+      if (surfaces.north.hidden) return;
+      if (action && window.location.hash !== "#" + scenes[scene].id) {
+        selectHash();
+        return;
+      }
       if (!runError && focus === "verification") document.querySelector("#verification-title")?.focus();
       if (!runError && focus === "next") northNext.focus();
       if (!runError && focus === "rename") renameButton.focus();
@@ -221,16 +226,56 @@ function selectView(index, selectedRole, keepRoleFocus = false) {
   role = selectedRole || scenes[scene].roles[0][0];
   const hash = "#" + scenes[scene].id;
   if (window.location.hash !== hash) history.replaceState(null, "", hash);
+  renderNorthBrief(scenes[scene].id);
+  document.title = scenes[scene].label + " · North notice test | Coherence Engine";
   updateRoles();
   if (keepRoleFocus) roleList.querySelector('[aria-pressed="true"]').focus();
   loadView(null, role === "verifier" && !keepRoleFocus ? "verification" : "");
 }
 
-function selectHash() {
-  const index = scenes.findIndex(item => "#" + item.id === window.location.hash);
-  selectView(index < 0 ? 0 : index);
-}
+const surfaces = {
+  arrival: document.querySelector("#company-arrival"),
+  reader: document.querySelector("#case-reader"),
+  daybook: document.querySelector("#organization-archive"),
+  north: document.querySelector("#north-walkthrough"),
+};
 
+function selectHash(event) {
+  const path = window.location.hash.slice(1);
+  const index = scenes.findIndex(item => item.id === path);
+  const chapter = /^story\/([1-5])$/.exec(path);
+  const archive = /^daybook(?:\/([1-9]|1[0-9]|20)(?:\/from\/([1-5]))?)?$/.exec(path);
+  const surface = index >= 0 ? "north" : chapter ? "reader" : archive ? "daybook" : "arrival";
+  const navItem = surface === "arrival" || surface === "reader" ? "story" : surface;
+  for (const [name, section] of Object.entries(surfaces)) section.hidden = name !== surface;
+  for (const link of document.querySelectorAll(".global-nav a")) {
+    if (link.dataset.surface === navItem) link.setAttribute("aria-current", "page");
+    else link.removeAttribute("aria-current");
+  }
+  if (surface !== "daybook") window.workdayArchive.leave();
+  if (surface === "north") {
+    if (mutating) document.title = scenes[index].label + " · North notice test | Coherence Engine";
+    else selectView(index);
+  } else {
+    if (!mutating) ++requestId;
+    if (surface === "reader") {
+      document.title = "Chapter " + chapter[1] + " · The Flint Pier escalation | Coherence Engine";
+      window.caseStory.show(Number(chapter[1]));
+    } else if (surface === "daybook") {
+      const back = document.querySelector("#daybook-return");
+      back.href = archive[2] ? "#story/" + archive[2] : "#story";
+      back.textContent = archive[2] ? "← Return to chapter " + archive[2] : "← The Flint Pier escalation";
+      document.title = "Workday archive | Coherence Engine";
+      window.workdayArchive.show(archive[1] ? Number(archive[1]) : undefined);
+    } else {
+      document.title = "The Flint Pier escalation | Coherence Engine";
+    }
+  }
+  if (event) {
+    document.querySelector("#main").focus({preventScroll: true});
+    window.scrollTo(0, 0);
+  }
+}
 for (const button of actButtons) {
   button.addEventListener("click", () => selectView(scenes.findIndex(item => item.id === button.dataset.scene)));
 }

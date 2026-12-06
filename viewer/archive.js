@@ -92,6 +92,8 @@
 
   function showDay(index) {
     selectedDay = index;
+    const from = window.location.hash.match(/\/from\/([1-5])$/);
+    history.replaceState(null, "", "#daybook/" + (index + 1) + (from ? from[0] : ""));
     const record = records[index];
     const dateLabel = calendarFormat.format(calendarDate(record));
     archive.querySelector(".org-day-date").textContent = "Day " + (index + 1) + " of 20 · " + dateLabel;
@@ -130,12 +132,39 @@
     days.children[nextIndex].focus();
   });
 
-  for (const button of document.querySelectorAll("[data-open-organization]")) {
-    button.addEventListener("click", () => {
-      archive.showModal();
-      showDay(selectedDay);
-    });
+  function between(chapter) {
+    const next = chapter.chapters.find(item => item.chapter === chapter.chapter + 1);
+    if (!next || next.day <= chapter.day + 1) return null;
+    const details = document.createElement("details");
+    details.className = "between-days";
+    const summary = document.createElement("summary");
+    const title = document.createElement("strong");
+    title.textContent = "Meanwhile at Aster Harbor";
+    const range = document.createElement("span");
+    range.textContent = "Days " + (chapter.day + 1) + "–" + (next.day - 1);
+    summary.append(title, range);
+    const list = document.createElement("ul");
+    for (let day = chapter.day + 1; day < next.day; day++) {
+      const record = records[day - 1];
+      const row = document.createElement("li");
+      const link = document.createElement("a");
+      link.href = "#daybook/" + day + "/from/" + chapter.chapter;
+      const byline = document.createElement("span");
+      byline.textContent = "Day " + day + " · " + record.author + " · " + record.record;
+      const headline = document.createElement("strong");
+      headline.textContent = record.title;
+      link.append(byline, headline);
+      row.append(link);
+      list.append(row);
+    }
+    details.append(summary, list);
+    return details;
   }
-  archive.addEventListener("close", () => lookup?.abort());
+
+  window.workdayArchive = {
+    between,
+    show(day) { showDay(day === undefined ? selectedDay : day - 1); },
+    leave() { lookup?.abort(); },
+  };
   retry.addEventListener("click", () => showDay(selectedDay));
 })();

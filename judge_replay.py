@@ -16,6 +16,7 @@ from demo import FIXTURE, Trace, run_demo, run_discovery
 from demo_store import Denied, approval_token
 from judge_view import NORTH_ROLES, build_north_view
 from north_judge_controls import APPROVED, DISCONNECTED, PENDING, run_north_scenario
+from story_case import StoryCase, UnknownStoryChapter
 
 
 ROOT = Path(__file__).resolve().parent
@@ -157,13 +158,17 @@ class NorthControls:
 class JudgeServer(HTTPServer):
     def __init__(self, address, handler):
         self.roster = ArchiveRoster(ROOT)
+        self.story = StoryCase(ROOT)
         super().__init__(address, handler)
 
     def server_close(self):
         try:
             super().server_close()
         finally:
-            self.roster.close()
+            try:
+                self.roster.close()
+            finally:
+                self.story.close()
 
 
 def create_server(views, port):
@@ -180,11 +185,37 @@ def create_server(views, port):
         "/archive.css": ("archive.css", "text/css; charset=utf-8"),
         "/bricolage-bold.ttf": ("fonts/BricolageGrotesque-Bold.ttf", "font/ttf"),
         "/mark.svg": ("mark.svg", "image/svg+xml"),
+        "/case.js": ("case.js", "text/javascript; charset=utf-8"),
+        "/case.css": ("case.css", "text/css; charset=utf-8"),
+        "/north-brief.js": ("north-brief.js", "text/javascript; charset=utf-8"),
+        "/north-brief.css": ("north-brief.css", "text/css; charset=utf-8"),
+        "/story-icons.svg": ("story-icons.svg", "image/svg+xml"),
+        "/harbor-depot.jpg": ("harbor-depot.jpg", "image/jpeg"),
+        "/company.json": ("company.json", "application/json; charset=utf-8"),
+        "/arrival.css": ("arrival.css", "text/css; charset=utf-8"),
+        "/arrival.js": ("arrival.js", "text/javascript; charset=utf-8"),
     }
 
     class Handler(BaseHTTPRequestHandler):
         def do_GET(self):
             url = urlsplit(self.path)
+            if url.path == "/api/story":
+                query = parse_qs(url.query, keep_blank_values=True)
+                values = query.get("chapter", [])
+                if (set(query) != {"chapter"} or len(values) != 1 or len(values[0]) != 1
+                        or not values[0].isascii() or not values[0].isdigit()):
+                    self.send_json(400, {"error": "Select a chapter from 1 to 5."})
+                    return
+                try:
+                    chapter = self.server.story.read(int(values[0]))
+                except UnknownStoryChapter:
+                    self.send_json(400, {"error": "Select a chapter from 1 to 5."})
+                except Exception as error:
+                    self.log_error("Archived decision lookup failed: %s", error)
+                    self.send_json(503, {"error": "The archived decision evidence is unavailable."})
+                else:
+                    self.send_json(200, chapter)
+                return
             if url.path == "/api/organization-roster":
                 query = parse_qs(url.query, keep_blank_values=True)
                 values = query.get("day", [])
@@ -224,7 +255,11 @@ def create_server(views, port):
                 content_type = "application/json; charset=utf-8"
             elif url.path in assets:
                 name, content_type = assets[url.path]
-                payload = (ROOT / "viewer" / name).read_bytes()
+                try:
+                    payload = (ROOT / "viewer" / name).read_bytes()
+                except FileNotFoundError:
+                    self.send_error(404)
+                    return
             else:
                 self.send_error(404)
                 return

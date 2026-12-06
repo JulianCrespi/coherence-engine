@@ -3,129 +3,232 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#11263c">
+  <meta name="theme-color" content="#f7f6f1">
   <title>Coherence Engine | Relate judge walkthrough</title>
   <link rel="icon" href="/mark.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/viewer.css">
   <link rel="stylesheet" href="/graph.css">
   <link rel="stylesheet" href="/decision.css">
   <link rel="stylesheet" href="/archive.css">
+  <link rel="stylesheet" href="/north-brief.css">
+  <link rel="stylesheet" href="/case.css">
+  <link rel="stylesheet" href="/arrival.css">
   <script src="/graph.js" defer></script>
   <script src="/decision.js" defer></script>
-  <script src="/viewer.js" defer></script>
   <script src="/archive.js" defer></script>
+  <script src="/north-brief.js" defer></script>
+  <script src="/arrival.js" defer></script>
+  <script src="/case.js" defer></script>
+  <script src="/viewer.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to the walkthrough</a>
-  <header class="masthead">
-    <div class="header-inner">
-      <div class="brand"><img src="/mark.svg" alt="" width="36" height="36"><strong>Coherence Engine</strong></div>
-      <nav class="story" aria-label="Walkthrough scenes">
-        <button type="button" class="act" data-scene="remember"><span class="scene-index" aria-hidden="true">1</span>Remember</button>
-        <button type="button" class="act" data-scene="respond"><span class="scene-index" aria-hidden="true">2</span>Respond</button>
-        <button type="button" class="act" data-scene="discover" aria-describedby="discover-hint" disabled><span class="scene-index" aria-hidden="true">3</span>Discover</button>
+  <header class="global-head">
+    <div class="global-head-inner">
+      <a class="brand" href="#story" aria-label="Coherence Engine home"><img src="/mark.svg" alt="" width="34" height="34"><strong>Coherence Engine</strong></a>
+      <nav class="global-nav" aria-label="Walkthrough">
+        <a href="#story" data-surface="story">Case story</a>
+        <a href="#daybook" data-surface="daybook">Workday archive</a>
+        <a href="#remember" data-surface="north">North notice test</a>
       </nav>
-      <div class="run-status" id="run-status" role="status">Loading walkthrough</div>
+      <span class="relate-credit"><svg aria-hidden="true"><use href="/story-icons.svg#graph"/></svg>Neo4j Relate</span>
     </div>
   </header>
   <main id="main" tabindex="-1">
-    <div class="hero">
-      <div class="scene-header">
-        <h1 id="scene-title" tabindex="-1">The North amendment</h1>
-        <p id="scene-summary"></p>
+    <section id="company-arrival" aria-labelledby="arrival-title" hidden>
+      <div class="arrival-split">
+        <div class="arrival-copy">
+          <h1 id="arrival-title" tabindex="-1">When an old reading looks current.</h1>
+          <p>Aster Harbor Instruments builds temperature sensors for cold-storage depots. After an outage at Flint Pier Logistics, the depot operator’s screen showed an old temperature as current.</p>
+          <p>Follow Jules, a reliability engineer, through 20 simulated workdays. Use Neo4j Relate to trace who takes the case when Support raises the alarm.</p>
+          <a class="begin-case" href="#story/1">Follow Jules’ case <svg aria-hidden="true"><use href="/story-icons.svg#arrow-right"/></svg></a>
+          <span class="case-dates"><svg aria-hidden="true"><use href="/story-icons.svg#calendar"/></svg>November 2–27, 2026</span>
+        </div>
+        <figure class="company-plate">
+          <img src="/harbor-depot.jpg" width="1200" height="800" alt="Illustration of a temperature sensor mounted beside a refrigerated depot aisle">
+          <figcaption>
+            <svg class="company-seal" aria-hidden="true"><use href="/story-icons.svg#aster"/></svg>
+            <span><strong>Aster Harbor Instruments</strong><small>Cold-chain monitoring · Fictional company</small></span>
+          </figcaption>
+        </figure>
       </div>
-      <button class="archive-entry" type="button" data-open-organization aria-haspopup="dialog" aria-controls="organization-archive">
-        <span class="calendar-print" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
-        <span><strong>20 days at Aster Harbor</strong><small>Explore the simulated organization</small></span>
-        <svg class="archive-chevron" viewBox="0 0 20 20" aria-hidden="true"><path d="m7 4 6 6-6 6"/></svg>
-      </button>
-    </div>
-    <div class="viewbar">
-      <div class="viewpoint"><span class="view-label">View as</span><div id="roles" class="roles" role="group" aria-label="Viewpoint"></div></div>
-      <span class="site-name"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 17h14M5 17V7l6-3v13m0-8 4 2v6M7.5 9v1m0 2v1"/></svg>Aster Harbor Instruments</span>
-    </div>
-    <div class="workbench">
-      <section class="map-panel" aria-labelledby="map-title">
-        <div class="map-head">
-          <h2 id="map-title"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6.5 7.5 10 2.8-7.7 7.4z"/><circle cx="5.5" cy="6.8" r="2.8"/><circle cx="18" cy="10.2" r="2.8"/><circle cx="8" cy="18" r="2.8"/></svg>Neo4j Relate graph</h2>
-          <span class="relate-sign">Relationship trace</span>
-          <button type="button" id="rename-control" class="edge-control" hidden>Disconnect rename</button>
+      <section class="orientation" aria-labelledby="orientation-title">
+        <div class="orientation-head"><h2 id="orientation-title">Inside Aster Harbor</h2>
+          <div class="orientation-tabs" role="tablist" aria-label="Company orientation">
+            <button role="tab" id="tab-clocks" aria-controls="panel-clocks" aria-selected="true"><svg aria-hidden="true"><use href="/story-icons.svg#evidence"/></svg>The problem</button>
+            <button role="tab" id="tab-people" aria-controls="panel-people" aria-selected="false" tabindex="-1"><svg aria-hidden="true"><use href="/story-icons.svg#people"/></svg>People &amp; agents</button>
+            <button role="tab" id="tab-apps" aria-controls="panel-apps" aria-selected="false" tabindex="-1"><svg aria-hidden="true"><use href="/story-icons.svg#document"/></svg>Daily apps</button>
+          </div>
         </div>
-        <div class="map" id="map" aria-label="Select a node to read its evidence">
-          <canvas id="links" aria-hidden="true"></canvas>
-          <div id="nodes"></div>
-          <p id="map-status" class="map-status" hidden></p>
+        <div class="orientation-panel clock-panel" id="panel-clocks" role="tabpanel" aria-labelledby="tab-clocks">
+          <div class="clock-intro">
+            <h3>One reading. Two clocks.</h3>
+            <p>A sensor keeps taking readings offline. When it reconnects, Tideglass, the screen depot operators use, receives the backlog. Try the two timestamps on the same reading.</p>
+            <small>From a Design team example in Jira, DES-100. The example uses a five-minute freshness limit.</small>
+          </div>
+          <div class="clock-lab">
+            <div class="clock-switch" role="group" aria-label="Choose which timestamp measures age">
+              <button type="button" data-clock="device" aria-pressed="true"><span>Sensor measured</span><strong>10:00</strong></button>
+              <svg class="clock-arrow" aria-hidden="true"><use href="/story-icons.svg#arrow-right"/></svg>
+              <button type="button" data-clock="arrival" aria-pressed="false"><span>Console received</span><strong>10:06</strong></button>
+            </div>
+            <p id="clock-result" role="status"><strong>6 minutes old.</strong> Using the sensor’s timestamp correctly marks this reading stale.</p>
+          </div>
         </div>
-        <aside class="inspector" aria-label="Selected node evidence">
-          <span class="inspect-symbol" aria-hidden="true"><svg viewBox="0 0 20 20"><circle cx="9" cy="9" r="5.5"/><path d="m13.1 13.1 3.3 3.3M7.2 9h3.6M9 7.2v3.6"/></svg></span>
-          <div id="evidence" aria-live="polite"><p>Select a graph node.</p></div>
-        </aside>
-        <div class="graph-tools">
-          <details class="relationship-list"><summary>Graph relationships</summary><ul id="relationship-items"></ul></details>
-          <details id="query-detail" hidden><summary>Inspect the Cypher</summary><p>Delivery needs one permitted path at its cutoff. A missing or ambiguous path leaves the target unresolved.</p><pre><code id="dependency-query"></code></pre></details>
+        <div class="orientation-panel directory-panel" id="panel-people" role="tabpanel" aria-labelledby="tab-people" hidden>
+          <div class="directory-picker"><h3>Who works here?</h3><p>Fourteen people appear across the month. Choose a person to see their department, responsibilities, assigned agent and time at the company.</p>
+            <label for="employee-select">Employee directory</label><select id="employee-select"></select></div>
+          <article id="employee-record" class="sample-record" aria-live="polite"></article>
         </div>
-      </section>
-      <section class="decision-panel" id="north-experiment" aria-labelledby="decision-heading" hidden>
-        <div class="decision-head">
-          <h2 id="decision-heading">Decision impact</h2>
-          <button type="button" id="reset" class="decision-reset" hidden>Reset experiment</button>
-        </div>
-        <div id="decision-readout" class="decision-readout"></div>
-        <p id="experiment-state" class="decision-state" role="status"></p>
-        <p id="experiment-note" class="decision-note"></p>
-        <div id="outcomes" class="decision-counts" aria-label="Run outcomes"></div>
-        <div class="decision-actions">
-          <button type="button" id="approve" class="decision-button" hidden>Approve repair</button>
-          <button type="button" id="north-next" class="decision-button" hidden>Review as Operations</button>
-          <button type="button" id="reload" class="decision-button" hidden>Reload experiment</button>
+        <div class="orientation-panel apps-panel" id="panel-apps" role="tabpanel" aria-labelledby="tab-apps" hidden>
+          <div class="app-picker"><h3>Where the work happens</h3><p>Open a record from the simulation. Each app preserves a different piece of the Flint Pier decision.</p>
+            <div id="app-choices" aria-label="Choose an app" role="group"></div></div>
+          <article id="app-record" class="sample-record" aria-live="polite"></article>
         </div>
       </section>
-    </div>
-    <section class="source-records" id="pinned-sources" aria-label="Delivery source passages" hidden></section>
-    <section class="receipt-record" id="north-verification" aria-label="Verifier readback" hidden></section>
-    <footer class="scene-controls">
-      <span id="discover-hint">Inspect the verified North receipt to unlock Discover.</span>
-      <div><button id="previous" class="secondary" disabled>Previous scene</button><button id="next" class="primary">Next scene · Respond</button><button type="button" id="open-discover" class="primary" hidden>Explore Product’s replay</button></div>
-    </footer>
-  </main>
-  <dialog id="organization-archive" class="org-archive" aria-labelledby="org-title">
-    <div class="org-topline">
-      <span>Aster Harbor Instruments</span>
-      <form method="dialog">
-        <button class="org-close" aria-label="Close organization archive" autofocus>
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
-        </button>
-      </form>
-    </div>
-    <header class="org-intro">
-      <h2 id="org-title">Twenty workdays at Aster Harbor</h2>
-      <p>OrgForge simulated four weeks of work at the fictional company. Choose a day to read an original passage from a conversation, email, ticket, or code review.</p>
-    </header>
-    <div class="org-workdays">
-      <section class="org-calendar" aria-labelledby="org-month">
-        <h3 id="org-month">November 2026</h3>
-        <div class="org-weekdays" aria-hidden="true"><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span></div>
-        <div class="org-days" role="group" aria-label="Business days in November 2026"></div>
+      <aside class="project-note" aria-labelledby="project-title">
+        <svg aria-hidden="true"><use href="/story-icons.svg#graph"/></svg>
+        <div><h2 id="project-title">How Coherence Engine uses Relate</h2>
+          <p>Neo4j Relate is the graph database that links a person, a source passage and the decision it supports. This case reads those links from a reconstruction of the simulated work.</p>
+          <p>In the North notice test, a missing link or a withheld approval changes what the system can do. You can check the result in the customer’s inbox.</p></div>
+        <a href="#respond">Try the North notice test <span aria-hidden="true">→</span></a>
+      </aside>
+    </section>
+    <div id="case-reader" hidden>
+      <nav class="case-breadcrumb" aria-label="Case introduction"><a href="#story"><span aria-hidden="true">←</span> The Flint Pier escalation</a></nav>
+      <section id="case-story" class="case-story" aria-label="The Flint Pier escalation">
+        <p class="case-status" role="status">Opening the archive…</p>
+        <div class="case-content" hidden></div>
       </section>
-      <article class="org-day" aria-live="polite" aria-atomic="true">
-        <p class="org-day-date"></p>
-        <h3 class="org-day-title"></h3>
-        <p class="org-byline"></p>
-        <blockquote class="org-quote"></blockquote>
-        <p class="org-roster-status" role="status"></p>
-        <dl class="org-roster" aria-label="Native Relate startup assignment" hidden></dl>
-        <button class="org-retry" type="button" hidden>Retry roster lookup</button>
-        <details class="org-source">
-          <summary>Source record</summary>
-          <code></code>
+    </div>
+    <section id="north-walkthrough" aria-label="North notice experiment" hidden>
+      <div class="north-nav">
+        <nav class="story" aria-label="North experiment scenes">
+          <button type="button" class="act" data-scene="remember"><span class="scene-index" aria-hidden="true">1</span>Remember</button>
+          <button type="button" class="act" data-scene="respond"><span class="scene-index" aria-hidden="true">2</span>Respond</button>
+          <button type="button" class="act" data-scene="discover" aria-describedby="discover-hint" disabled><span class="scene-index" aria-hidden="true">3</span>Discover</button>
+        </nav>
+        <div class="run-status" id="run-status" role="status">Loading walkthrough</div>
+      </div>
+      <div class="hero">
+        <div class="scene-header">
+          <h1 id="scene-title" tabindex="-1">The North amendment</h1>
+          <p id="scene-summary"></p>
+        </div>
+      </div>
+      <section class="north-brief" id="north-brief" aria-labelledby="north-identity">
+        <div class="north-intro">
+          <div class="north-identity">
+            <span class="north-monogram" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="/story-icons.svg#north"/></svg></span>
+            <div>
+              <h2 id="north-identity">North customer site</h2>
+              <p>A fictional customer of Aster Harbor Instruments</p>
+              <a class="north-company-story" href="#story">Visit the 20-day company story <span aria-hidden="true">→</span></a>
+            </div>
+          </div>
+          <p class="north-terms">When Aster Harbor reports a critical finding, it must notify North within <strong>24 hours</strong>. South keeps its <strong>48-hour</strong> window.</p>
+        </div>
+        <div class="north-route-row">
+          <ol class="north-route" aria-label="How a North notice reaches the customer">
+            <li><svg aria-hidden="true"><use href="/story-icons.svg#document"/></svg><span><strong>Kai</strong><small>Legal record</small></span></li>
+            <li><svg aria-hidden="true"><use href="/story-icons.svg#agent"/></svg><span><strong>Maya’s agent</strong><small>Job lookup</small></span></li>
+            <li><svg aria-hidden="true"><use href="/story-icons.svg#signature"/></svg><span><strong>Stan</strong><small>Approval</small></span></li>
+            <li><svg aria-hidden="true"><use href="/story-icons.svg#inbox"/></svg><span><strong>North</strong><small>Customer inbox</small></span></li>
+          </ol>
+          <p class="north-judge-task" id="north-judge-task">Follow the handoff from Ari to Maya’s agent.</p>
+        </div>
+        <details class="north-cast" id="north-cast">
+          <summary><svg aria-hidden="true"><use href="/story-icons.svg#people"/></svg>Meet the team <svg class="north-chevron" aria-hidden="true"><use href="/story-icons.svg#chevron"/></svg></summary>
+          <dl>
+            <div><dt><svg aria-hidden="true"><use href="/story-icons.svg#handoff"/></svg><span>Ari <small>Former Delivery lead</small></span></dt><dd>On Day 9, Ari recorded which component handles North’s critical notices. Maya inherits access to that handoff when she takes over Delivery.</dd></div>
+            <div><dt><svg aria-hidden="true"><use href="/story-icons.svg#legal"/></svg><span>Kai <small>Legal</small></span></dt><dd>The signed amendment takes effect on Day 10 and enters the record on Day 14. Kai’s Legal agent routes the new deadline to Delivery.</dd></div>
+            <div><dt><svg aria-hidden="true"><use href="/story-icons.svg#agent"/></svg><span>Maya <small>Delivery lead</small></span></dt><dd>Maya’s agent follows Ari’s note and the Day 13 scheduler rename in Relate. It can propose a repair for the job it finds.</dd></div>
+            <div><dt><svg aria-hidden="true"><use href="/story-icons.svg#signature"/></svg><span>Stan <small>Operations</small></span></dt><dd>Stan holds simulated approval authority. His approval covers one site, scheduler job, contract revision, and notice window.</dd></div>
+            <div><dt><svg aria-hidden="true"><use href="/story-icons.svg#verifier"/></svg><span>Verifier <small>Independent readback</small></span></dt><dd>A separate reader checks the scheduler and recipient inbox. It also checks the South job and both monthly schedules.</dd></div>
+            <div><dt><svg aria-hidden="true"><use href="/story-icons.svg#graph"/></svg><span>Noor <small>Product</small></span></dt><dd>Noor’s agent reads the verified handoff in Discover. Its separate North acknowledgment-alert trial remains a proposal.</dd></div>
+          </dl>
         </details>
-      </article>
-    </div>
-    <footer class="org-context">
-      <h3>Where Relate fits</h3>
-      <p>OrgForge simulated the staff and their work. Afterward, Relate connected the records. Choosing a day queries the packaged Relate startup graph for the speaker’s agent and active role. A separate test checked 14 agent identities across all 20 rosters.</p>
-      <p>The North amendment is a separate, interactive experiment at the same fictional company.</p>
-    </footer>
-  </dialog>
+      </section>
+      <div class="viewbar">
+        <div class="viewpoint"><span class="view-label">View as</span><div id="roles" class="roles" role="group" aria-label="Viewpoint"></div></div>
+        <span class="site-name"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 17h14M5 17V7l6-3v13m0-8 4 2v6M7.5 9v1m0 2v1"/></svg>Aster Harbor Instruments</span>
+      </div>
+      <div class="workbench">
+        <section class="map-panel" aria-labelledby="map-title">
+          <div class="map-head">
+            <h2 id="map-title"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6.5 7.5 10 2.8-7.7 7.4z"/><circle cx="5.5" cy="6.8" r="2.8"/><circle cx="18" cy="10.2" r="2.8"/><circle cx="8" cy="18" r="2.8"/></svg>Neo4j Relate graph</h2>
+            <span class="relate-sign">Relationship trace</span>
+            <button type="button" id="rename-control" class="edge-control" hidden>Disconnect rename</button>
+          </div>
+          <div class="map" id="map" aria-label="Select a node to read its evidence">
+            <canvas id="links" aria-hidden="true"></canvas>
+            <div id="nodes"></div>
+            <p id="map-status" class="map-status" hidden></p>
+          </div>
+          <aside class="inspector" aria-label="Selected node evidence">
+            <span class="inspect-symbol" aria-hidden="true"><svg viewBox="0 0 20 20"><circle cx="9" cy="9" r="5.5"/><path d="m13.1 13.1 3.3 3.3M7.2 9h3.6M9 7.2v3.6"/></svg></span>
+            <div id="evidence" aria-live="polite"><p>Select a graph node.</p></div>
+          </aside>
+          <div class="graph-tools">
+            <details class="relationship-list"><summary>Graph relationships</summary><ul id="relationship-items"></ul></details>
+            <details id="query-detail" hidden><summary>Inspect the Cypher</summary><p>Delivery needs one permitted path at its cutoff. A missing or ambiguous path leaves the target unresolved.</p><pre><code id="dependency-query"></code></pre></details>
+          </div>
+        </section>
+        <section class="decision-panel" id="north-experiment" aria-labelledby="decision-heading" hidden>
+          <div class="decision-head">
+            <h2 id="decision-heading">Decision impact</h2>
+            <button type="button" id="reset" class="decision-reset" hidden>Reset experiment</button>
+          </div>
+          <div id="decision-readout" class="decision-readout"></div>
+          <p id="experiment-state" class="decision-state" role="status"></p>
+          <p id="experiment-note" class="decision-note"></p>
+          <div id="outcomes" class="decision-counts" aria-label="Run outcomes"></div>
+          <div class="decision-actions">
+            <button type="button" id="approve" class="decision-button" hidden>Approve repair</button>
+            <button type="button" id="north-next" class="decision-button" hidden>Review as Operations</button>
+            <button type="button" id="reload" class="decision-button" hidden>Reload experiment</button>
+          </div>
+        </section>
+      </div>
+      <section class="source-records" id="pinned-sources" aria-label="Delivery source passages" hidden></section>
+      <section class="receipt-record" id="north-verification" aria-label="Verifier readback" hidden></section>
+      <footer class="scene-controls">
+        <span id="discover-hint">Inspect the verified North receipt to unlock Discover.</span>
+        <div><button id="previous" class="secondary" disabled>Previous scene</button><button id="next" class="primary">Next scene · Respond</button><button type="button" id="open-discover" class="primary" hidden>Explore Product’s replay</button></div>
+      </footer>
+    </section>
+    <section id="organization-archive" class="org-archive" aria-labelledby="org-title" hidden>
+      <nav class="case-breadcrumb" aria-label="Return to the case"><a id="daybook-return" href="#story">← The Flint Pier escalation</a></nav>
+      <header class="org-intro">
+        <h1 id="org-title">Twenty workdays at Aster Harbor</h1>
+        <p>At this fictional sensor company, the work continued between milestones. Pick a day to open an original record and meet the person and agent on duty.</p>
+      </header>
+      <div class="org-workdays">
+        <section class="org-calendar" aria-labelledby="org-month">
+          <h3 id="org-month">November 2026</h3>
+          <div class="org-weekdays" aria-hidden="true"><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span></div>
+          <div class="org-days" role="group" aria-label="Business days in November 2026"></div>
+        </section>
+        <article class="org-day" aria-live="polite" aria-atomic="true">
+          <p class="org-day-date"></p>
+          <h3 class="org-day-title"></h3>
+          <p class="org-byline"></p>
+          <blockquote class="org-quote"></blockquote>
+          <p class="org-roster-status" role="status"></p>
+          <dl class="org-roster" aria-label="Native Relate startup assignment" hidden></dl>
+          <button class="org-retry" type="button" hidden>Retry roster lookup</button>
+          <details class="org-source">
+            <summary>Source record</summary>
+            <code></code>
+          </details>
+        </article>
+      </div>
+      <footer class="org-context">
+        <h3>Where Relate fits</h3>
+        <p>OrgForge simulated the staff and their work. Afterward, Relate connected the records. Choosing a day queries the packaged Relate startup graph for the speaker’s agent and active role. A separate test checked 14 agent identities across all 20 rosters.</p>
+        <p>The North amendment is a separate, interactive experiment at the same fictional company.</p>
+      </footer>
+    </section>
+  </main>
 </body>
 </html>

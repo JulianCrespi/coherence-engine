@@ -1,12 +1,12 @@
 ---
 version: alpha
 name: Coherence Engine judge walkthrough
-description: A daylight decision workspace with a dark Relate graph and a separate archive of daily work.
+description: An interactive company casebook spanning twenty workdays and a hands-on customer notice experiment.
 colors:
-  primary: "#10263a"
+  primary: "#142b38"
   secondary: "#445c68"
   tertiary: "#50666e"
-  neutral: "#f5f7fa"
+  neutral: "#f7f6f1"
   surface: "#ffffff"
   stage: "#11263c"
   action: "#006b63"
@@ -50,7 +50,7 @@ components:
 
 ## Overview
 
-A hackathon judge can follow one North contract amendment from a handoff note through approval to a customer inbox. The judge can remove a graph relationship and rerun the decision. Keep the graph, its consequence, and the next action in the same reading area.
+Introduce Aster Harbor through the Flint Pier freshness incident. Follow Jules from his first warning to the handoff and its next-day consequences. The judge can remove a graph relationship and rerun the decision. Keep the graph, its consequence, and the next action in the same reading area.
 
 ## Colors
 
@@ -62,11 +62,11 @@ Bricolage Grotesque gives the case title and wordmark their shape. Use the local
 
 ## Layout
 
-Scene navigation spans the header. Place the relationship trace beside the decision and put the selected-node evidence next to the graph. Move the controls into the reading order on small screens. The calendar opens a dedicated, keyboard-accessible organization archive.
+The global header links the case, the workday archive and the North notice test. Place the relationship trace beside the decision and put the selected-node evidence next to the graph. Move the controls into the reading order on small screens. Every day on the chapter timeline opens a milestone or an original daily work record. A return link restores the chapter.
 
 ## Elevation & Depth
 
-The dark graph field separates relationships from prose. Fine borders group records and source passages. The archive dialog takes focus and dims the background.
+The dark graph field separates relationships from prose. Fine borders group records and source passages. A depot illustration and company seal introduce Aster Harbor. App icons identify native records and a separate icon marks each assigned agent.
 
 ## Shapes
 
@@ -74,7 +74,7 @@ Use a circle or icon for a graph entity and a directed connector for a relations
 
 ## Components
 
-The viewpoint switch changes the authorized graph. The decision panel uses the active run’s result. Verifier reads the independent scheduler and inbox. The archive shows attributed daily excerpts from the separate four-week simulation. Keep archive selections local to that view.
+The viewpoint switch changes the authorized graph. The decision panel uses the active run’s result. Verifier reads the independent scheduler and inbox. The Flint Pier chapters pair source passages with day-bounded native links. The ending distinguishes agreed ownership, temporary coverage and open publication.
 
 ## Do's and Don'ts
 
