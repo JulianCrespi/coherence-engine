@@ -193,3 +193,17 @@ Start a fresh session with the [project handoff](../HANDOFF.md). Use the live No
 The [rehearsed cut](DEMO.md) keeps both Respond records, separate Operations approval, the simulated inbox receipt, and Product discovery. The uncoached Codex viewer recalled the pending trial but omitted that Product also recovered the verified handoff. The viewer examined six captioned shots. For the next cut, show the recovered handoff and pending proposal as separate readback results. Human-viewer rehearsal and the founder’s submission decision remain open.
 
 Use the [ADR Forge scope](#architecture-decision-to-route-through-adr-forge) before promoting the shared-store prototype’s architecture.
+
+## Judge viewer and daily archive
+
+In Respond, remove the scheduler rename from the Relate graph and inspect the two source passages. Restore the relationship, withhold or grant Operations approval, and inspect the independent North inbox. Delivery can display the parameterized Cypher used to resolve the job.
+
+The calendar opens one attributed excerpt for each of the 20 business days in the separate OrgForge archive. Selecting a day calls the existing employee startup reader against the packaged read-only Relate graph. The reader resolves the agent’s owner and active assignment at that day’s cutoff.
+
+From the project root, verify all 20 excerpts, dates, authors, and assignments:
+
+```sh
+.venv/bin/python -B docs/hackathon-review/verify_organization_archive.py
+```
+
+The redesign passed 34 unit tests, all three North controls, and the strict 12-call replay. An automated Chrome walkthrough at 1440px and 390px exercised all 20 roster lookups, withheld approval, the verified receipt, and the gated Product replay. An unaided first-time judge and a second machine remain outstanding.

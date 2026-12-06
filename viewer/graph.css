@@ -1,0 +1,110 @@
+#map {
+  position: relative;
+  isolation: isolate;
+  min-height: 0;
+  height: 244px;
+  background-color: #11263c;
+  background-image: radial-gradient(circle, #30445a .85px, transparent 1px);
+  background-position: 9px 9px;
+  background-size: 18px 18px;
+  color: #f0f8fc;
+}
+#links, #nodes { position: absolute; inset: 0; width: 100%; height: 100%; }
+#links { pointer-events: none; }
+#map .graph-node {
+  --node-color: #bad8f0;
+  --node-surface: #233e56;
+  --node-stroke: #7491a6;
+  position: absolute;
+  width: clamp(92px, 23%, 155px);
+  min-height: 0;
+  display: grid;
+  justify-items: center;
+  gap: 0;
+  padding: 0;
+  background: none;
+  border: 0;
+  border-radius: 5px;
+  box-shadow: none;
+  color: #eff6fb;
+  text-align: center;
+  transform: translate(-50%, -22px);
+  overflow-wrap: anywhere;
+  cursor: pointer;
+  line-height: 1.2;
+}
+#map .graph-node[data-kind="proposal"] {
+  --node-color: #ffce86;
+  --node-surface: #3c3934;
+  --node-stroke: #ad875c;
+}
+#map .graph-node:is([data-kind="component"], [data-kind="agent"], [data-kind="receipt"]) {
+  --node-color: #9bf3d7;
+  --node-surface: #1e464b;
+  --node-stroke: #60a99e;
+}
+#map .node-symbol {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  box-sizing: border-box;
+  border: 1.5px solid var(--node-stroke);
+  border-radius: 50%;
+  background: var(--node-surface);
+  color: var(--node-color);
+}
+#map .node-symbol[data-symbol="source"], #map .node-symbol[data-symbol="session"] { border-radius: 12px; }
+#map .node-symbol[data-symbol="proposal"] { border-radius: 50% 50% 10px 10px; }
+#map .node-symbol[data-symbol="job"] { border-radius: 10px; }
+#map .node-symbol svg {
+  width: 24px;
+  height: 24px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.55;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+#map .graph-node[aria-pressed="true"] .node-symbol {
+  color: #102e36;
+  background: #8eefcf;
+  border-color: #b5ffe2;
+  outline: 1px solid #70bda9;
+  outline-offset: 4px;
+}
+#map .graph-node[data-kind="proposal"][aria-pressed="true"] .node-symbol {
+  background: #ffd18a;
+  border-color: #ffdea4;
+  color: #3f2e1d;
+  outline-color: #c39962;
+}
+#map .graph-node:hover .node-symbol { border-color: #f5fffd; }
+#map .graph-node:focus-visible { outline: 2px solid #f9df9c; outline-offset: 3px; }
+#map .graph-node strong {
+  margin-top: 7px;
+  color: #f2f7fb;
+  font-size: .875rem;
+  font-weight: 650;
+  line-height: 1.2;
+}
+#map .graph-node .kind {
+  margin: 3px 0 0;
+  color: #b0c7da;
+  font-size: .71rem;
+  line-height: 1.2;
+  font-weight: 450;
+}
+#map .map-status {
+  position: absolute;
+  top: 18px;
+  left: 18px;
+  max-width: calc(100% - 36px);
+  border: 1px solid #496478;
+  border-radius: 6px;
+  background: #1c374d;
+  color: #e5eff5;
+  padding: 8px 12px;
+}
+#map.compact-graph .graph-node { width: 36%; }

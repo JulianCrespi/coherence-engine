@@ -8,6 +8,7 @@ from tempfile import TemporaryDirectory
 from types import SimpleNamespace
 from unittest.mock import patch
 
+from archive_roster import ArchiveRoster
 from judge_replay import RECORDING, ReplayMismatch, create_server, replay
 from judge_view import build_views
 from north_judge_controls import run_north_scenario
@@ -80,7 +81,9 @@ class JudgeReplayTest(unittest.TestCase):
 class NorthControlHTTPTest(unittest.TestCase):
     def setUp(self):
         # Feed HTTP requests through the real handler without binding a test port.
-        with patch("judge_replay.HTTPServer", side_effect=lambda address, handler: handler):
+        self.roster = ArchiveRoster(Path(__file__).resolve().parent)
+        self.addCleanup(self.roster.close)
+        with patch("judge_replay.JudgeServer", side_effect=lambda address, handler: handler):
             self.handler = create_server(build_views(replay(say=lambda _: None)), 0)
 
     def request(self, path, payload=None, headers=None):
@@ -95,7 +98,7 @@ class NorthControlHTTPTest(unittest.TestCase):
         stream = io.BytesIO(request.encode() + b"\r\n" + body)
         client = SimpleNamespace(makefile=lambda *_: stream, sendall=output.write)
         with patch.object(self.handler, "log_message"):
-            self.handler(client, ("127.0.0.1", 0), SimpleNamespace(server_port=8765))
+            self.handler(client, ("127.0.0.1", 0), SimpleNamespace(server_port=8765, roster=self.roster))
         head, data = output.getvalue().split(b"\r\n\r\n", 1)
         return int(head.split()[1]), json.loads(data)
 
@@ -103,6 +106,17 @@ class NorthControlHTTPTest(unittest.TestCase):
         return self.request("/api/north-control", {
             "action": action, "role": role, "run_id": current["run_id"], **fields,
         })
+
+    def test_organization_day_queries_the_archive_independently_of_north(self):
+        _, before = self.request("/api/north-control")
+        code, assignment = self.request("/api/organization-roster?day=20")
+        self.assertEqual((code, assignment["owner"], assignment["day"]), (200, "Inez", 20))
+        self.assertEqual(assignment["agent_id"], "agent:aster-harbor:inez")
+        for invalid in ("", "day=0", "day=21", "day=two", "day=1&day=20", "day=1&owner=Inez"):
+            self.assertEqual(self.request("/api/organization-roster?" + invalid)[0], 400)
+        with patch.object(self.roster, "read", side_effect=OSError("fixture unavailable")):
+            self.assertEqual(self.request("/api/organization-roster?day=1")[0], 503)
+        self.assertEqual(self.request("/api/north-control")[1]["run_id"], before["run_id"])
 
     def test_controls_run_fresh_role_scoped_experiments(self):
         self.assertEqual(self.request("/api/view?scene=respond&role=legal")[0], 200)

@@ -11,6 +11,7 @@ from uuid import uuid4
 
 import relate
 
+from archive_roster import ArchiveRoster, UnknownArchiveDay
 from demo import FIXTURE, Trace, run_demo, run_discovery
 from demo_store import Denied, approval_token
 from judge_view import NORTH_ROLES, build_north_view
@@ -153,21 +154,58 @@ class NorthControls:
             raise Denied("This action is unavailable in this run or viewpoint.")
 
 
+class JudgeServer(HTTPServer):
+    def __init__(self, address, handler):
+        self.roster = ArchiveRoster(ROOT)
+        super().__init__(address, handler)
+
+    def server_close(self):
+        try:
+            super().server_close()
+        finally:
+            self.roster.close()
+
+
 def create_server(views, port):
     north = NorthControls()
     assets = {
         "/": ("index.html", "text/html; charset=utf-8"),
         "/viewer.css": ("viewer.css", "text/css; charset=utf-8"),
         "/viewer.js": ("viewer.js", "text/javascript; charset=utf-8"),
+        "/graph.js": ("graph.js", "text/javascript; charset=utf-8"),
+        "/graph.css": ("graph.css", "text/css; charset=utf-8"),
+        "/decision.js": ("decision.js", "text/javascript; charset=utf-8"),
+        "/decision.css": ("decision.css", "text/css; charset=utf-8"),
+        "/archive.js": ("archive.js", "text/javascript; charset=utf-8"),
+        "/archive.css": ("archive.css", "text/css; charset=utf-8"),
+        "/bricolage-bold.ttf": ("fonts/BricolageGrotesque-Bold.ttf", "font/ttf"),
+        "/mark.svg": ("mark.svg", "image/svg+xml"),
     }
 
     class Handler(BaseHTTPRequestHandler):
         def do_GET(self):
             url = urlsplit(self.path)
+            if url.path == "/api/organization-roster":
+                query = parse_qs(url.query, keep_blank_values=True)
+                values = query.get("day", [])
+                if (set(query) != {"day"} or len(values) != 1 or len(values[0]) > 2
+                        or not values[0].isascii() or not values[0].isdigit()):
+                    self.send_json(400, {"error": "Select a business day from 1 to 20."})
+                    return
+                try:
+                    assignment = self.server.roster.read(int(values[0]))
+                except UnknownArchiveDay:
+                    self.send_json(400, {"error": "Select a business day from 1 to 20."})
+                except Exception as error:
+                    self.log_error("Archive roster lookup failed: %s", error)
+                    self.send_json(503, {"error": "The archived Relate roster is unavailable."})
+                else:
+                    self.send_json(200, assignment)
+                return
             if url.path == "/api/north-control":
                 role = parse_qs(url.query).get("role", ["delivery"])[0]
                 if role not in NORTH_ROLES:
-                    self.north_json(400, {"error": "Unknown North viewpoint."})
+                    self.send_json(400, {"error": "Unknown North viewpoint."})
                     return
                 if north.run_id is None:
                     try:
@@ -200,7 +238,7 @@ def create_server(views, port):
                        f"http://localhost:{self.server.server_port}"}
             origin = self.headers.get("Origin")
             if origin is not None and origin not in origins:
-                self.north_json(403, {"error": "North controls require the local viewer."})
+                self.send_json(403, {"error": "North controls require the local viewer."})
                 return
             try:
                 length = int(self.headers.get("Content-Length", ""))
@@ -213,7 +251,7 @@ def create_server(views, port):
                         or data["action"] not in ("disconnect", "restore", "approve", "reset")):
                     raise ValueError
             except (ValueError, TypeError):
-                self.north_json(400, {"error": "Invalid North control request."})
+                self.send_json(400, {"error": "Invalid North control request."})
                 return
 
             previous = north.run_id
@@ -221,7 +259,7 @@ def create_server(views, port):
                 north.apply(**data)
             except Denied as error:
                 if north.run_id == previous:
-                    self.north_json(409, {"error": str(error)})
+                    self.send_json(409, {"error": str(error)})
                     return
                 self.log_error("North run failed: %s", error)
             except Exception as error:
@@ -230,11 +268,11 @@ def create_server(views, port):
 
         def north_view(self, role):
             if north.result is None:
-                self.north_json(500, {"run_id": north.run_id, "error": "North run failed. Reset to retry."})
+                self.send_json(500, {"run_id": north.run_id, "error": "North run failed. Reset to retry."})
                 return
-            self.north_json(200, {"run_id": north.run_id, **build_north_view(north.result, role)})
+            self.send_json(200, {"run_id": north.run_id, **build_north_view(north.result, role)})
 
-        def north_json(self, code, value):
+        def send_json(self, code, value):
             self.send_payload(code, json.dumps(value, ensure_ascii=False).encode(),
                               "application/json; charset=utf-8")
 
@@ -249,7 +287,7 @@ def create_server(views, port):
             self.end_headers()
             self.wfile.write(payload)
 
-    return HTTPServer(("127.0.0.1", port), Handler)
+    return JudgeServer(("127.0.0.1", port), Handler)
 
 
 def main():

@@ -59,10 +59,12 @@ restart the server. Select **Reload experiment** if the URL stays the same.
 If the port changes, open the newly printed URL.
 
 1. In **Remember**, see the fresh Delivery session recover Maya’s partnership and Ari’s handoff. Open **Respond**.
-2. Read both passages and inspect `north-critical` in the graph. Select **Disconnect rename** to remove the `REVISED_BY` link.
+2. Inspect `north-critical` in the **Neo4j Relate graph** and read both source passages. Select **Disconnect rename** to remove `REVISED_BY`. **Inspect the Cypher** opens the traversal used by Delivery.
 3. Select **Restore rename** to recover one pending proposal. Open **Verifier** to see the unchanged scheduler and empty inbox while approval is withheld.
 4. Select **Operations · simulated** and approve the exact North repair for `notify-8`, revision `north-v2`, and 24 hours.
 5. Select **Inspect North receipt**. The inbox confirms one delivery at 24 hours. South stays at 48 hours, and both monthly jobs stay at 720 hours.
+
+Select **20 days at Aster Harbor** to explore a separate four-week simulation. Each day opens an attributed work record and reads its author’s active employee-agent assignment from the packaged Relate graph. The source details identify the original record and timestamp. The [archive verification script](docs/hackathon-review/verify_organization_archive.py) checks the excerpts against the published package.
 
 **Reset experiment** restores the pending proposal and the original schedule. Each control runs the scripted fixture against a new temporary Relate store and SQLite simulator.
 Approval reruns the fixture through approval and verification in one execution. **Verifier** displays the independent readback already produced by that run.

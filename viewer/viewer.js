@@ -20,6 +20,9 @@ const mapStatus = document.querySelector("#map-status");
 const relationships = document.querySelector("#relationship-items");
 const previous = document.querySelector("#previous");
 const next = document.querySelector("#next");
+const queryDetail = document.querySelector("#query-detail");
+const discoverAction = document.querySelector("#open-discover");
+const discoverHint = document.querySelector("#discover-hint");
 const actButtons = [...document.querySelectorAll(".act")];
 let scene = 0;
 let role = "delivery";
@@ -87,101 +90,6 @@ function inspect(id) {
   draw();
 }
 
-function render(nextView) {
-  view = nextView;
-  sceneTitle.textContent = view.title;
-  sceneSummary.textContent = view.summary;
-  nodes.replaceChildren();
-  nodeButtons.clear();
-  for (const node of view.nodes) {
-    const button = document.createElement("button");
-    button.className = "graph-node";
-    button.dataset.kind = node.kind.toLowerCase();
-    button.style.left = node.x + "%";
-    button.style.top = node.y + "%";
-    button.append(textElement("span", node.kind, "kind"), textElement("strong", node.title));
-    button.addEventListener("click", () => inspect(node.id));
-    nodeButtons.set(node.id, button);
-    nodes.append(button);
-  }
-  const titles = Object.fromEntries(view.nodes.map(node => [node.id, node.title]));
-  relationships.replaceChildren(...view.edges.map(link => textElement(
-    "li", titles[link.start] + " · " + link.label + " · " + titles[link.end],
-  )));
-  inspect(view.focus);
-}
-
-function draw() {
-  const width = map.clientWidth;
-  const height = map.clientHeight;
-  if (!width || !height) return;
-  const ratio = window.devicePixelRatio || 1;
-  const ctx = canvas.getContext("2d");
-  canvas.width = width * ratio;
-  canvas.height = height * ratio;
-  ctx.scale(ratio, ratio);
-  if (!view) return;
-
-  const points = new Map(view.nodes.map(node => {
-    const button = nodeButtons.get(node.id);
-    return [node.id, {
-      x: node.x * width / 100,
-      y: node.y * height / 100,
-      rx: button.offsetWidth / 2 + 2,
-      ry: button.offsetHeight / 2 + 2,
-    }];
-  }));
-  ctx.textAlign = "center";
-  ctx.textBaseline = "middle";
-  ctx.font = "600 11px Avenir Next, Segoe UI, sans-serif";
-  for (const [index, link] of view.edges.entries()) {
-    const a = points.get(link.start);
-    const b = points.get(link.end);
-    const length = Math.hypot(b.x - a.x, b.y - a.y);
-    const ux = (b.x - a.x) / length;
-    const uy = (b.y - a.y) / length;
-    const start = Math.min(a.rx / Math.abs(ux), a.ry / Math.abs(uy));
-    const end = Math.min(b.rx / Math.abs(ux), b.ry / Math.abs(uy));
-    if (start + end >= length) continue;
-    const sx = a.x + ux * start;
-    const sy = a.y + uy * start;
-    const tx = b.x - ux * end;
-    const ty = b.y - uy * end;
-    const mx = (sx + tx) / 2;
-    const my = (sy + ty) / 2;
-    const bend = index % 2 === 0 ? 7 : -7;
-    const cx = mx - uy * bend;
-    const cy = my + ux * bend;
-    const active = link.start === selected || link.end === selected;
-    ctx.strokeStyle = active ? "#58479c" : "#6c859b";
-    ctx.fillStyle = ctx.strokeStyle;
-    ctx.lineWidth = active ? 1.8 : 1.15;
-    ctx.setLineDash(link.copy ? [5, 4] : []);
-    ctx.beginPath();
-    ctx.moveTo(sx, sy);
-    ctx.quadraticCurveTo(cx, cy, tx, ty);
-    ctx.stroke();
-    ctx.setLineDash([]);
-    const arrow = Math.atan2(ty - cy, tx - cx);
-    ctx.beginPath();
-    ctx.moveTo(tx, ty);
-    ctx.lineTo(tx - 7 * Math.cos(arrow - 0.47), ty - 7 * Math.sin(arrow - 0.47));
-    ctx.lineTo(tx - 7 * Math.cos(arrow + 0.47), ty - 7 * Math.sin(arrow + 0.47));
-    ctx.fill();
-    if (width >= 475 && length - start - end > 37) {
-      const along = link.copy ? 0.27 : 0.5;
-      const rest = 1 - along;
-      const lx = rest * rest * sx + 2 * rest * along * cx + along * along * tx;
-      const ly = rest * rest * sy + 2 * rest * along * cy + along * along * ty;
-      const labelWidth = ctx.measureText(link.label).width + 7;
-      ctx.fillStyle = "#edf4f8";
-      ctx.fillRect(lx - labelWidth / 2, ly - 8, labelWidth, 16);
-      ctx.fillStyle = active ? "#4b3987" : "#3b566e";
-      ctx.fillText(link.label, lx, ly);
-    }
-  }
-}
-
 function canDiscover() {
   return !mutating && runId !== null && runId === inspectedRunId;
 }
@@ -193,6 +101,9 @@ function updateNavigation() {
     if (id === scenes[scene].id) button.setAttribute("aria-current", "step");
     else button.removeAttribute("aria-current");
   }
+  discoverAction.hidden = scene !== 1 || !canDiscover();
+  discoverHint.hidden = scene !== 1 || canDiscover();
+  previous.hidden = scene === 0;
   previous.disabled = scene === 0 || mutating;
   next.hidden = scene !== 0;
   next.disabled = loading;
@@ -208,102 +119,6 @@ function updateRoles() {
   }));
 }
 
-function renderNorth() {
-  panel.hidden = scene !== 1;
-  pinned.replaceChildren();
-  pinned.hidden = true;
-  verification.replaceChildren();
-  verification.hidden = true;
-  outcomeItems.replaceChildren();
-  for (const button of [renameButton, approveButton, northNext, resetButton, reloadButton]) {
-    button.hidden = true;
-  }
-  if (panel.hidden) return;
-
-  experimentState.textContent = "";
-  experimentNote.textContent = "";
-  if (loading) {
-    experimentState.textContent = "Running or reading the scripted fixture…";
-    return;
-  }
-  if (runError) {
-    experimentState.textContent = "The experiment result is unavailable.";
-    resetButton.hidden = runId === null;
-    reloadButton.hidden = runId !== null;
-    return;
-  }
-  if (!experiment) return;
-
-  resetButton.hidden = false;
-  const approved = experiment.status === "verified";
-  const pending = experiment.status === "approval_pending";
-  const state = approved ? (role === "verifier" ? "Handoff verified" : "Approved · receipt ready") :
-    (pending ? "Approval pending" : "Target unresolved");
-  experimentState.textContent = state + (experiment.handoff === "open" ? " · Handoff open" : "");
-  outcomeItems.append(factList(Object.entries(experiment.counts)));
-
-  if (role === "delivery") {
-    const sourceTitles = {"handoff-note": "Handoff note", "scheduler-change": "Scheduler rename"};
-    const cards = experiment.sources.map(source => {
-      const card = document.createElement("article");
-      card.append(
-        textElement("h3", sourceTitles[source.source]),
-        textElement("p", source.author + " · Day " + source.recorded_day + " · " + source.span, "kind"),
-        textElement("p", source.passage, "passage"),
-      );
-      return card;
-    });
-    pinned.replaceChildren(...cards);
-    pinned.hidden = false;
-    renameButton.textContent = experiment.rename_connected ? "Disconnect rename" : "Restore rename";
-    renameButton.hidden = false;
-    const link = experiment.rename_connected ? "REVISED_BY is connected." : "REVISED_BY is disconnected.";
-    experimentNote.textContent = link + (pending ? " Only Operations can approve the repair." :
-      " Each link change runs a fresh fixture with both passages intact.");
-  }
-
-  if (role === "operations" && pending) {
-    const proposal = experiment.proposal;
-    approveButton.textContent = "Approve " + proposal.site[0].toUpperCase() + proposal.site.slice(1) +
-      " · " + proposal.job + " · " + proposal.revision + " · " + proposal.hours + "h";
-    approveButton.hidden = false;
-    experimentNote.textContent = experiment.approver + " is simulated. Approval reruns the fixture in a fresh store and checks the inbox.";
-  }
-
-  if (role === "verifier") {
-    const proof = experiment.verification;
-    renderVerification(proof);
-    experimentNote.textContent = proof.receipt ? "Verifier reads the receipt produced by the approved run." :
-      "Leave approval withheld to keep this schedule, or return to the decision.";
-  }
-
-  northNext.hidden = role === "verifier" && approved;
-  if (role === "verifier") northNext.textContent = "Back to decision";
-  else if (approved) northNext.textContent = "Inspect North receipt";
-  else if (pending && role === "delivery") northNext.textContent = "Review as Operations";
-  else northNext.textContent = "Inspect unchanged state";
-}
-
-function renderVerification({receipt, jobs}) {
-  const heading = textElement("h2", receipt ? "North inbox receipt" : "Independent scheduler and inbox readback");
-  heading.id = "verification-title";
-  heading.tabIndex = -1;
-  const summary = textElement("p", receipt ?
-    receipt.recipient + " received " + receipt.job + " after " + receipt.elapsed + " hours." :
-    "No delivery receipt. All four scheduler jobs keep their original windows.");
-  const orderedJobs = [...jobs.filter(job => job.kind === "critical"),
-    ...jobs.filter(job => job.kind !== "critical")];
-  const scheduler = orderedJobs.map(job => {
-    const changed = job.previous_hours !== undefined && job.hours !== job.previous_hours;
-    const value = changed ? job.previous_hours + " → " + job.hours + " hours" : job.hours + " hours";
-    const site = job.site[0].toUpperCase() + job.site.slice(1);
-    const label = job.kind === "critical" ? site + " · " + job.id : job.id;
-    return [label, value + (receipt && !changed ? " · unchanged" : "")];
-  });
-  verification.append(heading, summary, factList(scheduler));
-  verification.hidden = false;
-}
-
 async function loadView(action = null, focus = "") {
   const request = ++requestId;
   const previousRun = runId;
@@ -316,6 +131,9 @@ async function loadView(action = null, focus = "") {
     inspectedRunId = null;
   }
   experiment = null;
+  queryDetail.hidden = true;
+  queryDetail.open = false;
+  document.querySelector("#dependency-query").textContent = "";
   updateNavigation();
   renderNorth();
   view = null;
@@ -364,6 +182,10 @@ async function loadView(action = null, focus = "") {
       runId = data.run_id;
       experiment = data;
       render(data.view);
+      if (role === "delivery") {
+        document.querySelector("#dependency-query").textContent = data.dependency_query;
+        queryDetail.hidden = !data.dependency_query;
+      }
       if (role === "verifier" && data.status === "verified") inspectedRunId = runId;
       status.textContent = "Scripted experiment";
     } else {
@@ -412,6 +234,7 @@ function selectHash() {
 for (const button of actButtons) {
   button.addEventListener("click", () => selectView(scenes.findIndex(item => item.id === button.dataset.scene)));
 }
+discoverAction.addEventListener("click", () => selectView(2));
 previous.addEventListener("click", () => selectView(scene - 1));
 next.addEventListener("click", () => selectView(1));
 renameButton.addEventListener("click", () => loadView(
@@ -428,6 +251,11 @@ northNext.addEventListener("click", () => {
   if (role === "verifier") selectView(1, "delivery");
   else if (role === "delivery" && experiment.status === "approval_pending") selectView(1, "operations");
   else selectView(1, "verifier");
+});
+// Jumping to the main landmark must preserve the active scene.
+document.querySelector(".skip").addEventListener("click", event => {
+  event.preventDefault();
+  document.querySelector("#main").focus();
 });
 window.addEventListener("hashchange", selectHash);
 new ResizeObserver(draw).observe(map);

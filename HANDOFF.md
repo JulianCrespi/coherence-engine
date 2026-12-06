@@ -12,11 +12,13 @@ with two customer sites, North and South. In the judge viewer, change the North
 rename link, withhold or grant simulated Operations approval, and inspect the
 independent scheduler and inbox readback. The recorded replay remains available.
 The optional North Ask Both view runs a live, read-only comparison at Maya's cutoff.
-The candidate passed 33 tests, the three-case check, and strict replay of
+The redesign passed 34 tests, the three-case check, and strict replay of
 all 12 recorded calls. Desktop Chrome and a 390px viewport check passed.
 An attended browser walkthrough also reached the Verifier receipt and
 Product’s recorded Discover view. [Demo setup](README.md) ·
 [Build evidence](docs/BUILD.md#north-judge-controls-mvp)
+
+The redesigned Respond view pairs the editable Relate trace with the decision outcome. Judges can open the Cypher used by Delivery. Its companion calendar displays one attributed work record per day and queries the archived employee-agent assignment for that date.
 
 The paired evaluator follows a separate 20-business-day scenario at the
 same fictional company. It reports the first point where the evidence
