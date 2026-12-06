@@ -57,10 +57,9 @@ Keep the terminal running while you use the viewer. If it displays **Failed to f
 restart the server. Select **Reload experiment** if the URL stays the same.
 If the port changes, open the newly printed URL.
 
-Start with **Follow Jules’ case**. The five chapters open original app records, dated agent assignments, and typed links from the archived Relate graph.
-Each timeline day opens a milestone or a daily work record. The last chapter identifies the Support owner and the publication task still open.
+Start with **Follow Jules’ case**. In five chapters, see who takes the next action and the Relate connection that gives them context. The last chapter identifies temporary Support coverage and the publication task still open.
 
-Each record adds its verified links to the decision graph and names who can act. Earlier records stay visible as you advance, and their shared topics show how the supporting evidence connects. The first-person reading notes are interpretations of the archive.
+Open **See the evidence** to read the original app records and see their connections accumulate. Each record updates the next action. The first-person reading notes interpret the archive. **Explore the 20 workdays** opens the calendar inside the chapter.
 
 ### Open the full graph in Neo4j Browser
 
@@ -70,11 +69,11 @@ Install the [Relate CLI](https://relatedb.ai/docs/get-started/install/) and use 
 .venv/bin/python -B judge_replay.py --serve --relate-cli relate --browser-jar /path/to/neo4j-browser.jar
 ```
 
-Choose **Relate Browser** in the walkthrough, select a starter query, and open the official Browser. Select **Run** to draw the result. If prompted, choose **No authentication** with the prefilled Bolt address. The loopback Bolt listener serves the full synthetic archive in read-only mode. The Browser can also run other Cypher queries against that archive. It shuts down with the walkthrough server.
+Choose **Explore → Neo4j Browser** in the walkthrough, select a starter query, and open the official Browser. Select **Run** to draw the result. If prompted, choose **No authentication** with the prefilled Bolt address. The loopback Bolt listener serves the full synthetic archive in read-only mode. The Browser can also run other Cypher queries against that archive. It shuts down with the walkthrough server.
 
 ### Run the North notice test
 
-Choose **North notice test**.
+Choose **Explore → North notice test** or **Test a live handoff at North** at the end of the case.
 
 1. In **Remember**, see the fresh Delivery session recover Maya’s partnership and Ari’s handoff. Open **Respond**.
 2. Inspect `north-critical` in the **Neo4j Relate graph** and read both source passages. Select **Disconnect rename** to remove `REVISED_BY`. **Inspect the Cypher** opens the traversal used by Delivery.
@@ -82,7 +81,7 @@ Choose **North notice test**.
 4. Select **Operations · simulated** and approve the exact North repair for `notify-8`, revision `north-v2`, and 24 hours.
 5. Select **Inspect North receipt**. The inbox confirms one delivery at 24 hours. South stays at 48 hours, and both monthly jobs stay at 720 hours.
 
-Select **Workday archive** to browse the four-week simulation independently. Each day opens an attributed work record and reads its author’s active employee-agent assignment from the packaged Relate graph. The source details identify the original record and timestamp. The [archive verification script](docs/hackathon-review/verify_organization_archive.py) checks the excerpts against the published package.
+Choose **Explore → Workday archive** to browse the four-week simulation independently. Each day opens an attributed work record and reads its author’s active employee-agent assignment from the packaged Relate graph. The source details identify the original record and timestamp. The [archive verification script](docs/hackathon-review/verify_organization_archive.py) checks the excerpts against the published package.
 
 **Reset experiment** restores the pending proposal and the original schedule. Each control runs the scripted fixture against a new temporary Relate store and SQLite simulator.
 Approval reruns the fixture through approval and verification in one execution. **Verifier** displays the independent readback already produced by that run.

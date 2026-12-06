@@ -241,12 +241,22 @@ const surfaces = {
   relate: document.querySelector("#relate-browser"),
 };
 
+const explore = document.querySelector(".suite-explore");
+explore.addEventListener("click", event => {
+  if (event.target.closest("a")) explore.open = false;
+});
+explore.addEventListener("keydown", event => {
+  if (event.key !== "Escape" || !explore.open) return;
+  explore.open = false;
+  explore.querySelector("summary").focus();
+});
+
 function selectHash(event) {
   const path = window.location.hash.slice(1);
   const index = scenes.findIndex(item => item.id === path);
   const chapter = /^story\/([1-5])$/.exec(path);
   const archive = /^daybook(?:\/([1-9]|1[0-9]|20)(?:\/from\/([1-5]))?)?$/.exec(path);
-  const surface = index >= 0 ? "north" : chapter ? "reader" : archive ? "daybook" :
+  const surface = index >= 0 ? "north" : chapter || archive?.[2] ? "reader" : archive ? "daybook" :
     path === "relate" ? "relate" : "arrival";
   const navItem = surface === "arrival" || surface === "reader" ? "story" : surface;
   for (const [name, section] of Object.entries(surfaces)) section.hidden = name !== surface;
@@ -255,6 +265,7 @@ function selectHash(event) {
     else link.removeAttribute("aria-current");
   }
   if (surface !== "daybook") window.workdayArchive.leave();
+  explore.open = false;
   if (surface !== "reader") window.caseStory.leave();
   if (surface === "north") {
     if (mutating) document.title = scenes[index].label + " · North notice test | Coherence Engine";
@@ -262,12 +273,15 @@ function selectHash(event) {
   } else {
     if (!mutating) ++requestId;
     if (surface === "reader") {
-      document.title = "Chapter " + chapter[1] + " · The Flint Pier escalation | Coherence Engine";
-      window.caseStory.show(Number(chapter[1]));
+      const chapterNumber = Number(archive?.[2] || chapter[1]);
+      const workday = archive?.[2] ? Number(archive[1]) : null;
+      if (workday) history.replaceState(null, "", "#story/" + chapterNumber);
+      document.title = "Chapter " + chapterNumber + " · Flint Pier | Coherence Engine";
+      window.caseStory.show(chapterNumber, workday);
     } else if (surface === "daybook") {
       const back = document.querySelector("#daybook-return");
-      back.href = archive[2] ? "#story/" + archive[2] : "#story";
-      back.textContent = archive[2] ? "← Return to chapter " + archive[2] : "← The Flint Pier escalation";
+      back.href = "#story";
+      back.textContent = "← Back to the case overview";
       document.title = "Workday archive | Coherence Engine";
       window.workdayArchive.show(archive[1] ? Number(archive[1]) : undefined);
     } else if (surface === "relate") {

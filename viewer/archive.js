@@ -25,7 +25,11 @@
   ];
 
   const archive = document.getElementById("organization-archive");
-  const days = archive.querySelector(".org-days");
+  const workdays = archive.querySelector(".org-workdays");
+  const placeholder = document.createComment("Workday archive mount");
+  workdays.before(placeholder);
+  const days = workdays.querySelector(".org-days");
+  let embedded = false;
   const source = archive.querySelector(".org-source");
   const calendarFormat = new Intl.DateTimeFormat("en", {
     weekday: "long", month: "long", day: "numeric", timeZone: "UTC",
@@ -92,15 +96,14 @@
 
   function showDay(index) {
     selectedDay = index;
-    const from = window.location.hash.match(/\/from\/([1-5])$/);
-    history.replaceState(null, "", "#daybook/" + (index + 1) + (from ? from[0] : ""));
+    if (!embedded) history.replaceState(null, "", "#daybook/" + (index + 1));
     const record = records[index];
     const dateLabel = calendarFormat.format(calendarDate(record));
-    archive.querySelector(".org-day-date").textContent = "Day " + (index + 1) + " of 20 · " + dateLabel;
-    archive.querySelector(".org-day-title").textContent = record.title;
-    archive.querySelector(".org-byline").textContent =
+    workdays.querySelector(".org-day-date").textContent = "Day " + (index + 1) + " of 20 · " + dateLabel;
+    workdays.querySelector(".org-day-title").textContent = record.title;
+    workdays.querySelector(".org-byline").textContent =
       record.author + " (" + (departments[record.department] || record.department) + ") · " + record.record;
-    archive.querySelector(".org-quote").textContent = "“" + record.quote + "”";
+    workdays.querySelector(".org-quote").textContent = "“" + record.quote + "”";
     source.open = false;
     source.querySelector("code").textContent = "corpus/" + record.path + " · " + record.stamp;
     loadAssignment(index);
@@ -132,39 +135,24 @@
     days.children[nextIndex].focus();
   });
 
-  function between(chapter) {
-    const next = chapter.chapters.find(item => item.chapter === chapter.chapter + 1);
-    if (!next || next.day <= chapter.day + 1) return null;
-    const details = document.createElement("details");
-    details.className = "between-days";
-    const summary = document.createElement("summary");
-    const title = document.createElement("strong");
-    title.textContent = "Meanwhile at Aster Harbor";
-    const range = document.createElement("span");
-    range.textContent = "Days " + (chapter.day + 1) + "–" + (next.day - 1);
-    summary.append(title, range);
-    const list = document.createElement("ul");
-    for (let day = chapter.day + 1; day < next.day; day++) {
-      const record = records[day - 1];
-      const row = document.createElement("li");
-      const link = document.createElement("a");
-      link.href = "#daybook/" + day + "/from/" + chapter.chapter;
-      const byline = document.createElement("span");
-      byline.textContent = "Day " + day + " · " + record.author + " · " + record.record;
-      const headline = document.createElement("strong");
-      headline.textContent = record.title;
-      link.append(byline, headline);
-      row.append(link);
-      list.append(row);
-    }
-    details.append(summary, list);
-    return details;
+  function leave() {
+    lookup?.abort();
+    if (embedded) placeholder.after(workdays);
+    embedded = false;
   }
 
   window.workdayArchive = {
-    between,
-    show(day) { showDay(day === undefined ? selectedDay : day - 1); },
-    leave() { lookup?.abort(); },
+    show(day) {
+      leave();
+      showDay(day === undefined ? selectedDay : day - 1);
+    },
+    embed(host, day) {
+      embedded = true;
+      host.append(workdays);
+      showDay(day - 1);
+    },
+    selected: () => selectedDay + 1,
+    leave,
   };
   retry.addEventListener("click", () => showDay(selectedDay));
 })();

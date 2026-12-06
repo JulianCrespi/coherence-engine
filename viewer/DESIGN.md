@@ -50,11 +50,11 @@ components:
 
 ## Overview
 
-Introduce Aster Harbor through the Flint Pier freshness incident. Follow Jules from his first warning to the handoff and its next-day consequences. The judge can remove a graph relationship and rerun the decision. Keep the graph, its consequence, and the next action in the same reading area.
+Introduce Aster Harbor and its customer through the Flint Pier freshness incident. Follow Jules from his first warning to the handoff and temporary Support coverage. Each chapter leads with the decision, identifies the next person to act, and shows the archived Relate connection behind that action. End with a separate North test where the judge can remove a relationship and rerun the decision.
 
 ## Colors
 
-Use navy for the graph surface, white for records and teal for actions. Reserve amber for a proposal awaiting approval. Label each state in words.
+Use warm paper for the case, teal for actions and a dark caption band for illustrations. Give the sensor maker and customer distinct marks. In the North test, use navy for the graph and amber for a proposal awaiting approval. Label each state in words.
 
 ## Typography
 
@@ -62,11 +62,11 @@ Bricolage Grotesque gives the case title and wordmark their shape. Use the local
 
 ## Layout
 
-The global header links the case, workday archive, North notice test and optional official Neo4j Browser. Place the relationship trace beside the decision and put the selected-node evidence next to the graph. Move the controls into the reading order on small screens. Every day on the chapter timeline opens a milestone or an original daily work record. A return link restores the chapter.
+Keep the case story in the main navigation. Group the standalone archive, North test, and official Neo4j Browser under Explore. Use one five-step timeline for the case. Open the 20-workday calendar inside the chapter and keep its selected day when the judge closes it. Put source records, the accumulated graph, and agent assignments behind disclosures. On small screens, place the illustration after the headline and before the next action.
 
 ## Elevation & Depth
 
-The dark graph field separates relationships from prose. Fine borders group records and source passages. The depot and close-ups of its sensor and receiver introduce the incident. Readers choose each opening shot. Chapter illustrations identify people at work beside the source records. The clock exercise sets its timestamps, offset and cutoff in HTML. App icons identify native records and a separate icon marks each assigned agent.
+Use one large illustration per scene, with a concise caption for the person and team. Use light borders to group the current connection and deeper evidence. The optional simulation orientation includes the depot, the outage, and a two-clock exercise. App icons identify records. A separate icon marks each assigned agent.
 
 ## Shapes
 
@@ -74,7 +74,7 @@ Use a circle or icon for a graph entity and a directed connector for a relations
 
 ## Components
 
-The viewpoint switch changes the authorized graph. The decision panel uses the active run’s result. Verifier reads the independent scheduler and inbox. The Flint Pier chapters pair source passages with day-bounded native links. The decision graph stays beside the record on wide screens. On phones, a sticky preview shows the current connection and opens the accumulated graph. New links trace from their source in about 320 milliseconds. Reduced-motion mode and keyboard activation show the change immediately. Highlight the open record and keep earlier connections available for inspection. Moving back restores the earlier day’s cutoff. The ending distinguishes agreed ownership, temporary coverage and open publication.
+The North test uses the active run’s result. Verifier reads the independent scheduler and inbox. In the Flint Pier case, opening a source updates the next action and the current Relate connection. The evidence panel keeps the decision graph beside the record on wide screens. On phones, a sticky preview shows the current connection and opens the accumulated graph. New links trace from their source in about 320 milliseconds. Reduced-motion mode and keyboard activation show the change immediately. Moving back restores the earlier day’s cutoff. The ending identifies the agreed ownership, temporary coverage, and the publication task still open.
 
 ## Do's and Don'ts
 

@@ -29,25 +29,39 @@
       <a class="brand" href="#story" aria-label="Coherence Engine home"><img src="/mark.svg" alt="" width="34" height="34"><strong>Coherence Engine</strong></a>
       <nav class="global-nav" aria-label="Walkthrough">
         <a href="#story" data-surface="story">Case story</a>
-        <a href="#daybook" data-surface="daybook">Workday archive</a>
-        <a href="#remember" data-surface="north">North notice test</a>
-        <a href="#relate" data-surface="relate">Relate Browser</a>
+        <details class="suite-explore">
+          <summary>Explore <svg aria-hidden="true"><use href="/story-icons.svg#chevron"/></svg></summary>
+          <div>
+            <a href="#daybook" data-surface="daybook">Workday archive</a>
+            <a href="#remember" data-surface="north">North notice test</a>
+            <a href="#relate" data-surface="relate">Neo4j Browser</a>
+          </div>
+        </details>
       </nav>
       <span class="relate-credit"><svg aria-hidden="true"><use href="/story-icons.svg#graph"/></svg>Neo4j Relate</span>
     </div>
   </header>
   <main id="main" tabindex="-1">
     <section id="company-arrival" aria-labelledby="arrival-title" hidden>
-      <div class="arrival-split">
-        <div class="arrival-copy arrival-lead">
-          <h1 id="arrival-title" tabindex="-1">When an old reading looks current.</h1>
-          <p>Aster Harbor Instruments builds temperature sensors for cold-storage depots. At Flint Pier Logistics, one of its customers, a network outage made an old temperature look current.</p>
-        </div>
-        <div class="arrival-copy arrival-follow">
-          <p>Follow Jules, a reliability engineer, through 20 simulated workdays. Use Neo4j Relate to trace who takes the case when Support raises the alarm.</p>
+      <div class="story-cover">
+        <div class="story-cover-copy">
+          <div class="story-companies" aria-label="The companies in this simulation">
+            <div class="story-brand"><span class="story-company-mark" data-company="aster"><svg aria-hidden="true"><use href="/story-icons.svg#aster"/></svg></span><span><strong>Aster Harbor</strong><small>Sensor maker</small></span></div>
+            <div class="story-brand"><span class="story-company-mark" data-company="flint"><svg aria-hidden="true"><use href="/story-icons.svg#flint"/></svg></span><span><strong>Flint Pier Logistics</strong><small>Customer</small></span></div>
+          </div>
+          <h1 id="arrival-title" tabindex="-1">Who takes the next call?</h1>
+          <p>An outage at Flint Pier makes an old cold-storage reading look current. Aster Harbor’s Support team needs to know what happened and who will handle the next report.</p>
+          <p>Follow Jules through a 20-workday simulation. See how Neo4j Relate connects the incident to the evidence and the people who can act.</p>
           <a class="begin-case" href="#story/1">Follow Jules’ case <svg aria-hidden="true"><use href="/story-icons.svg#arrow-right"/></svg></a>
-          <span class="case-dates"><svg aria-hidden="true"><use href="/story-icons.svg#calendar"/></svg>November 2–27, 2026</span>
         </div>
+        <figure class="story-scene-photo story-cover-photo">
+          <img src="/scenes/jules.webp" width="1200" height="800" alt="Illustration of Jules studying sensor readings at a workstation.">
+          <figcaption><div class="story-photo-credit"><strong>Jules</strong><span>Reliability engineer · Aster Harbor</span></div><span class="story-photo-tag">Illustration</span></figcaption>
+        </figure>
+      </div>
+      <details class="story-disclosure story-orientation">
+        <summary><svg aria-hidden="true"><use href="/story-icons.svg#people"/></svg><strong>Inside the simulation</strong><span>People, apps and the sensor</span><svg aria-hidden="true"><use href="/story-icons.svg#chevron"/></svg></summary>
+        <div class="story-disclosure-body">
         <figure class="company-plate" aria-label="Illustrated scenes from Aster Harbor">
           <div class="scene-frame">
             <img class="scene-photo" id="arrival-photo" src="/scenes/reading-delay.webp" width="1200" height="800" alt="A fingertip follows the cable between a temperature logger and a rugged receiving tablet.">
@@ -76,7 +90,6 @@
           </div>
           <p class="photo-disclosure">Illustrations of the fictional company and its staff.</p>
         </figure>
-      </div>
       <section class="orientation" aria-labelledby="orientation-title">
         <div class="orientation-head"><h2 id="orientation-title">Inside Aster Harbor</h2>
           <div class="orientation-tabs" role="tablist" aria-label="Company orientation">
@@ -115,16 +128,10 @@
           <article id="app-record" class="sample-record" aria-live="polite"></article>
         </div>
       </section>
-      <aside class="project-note" aria-labelledby="project-title">
-        <svg aria-hidden="true"><use href="/story-icons.svg#graph"/></svg>
-        <div><h2 id="project-title">How Coherence Engine uses Relate</h2>
-          <p>Neo4j Relate is the graph database that links a person, a source passage and the decision it supports. This case reads those links from a reconstruction of the simulated work.</p>
-          <p>In the North notice test, a missing link or a withheld approval changes what the system can do. You can check the result in the customer’s inbox.</p></div>
-        <a href="#respond">Try the North notice test <span aria-hidden="true">→</span></a>
-      </aside>
+        </div>
+      </details>
     </section>
     <div id="case-reader" hidden>
-      <nav class="case-breadcrumb" aria-label="Case introduction"><a href="#story"><span aria-hidden="true">←</span> The Flint Pier escalation</a></nav>
       <section id="case-story" class="case-story" aria-label="The Flint Pier escalation">
         <p class="case-status" role="status">Opening the archive…</p>
         <div class="case-content" hidden></div>

@@ -5,6 +5,8 @@ repository is the working home for the prototype and Aster Harbor research.
 
 ## 2026-12-06
 
+- Put the people, next action, and one Relate connection at the center of each Flint Pier chapter. Moved the full graph and workday calendar into disclosures that keep the chapter open.
+
 - Kept the decision graph beside the selected record. Opening a record reveals its new links and advances the graph within its own panel. Phones keep the current link visible in a compact preview.
 
 - Made the Flint Pier decision graph build up as judges open records. The graph keeps prior evidence visible and connects records through verified shared topics.
