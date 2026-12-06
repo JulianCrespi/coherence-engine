@@ -3,7 +3,7 @@
 const scenes = [
   { id: "remember", label: "Remember", roles: [["delivery", "Delivery"]] },
   { id: "respond", label: "Respond", roles: [
-    ["delivery", "Delivery"], ["legal", "Legal"], ["verifier", "Verifier"],
+    ["delivery", "Delivery"], ["operations", "Operations · simulated"], ["verifier", "Verifier"],
   ] },
   { id: "discover", label: "Discover", roles: [["product", "Product"]] },
 ];
@@ -26,6 +26,23 @@ let role = "delivery";
 let selected = "";
 let view;
 let requestId = 0;
+let runId = null;
+let inspectedRunId = null;
+let experiment = null;
+let loading = true;
+let mutating = false;
+let runError = false;
+const panel = document.querySelector("#north-experiment");
+const outcomeItems = document.querySelector("#outcomes");
+const experimentState = document.querySelector("#experiment-state");
+const experimentNote = document.querySelector("#experiment-note");
+const pinned = document.querySelector("#pinned-sources");
+const verification = document.querySelector("#north-verification");
+const renameButton = document.querySelector("#rename-control");
+const approveButton = document.querySelector("#approve");
+const northNext = document.querySelector("#north-next");
+const resetButton = document.querySelector("#reset");
+const reloadButton = document.querySelector("#reload");
 const nodeButtons = new Map();
 
 function textElement(tag, value, className = "") {
@@ -165,13 +182,24 @@ function draw() {
   }
 }
 
-function updateControls() {
+function canDiscover() {
+  return !mutating && runId !== null && runId === inspectedRunId;
+}
+
+function updateNavigation() {
   for (const button of actButtons) {
-    if (button.dataset.scene === scenes[scene].id) button.setAttribute("aria-current", "step");
+    const id = button.dataset.scene;
+    button.disabled = mutating || (id === "discover" && !canDiscover());
+    if (id === scenes[scene].id) button.setAttribute("aria-current", "step");
     else button.removeAttribute("aria-current");
   }
-  previous.disabled = scene === 0;
-  next.textContent = scene === scenes.length - 1 ? "Restart walkthrough" : "Next · " + scenes[scene + 1].label;
+  previous.disabled = scene === 0 || mutating;
+  next.hidden = scene !== 0;
+  next.disabled = loading;
+  for (const button of roleList.querySelectorAll("button")) button.disabled = mutating;
+}
+
+function updateRoles() {
   roleList.replaceChildren(...scenes[scene].roles.map(([id, label]) => {
     const button = textElement("button", label, "role");
     button.setAttribute("aria-pressed", String(id === role));
@@ -180,13 +208,116 @@ function updateControls() {
   }));
 }
 
-async function selectView(index, selectedRole, keepRoleFocus = false) {
-  scene = index;
-  role = selectedRole || scenes[scene].roles[0][0];
+function renderNorth() {
+  panel.hidden = scene !== 1;
+  pinned.replaceChildren();
+  pinned.hidden = true;
+  verification.replaceChildren();
+  verification.hidden = true;
+  outcomeItems.replaceChildren();
+  for (const button of [renameButton, approveButton, northNext, resetButton, reloadButton]) {
+    button.hidden = true;
+  }
+  if (panel.hidden) return;
+
+  experimentState.textContent = "";
+  experimentNote.textContent = "";
+  if (loading) {
+    experimentState.textContent = "Running or reading the scripted fixture…";
+    return;
+  }
+  if (runError) {
+    experimentState.textContent = "The experiment result is unavailable.";
+    resetButton.hidden = runId === null;
+    reloadButton.hidden = runId !== null;
+    return;
+  }
+  if (!experiment) return;
+
+  resetButton.hidden = false;
+  const approved = experiment.status === "verified";
+  const pending = experiment.status === "approval_pending";
+  const state = approved ? (role === "verifier" ? "Handoff verified" : "Approved · receipt ready") :
+    (pending ? "Approval pending" : "Target unresolved");
+  experimentState.textContent = state + (experiment.handoff === "open" ? " · Handoff open" : "");
+  outcomeItems.append(factList(Object.entries(experiment.counts)));
+
+  if (role === "delivery") {
+    const sourceTitles = {"handoff-note": "Handoff note", "scheduler-change": "Scheduler rename"};
+    const cards = experiment.sources.map(source => {
+      const card = document.createElement("article");
+      card.append(
+        textElement("h3", sourceTitles[source.source]),
+        textElement("p", source.author + " · Day " + source.recorded_day + " · " + source.span, "kind"),
+        textElement("p", source.passage, "passage"),
+      );
+      return card;
+    });
+    pinned.replaceChildren(...cards);
+    pinned.hidden = false;
+    renameButton.textContent = experiment.rename_connected ? "Disconnect rename" : "Restore rename";
+    renameButton.hidden = false;
+    const link = experiment.rename_connected ? "REVISED_BY is connected." : "REVISED_BY is disconnected.";
+    experimentNote.textContent = link + (pending ? " Only Operations can approve the repair." :
+      " Each link change runs a fresh fixture with both passages intact.");
+  }
+
+  if (role === "operations" && pending) {
+    const proposal = experiment.proposal;
+    approveButton.textContent = "Approve " + proposal.site[0].toUpperCase() + proposal.site.slice(1) +
+      " · " + proposal.job + " · " + proposal.revision + " · " + proposal.hours + "h";
+    approveButton.hidden = false;
+    experimentNote.textContent = experiment.approver + " is simulated. Approval reruns the fixture in a fresh store and checks the inbox.";
+  }
+
+  if (role === "verifier") {
+    const proof = experiment.verification;
+    renderVerification(proof);
+    experimentNote.textContent = proof.receipt ? "Verifier reads the receipt produced by the approved run." :
+      "Leave approval withheld to keep this schedule, or return to the decision.";
+  }
+
+  northNext.hidden = role === "verifier" && approved;
+  if (role === "verifier") northNext.textContent = "Back to decision";
+  else if (approved) northNext.textContent = "Inspect North receipt";
+  else if (pending && role === "delivery") northNext.textContent = "Review as Operations";
+  else northNext.textContent = "Inspect unchanged state";
+}
+
+function renderVerification({receipt, jobs}) {
+  const heading = textElement("h2", receipt ? "North inbox receipt" : "Independent scheduler and inbox readback");
+  heading.id = "verification-title";
+  heading.tabIndex = -1;
+  const summary = textElement("p", receipt ?
+    receipt.recipient + " received " + receipt.job + " after " + receipt.elapsed + " hours." :
+    "No delivery receipt. All four scheduler jobs keep their original windows.");
+  const orderedJobs = [...jobs.filter(job => job.kind === "critical"),
+    ...jobs.filter(job => job.kind !== "critical")];
+  const scheduler = orderedJobs.map(job => {
+    const changed = job.previous_hours !== undefined && job.hours !== job.previous_hours;
+    const value = changed ? job.previous_hours + " → " + job.hours + " hours" : job.hours + " hours";
+    const site = job.site[0].toUpperCase() + job.site.slice(1);
+    const label = job.kind === "critical" ? site + " · " + job.id : job.id;
+    return [label, value + (receipt && !changed ? " · unchanged" : "")];
+  });
+  verification.append(heading, summary, factList(scheduler));
+  verification.hidden = false;
+}
+
+async function loadView(action = null, focus = "") {
   const request = ++requestId;
-  updateControls();
-  if (keepRoleFocus) roleList.querySelector('[aria-pressed="true"]').focus();
-  // Clear the previous viewpoint while loading the requested role.
+  const previousRun = runId;
+  const isNorth = scene === 1;
+  loading = true;
+  mutating = action !== null;
+  runError = false;
+  if (mutating) {
+    runId = null;
+    inspectedRunId = null;
+  }
+  experiment = null;
+  updateNavigation();
+  renderNorth();
   view = null;
   selected = "";
   nodes.replaceChildren();
@@ -195,36 +326,109 @@ async function selectView(index, selectedRole, keepRoleFocus = false) {
   sceneTitle.textContent = scenes[scene].label;
   sceneSummary.textContent = "";
   evidence.replaceChildren(textElement("p", "Select a graph node.", "placeholder"));
-  mapStatus.textContent = "Loading graph";
+  mapStatus.textContent = mutating ? "Running experiment" : "Loading graph";
   mapStatus.hidden = false;
   map.setAttribute("aria-busy", "true");
+  status.removeAttribute("data-error");
+  status.textContent = isNorth ? "Loading scripted experiment" : "Loading recorded replay";
   draw();
+
   try {
-    const url = new URL("/api/view", window.location.origin);
-    url.searchParams.set("scene", scenes[scene].id);
-    url.searchParams.set("role", role);
-    const response = await fetch(url);
-    if (!response.ok) throw new Error("View unavailable");
-    const result = await response.json();
+    const url = new URL(isNorth ? "/api/north-control" : "/api/view", window.location.origin);
+    let options;
+    if (action) {
+      options = {method: "POST", headers: {"Content-Type": "application/json"},
+        body: JSON.stringify({action, role, run_id: previousRun})};
+    } else {
+      url.searchParams.set("role", role);
+      if (!isNorth) url.searchParams.set("scene", scenes[scene].id);
+    }
+    if (scene === 2) {
+      const current = await fetch("/api/north-control?role=delivery");
+      const decision = await current.json();
+      if (request !== requestId) return;
+      if (!current.ok || decision.run_id !== inspectedRunId || decision.status !== "verified") {
+        inspectedRunId = null;
+        selectView(1);
+        return;
+      }
+    }
+    const response = await fetch(url, options);
+    const data = await response.json().catch(() => ({}));
     if (request !== requestId) return;
-    render(result);
+    if (!response.ok) {
+      if (isNorth) runId = data.run_id ?? null;
+      throw new Error(data.error || "View unavailable");
+    }
+    if (isNorth) {
+      runId = data.run_id;
+      experiment = data;
+      render(data.view);
+      if (role === "verifier" && data.status === "verified") inspectedRunId = runId;
+      status.textContent = "Scripted experiment";
+    } else {
+      render(data);
+      status.textContent = "Recorded replay";
+    }
     mapStatus.hidden = true;
-    status.removeAttribute("data-error");
-    status.textContent = "Verified replay";
   } catch (error) {
     if (request !== requestId) return;
+    if (isNorth) inspectedRunId = null;
+    experiment = null;
+    runError = true;
     status.dataset.error = "";
-    status.textContent = "Replay unavailable";
-    mapStatus.textContent = "Start the local judge replay and refresh this page.";
+    status.textContent = isNorth ? "Experiment unavailable" : "Replay unavailable";
+    mapStatus.textContent = isNorth ? error.message : "Start the local judge server and refresh this page.";
   } finally {
-    if (request === requestId) map.removeAttribute("aria-busy");
+    if (request === requestId) {
+      loading = false;
+      mutating = false;
+      map.removeAttribute("aria-busy");
+      updateNavigation();
+      renderNorth();
+      if (!runError && focus === "verification") document.querySelector("#verification-title")?.focus();
+      if (!runError && focus === "next") northNext.focus();
+      if (!runError && focus === "rename") renameButton.focus();
+    }
   }
+}
+
+function selectView(index, selectedRole, keepRoleFocus = false) {
+  if (mutating) return;
+  scene = index === 2 && !canDiscover() ? 1 : index;
+  role = selectedRole || scenes[scene].roles[0][0];
+  const hash = "#" + scenes[scene].id;
+  if (window.location.hash !== hash) history.replaceState(null, "", hash);
+  updateRoles();
+  if (keepRoleFocus) roleList.querySelector('[aria-pressed="true"]').focus();
+  loadView(null, role === "verifier" && !keepRoleFocus ? "verification" : "");
+}
+
+function selectHash() {
+  const index = scenes.findIndex(item => "#" + item.id === window.location.hash);
+  selectView(index < 0 ? 0 : index);
 }
 
 for (const button of actButtons) {
   button.addEventListener("click", () => selectView(scenes.findIndex(item => item.id === button.dataset.scene)));
 }
 previous.addEventListener("click", () => selectView(scene - 1));
-next.addEventListener("click", () => selectView((scene + 1) % scenes.length));
+next.addEventListener("click", () => selectView(1));
+renameButton.addEventListener("click", () => loadView(
+  experiment.rename_connected ? "disconnect" : "restore", "rename",
+));
+approveButton.addEventListener("click", () => loadView("approve", "next"));
+resetButton.addEventListener("click", () => {
+  role = "delivery";
+  updateRoles();
+  loadView("reset");
+});
+reloadButton.addEventListener("click", () => loadView());
+northNext.addEventListener("click", () => {
+  if (role === "verifier") selectView(1, "delivery");
+  else if (role === "delivery" && experiment.status === "approval_pending") selectView(1, "operations");
+  else selectView(1, "verifier");
+});
+window.addEventListener("hashchange", selectHash);
 new ResizeObserver(draw).observe(map);
-selectView(0);
+selectHash();

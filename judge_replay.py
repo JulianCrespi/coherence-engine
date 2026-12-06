@@ -7,11 +7,14 @@ from http.server import BaseHTTPRequestHandler, HTTPServer
 from pathlib import Path
 from tempfile import TemporaryDirectory
 from urllib.parse import parse_qs, urlsplit
+from uuid import uuid4
 
 import relate
 
 from demo import FIXTURE, Trace, run_demo, run_discovery
 from demo_store import Denied, approval_token
+from judge_view import NORTH_ROLES, build_north_view
+from north_judge_controls import APPROVED, DISCONNECTED, PENDING, run_north_scenario
 
 
 ROOT = Path(__file__).resolve().parent
@@ -121,7 +124,37 @@ def replay(path=RECORDING, say=print):
     return trace.record
 
 
+class NorthControls:
+    """Keep one completed run and invalidate it before executing a new one."""
+
+    def __init__(self):
+        self.run_id = None
+        self.result = None
+
+    def rerun(self, scenario, **options):
+        self.run_id = uuid4().hex
+        self.result = None
+        self.result = run_north_scenario(scenario, **options)
+
+    def apply(self, action, role, run_id):
+        if self.run_id is None or run_id != self.run_id:
+            raise Denied("This run is out of date. Reload the experiment.")
+        if action == "reset":
+            self.rerun(PENDING)
+        elif self.result is None:
+            raise Denied("Reset the experiment before choosing another action.")
+        elif action == "disconnect" and role == "delivery" and self.result["rename_connected"]:
+            self.rerun(DISCONNECTED)
+        elif action == "restore" and role == "delivery" and self.result["scenario"] == DISCONNECTED:
+            self.rerun(PENDING)
+        elif action == "approve" and role == "operations" and self.result["scenario"] == PENDING:
+            self.rerun(APPROVED, expected_proposal=self.result["proposals"][0])
+        else:
+            raise Denied("This action is unavailable in this run or viewpoint.")
+
+
 def create_server(views, port):
+    north = NorthControls()
     assets = {
         "/": ("index.html", "text/html; charset=utf-8"),
         "/viewer.css": ("viewer.css", "text/css; charset=utf-8"),
@@ -131,6 +164,18 @@ def create_server(views, port):
     class Handler(BaseHTTPRequestHandler):
         def do_GET(self):
             url = urlsplit(self.path)
+            if url.path == "/api/north-control":
+                role = parse_qs(url.query).get("role", ["delivery"])[0]
+                if role not in NORTH_ROLES:
+                    self.north_json(400, {"error": "Unknown North viewpoint."})
+                    return
+                if north.run_id is None:
+                    try:
+                        north.rerun(PENDING)
+                    except Exception as error:
+                        self.log_error("Initial North run failed: %s", error)
+                self.north_view(role)
+                return
             if url.path == "/api/view":
                 params = parse_qs(url.query)
                 key = (params.get("scene", [""])[0], params.get("role", [""])[0])
@@ -145,7 +190,56 @@ def create_server(views, port):
             else:
                 self.send_error(404)
                 return
-            self.send_response(200)
+            self.send_payload(200, payload, content_type)
+
+        def do_POST(self):
+            if self.path != "/api/north-control":
+                self.send_error(404)
+                return
+            origins = {f"http://127.0.0.1:{self.server.server_port}",
+                       f"http://localhost:{self.server.server_port}"}
+            origin = self.headers.get("Origin")
+            if origin is not None and origin not in origins:
+                self.north_json(403, {"error": "North controls require the local viewer."})
+                return
+            try:
+                length = int(self.headers.get("Content-Length", ""))
+                if not 0 < length <= 1024 or self.headers.get_content_type() != "application/json":
+                    raise ValueError
+                data = json.loads(self.rfile.read(length))
+                if (not isinstance(data, dict) or set(data) != {"action", "role", "run_id"}
+                        or not all(isinstance(value, str) for value in data.values())
+                        or data["role"] not in NORTH_ROLES
+                        or data["action"] not in ("disconnect", "restore", "approve", "reset")):
+                    raise ValueError
+            except (ValueError, TypeError):
+                self.north_json(400, {"error": "Invalid North control request."})
+                return
+
+            previous = north.run_id
+            try:
+                north.apply(**data)
+            except Denied as error:
+                if north.run_id == previous:
+                    self.north_json(409, {"error": str(error)})
+                    return
+                self.log_error("North run failed: %s", error)
+            except Exception as error:
+                self.log_error("North run failed: %s", error)
+            self.north_view(data["role"])
+
+        def north_view(self, role):
+            if north.result is None:
+                self.north_json(500, {"run_id": north.run_id, "error": "North run failed. Reset to retry."})
+                return
+            self.north_json(200, {"run_id": north.run_id, **build_north_view(north.result, role)})
+
+        def north_json(self, code, value):
+            self.send_payload(code, json.dumps(value, ensure_ascii=False).encode(),
+                              "application/json; charset=utf-8")
+
+        def send_payload(self, code, payload, content_type):
+            self.send_response(code)
             self.send_header("Content-Type", content_type)
             self.send_header("Content-Length", str(len(payload)))
             self.send_header("Cache-Control", "no-store")

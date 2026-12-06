@@ -1,12 +1,16 @@
 """Checks for key-free replay and scoped judge projections."""
 
+import io
 import json
 import unittest
 from pathlib import Path
 from tempfile import TemporaryDirectory
+from types import SimpleNamespace
+from unittest.mock import patch
 
-from judge_replay import RECORDING, ReplayMismatch, replay
+from judge_replay import RECORDING, ReplayMismatch, create_server, replay
 from judge_view import build_views
+from north_judge_controls import run_north_scenario
 
 
 class JudgeReplayTest(unittest.TestCase):
@@ -71,6 +75,96 @@ class JudgeReplayTest(unittest.TestCase):
 
         with self.assertRaisesRegex(ReplayMismatch, "missing its native model request"):
             self.run_modified(change)
+
+
+class NorthControlHTTPTest(unittest.TestCase):
+    def setUp(self):
+        # Feed HTTP requests through the real handler without binding a test port.
+        with patch("judge_replay.HTTPServer", side_effect=lambda address, handler: handler):
+            self.handler = create_server(build_views(replay(say=lambda _: None)), 0)
+
+    def request(self, path, payload=None, headers=None):
+        method = "POST" if payload is not None else "GET"
+        body = json.dumps(payload).encode() if payload is not None else b""
+        fields = {"Host": "127.0.0.1:8765", **(headers or {})}
+        if body:
+            fields.update({"Content-Type": "application/json", "Content-Length": str(len(body))})
+        request = f"{method} {path} HTTP/1.0\r\n"
+        request += "".join(f"{key}: {value}\r\n" for key, value in fields.items())
+        output = io.BytesIO()
+        stream = io.BytesIO(request.encode() + b"\r\n" + body)
+        client = SimpleNamespace(makefile=lambda *_: stream, sendall=output.write)
+        with patch.object(self.handler, "log_message"):
+            self.handler(client, ("127.0.0.1", 0), SimpleNamespace(server_port=8765))
+        head, data = output.getvalue().split(b"\r\n\r\n", 1)
+        return int(head.split()[1]), json.loads(data)
+
+    def action(self, action, current, role="delivery", **fields):
+        return self.request("/api/north-control", {
+            "action": action, "role": role, "run_id": current["run_id"], **fields,
+        })
+
+    def test_controls_run_fresh_role_scoped_experiments(self):
+        self.assertEqual(self.request("/api/view?scene=respond&role=legal")[0], 200)
+        code, pending = self.request("/api/north-control?role=delivery")
+        self.assertEqual((code, pending["status"]), (200, "approval_pending"))
+        self.assertEqual(pending["counts"], {
+            "Resolved targets": 1, "Proposals": 1, "Effects": 0, "Receipts": 0,
+        })
+        with patch("judge_replay.run_north_scenario", wraps=run_north_scenario) as run:
+            code, missing = self.action("disconnect", pending)
+            self.assertEqual((code, missing["status"]), (200, "unresolved"))
+            self.assertEqual(missing["sources"], pending["sources"])
+            self.assertNotIn("private-note", json.dumps(missing))
+            self.assertTrue(all(count == 0 for count in missing["counts"].values()))
+            self.assertEqual(self.action("approve", pending, "operations")[0], 409)
+            code, restored = self.action("restore", missing)
+            self.assertEqual((code, restored["status"]), (200, "approval_pending"))
+            self.assertEqual(restored["sources"], pending["sources"])
+            self.assertEqual(self.action("approve", restored)[0], 409)
+            self.assertEqual(self.action("approve", restored, "operations", token="arbitrary")[0], 400)
+            _, operations = self.request("/api/north-control?role=operations")
+            proposal = operations["proposal"]
+            self.assertEqual(tuple(proposal[key] for key in ("job", "site", "revision", "hours")),
+                             ("notify-8", "north", "north-v2", 24))
+            self.assertNotIn("sources", operations)
+            code, approved = self.action("approve", operations, "operations")
+            self.assertEqual((code, approved["status"]), (200, "verified"))
+            self.assertNotIn("north-customer-inbox", json.dumps(approved))
+            self.assertEqual(self.action("approve", operations, "operations")[0], 409)
+            self.assertEqual(self.action("approve", approved, "operations")[0], 409)
+            self.assertEqual(run.call_count, 3)
+
+        _, verified = self.request("/api/north-control?role=verifier")
+        self.assertNotIn("sources", verified)
+        self.assertEqual(verified["run_id"], approved["run_id"])
+        self.assertEqual(verified["verification"]["receipt"]["recipient"], "north-customer-inbox")
+        code, reset = self.action("reset", verified)
+        self.assertEqual((code, reset["status"], reset["counts"]), (200, "approval_pending", pending["counts"]))
+        self.assertEqual(len({x["run_id"] for x in (pending, missing, restored, approved, reset)}), 5)
+        _, readback = self.request("/api/north-control?role=verifier")
+        self.assertIsNone(readback["verification"]["receipt"])
+        self.assertEqual(readback["handoff"], "open")
+
+    def test_invalid_requests_leave_the_current_run_in_place(self):
+        _, pending = self.request("/api/north-control")
+        payload = {"action": "disconnect", "role": "delivery", "run_id": pending["run_id"]}
+        self.assertEqual(self.request("/api/north-control?role=product")[0], 400)
+        self.assertEqual(self.action("pretend", pending)[0], 400)
+        self.assertEqual(self.request("/api/north-control", payload, {"Origin": "https://elsewhere.test"})[0], 403)
+        self.assertEqual(self.request("/api/north-control")[1]["run_id"], pending["run_id"])
+
+    def test_failed_rerun_clears_a_verified_result_and_allows_reset(self):
+        _, pending = self.request("/api/north-control?role=operations")
+        _, approved = self.action("approve", pending, "operations")
+        with patch("judge_replay.run_north_scenario", side_effect=OSError("test failure")):
+            code, failed = self.action("disconnect", approved)
+        self.assertEqual(code, 500)
+        self.assertNotEqual(failed["run_id"], approved["run_id"])
+        self.assertEqual(set(failed), {"run_id", "error"})
+        self.assertEqual(self.request("/api/north-control?role=verifier"), (500, failed))
+        self.assertEqual(self.action("approve", approved, "operations")[0], 409)
+        self.assertEqual(self.action("reset", failed)[1]["status"], "approval_pending")
 
 
 if __name__ == "__main__":

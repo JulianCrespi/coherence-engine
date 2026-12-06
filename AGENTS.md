@@ -10,12 +10,14 @@ The [session guide](docs/SESSION_GUIDE.md) covers research and verification. The
 - Aster Harbor Instruments is fictional. North and South are its customer
   sites in the demo. The default North store is `data/north.rl` in Relate
   single-file mode.
-- Preserve the boundary between the judge replay and live Ask Both. `judge_replay.py` reruns recorded requests, Relate operations, and simulated effects. `north_ask.py` makes optional live calls and opens the packaged graph read-only.
+- Preserve the recorded judge replay and interactive North controls. `judge_replay.py` checks recorded requests against fresh effects. Respond runs its controls in disposable Relate and SQLite stores.
+- `north_ask.py` makes optional live calls and opens the packaged graph read-only.
 - Maintain actor permissions, knowledge cutoffs, and independent verification of simulated effects. In Ask Both, hold Maya’s role, question, cutoff, and source packet constant. The Relate arm receives the additional graph context.
 - When changing graph or replay behavior, run the relevant tests. For a release or a change across both demo paths, run the full suite and replay.
 
 ```sh
 .venv/bin/python -B -m unittest -q
+.venv/bin/python -B docs/hackathon-review/verify_north_decision.py
 .venv/bin/python -B judge_replay.py
 ```
 

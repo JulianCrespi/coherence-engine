@@ -6,6 +6,34 @@
 2. **Finish one job for one user.** Maya takes over Delivery after her predecessor leaves. Let her trace one changed promise to one job, request approval, and close the handoff on the recipient’s receipt.
 3. **Make the entry easy to judge.** Put the key-free run, its expected result, and a short film first. Verify the path with an unfamiliar Delivery or Operations practitioner. Licensing is **on hold** at the project owner’s direction.
 
+## Reproduce the North experiment
+
+Use the [judge setup](../../README.md#run-the-judge-walkthrough) to start the loopback server without an API key. If the default port is busy, add `--port 0` and open the printed URL.
+From **Remember**, open **Respond** and read both passages before changing the relationship.
+
+| Run | `REVISED_BY` | Targets | Proposals | Effects | Receipts | North | Handoff |
+| --- | --- | ---: | ---: | ---: | ---: | --- | --- |
+| Initial, restored, or reset | Present | 1 | 1 | 0 | 0 | 48h | Open |
+| Disconnect rename | Absent | 0 | 0 | 0 | 0 | 48h | Open |
+| Simulated Operations approves | Present | 1 | 1 | 1 | 1 | 24h | Verified |
+
+In every run, Delivery can read the same two passages. South stays at 48 hours. Both monthly jobs stay at 720 hours.
+Under **Verifier**, inspect the persisted scheduler and independent inbox. The approved run delivers `notify-8` to `north-customer-inbox` after 24 hours.
+**Discover** becomes available after you inspect that receipt. It shows the historical Product replay.
+
+Each control creates a fresh Relate and SQLite store. Approval reruns the deterministic fixture and produces the verified readback in that same execution.
+Reset starts another run with approval withheld. Browser tabs on one server share the current experiment. A stale action requires the judge to reload its current state.
+
+Run `.venv/bin/python -B docs/hackathon-review/verify_north_decision.py` to reproduce the three scripted cases outside the browser.
+The experiment tests dependence on one relationship in this fixture. Comparative retrieval benefit and unaided first-time usability require separate evidence. Licensing remains on hold.
+
+The local candidate passed the browser controls and recorded replay checks.
+An attended walkthrough also reached the independent receipt and the recorded
+Product view. The next release checks are the five-minute first-time-user
+walkthrough, second-machine setup, and final film. [Build evidence](../BUILD.md#north-judge-controls-mvp)
+
+The following sections preserve the original build review, score, and proposed acceptance criteria.
+
 ## 1. Eligibility and judge access
 
 | Review finding | Consequence for the entry |

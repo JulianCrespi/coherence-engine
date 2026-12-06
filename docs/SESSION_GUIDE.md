@@ -18,7 +18,7 @@ and the local redirect before closing the session.
 
 ## Choose the work and its proof
 
-- **Demo or implementation.** Preserve the distinction among the proposed repair, Stan's approval, and the simulated inbox receipt. Verify the affected role, cutoff, and evidence. For scene work, read the [storyboard](DEMO.md) and keep the timed cut and earlier rehearsal receipts.
+- **Demo or implementation.** Start with the [judge walkthrough](../README.md#run-the-judge-walkthrough) and its [three-case check](hackathon-review/verify_north_decision.py). Verify the affected role, cutoff, and evidence. Check the browser path through Verifier before opening Discover. Preserve the original recording and earlier rehearsal receipts. [Film and storyboard](DEMO.md)
 - **Live comparison.** Ask Both is read-only. Hold role, question, cutoff, model, and admitted sources constant. The Relate arm receives extra graph context. Keep the actual answers and evidence before making comparative claims.
 - **Research or durable architecture.** Read the [public validation roadmap](https://github.com/JulianCrespi/coherence-engine/blob/main/research/VALIDATION_ROADMAP.md). Use `adr-forge` for consequential choices. Track functional evidence, comparative benefit, and observed use separately.
 - **Release or Devpost.** Read the [application record](APPLICATION.md#devpost-project-record) and public README. Preserve the proprietary evaluation license. License changes, external contact, and submission require Julián's direction. Release the authorized synthetic package and public materials.

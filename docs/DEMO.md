@@ -2,11 +2,29 @@
 
 ## An organizational nervous system powered by Relate
 
-The story takes place at Aster Harbor Instruments. North and South are its customer sites. All people, records, and business systems are fictional. The timed cut uses the verified graph replay. The live North comparison is available for hands-on exploration. [Run the public judge view](https://github.com/JulianCrespi/coherence-engine#run-the-judge-walkthrough)
+The story takes place at Aster Harbor Instruments. North and South are its customer sites. All people, records, and business systems are fictional. The judged walkthrough ends at the simulated North inbox receipt.
+The optional Product scene uses the recorded replay. [Run the public judge view](https://github.com/JulianCrespi/coherence-engine#run-the-judge-walkthrough)
 
 What if a company could learn from its own experience? Every employee has a persistent AI partner. When a colleague leaves, their authorized contributions remain available to the people who need them. When a commitment changes, agents use Relate to find who is affected and coordinate a response. Over time, they can connect experiences across teams and surface an opportunity no participant had put together.
 
-## Two minutes in the company
+## Judge walkthrough and film
+
+Start in **Remember**, then open **Respond**. Read Ari’s note and the scheduler
+rename together. Disconnect `REVISED_BY` and show the target disappear while
+both passages stay visible. Restore it and open Verifier while approval is
+withheld. Show that all schedules retain their initial windows.
+
+In **Operations · simulated**, approve North, `notify-8`, revision `north-v2`,
+and 24 hours. Open **Inspect North receipt**. End the cut on the inbox receipt
+and the three unchanged jobs. Label the simulated systems and the replay where
+they appear. [Timed film plan](hackathon-review/README.md#6-film-the-decision-in-110-seconds)
+
+After inspecting the receipt, you can open **Discover**. Product’s recorded
+replay shows two independent reports, a forwarded copy, and a pending North
+trial with the connector question open. The final film and first-time
+rehearsal remain open.
+
+## Original two-minute storyboard
 
 Start in Maya’s fresh Delivery session. Keep the replay label visible throughout. The times in this table are the cut budget.
 
@@ -23,13 +41,15 @@ Start in Maya’s fresh Delivery session. Keep the replay label visible througho
 
 Maya’s Delivery agent, the Contract owner’s Legal agent, and Noor’s Product agent each have a durable identity and a separate context. They can share the same model. Legal admits and signals the amendment. Delivery reconstructs the dependency and proposes a repair. Product reviews the opportunity. A human Operations owner approves the simulated scheduler change. The departed lead, their former agent, and Customer Success contribute synthetic history.
 
-Use the graph and its evidence pane. Keep the two Respond source passages on screen together. Keep the Operations approval and simulated inbox receipt on screen together in Verifier.
+In the judge walkthrough, Respond pins the two passages in Delivery.
+The simulated Operations viewpoint shows the exact proposal. Verifier
+shows the scheduler readback and independent inbox receipt.
 
 ## Try the North decision as Maya
 
 On Day 13, the Commercial Ops watch finds no new signed amendment. On Day 14, it records the finding in Relate and notifies Maya’s personal agent. Open the observation to see when the amendment took effect and when the watch recorded it.
 
-Select **Ask Both** to compare two live Sol Low answers for the same Maya question, cutoff, and permitted sources. Open the citations to inspect the supporting passages. Use the judge replay to show Stan’s approval and the simulated receipt. [Run the North slice](history/README.md#try-ask-both-as-maya)
+Select **Ask Both** to compare two live Sol Low answers for the same Maya question, cutoff, and permitted sources. Open the citations to inspect the supporting passages. Use the judge walkthrough to exercise Stan’s simulated approval and inspect the receipt. [Run the North slice](history/README.md#try-ask-both-as-maya)
 
 ## What the audience can verify
 
@@ -39,6 +59,6 @@ Select **Ask Both** to compare two live Sol Low answers for the same Maya questi
 
 Record the two-minute cut from an actual run. Label simulated systems and any recorded model decisions on screen. In a key-free replay, rerun the database and tool effects and show the recorded model step as a replay. If a decisive link is missing or an action is denied, show its actual disposition.
 
-## Cut order
+## Original cut order
 
 Shorten the opening first. If the cut runs long, trim transitions and supporting exposition. Preserve Product discovery and readback, both Respond records, the separate Operations approval, and the simulated inbox receipt.

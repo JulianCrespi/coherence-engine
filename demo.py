@@ -225,13 +225,13 @@ class Session:
         return result
 
 
-def run_demo(work, model, trace, approve, say=print, withheld=()):
+def run_demo(work, model, trace, approve, say=print, withheld=(), *, seed=SEED):
     graph_path = str(work / "handoff.rl")
     simulator_path = work / "scheduler.sqlite"
     seed_simulator(simulator_path)
     before = inspect_simulator(simulator_path)
     with relate.connect(graph_path) as graph:
-        graph.execute(SEED)
+        graph.execute(seed)
         first = Session(Gateway(graph), "delivery", model, trace)
         previous = first.call("read_context", "Call read_context to identify your partnership.")
     say(f"Maya's Delivery agent ends session {previous['session'][:8]}.")

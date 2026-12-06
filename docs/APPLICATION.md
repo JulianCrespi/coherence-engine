@@ -4,9 +4,9 @@ Coherence Engine follows Aster Harbor Instruments, a fictional company with
 two customer sites, North and South. A signed amendment changes North's
 notification deadline from 48 to 24 hours. South keeps its 48-hour deadline.
 
-The demo reconstructs the handoff, traces the amendment to the renamed
-scheduler job, records Operations approval, and verifies delivery in a
-separate simulated inbox. [Public walkthrough](../README.md#run-the-judge-walkthrough)
+The demo reconstructs the handoff and traces the amendment to the renamed
+scheduler job. The judge can disconnect the rename, withhold or grant simulated
+Operations approval, and inspect delivery in a separate simulated inbox. [Public walkthrough](../README.md#run-the-judge-walkthrough)
 
 ## Devpost project record
 
@@ -22,7 +22,7 @@ Julián supplied the project intro. Use these values for the entry's additional 
 | Relate mode | Single file |
 | Persistent store | `data/north.rl` |
 | Mode rationale | Single-file mode lets judges reopen the packaged North graph without running a separate database server. It contains temporal observations, versioned evidence, and the Commercial Ops notification. |
-| Repository and runtime | The repo is public and tagged `relate`. The standalone app opens the shipped graph and runs Relate in the judge replay. |
+| Repository and runtime | The repository uses the `relate` topic. The interactive walkthrough uses disposable Relate and SQLite stores. The packaged North graph supports the separate read-only comparison. |
 
 The [proprietary evaluation license](https://github.com/JulianCrespi/coherence-engine/blob/main/LICENSE) gives organizers and judges permission to run the code for the competition. A written eligibility ruling from Neo4j remains open. [Current handoff](../HANDOFF.md) · [Official rules](https://relate.devpost.com/rules)
 
@@ -32,15 +32,17 @@ Coherence Engine now has a runnable demo set at Aster Harbor Instruments,
 a fictional company with two customer sites. When a signed amendment cuts
 North's notification deadline from 48 to 24 hours, a new Delivery lead's
 agent uses Relate to recover the handoff and trace the change to a renamed
-scheduler job. Operations approves the repair, and a separate simulated
-inbox verifies delivery. A fresh Product session also surfaces a trial
-proposal from evidence across teams.
+scheduler job. The judge can remove just the rename relationship or
+withhold approval to see how each changes the decision. When simulated
+Operations authorizes the repair, a separate inbox confirms delivery.
+The optional Product replay surfaces a trial proposal from evidence across teams.
 
 The public repository includes the recorded walkthrough, a runnable
 four-week simulation archive, and the evaluator we use to check where
 decision evidence breaks down. The walkthrough runs without a model
-account. Next, we’re rehearsing with first-time viewers and testing
-whether changing how evidence reaches a receiver improves readback.
+account. Local browser acceptance passed. Unaided first-time use, setup
+on a second machine, and the final film are pending.
+[Build evidence](BUILD.md#north-judge-controls-mvp)
 [Public repository](https://github.com/JulianCrespi/coherence-engine)
 
 ## Original proposal and rehearsal plan

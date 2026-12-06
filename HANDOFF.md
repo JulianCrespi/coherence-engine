@@ -8,10 +8,15 @@ the next study.
 ## What works
 
 The public demo follows Aster Harbor Instruments, a fictional company
-with two customer sites, North and South. Run the recorded walkthrough to
-see how a signed North amendment reaches the scheduler and how a separate
-inbox verifies delivery. The optional North Ask Both view runs a live,
-read-only comparison at Maya's cutoff. [Demo setup](README.md)
+with two customer sites, North and South. In the judge viewer, change the North
+rename link, withhold or grant simulated Operations approval, and inspect the
+independent scheduler and inbox readback. The recorded replay remains available.
+The optional North Ask Both view runs a live, read-only comparison at Maya's cutoff.
+The candidate passed 33 tests, the three-case check, and strict replay of
+all 12 recorded calls. Desktop Chrome and a 390px viewport check passed.
+An attended browser walkthrough also reached the Verifier receipt and
+Product’s recorded Discover view. [Demo setup](README.md) ·
+[Build evidence](docs/BUILD.md#north-judge-controls-mvp)
 
 The paired evaluator follows a separate 20-business-day scenario at the
 same fictional company. It reports the first point where the evidence
@@ -37,16 +42,15 @@ Tideglass. Discovery breadth remains an open question.
 
 ## Next work
 
-1. **Implement the North judge path.** Start with the
-   [judge review, build order, and film plan](docs/hackathon-review/README.md).
+1. **Rehearse the North judge path with unfamiliar users.** Use the
+   [judge walkthrough and expected outcomes](docs/hackathon-review/README.md#reproduce-the-north-experiment).
+   Time an unaided first-time judge from setup to the receipt. Record any
+   help and whether they can explain why the target disappears, who authorizes
+   the repair, and what evidence closes the handoff.
    Run the [three-case check](docs/hackathon-review/verify_north_decision.py)
-   from the repository root. Surface the missing rename relationship and
-   withheld approval in the viewer. Pin both source passages. Lead the
-   judge to the separate North inbox and South's unchanged schedule.
-   Then test an unfamiliar job name with first-time users, simplify the
-   quickstart, and record the shorter film. Product remains supporting
-   material. The original [three-scene storyboard](docs/DEMO.md) records
-   the earlier cut. Licensing is on hold by the owner's direction.
+   from the repository root. Then verify setup on a separate machine and
+   record the shorter film. Product replay remains supporting material.
+   Licensing is on hold by the owner's direction.
 2. **Test exact evidence delivery through the existing handoff.** Only one
    of four receivers opened the exact record in the clock smoke test.
    Neither labeled view was opened. Check the normal receiver path, then

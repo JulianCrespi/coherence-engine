@@ -6,9 +6,13 @@ The graph is the main reading surface. A dark scene rail keeps the three story m
 
 Use Avenir Next for controls and Georgia for scene titles. Use ink navy for text, ocean teal for the selected scene and actor, violet for decisions, and green for the verified receipt. Show type labels alongside color.
 
-Select an evidence node without leaving the scene. In Respond, switch among Delivery, Legal, and Verifier. Each view draws only its replay projection. The Verifier presents scheduler and inbox state. Dashed edges indicate a comparison, an unsigned review, or a shared origin.
+Select a graph node to open its inspector without leaving the scene. In Respond, keep the two Delivery passages visible alongside the component and its rename link.
+Switch among Delivery, simulated Operations, and Verifier. Give the independent scheduler and inbox readback a visible panel in Verifier.
+Use the current run to gate Discover. For a failed request, clear the prior result
+and offer reload or reset. Keep the historical Product handoff and pending trial separate.
+Dashed edges in the recorded replay indicate a comparison, an unsigned review, or a shared origin.
 
-On smaller screens, put the scene rail across the top and the inspector under the graph. Keep a readable list of relationships for keyboard and screen reader use. Use the replay status to distinguish the original recorded model calls from the fresh Relate and simulator run.
+On smaller screens, put the scene rail across the top and the inspector under the graph. Keep a readable list of relationships for keyboard and screen reader use. Label Respond as a scripted experiment and Remember and Discover as recorded replay.
 
 ## Live North comparison
 

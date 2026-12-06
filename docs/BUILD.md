@@ -83,7 +83,7 @@ In the live run, the agent saved one proposed North trial for Noor and asked whe
 
 Add `--copied-only` to `--discover` to withhold the independent Customer Success ticket. In the live control, Product saw the Delivery note and its forward, counted one originating event, and saved zero trial proposals.
 
-### Judge replay and graph viewer
+### Original judge replay and graph viewer
 
 Run `.venv/bin/python -B judge_replay.py --serve`, then open [the local graph](http://127.0.0.1:8765). The command verifies the replay before it starts the loopback server. Omit `--serve` for terminal verification. [Stand-alone setup](history/README.md) · [Viewer design](DESIGN.md)
 
@@ -111,6 +111,33 @@ Both answers distinguished recommending a job update from executing it. The sour
 ```
 
 All 26 checks passed. The four North tests cover both clocks, repeated scheduling, evidence visibility, and model packet parity. Approvals and the simulated inbox receipt run through the judge replay.
+
+### North Judge Controls MVP
+
+The North viewer runs three deterministic cases through the existing Relate
+gateway and SQLite simulator. Each browser control creates a disposable store.
+The Delivery view reads both authorized passages through its gateway.
+Operations approves the exact North proposal. Verifier reads the separate
+scheduler and inbox results produced by the approved execution.
+
+On December 4, the local candidate passed 33 unit tests, the three-case North
+check, and strict replay of all 12 recorded calls. Desktop Chrome exercised
+disconnect, restore, withheld and granted approval, Verifier, and reset.
+It also checked duplicate approval, direct navigation, delayed responses,
+and a forced HTTP failure. A 390px viewport displayed both passages without
+horizontal overflow.
+
+On December 5, an attended walkthrough confirmed the North inbox received
+`notify-8` after 24 hours. South stayed at 48 hours, and both monthly jobs stayed
+at 720 hours. After Verifier, Discover displayed the recorded Product view.
+Product showed the verified handoff and a pending one-site acknowledgment
+alert trial with the connector question still open.
+
+The next check is whether an unfamiliar judge reaches the receipt unaided in
+under five minutes on a second machine. The operations were synthetic.
+Comparative retrieval benefit remains unmeasured by this experiment.
+[Run the walkthrough](../README.md#run-the-judge-walkthrough) ·
+[Three-case check](hackathon-review/verify_north_decision.py)
 
 ### Standalone hackathon package
 

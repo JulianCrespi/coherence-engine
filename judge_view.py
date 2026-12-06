@@ -200,3 +200,114 @@ def build_views(trace):
         ("respond", "verifier"): verifier,
         ("discover", "product"): discover,
     }
+
+
+NORTH_ROLES = ("delivery", "operations", "verifier")
+
+
+def repair_facts(proposal):
+    return (
+        ("Target", proposal["job"]),
+        ("Site", proposal["site"].title()),
+        ("Revision", proposal["revision"]),
+        ("Notice window", f"{proposal['hours']} hours"),
+    )
+
+
+def north_delivery(result, proposal):
+    note, change = result["sources"]
+    component = result["component"]
+    nodes = [
+        source_node("note", "Handoff note", 18, 23, note),
+        node("component", component, "Component", 50, 23,
+             "Ari’s handoff identifies the component responsible for North critical notices."),
+        source_node("change", "Scheduler rename", 82, 23, change),
+    ]
+    edges = [edge("note", "component", "IDENTIFIES")]
+    if result["rename_connected"]:
+        edges.append(edge("component", "change", "REVISED_BY"))
+    if proposal:
+        nodes.extend([
+            node("job", result["target"], "Scheduler job", 82, 58,
+                 "Relate resolved this job through the authorized rename."),
+            node("proposal", "North repair", "Proposal", 50, 78,
+                 "Delivery sends this repair to Operations for a decision.", repair_facts(proposal)),
+        ])
+        edges.extend([edge("change", "job", "NAMES"), edge("job", "proposal", "target")])
+
+    deadline = f"The signed North amendment sets a {result['pulse']['hours']}-hour window."
+    dependency = ("Relate links Ari’s handoff to the current scheduler job." if result["target"] else
+                  "Without REVISED_BY, Delivery cannot resolve a target.")
+    return view("Can Maya safely change the scheduler?", f"{deadline} {dependency}",
+                "component", nodes, edges)
+
+
+def north_operations(result, proposal):
+    owner = node("operations", result["operations"], "Operations", 24, 43,
+                 "This simulated Operations actor owns the approval decision.")
+    if proposal is None:
+        return view("No repair to approve", "Delivery has no resolved target.", "operations", [owner], [])
+    decision = node("proposal", "North repair", "Proposal", 75, 43,
+                    "The gateway checks the exact target, site, revision, and window.",
+                    repair_facts(proposal))
+    return view("Operations reviews the North repair",
+                "Delivery can propose a repair. Operations authorizes it.",
+                "proposal", [owner, decision], [edge("operations", "proposal", "reviews")])
+
+
+def north_verifier(result):
+    state = result["simulator"]
+    receipt = next(iter(state["receipts"]), None)
+    jobs = state["jobs"]
+    original = {job["id"]: job for job in result["before"]["jobs"]}
+    job_facts = tuple((job["id"], f"{job['hours']} hours") for job in jobs)
+    scheduler = node("scheduler", "Scheduler readback", "Scheduler", 24, 43,
+                     "A separate connection reads the persisted scheduler.", job_facts)
+    if receipt is None:
+        inbox = node("inbox", "No receipt", "Inbox", 75, 43,
+                     "The independent inbox read returned no delivery for this run.")
+        return view("The scheduler is unchanged",
+                    "The verifier reads the schedule and inbox for this run.",
+                    "scheduler", [scheduler, inbox], []), {
+            "receipt": None, "jobs": jobs,
+        }
+
+    inbox = node("receipt", "North inbox", "Receipt", 75, 43,
+                 "The simulated recipient inbox recorded this notice.",
+                 (("Recipient", receipt["recipient"]), ("Job", receipt["job"]),
+                  ("Elapsed", f"{receipt['elapsed']} hours")))
+    return view("The North inbox confirms delivery",
+                "The verifier reads the recorded delivery and checks the remaining scheduler jobs.",
+                "receipt", [scheduler, inbox], [edge("scheduler", "receipt", "delivers")]), {
+        "receipt": receipt,
+        "jobs": [{**job, "previous_hours": original[job["id"]]["hours"]} for job in jobs],
+    }
+
+
+def build_north_view(result, role):
+    """Expose one simulated viewpoint and the public decision counts."""
+    proposals = result["proposals"]
+    proposal = proposals[0] if proposals else None
+    response = {
+        "status": result["status"],
+        "rename_connected": result["rename_connected"],
+        "handoff": result["handoff"]["state"],
+        "counts": {
+            "Resolved targets": int(result["target"] is not None),
+            "Proposals": len(proposals),
+            "Effects": result["simulator"]["effect_count"],
+            "Receipts": len(result["simulator"]["receipts"]),
+        },
+    }
+    if role == "delivery":
+        response["view"] = north_delivery(result, proposal)
+        response["sources"] = result["sources"]
+    elif role == "operations":
+        response["view"] = north_operations(result, proposal)
+        response["proposal"] = proposal
+        response["approver"] = result["operations"]
+    elif role == "verifier":
+        response["view"], response["verification"] = north_verifier(result)
+    else:
+        raise ValueError("Unknown North role")
+    return response

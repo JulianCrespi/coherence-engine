@@ -3,6 +3,17 @@
 Dates mark completed work and verified research milestones. This
 repository is the working home for the prototype and Aster Harbor research.
 
+## 2026-12-04
+
+- Added interactive North judge controls for the scheduler rename relationship,
+  simulated Operations approval, and reset. Each action reruns a disposable
+  Relate and SQLite fixture.
+- Pinned both Delivery passages and made the independent North receipt the end
+  of the primary path. The original replay remains available.
+- Verified the candidate with 33 tests, all three North cases, and the 12-call
+  replay. Desktop Chrome and a simulated 390px viewport exercised the viewer.
+  [Build evidence](docs/BUILD.md#north-judge-controls-mvp)
+
 ## 2026-11-30
 
 - Published the [independent review](docs/hackathon-review/README.md),

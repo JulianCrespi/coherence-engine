@@ -13,21 +13,23 @@ The [judge review and implementation plan](docs/hackathon-review/README.md)
 records the November 29 clean run, the three North decision checks, and a
 comparison with [12 other entries](docs/hackathon-review/FIELD.md).
 
-The recorded walkthrough is ready to run locally. It shows a new Delivery
-lead recovering a handoff, Operations approving a scheduler repair, and a
-simulated inbox independently verifying delivery. The public research
-workspace includes the paired evaluator, its receipts, and a runnable
-four-week archive.
+The judge walkthrough lets you reproduce all three North outcomes in the
+browser. Disconnect one Relate relationship, withhold or grant simulated
+Operations approval, then inspect the independent inbox receipt.
+[Run the walkthrough](#run-the-judge-walkthrough) ·
+[Build evidence](docs/BUILD.md#north-judge-controls-mvp)
+
+The public research workspace includes the paired evaluator, its receipts,
+and a runnable four-week archive.
 
 The 20-day synthetic pair verified 5 of 6 on-time effects with record
 search and 4 of 6 with Relate plus the Coherence Pass. Three outcomes
 remain unassessed. The study leaves comparative benefit open.
 [Study results](research/RESULTS.md)
 
-The demo track's next priority is to expose the missing-relationship and
-withheld-approval cases, then rehearse the North decision with first-time users. For
-research, first test whether receivers reach the exact source record,
-then test clock labels and cross-team discovery with matched inputs.
+The next demo checks are an unaided first-time walkthrough and setup on
+a second machine. For research, first test whether receivers reach the exact
+source record. Then test clock labels and cross-team discovery with matched inputs.
 [Priorities and next actions](HANDOFF.md#next-work)
 
 ## Vision
@@ -40,7 +42,7 @@ Coherence Engine explores an organizational intelligence layer that preserves ex
 
 ## Run the judge walkthrough
 
-Use Python 3.14. The replay runs without a model account or model weights.
+Use Python 3.14. The North experiment and recorded replay run without an API key, model account, or model weights.
 
 ```sh
 git clone https://github.com/JulianCrespi/coherence-engine.git
@@ -50,15 +52,24 @@ python3 -m venv .venv
 .venv/bin/python -B judge_replay.py --serve
 ```
 
-Open the [judge viewer](http://127.0.0.1:8765/). Choose a scene and select nodes to see the evidence.
+Open the [judge viewer](http://127.0.0.1:8765/). If port 8765 is busy, run
+`.venv/bin/python -B judge_replay.py --serve --port 0` and open the URL it prints.
+Keep the terminal running while you use the viewer. If it displays **Failed to fetch**,
+restart the server. Select **Reload experiment** if the URL stays the same.
+If the port changes, open the newly printed URL.
 
-| Scene | What to look for |
-| --- | --- |
-| **Remember** | Maya's Delivery agent starts a fresh session and recovers Ari's unfinished handoff under an institutional grant. |
-| **Respond** | A signed amendment cuts North's deadline from 48 to 24 hours. South keeps its 48-hour deadline. Ari's note identifies the component, and the scheduler log identifies its renamed job, `notify-8`. Open **Verifier** to see Stan's approval and the separate simulated inbox receipt. |
-| **Discover** | Noor's Product agent connects two independent observations with an alert pilot and recognizes a forwarded copy. A fresh Product session reads back the verified North handoff and pending trial as separate records. The trial shows its owner and the open connector question. |
+1. In **Remember**, see the fresh Delivery session recover Maya’s partnership and Ari’s handoff. Open **Respond**.
+2. Read both passages and inspect `north-critical` in the graph. Select **Disconnect rename** to remove the `REVISED_BY` link.
+3. Select **Restore rename** to recover one pending proposal. Open **Verifier** to see the unchanged scheduler and empty inbox while approval is withheld.
+4. Select **Operations · simulated** and approve the exact North repair for `notify-8`, revision `north-v2`, and 24 hours.
+5. Select **Inspect North receipt**. The inbox confirms one delivery at 24 hours. South stays at 48 hours, and both monthly jobs stay at 720 hours.
 
-The walkthrough replays recorded model requests and a fictional Operations approval. It reruns Relate reads and writes, the scheduler update, and the independent inbox check. Every person, record, and operational outcome in the demo is synthetic.
+**Reset experiment** restores the pending proposal and the original schedule. Each control runs the scripted fixture against a new temporary Relate store and SQLite simulator.
+Approval reruns the fixture through approval and verification in one execution. **Verifier** displays the independent readback already produced by that run.
+
+**Remember** and optional **Discover** show the original recorded model replay. The replay reruns its graph and simulator operations and compares them with the recording.
+**Respond** uses deterministic scripted tool calls for the interactive experiment. All people, records, and business systems in this demo are fictional.
+Licensing remains on hold. [Expected North outcomes](docs/hackathon-review/README.md#reproduce-the-north-experiment)
 
 ## How it uses Relate
 
@@ -87,6 +98,7 @@ For live answers, install the Codex CLI and sign in to ChatGPT. Ask a fictional 
 
 ```sh
 .venv/bin/python -B -m unittest -q
+.venv/bin/python -B docs/hackathon-review/verify_north_decision.py
 .venv/bin/python -B judge_replay.py
 ```
 

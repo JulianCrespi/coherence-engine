@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Coherence Engine · Judge replay</title>
+  <title>Coherence Engine · North judge walkthrough</title>
   <link rel="stylesheet" href="/viewer.css">
   <script src="/viewer.js" defer></script>
 </head>
@@ -18,7 +18,7 @@
           <p class="brand-detail">Aster Harbor Instruments · North and South customer sites</p>
         </div>
       </div>
-      <div class="run-status" id="run-status" role="status">Loading replay</div>
+      <div class="run-status" id="run-status" role="status">Loading walkthrough</div>
     </header>
 
     <div class="workspace">
@@ -30,12 +30,12 @@
         <button class="act" data-scene="respond">
           <span class="act-number">02</span><span><strong>Respond</strong><small>Trace the North customer site amendment</small></span>
         </button>
-        <button class="act" data-scene="discover">
-          <span class="act-number">03</span><span><strong>Discover</strong><small>Connect two teams</small></span>
+        <button class="act" data-scene="discover" disabled>
+          <span class="act-number">03</span><span><strong>Discover</strong><small>Recorded replay · after verification</small></span>
         </button>
         <div class="story-note">
-          <strong>Judge replay</strong>
-          <p>Recorded model calls. Fresh Relate reads, writes, and simulated effects.</p>
+          <strong>North judge walkthrough</strong>
+          <p>Respond runs a scripted experiment. Remember and Discover use the recorded replay.</p>
         </div>
       </nav>
 
@@ -44,13 +44,29 @@
           <h1 id="scene-title" tabindex="-1">Maya’s agent remembers the handoff</h1>
           <p id="scene-summary"></p>
         </header>
+        <section class="north-experiment" id="north-experiment" aria-label="North experiment" hidden>
+          <div class="experiment-heading">
+            <h2>North experiment</h2>
+            <p id="experiment-state" aria-live="polite"></p>
+          </div>
+          <div class="outcomes" id="outcomes"></div>
+          <div class="experiment-actions">
+            <button id="rename-control" class="secondary" hidden>Disconnect rename</button>
+            <button id="approve" class="primary" hidden>Approve repair</button>
+            <button id="north-next" class="primary" hidden>Review as Operations</button>
+            <button id="reset" class="secondary" hidden>Reset experiment</button>
+            <button id="reload" class="secondary" hidden>Reload experiment</button>
+          </div>
+          <p id="experiment-note"></p>
+        </section>
+        <section class="pinned-sources" id="pinned-sources" aria-label="Delivery source passages" hidden></section>
+        <section class="north-verification" id="north-verification" aria-label="Verifier readback" hidden></section>
         <div class="workbench">
           <section class="map-panel" aria-label="Scoped graph">
             <div class="map-head">
               <h2>Relate graph</h2>
               <div class="roles" id="roles" aria-label="Viewpoint" role="group"></div>
             </div>
-            <p class="mobile-replay">Recorded model calls. Fresh Relate and simulator run.</p>
             <div class="map" id="map" aria-label="Select a node to read its evidence">
               <canvas id="links" aria-hidden="true"></canvas>
               <div id="nodes"></div>
@@ -62,7 +78,7 @@
             </details>
           </section>
           <aside class="inspector" aria-label="Selected node evidence">
-            <h2>Evidence</h2>
+            <h2>Selected node</h2>
             <div id="evidence" aria-live="polite">
               <p class="placeholder">Select a graph node.</p>
             </div>
