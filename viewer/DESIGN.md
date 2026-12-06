@@ -74,7 +74,7 @@ Use a circle or icon for a graph entity and a directed connector for a relations
 
 ## Components
 
-The viewpoint switch changes the authorized graph. The decision panel uses the active run’s result. Verifier reads the independent scheduler and inbox. The Flint Pier chapters pair source passages with day-bounded native links. Selecting a record highlights its link and shows the next actor and available action beside the quote. The ending distinguishes agreed ownership, temporary coverage and open publication.
+The viewpoint switch changes the authorized graph. The decision panel uses the active run’s result. Verifier reads the independent scheduler and inbox. The Flint Pier chapters pair source passages with day-bounded native links. Opening a record adds its stored links to a chronological graph with shared topic columns. Highlight the open record and keep earlier connections available for inspection. Moving back restores the earlier day’s cutoff. The ending distinguishes agreed ownership, temporary coverage and open publication.
 
 ## Do's and Don'ts
 

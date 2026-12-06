@@ -167,6 +167,8 @@ class StoryCase:
             stamp, roster = self.rosters[scene["day"]]
             with relate.connect(str(root / "work.rl"), read_only=True) as graph:
                 nodes, projection = self._native_view(scene, date.fromisoformat(stamp), graph)
+            native_edges = {(edge["start"], edge["label"], edge["end"]): edge
+                            for edge in projection["edges"]}
             evidence = []
             for item in scene["evidence"]:
                 source = CORPUS + item["path"]
@@ -175,15 +177,16 @@ class StoryCase:
                 if (node["source"] != source or observed != node["stamp"] or
                         item["quote"] not in (node["text"] or node["name"])):
                     raise ValueError("The native node does not match the attributed source passage")
-                edge = next((edge for edge in projection["edges"]
-                             if [edge["start"], edge["label"], edge["end"]] == item["connection"]), None)
+                edge = native_edges.get(tuple(item["connection"]))
                 if edge is None:
                     raise ValueError("The walkthrough connection is absent from the dated graph")
                 evidence.append({
                     "app": item["app"], "title": item["title"], "author": item["author"],
                     "attribution": item.get("attribution", "Author"), "excerpt": item["quote"],
                     "id": node["id"], "source": "corpus/" + item["path"], "stamp": observed,
-                    "connection_id": edge["id"], "jules_focus": item["jules_focus"], "handoff": item["handoff"],
+                    "connection_id": edge["id"],
+                    "topic_links": [native_edges[tuple(link)]["id"] for link in item["threads"]],
+                    "jules_focus": item["jules_focus"], "handoff": item["handoff"],
                 })
             people = []
             with relate.connect(str(root / "startup.rl"), read_only=True) as graph:
@@ -203,6 +206,7 @@ class StoryCase:
         return {
             "chapter": chapter, "chapter_count": len(self.chapters), "day": scene["day"], "date": stamp,
             "title": scene["title"], "summary": scene["summary"], "decision": scene["decision"],
+            "record_count": sum(len(item["evidence"]) for item in self.chapters),
             "people": people, "evidence": evidence, "graph": projection,
             "chapters": [{"chapter": index, "day": row["day"], "title": row["title"]}
                          for index, row in enumerate(self.chapters, 1)],

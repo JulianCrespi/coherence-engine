@@ -5,13 +5,39 @@
   const content = panel.querySelector(".case-content");
   const svgNS = "http://www.w3.org/2000/svg";
   const nextAction = ["Follow the incident", "Follow the investigation", "Find the escalation owner", "Follow the next shift"];
-  const traceQuestion = [
-    "Can you trace Jules’s guidance to the passage he wrote?",
-    "Which Jira ticket did Imani’s incident report refer to?",
-    "Who sent the proposed ownership split, and whom did the message name?",
-    "Who actually agreed? Inspect the meeting and the people behind its statements.",
-    "What still needs publishing? Follow the shared topic from operator coverage to the open Jira task.",
-  ];
+  const topics = ["Operator freshness", "Buffered replay", "Escalation ownership"];
+  const progressKey = "coherence.flint-pier.opened.v1";
+  const opened = readProgress();
+  const archive = new Map();
+
+  function readProgress() {
+    try {
+      const saved = JSON.parse(sessionStorage.getItem(progressKey) || "[]");
+      return new Map(saved.map(([day, records]) => [Number(day), new Set(records)]));
+    } catch {
+      return new Map();
+    }
+  }
+
+  function saveProgress(chapter, record) {
+    if (!opened.has(chapter)) opened.set(chapter, new Set());
+    opened.get(chapter).delete(record.id);
+    opened.get(chapter).add(record.id);
+    try {
+      sessionStorage.setItem(progressKey, JSON.stringify(
+        [...opened].map(([index, ids]) => [index, [...ids]])));
+    } catch { /* The walkthrough also works with storage disabled. */ }
+  }
+
+  async function readChapter(chapter, signal) {
+    if (!archive.has(chapter)) {
+      const response = await fetch("/api/story?chapter=" + chapter, {signal});
+      if (!response.ok) throw new Error("Unavailable chapter");
+      archive.set(chapter, await response.json());
+    }
+    return archive.get(chapter);
+  }
+
   const scenePlates = {
     1: ["reading-delay", "A hand points at a cable between a sensor unit and a rugged handheld display.",
       "A reading can arrive after the time it describes."],
@@ -27,7 +53,7 @@
   const wideChapter = window.matchMedia("(min-width: 820px)");
   let request = 0;
   let controller;
-  let releaseMap;
+  let releaseGraph;
 
   function el(tag, cls, value) {
     const result = document.createElement(tag);
@@ -116,20 +142,29 @@
     return timeline;
   }
 
-  function navigation(data) {
+  function navigation(data, openRecord) {
     const nav = el("nav", "case-navigation");
     nav.setAttribute("aria-label", "Case chapters");
     const prev = el("a", "case-prev");
     prev.href = data.chapter > 1 ? chapterHref(data.chapter - 1) : "#story";
     prev.append(icon("arrow-right"), el("span", null, data.chapter > 1 ? "Previous chapter" : "Meet the company"));
-    nav.append(prev);
-    if (data.chapter < data.chapter_count) {
-      const next = el("a", "case-next");
-      next.href = chapterHref(data.chapter + 1);
-      next.append(el("span", null, nextAction[data.chapter - 1] || "Next chapter"), icon("arrow-right"));
-      nav.append(next);
-    }
-    return nav;
+    const next = el("a", "case-next");
+    next.href = chapterHref(data.chapter + 1);
+    next.append(el("span", null, nextAction[data.chapter - 1]), icon("arrow-right"));
+    const record = el("button", "case-next case-next-record");
+    record.type = "button";
+    record.append(el("span", null, "Open the next record"), icon("arrow-right"));
+    let unread;
+    record.addEventListener("click", () => openRecord(unread));
+    nav.append(prev, next, record);
+    return {
+      nav,
+      update() {
+        unread = data.evidence.findIndex(item => !opened.get(data.chapter)?.has(item.id));
+        record.hidden = unread === -1;
+        next.hidden = unread !== -1 || data.chapter === data.chapter_count;
+      },
+    };
   }
 
   function chapterHeader(data) {
@@ -238,13 +273,14 @@
     const sheet = el("div", "case-sheet");
     sheet.setAttribute("aria-live", "polite");
     const recordButtons = [];
-    function show(index) {
+    function show(index, moveFocus = false) {
       const record = evidence[index];
       const mark = el("span", "case-app-mark");
       mark.dataset.app = appIcon(record.app);
       mark.append(icon(mark.dataset.app));
       app.replaceChildren(mark, el("strong", null, record.app));
       const head = el("h2", "case-doc-title", record.title);
+      head.tabIndex = -1;
       const byline = el("p", "case-byline");
       if (record.author) byline.append(icon("person"), el("span", null, record.attribution === "Assignee" ? "Assigned to " + record.author : record.author));
       const passage = el("blockquote", "case-quote", record.excerpt);
@@ -258,6 +294,7 @@
       recordButtons.forEach((button, current) =>
         button.setAttribute("aria-pressed", String(index === current)));
       selectConnection(record);
+      if (moveFocus) head.focus();
     }
     bar.append(app);
     section.append(bar);
@@ -276,8 +313,9 @@
       section.append(records);
     }
     section.append(sheet);
-    show(0);
-    return section;
+    const lastSeen = [...(opened.get(data.chapter) || [])].at(-1);
+    show(Math.max(0, evidence.findIndex(record => record.id === lastSeen)));
+    return {section, openRecord: show};
   }
 
   function recordHandoff(graph, inspect) {
@@ -290,12 +328,16 @@
     const next = el("h3", null, "Who can act next");
     const actor = el("strong", "case-next-actor");
     const action = el("p", "case-next-action");
-    panel.append(connection, link, next, actor, action);
+    const overview = el("button", "case-see-graph");
+    overview.type = "button";
+    panel.append(connection, link, next, actor, action, overview);
     let activeEdge;
-    link.addEventListener("click", () => inspect(activeEdge, true));
+    link.addEventListener("click", () => inspect(activeEdge, "graph"));
+    overview.addEventListener("click", () => inspect(activeEdge, "graph"));
     return {
       panel,
-      show(record) {
+      show(record, count, total) {
+        overview.textContent = "View decision graph · " + count + " of " + total + " records";
         activeEdge = record.connection_id;
         const edge = graph.edges.find(edge => edge.id === activeEdge);
         const from = graph.nodes.find(node => node.id === edge.start);
@@ -350,217 +392,216 @@
     return appIcon(type);
   }
 
-  // A chapter is a small connected path, sometimes with a three-way junction.
-  // Order by actual incidence. Keep arrow direction from the stored relationship.
-  function pathMap(graph, onSelect) {
-    const board = el("div", "case-path-map");
-    board.setAttribute("role", "group");
-    board.setAttribute("aria-label", "All chapter relationships");
-    const neighbors = new Map(graph.nodes.map(node => [node.id, []]));
-    const labels = new Map(graph.nodes.map(node => [node.id, node.label]));
-    for (const edge of graph.edges) {
-      neighbors.get(edge.start).push(edge.end);
-      neighbors.get(edge.end).push(edge.start);
-    }
-    const junction = graph.nodes.find(node => neighbors.get(node.id).length === 3);
-    board.classList.toggle("case-map-branched", Boolean(junction));
-    const branches = junction ? neighbors.get(junction.id).map(first => {
-      const branch = [first];
-      let parent = junction.id;
-      let next = neighbors.get(first).find(id => id !== parent);
-      while (next && next !== junction.id && !branch.includes(next)) {
-        parent = branch.at(-1);
-        branch.push(next);
-        next = neighbors.get(next).find(id => id !== parent);
-      }
-      return branch;
-    }) : [];
-    const shortTree = branches.length === 3 && graph.edges.length === graph.nodes.length - 1 &&
-      branches.every(branch => branch.length <= 2);
-    const order = [];
-    let id = graph.nodes.find(node => neighbors.get(node.id).length <= 1)?.id;
-    while (id && !order.includes(id)) {
-      order.push(id);
-      id = neighbors.get(id).find(next => !order.includes(next));
-    }
-
-    const vertices = new Map(graph.nodes.map(node => {
-      const item = el("div", "case-map-vertex");
-      item.append(icon(nodeIcon(node.kind)), el("span", null, node.label));
-      board.append(item);
-      return [node.id, item];
-    }));
-    const controls = graph.edges.map((edge, index) => {
-      const button = el("button", "case-map-link");
-      button.type = "button";
-      button.setAttribute("aria-label", "Select " + labels.get(edge.start) + " · " + edge.label + " · " + labels.get(edge.end));
-      button.setAttribute("aria-pressed", "false");
-      const code = el("code");
-      // Keep native types legible when a vertical link shares a narrow column.
-      const tokens = edge.label.split("_");
-      tokens.forEach((word, i) => {
-        if (i) code.append("_", document.createElement("wbr"));
-        code.append(word);
-      });
-      button.append(code, el("span", "case-native-arrow"));
-      button.addEventListener("click", () => onSelect(index));
-      board.append(button);
-      return button;
-    });
-
-    function arrange(width) {
-      if (!width) return;
-      const narrow = width < 550;
-      const points = new Map();
-      let columns;
-      if (junction && graph.nodes.length === 4) {
-        columns = narrow ? 2 : 3;
-        const slots = narrow ? [[0, 0], [1, 1], [0, 2]] : [[0, 0], [1, 1], [2, 0]];
-        points.set(junction.id, narrow ? [0, 1] : [1, 0]);
-        neighbors.get(junction.id).forEach((id, i) => points.set(id, slots[i]));
-      } else if (shortTree) {
-        columns = narrow ? 2 : 3;
-        points.set(junction.id, narrow ? [0, 2] : [1, 1]);
-        const slots = narrow ?
-          [[[0, 1], [0, 0]], [[1, 2], [1, 1]], [[0, 3], [0, 4]]] :
-          [[[0, 1], [0, 0]], [[1, 2], [1, 3]], [[2, 1], [2, 0]]];
-        branches.forEach((branch, i) => branch.forEach((key, j) => points.set(key, slots[i][j])));
-      } else if (order.length === graph.nodes.length) {
-        columns = narrow ? 1 : Math.min(order.length, width >= 850 && order.length <= 4 ? 4 : 3);
-        order.forEach((id, i) => {
-          const row = Math.floor(i / columns);
-          const col = row % 2 ? columns - 1 - i % columns : i % columns;
-          points.set(id, [col, row]);
-        });
-      } else {
-        // A different topology still exposes every real endpoint and relationship.
-        board.classList.add("case-map-list");
-        for (const vertex of vertices.values()) vertex.hidden = true;
-        controls.forEach((button, i) => {
-          const edge = graph.edges[i];
-          button.replaceChildren(labels.get(edge.start) + " → " + edge.label + " → " + labels.get(edge.end));
-        });
-        return;
-      }
-      const tracks = Array.from({length: columns * 2 - 1}, (_, i) => i % 2 === 0 ? "minmax(0, 1.25fr)" : "minmax(0, 1fr)");
-      board.style.gridTemplateColumns = tracks.join(" ");
-      board.classList.toggle("case-map-portrait", narrow);
-      for (const [id, [x, y]] of points) {
-        vertices.get(id).style.gridArea = (2 * y + 1) + " / " + (2 * x + 1);
-      }
-      controls.forEach((button, i) => {
-        const edge = graph.edges[i];
-        const [x1, y1] = points.get(edge.start);
-        const [x2, y2] = points.get(edge.end);
-        button.dataset.direction = x1 < x2 ? "right" : x1 > x2 ? "left" : y1 < y2 ? "down" : "up";
-        button.style.gridArea = (y1 + y2 + 1) + " / " + (x1 + x2 + 1);
-      });
-    }
-    const observer = new ResizeObserver(entries => arrange(entries[0].contentRect.width));
-    observer.observe(board);
-    return {
-      board,
-      stop: () => observer.disconnect(),
-      select(index) {
-        const focus = graph.edges[index];
-        controls.forEach((button, i) => button.setAttribute("aria-pressed", String(i === index)));
-        vertices.forEach((node, id) => node.classList.toggle("case-map-endpoint", id === focus.start || id === focus.end));
-      },
-    };
-  }
-
-  function graphPanel(data) {
-    const graph = data.graph;
-    const section = el("section", "case-relate");
+  function graphPanel(total, reset) {
+    const section = el("section", "case-relate case-build");
     const heading = el("h2", "case-relate-title");
-    heading.append(icon("graph"), el("span", null, "Trace the evidence in Relate"));
+    heading.append(icon("graph"), el("span", null, "How the decision came together"));
+    heading.tabIndex = -1;
     const top = el("div", "case-relate-top");
-    top.append(heading);
-    const question = el("p", "case-trace-question", traceQuestion[data.chapter - 1]);
+    const restart = el("button", "case-restart", "Restart buildup");
+    restart.type = "button";
+    restart.addEventListener("click", reset);
+    top.append(heading, restart);
+    const count = el("p", "case-build-count");
+    count.setAttribute("role", "status");
+    const board = el("div", "case-build-board");
+    const rails = el("canvas", "case-build-rails");
+    rails.setAttribute("aria-hidden", "true");
+    board.setAttribute("aria-label", "Opened records and their shared graph topics");
+    const caption = el("p", "case-trace-caption",
+      "Relate reconstructed these links from dated work records. Follow a shared topic to see how one record connects to earlier evidence.");
     const line = el("div", "case-edge");
-    const stored = el("details", "case-stored");
-    const detail = el("div", "case-node-detail");
-    detail.setAttribute("aria-live", "polite");
-    let selector;
-    const path = pathMap(graph, render);
-    releaseMap = path.stop;
-    const linkCaption = index => "Link " + (Number(index) + 1) + " of " + graph.edges.length;
-    function render(index) {
-      path.select(index);
-      if (selector) {
-        selector.querySelector("select").value = String(index);
-        selector.querySelector(".case-choice-text").textContent = linkCaption(index);
+    const details = el("details", "case-stored");
+    const note = el("div", "case-node-detail");
+    note.hidden = true;
+    note.setAttribute("aria-live", "polite");
+    const inspector = el("div", "case-inspector-heading");
+    const inspectorTitle = el("h3", null, "Selected relationship");
+    inspectorTitle.tabIndex = -1;
+    inspector.append(inspectorTitle);
+    const extra = el("details", "case-other-links");
+    section.append(top, count, board, caption, inspector, line, note, details, extra);
+
+    const edges = new Map();
+    const links = [];
+
+    function drawRails() {
+      const box = board.getBoundingClientRect();
+      if (!box.width || !box.height || !rails.clientWidth) return;
+      const scale = window.devicePixelRatio || 1;
+      rails.width = Math.round(box.width * scale);
+      rails.height = Math.round(box.height * scale);
+      const ctx = rails.getContext("2d");
+      ctx.scale(scale, scale);
+      ctx.strokeStyle = "#95b3a2";
+      ctx.lineWidth = 1;
+      const columns = [...board.querySelectorAll(".case-build-head strong")].map((column, index) => {
+        const rect = column.getBoundingClientRect();
+        const selectors = ".case-build-topic:nth-child(" + (index + 2) + ") button";
+        const last = [...board.querySelectorAll(selectors)].at(-1);
+        const end = last?.getBoundingClientRect();
+        return {
+          x: rect.left + rect.width / 2 - box.left,
+          start: rect.bottom - box.top,
+          end: end ? end.top + end.height / 2 - box.top : 0,
+        };
+      });
+      for (const column of columns) {
+        if (!column.end) continue;
+        ctx.beginPath();
+        ctx.moveTo(column.x, column.start);
+        ctx.lineTo(column.x, column.end);
+        ctx.stroke();
       }
-      const edge = graph.edges[index];
-      const from = graph.nodes.find(node => node.id === edge.start);
-      const to = graph.nodes.find(node => node.id === edge.end);
-      stored.open = false;
-      const edgeDetails = el("dl");
-      for (const [name, value] of [["Native relationship", edge.id], ["From", from.id], ["To", to.id], ["Recorded", "Day " + edge.day]]) {
+      for (const row of board.querySelectorAll(".case-build-row")) {
+        const lastLink = [...row.querySelectorAll(".case-build-mention")].at(-1);
+        if (!lastLink) continue;
+        const source = row.querySelector(".case-build-record").getBoundingClientRect();
+        const target = lastLink.getBoundingClientRect();
+        const y = target.top + target.height / 2 - box.top;
+        const end = target.left - box.left;
+        ctx.beginPath();
+        ctx.moveTo(source.right - box.left, y);
+        // Join a topic only at its visible Mentions control. Leave gaps at crossings.
+        columns.forEach((column, i) => {
+          if (column.x >= end || column.end < y || row.children[i + 1].childElementCount) return;
+          ctx.lineTo(column.x - 4, y);
+          ctx.moveTo(column.x + 4, y);
+        });
+        ctx.lineTo(end, y);
+        ctx.stroke();
+      }
+    }
+
+    const observer = new ResizeObserver(drawRails);
+    observer.observe(board);
+
+    function inspect(id, focus) {
+      const item = edges.get(id);
+      if (!item) return;
+      const {edge, from, to, record, people} = item;
+      for (const button of links) button.setAttribute("aria-pressed", String(button.dataset.edge === id));
+      details.open = Boolean(focus);
+      const facts = el("dl");
+      for (const [label, value] of [["Native relationship", edge.id], ["From", from.id], ["To", to.id], ["Recorded", "Day " + edge.day]]) {
         const pair = el("div");
-        pair.append(el("dt", null, name), el("dd", null, value));
-        edgeDetails.append(pair);
+        pair.append(el("dt", null, label), el("dd", null, value));
+        facts.append(pair);
       }
-      stored.replaceChildren(el("summary", null, "Inspect the stored link"), edgeDetails);
-      function nodeButton(node) {
+      details.replaceChildren(el("summary", null, "Inspect the stored link"), facts);
+      function endpoint(node) {
         const button = el("button", "case-node");
         button.type = "button";
         button.setAttribute("aria-pressed", "false");
         button.setAttribute("aria-label", "Inspect " + node.label);
         const label = el("span");
-        const kind = node.kind.replace(/([a-z])([A-Z])/g, "$1 $2");
-        label.append(el("small", null, kind), el("strong", null, node.label));
+        label.append(el("small", null, node.kind.replace(/([a-z])([A-Z])/g, "$1 $2")),
+          el("strong", null, node.label));
         button.append(icon(nodeIcon(node.kind)), label);
         button.addEventListener("click", () => {
-          const wasOpen = button.getAttribute("aria-pressed") === "true";
-          line.querySelectorAll(".case-node").forEach(other => other.setAttribute("aria-pressed", "false"));
-          button.setAttribute("aria-pressed", String(!wasOpen));
-          detail.replaceChildren();
-          detail.hidden = wasOpen;
-          if (!wasOpen) {
-            const person = data.people.find(person => node.kind === "Person" && person.name === node.label);
-            const record = data.evidence.find(record => record.id === node.id);
-            const note = person ? [person.role, person.team].filter(Boolean).join(" · ") : (record?.excerpt || node.detail);
-            detail.append(el("strong", null, node.label));
-            if (note && note !== node.label) detail.append(el("p", null, note));
-            detail.append(el("code", null, node.id));
+          const open = button.getAttribute("aria-pressed") !== "true";
+          for (const other of line.querySelectorAll(".case-node")) other.setAttribute("aria-pressed", "false");
+          button.setAttribute("aria-pressed", String(open));
+          note.replaceChildren();
+          note.hidden = !open;
+          if (open) {
+            const person = people.find(person => node.kind === "Person" && person.name === node.label);
+            const text = person ? person.role + " · " + person.team :
+              node.id === record.id ? record.excerpt : node.detail;
+            note.append(el("strong", null, node.label));
+            if (text && text !== node.label) note.append(el("p", null, text));
+            note.append(el("code", null, node.id));
           }
         });
         return button;
       }
       const relation = el("div", "case-predicate");
       relation.append(el("code", null, edge.label), el("span", "case-edge-arrow"));
-      line.replaceChildren(nodeButton(from), relation, nodeButton(to));
-      detail.replaceChildren();
-      detail.hidden = true;
+      line.replaceChildren(endpoint(from), relation, endpoint(to));
+      note.hidden = true;
+      if (focus === "graph") heading.focus();
+      if (focus === "relationship") inspectorTitle.focus();
     }
-    if (graph.edges.length) {
-      if (graph.edges.length > 1) {
-        selector = choice("Choose a graph relationship", graph.edges.map((edge, i) =>
-          [i, "Link " + (i + 1) + " · " + edge.label]), 0, value => render(Number(value)), linkCaption);
-      }
-      render(0);
-    } else {
-      line.append(el("p", null, "This chapter has no relationship to inspect."));
-      detail.hidden = true;
+
+    function linkFor(id, cls, title) {
+      const {edge, from, to} = edges.get(id);
+      const link = el("button", cls);
+      link.type = "button";
+      link.dataset.edge = id;
+      link.setAttribute("aria-label", "Inspect " + from.label + " · " + edge.label + " · " + to.label);
+      link.append(el("span", null, title));
+      link.addEventListener("click", () => inspect(id, "relationship"));
+      links.push(link);
+      return link;
     }
-    const caption = el("p", "case-trace-caption", "Relate reconstructed these connections from dated work records after the simulation. The highlighted link belongs to the selected record.");
-    const inspector = el("div", "case-inspector-heading");
-    inspector.append(el("h3", null, "Selected relationship"));
-    if (selector) inspector.append(selector);
-    heading.tabIndex = -1;
-    section.append(top, question, path.board, caption, inspector, line, detail);
-    if (graph.edges.length) section.append(stored);
-    return {
-      section,
-      inspect(id, moveFocus = false) {
-        render(graph.edges.findIndex(edge => edge.id === id));
-        if (moveFocus) {
-          stored.open = true;
-          heading.focus();
+
+    function show(chapters, activeRecord) {
+      const records = chapters.flatMap(data => data.evidence
+        .filter(record => opened.get(data.chapter)?.has(record.id))
+        .map(record => ({data, record})));
+      edges.clear();
+      links.length = 0;
+      for (const {data, record} of records) {
+        for (const id of new Set([record.connection_id, ...record.topic_links])) {
+          const edge = data.graph.edges.find(edge => edge.id === id);
+          edges.set(id, {edge, record, people: data.people,
+            from: data.graph.nodes.find(node => node.id === edge.start),
+            to: data.graph.nodes.find(node => node.id === edge.end)});
         }
-      },
-    };
+      }
+      const current = chapters.at(-1);
+      extra.replaceChildren(el("summary", null, "Other links in this chapter"));
+      extra.open = false;
+      extra.hidden = !current.evidence.every(record => opened.get(current.chapter)?.has(record.id));
+      if (!extra.hidden) {
+        for (const edge of current.graph.edges) {
+          if (edges.has(edge.id)) continue;
+          const from = current.graph.nodes.find(node => node.id === edge.start);
+          const to = current.graph.nodes.find(node => node.id === edge.end);
+          const record = current.evidence.find(record => [edge.start, edge.end].includes(record.id)) || activeRecord;
+          edges.set(edge.id, {edge, from, to, record, people: current.people});
+          extra.append(linkFor(edge.id, "case-build-primary", from.label + " · " + edge.label + " · " + to.label));
+        }
+        extra.hidden = extra.children.length === 1;
+      }
+      const header = el("div", "case-build-head");
+      header.append(el("span", null, "Opened work records"));
+      for (const topic of topics) {
+        const column = el("strong", null, topic);
+        column.toggleAttribute("data-empty", !records.some(({record}) =>
+          record.topic_links.some(id => edges.get(id).to.label === topic)));
+        header.append(column);
+      }
+      const rows = records.map(({data, record}) => {
+        const row = el("div", "case-build-row");
+        row.classList.toggle("case-build-current", record.id === activeRecord.id);
+        const card = el("div", "case-build-record");
+        const meta = el("span", "case-build-meta");
+        meta.append(icon(appIcon(record.app)), el("span", null, "Day " + data.day + " · " + record.app));
+        const title = el("strong", "case-build-source", record.title);
+        card.append(meta, title);
+        if (!record.topic_links.includes(record.connection_id)) {
+          const {edge, from, to} = edges.get(record.connection_id);
+          card.append(linkFor(edge.id, "case-build-primary", from.label + " → " + to.label));
+        }
+        row.append(card);
+        for (const topic of topics) {
+          const slot = el("div", "case-build-topic");
+          const id = record.topic_links.find(key => edges.get(key).to.label === topic);
+          if (id) slot.append(linkFor(id, "case-build-mention", topic));
+          row.append(slot);
+        }
+        return row;
+      });
+      board.replaceChildren(rails, header, ...rows);
+      drawRails();
+      count.textContent = records.length + " of " + total + " records opened through Day " + chapters.at(-1).day;
+      restart.hidden = records.length === 1 && chapters.at(-1).chapter === 1;
+      inspect(activeRecord.connection_id);
+      return records.length;
+    }
+
+    return {section, inspect, show, close: () => observer.disconnect()};
   }
 
   function northCta() {
@@ -580,34 +621,46 @@
     const id = ++request;
     controller?.abort();
     controller = new AbortController();
+    const signal = controller.signal;
     content.hidden = true;
     status.hidden = false;
     status.replaceChildren("Opening the archive…");
     panel.setAttribute("aria-busy", "true");
     try {
-      const response = await fetch("/api/story?chapter=" + encodeURIComponent(Number.isInteger(chapter) && chapter > 0 ? chapter : 1),
-        {signal: controller.signal});
-      if (!response.ok) throw new Error("Unavailable chapter");
-      const data = await response.json();
+      const data = await readChapter(chapter, signal);
+      const prior = data.chapters.filter(item => item.chapter < chapter && opened.has(item.chapter));
+      const earlier = await Promise.all(prior.map(item => readChapter(item.chapter, signal)));
       if (id !== request) return;
       const body = el("div", "case-body");
       const column = el("div", "case-record-column");
       const context = el("div", "case-context-column");
-      releaseMap?.();
-      const graph = graphPanel(data);
+      releaseGraph?.();
+      const graph = graphPanel(data.record_count, () => {
+        opened.clear();
+        try { sessionStorage.removeItem(progressKey); } catch {}
+        if (data.chapter === 1) show(1);
+        else window.location.hash = chapterHref(1);
+      });
+      releaseGraph = graph.close;
       const handoff = recordHandoff(data.graph, graph.inspect);
-      column.append(documentPanel(data, record => {
-        handoff.show(record);
-        graph.inspect(record.connection_id);
-      }));
+      const finish = data.chapter === data.chapter_count ? northCta() : null;
+      const controls = navigation(data, index => documents.openRecord(index, true));
+      const documents = documentPanel(data, record => {
+        saveProgress(data.chapter, record);
+        const openedCount = graph.show([...earlier, data], record);
+        handoff.show(record, openedCount, data.record_count);
+        controls.update();
+        if (finish) finish.hidden = data.evidence.some(item => !opened.get(data.chapter).has(item.id));
+      });
+      column.append(documents.section);
       context.append(handoff.panel, disposition(data));
       body.append(column, context);
       content.replaceChildren(chapterHeader(data), body, graph.section);
       placeChapterPlate(chapterPlate(data.day));
-      if (data.chapter === data.chapter_count) content.append(northCta());
+      if (finish) content.append(finish);
       const workdays = window.workdayArchive?.between(data);
       if (workdays) content.append(workdays);
-      content.append(navigation(data));
+      content.append(controls.nav);
       content.hidden = false;
       status.hidden = true;
     } catch (error) {
@@ -623,5 +676,8 @@
     }
   }
 
-  window.caseStory = {show};
+  window.caseStory = {show, leave() {
+    ++request;
+    controller?.abort();
+  }};
 })();

@@ -255,6 +255,7 @@ function selectHash(event) {
     else link.removeAttribute("aria-current");
   }
   if (surface !== "daybook") window.workdayArchive.leave();
+  if (surface !== "reader") window.caseStory.leave();
   if (surface === "north") {
     if (mutating) document.title = scenes[index].label + " · North notice test | Coherence Engine";
     else selectView(index);

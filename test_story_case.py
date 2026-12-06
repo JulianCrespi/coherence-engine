@@ -45,6 +45,24 @@ class FlintPierStoryTests(unittest.TestCase):
         self.assertEqual((task["attribution"], task["author"]), ("Assignee", "Lian"))
         self.assertIn("To Do", task["title"])
 
+    def test_shared_topics_are_native_and_available_when_record_opens(self):
+        chapters = [self.story.read(chapter) for chapter in range(1, 6)]
+        self.assertEqual(sum(len(chapter["evidence"]) for chapter in chapters), 9)
+        topic_counts = {}
+        for chapter in chapters:
+            self.assertEqual(chapter["record_count"], 9)
+            edges = {edge["id"]: edge for edge in chapter["graph"]["edges"]}
+            for record in chapter["evidence"]:
+                self.assertTrue(record["topic_links"])
+                for link in record["topic_links"]:
+                    topic = edges[link]
+                    self.assertEqual(topic["label"], "MENTIONS_CONCEPT")
+                    self.assertLessEqual(topic["day"], chapter["day"])
+                    self.assertTrue(topic["end"].startswith("concept:"))
+                    topic_counts[topic["end"]] = topic_counts.get(topic["end"], 0) + 1
+        self.assertEqual(topic_counts, {"concept:Operator freshness": 5, "concept:Buffered replay": 2,
+                                       "concept:Escalation ownership": 4})
+
     def test_directory_matches_staff_presence_and_agent_assignments(self):
         self.story.read(1)
         directory = json.loads((self.story.root / "viewer/company.json").read_text())

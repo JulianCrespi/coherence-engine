@@ -25,7 +25,19 @@
         "handoff": {
           "person": "Teo · Commercial",
           "action": "Check which renewal clause applies before promising that a replayed reading is current."
-        }
+        },
+        "threads": [
+          [
+            "observation:record:confluence/general/CONF-ENG-001.md:3ef839a375c79688",
+            "MENTIONS_CONCEPT",
+            "concept:Operator freshness"
+          ],
+          [
+            "observation:record:confluence/general/CONF-ENG-001.md:3ef839a375c79688",
+            "MENTIONS_CONCEPT",
+            "concept:Buffered replay"
+          ]
+        ]
       },
       {
         "node": "observation:slack:slack/channels/sales_marketing/2026-11-02.json:0:d8cd65cac6372248",
@@ -44,7 +56,14 @@
         "handoff": {
           "person": "Jules · Backend Engineering",
           "action": "Use the Sales question to check the device timestamp against Flint Pier’s terms and flag any missing evidence."
-        }
+        },
+        "threads": [
+          [
+            "observation:slack:slack/channels/sales_marketing/2026-11-02.json:0:d8cd65cac6372248",
+            "MENTIONS_CONCEPT",
+            "concept:Operator freshness"
+          ]
+        ]
       }
     ],
     "graph": {
@@ -72,6 +91,10 @@
         {
           "id": "concept:Operator freshness",
           "label": "Operator freshness"
+        },
+        {
+          "id": "concept:Buffered replay",
+          "label": "Buffered replay"
         }
       ],
       "edges": [
@@ -99,6 +122,11 @@
           "observation:slack:slack/channels/sales_marketing/2026-11-02.json:0:d8cd65cac6372248",
           "MENTIONS_CONCEPT",
           "concept:Operator freshness"
+        ],
+        [
+          "observation:record:confluence/general/CONF-ENG-001.md:3ef839a375c79688",
+          "MENTIONS_CONCEPT",
+          "concept:Buffered replay"
         ]
       ]
     }
@@ -129,7 +157,14 @@
         "handoff": {
           "person": "Jules · Backend Engineering",
           "action": "Reproduce the issue from ENG-110. Compare the device time with the delivery time on an old replayed sample."
-        }
+        },
+        "threads": [
+          [
+            "observation:slack:slack/channels/incidents/2026-11-09.json:1:6a3db251b422eee7",
+            "MENTIONS_CONCEPT",
+            "concept:Operator freshness"
+          ]
+        ]
       }
     ],
     "graph": {
@@ -149,6 +184,10 @@
         {
           "id": "record:jira/ENG-110.json",
           "label": "Jira ENG-110"
+        },
+        {
+          "id": "concept:Operator freshness",
+          "label": "Operator freshness"
         }
       ],
       "edges": [
@@ -166,6 +205,11 @@
           "observation:slack:slack/channels/incidents/2026-11-09.json:1:6a3db251b422eee7",
           "REFERS_TO_RECORD",
           "record:jira/ENG-110.json"
+        ],
+        [
+          "observation:slack:slack/channels/incidents/2026-11-09.json:1:6a3db251b422eee7",
+          "MENTIONS_CONCEPT",
+          "concept:Operator freshness"
         ]
       ]
     }
@@ -195,7 +239,19 @@
         "handoff": {
           "person": "Elias · HarborQueue",
           "action": "Use Imani’s reply to clarify the vendor’s contact coverage while Aster Harbor confirms who owns the case."
-        }
+        },
+        "threads": [
+          [
+            "observation:record:emails/outbound/2026-11-19/imani.eml:0b38739a538a00d0",
+            "MENTIONS_CONCEPT",
+            "concept:Operator freshness"
+          ],
+          [
+            "observation:record:emails/outbound/2026-11-19/imani.eml:0b38739a538a00d0",
+            "MENTIONS_CONCEPT",
+            "concept:Escalation ownership"
+          ]
+        ]
       }
     ],
     "graph": {
@@ -215,6 +271,14 @@
         {
           "id": "observation:record:emails/outbound/2026-11-19/imani.eml:0b38739a538a00d0",
           "label": "Ownership under review"
+        },
+        {
+          "id": "concept:Operator freshness",
+          "label": "Operator freshness"
+        },
+        {
+          "id": "concept:Escalation ownership",
+          "label": "Escalation ownership"
         }
       ],
       "edges": [
@@ -232,6 +296,16 @@
           "record:emails/outbound/2026-11-19/imani.eml",
           "HAS_OBSERVATION",
           "observation:record:emails/outbound/2026-11-19/imani.eml:0b38739a538a00d0"
+        ],
+        [
+          "observation:record:emails/outbound/2026-11-19/imani.eml:0b38739a538a00d0",
+          "MENTIONS_CONCEPT",
+          "concept:Operator freshness"
+        ],
+        [
+          "observation:record:emails/outbound/2026-11-19/imani.eml:0b38739a538a00d0",
+          "MENTIONS_CONCEPT",
+          "concept:Escalation ownership"
         ]
       ]
     }
@@ -264,7 +338,14 @@
         "handoff": {
           "person": "Support",
           "action": "Escalate a suspected miss to Jules. Attach both deliveries if HarborQueue replays the same reading twice."
-        }
+        },
+        "threads": [
+          [
+            "observation:meeting:zoom_2026-11-26_187708b0:3ad71988931ea1f0",
+            "MENTIONS_CONCEPT",
+            "concept:Buffered replay"
+          ]
+        ]
       },
       {
         "node": "observation:meeting:zoom_2026-11-26_187708b0:70fc24d06178b8b0",
@@ -283,7 +364,14 @@
         "handoff": {
           "person": "Jules · Backend Engineering",
           "action": "Tell Support the case is open and the freshness assessment is pending."
-        }
+        },
+        "threads": [
+          [
+            "observation:meeting:zoom_2026-11-26_187708b0:70fc24d06178b8b0",
+            "MENTIONS_CONCEPT",
+            "concept:Operator freshness"
+          ]
+        ]
       },
       {
         "node": "observation:meeting:zoom_2026-11-26_187708b0:f8ec0e35fee24c8b",
@@ -302,7 +390,14 @@
         "handoff": {
           "person": "Lian · Product",
           "action": "Put the agreed ownership and the evidence Support needs to collect on the pilot acceptance page."
-        }
+        },
+        "threads": [
+          [
+            "observation:meeting:zoom_2026-11-26_187708b0:f8ec0e35fee24c8b",
+            "MENTIONS_CONCEPT",
+            "concept:Escalation ownership"
+          ]
+        ]
       }
     ],
     "graph": {
@@ -334,6 +429,18 @@
         {
           "id": "person:Imani",
           "label": "Imani"
+        },
+        {
+          "id": "concept:Buffered replay",
+          "label": "Buffered replay"
+        },
+        {
+          "id": "concept:Operator freshness",
+          "label": "Operator freshness"
+        },
+        {
+          "id": "concept:Escalation ownership",
+          "label": "Escalation ownership"
         }
       ],
       "edges": [
@@ -366,6 +473,21 @@
           "person:Imani",
           "SAID",
           "observation:meeting:zoom_2026-11-26_187708b0:70fc24d06178b8b0"
+        ],
+        [
+          "observation:meeting:zoom_2026-11-26_187708b0:3ad71988931ea1f0",
+          "MENTIONS_CONCEPT",
+          "concept:Buffered replay"
+        ],
+        [
+          "observation:meeting:zoom_2026-11-26_187708b0:70fc24d06178b8b0",
+          "MENTIONS_CONCEPT",
+          "concept:Operator freshness"
+        ],
+        [
+          "observation:meeting:zoom_2026-11-26_187708b0:f8ec0e35fee24c8b",
+          "MENTIONS_CONCEPT",
+          "concept:Escalation ownership"
         ]
       ]
     }
@@ -397,7 +519,14 @@
         "handoff": {
           "person": "Operators",
           "action": "Route escalations through Inez while the freshness check and the incoming owner’s effective date are pending."
-        }
+        },
+        "threads": [
+          [
+            "observation:slack:slack/channels/dm_inez_talia/2026-11-27.json:2:73f8a19c45e31bd3",
+            "MENTIONS_CONCEPT",
+            "concept:Escalation ownership"
+          ]
+        ]
       },
       {
         "node": "record:jira/PROD-116.json",
@@ -417,7 +546,14 @@
         "handoff": {
           "person": "Lian · Product",
           "action": "Complete PROD-116 by recording the agreed escalation route on the pilot acceptance page."
-        }
+        },
+        "threads": [
+          [
+            "observation:record:jira/PROD-116.json:ed7ff2eafca6a39b",
+            "MENTIONS_CONCEPT",
+            "concept:Escalation ownership"
+          ]
+        ]
       }
     ],
     "graph": {

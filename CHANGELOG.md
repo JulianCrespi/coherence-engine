@@ -5,6 +5,8 @@ repository is the working home for the prototype and Aster Harbor research.
 
 ## 2026-12-06
 
+- Made the Flint Pier decision graph build up as judges open records. The graph keeps prior evidence visible and connects records through verified shared topics.
+
 - Added Jules’s perspective to the case records. Each record highlights its stored Relate connection and identifies who can act on it next.
 - Added an official Neo4j Browser launcher for the full synthetic archive over read-only local Bolt.
 

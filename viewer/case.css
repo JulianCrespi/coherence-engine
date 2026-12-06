@@ -220,82 +220,9 @@ a.case-day:hover { background: #e4ece3; }
 .case-sheet[data-app="zoom"] .case-byline { color: #245c8e; font-weight: 680; }
 .case-native-context[data-app="jira"] span:last-child { color: #315382; }
 .case-story .case-trace-caption { margin-top: 8px; color: #486254; font-size: .78rem; line-height: 1.5; }
-.case-path-map {
-  display: grid;
-  position: relative;
-  align-items: center;
-  margin-top: 16px;
-  padding: clamp(11px, 1.6vw, 20px);
-  border: 1px solid #bdcebf;
-  border-radius: 6px;
-  background-color: #f4f6ef;
-  background-image: radial-gradient(circle, #c6d3c5 .7px, transparent .85px);
-  background-size: 14px 14px;
-  min-width: 0;
-}
-.case-map-vertex {
-  position: relative;
-  z-index: 1;
-  display: flex;
-  align-items: center;
-  gap: 6px;
-  min-width: 0;
-  min-height: 40px;
-  padding: 6px 8px;
-  border: 1px solid #adbcac;
-  border-radius: 5px;
-  color: #3a5145;
-  background: #fafcf6;
-  font-size: .77rem;
-  font-weight: 650;
-  line-height: 1.25;
-  overflow-wrap: anywhere;
-}
-.case-map-vertex .case-icon { width: 16px; height: 16px; }
-.case-map-vertex.case-map-endpoint { background: #deeee0; border-color: #659378; color: #174b39; }
-.case-map-link {
-  --edge-ink: #697f70;
-  position: relative;
-  align-self: center;
-  justify-self: stretch;
-  min-width: 0;
-  min-height: 32px;
-  border: 0;
-  padding: 2px;
-  text-align: center;
-  background: transparent;
-  color: #365744;
-  cursor: pointer;
-}
-.case-map-link[aria-pressed="true"] { --edge-ink: #a56c12; color: #6a440c; }
-.case-map-link code { position: relative; z-index: 1; display: inline-block; padding: 0 3px; font: 620 clamp(.61rem, .85vw, .71rem)/1.15 ui-monospace, Menlo, monospace; background: #f4f6ef; overflow-wrap: anywhere; }
-.case-map-link:hover code { text-decoration: underline; text-underline-offset: 2px; }
-.case-native-arrow { position: absolute; height: 1px; background: var(--edge-ink); left: 0; right: 0; top: 68%; }
-.case-map-link[aria-pressed="true"] .case-native-arrow { height: 2px; }
-.case-native-arrow::after { content: ""; position: absolute; right: 1px; top: -3px; width: 6px; height: 6px; border: solid var(--edge-ink); border-width: 1.5px 1.5px 0 0; transform: rotate(45deg); }
-.case-map-link[data-direction="left"] .case-native-arrow { transform: rotate(180deg); }
-.case-map-link:is([data-direction="up"],[data-direction="down"]) { min-height: 36px; text-align: left; padding-left: 24px; }
-.case-map-link:is([data-direction="up"],[data-direction="down"]) .case-native-arrow { width: 1px; height: 100%; top: 0; left: 16px; }
-.case-map-link:is([data-direction="up"],[data-direction="down"]) .case-native-arrow::after { right: -3px; top: auto; bottom: 1px; transform: rotate(135deg); }
-.case-map-link[data-direction="up"] .case-native-arrow { transform: rotate(180deg); }
-.case-map-link:is([data-direction="up"],[data-direction="down"])[aria-pressed="true"] .case-native-arrow { width: 2px; }
-.case-map-list { grid-template-columns: 1fr; gap: 5px; }
 .case-inspector-heading { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-top: 14px; padding-top: 10px; border-top: 1px solid #bdcebf; }
 .case-inspector-heading h3 { font-size: .86rem; }
 .case-inspector-heading + .case-edge { margin-top: 6px; }
-.case-map-portrait .case-map-vertex { min-height: 35px; }
-.case-map-portrait .case-map-link:is([data-direction="up"],[data-direction="down"]) { min-height: 27px; }
-@media (max-width: 640px) {
-  .case-map-vertex { gap: 4px; padding: 5px; }
-  .case-map-vertex .case-icon { width: 13px; height: 13px; }
-  .case-map-link code { font-size: .63rem; }
-}
-.case-map-branched.case-map-portrait .case-map-vertex .case-icon { display: none; }
-.case-map-branched.case-map-portrait .case-map-vertex { padding: 6px; }
-.case-map-branched.case-map-portrait .case-map-link:is([data-direction="up"],[data-direction="down"]) { padding-left: 12px; }
-.case-map-branched.case-map-portrait .case-map-link:is([data-direction="up"],[data-direction="down"]) .case-native-arrow { left: 6px; }
-
-.case-intro-copy, .case-record-column { min-width: 0; }
 .case-story .case-plate { margin: 0; min-width: 0; }
 .case-plate img {
   display: block;
@@ -337,3 +264,53 @@ a.case-day:hover { background: #e4ece3; }
 .case-record-handoff h3 { font-size: .77rem; color: #4f6159; }
 .case-next-actor { display: block; font-size: .89rem; margin-top: 3px; }
 .case-record-handoff .case-next-action { margin-top: 4px; font-size: .93rem; }
+
+
+.case-see-graph { margin-top: 12px; padding: 7px 0; border: 0; background: transparent; color: var(--case-green); font-size: .81rem; font-weight: 660; text-align: left; text-decoration: underline; text-underline-offset: 3px; }
+.case-restart { padding: 5px 7px; border: 0; background: transparent; color: #325a4e; font-size: .77rem; text-decoration: underline; text-underline-offset: 3px; }
+.case-story .case-build-count { margin: 5px 0 13px; font-size: .83rem; color: #426255; }
+.case-build-board { --columns: minmax(230px, 1.6fr) repeat(3, minmax(105px, .65fr)); position: relative; background: #f5f7f0; border: 1px solid #b8c9ba; border-radius: 7px; }
+.case-build-rails { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.case-build-head, .case-build-row { position: relative; display: grid; grid-template-columns: var(--columns); }
+.case-build-head { color: #244f43; background: #e9f0e6; border-radius: 6px 6px 0 0; font-size: .76rem; }
+.case-build-head :is(strong, span) { padding: 10px; }
+.case-build-head span { font-weight: 630; }
+.case-build-head strong { text-align: center; justify-self: center; margin-block: 6px; padding: 4px 10px; border: 1px solid #a4bda9; border-radius: 5px; background: #f7faf4; font-weight: 680; }
+.case-build-head strong[data-empty] { opacity: .73; border-style: dashed; }
+.case-build-row { border-top: 1px solid #d7e0d4; }
+.case-build-record { align-self: center; padding: 8px 10px; min-width: 0; margin: 5px 0 5px 5px; border: 1px solid #bccdbf; border-radius: 4px; background: #fbfcf7; }
+.case-build-current { background: #e1efe177; }
+.case-build-current .case-build-record { box-shadow: inset 3px 0 #2a765e; }
+.case-build-meta { display: flex; align-items: center; gap: 6px; color: #426457; font-size: .72rem; }
+.case-build-meta .case-icon { width: 15px; height: 15px; }
+.case-build-source { display: block; margin-top: 2px; color: #203c35; line-height: 1.3; font-size: .87rem; }
+.case-build-primary { min-height: 27px; padding: 3px 5px; margin-top: 3px; border: 1px solid transparent; text-align: left; background: transparent; color: #275e50; font-size: .72rem; border-radius: 4px; }
+.case-build-primary:hover { text-decoration: underline; }
+.case-build-topic { display: grid; place-items: center; min-width: 0; }
+.case-build-mention { min-height: 30px; padding: 4px 9px; border: 1px solid #9bb6a5; border-radius: 4px; background: #f6faf3; color: #295948; font-size: .74rem; font-weight: 640; }
+.case-build-mention::before { content: "↗"; margin-right: 4px; }
+.case-build-mention span { display: none; }
+.case-build-mention::after { content: "Mentions"; }
+.case-build-board button[aria-pressed="true"] { border-color: #ab7728; background: #faeacd; color: #62420e; }
+.case-build-mention:hover { border-color: #42715f; }
+.case-other-links { border-top: 1px solid #bdcebf; padding-top: 9px; margin-top: 12px; font-size: .78rem; color: #3d5e52; }
+.case-other-links summary { cursor: pointer; font-weight: 620; }
+.case-other-links .case-build-primary { display: block; }
+
+@media (max-width: 720px) {
+  .case-build-head, .case-build-rails { display: none; }
+  .case-build-row { display: flex; flex-wrap: wrap; align-items: center; gap: 4px; padding: 8px 9px; }
+  .case-build-row:first-of-type { border-top: 0; }
+  .case-build-record { padding: 0; flex-basis: 100%; margin: 0; border: 0; background: transparent; }
+  .case-build-current { box-shadow: inset 3px 0 #2a765e; }
+  .case-build-current .case-build-record { box-shadow: none; }
+  .case-build-topic { border: 0; background: none !important; }
+  .case-build-topic:empty { display: none; }
+  .case-build-mention span { display: inline; }
+  .case-build-mention::after { content: none; }
+}
+@media (pointer: coarse) {
+  .case-build-mention, .case-build-primary, .case-see-graph, .case-restart { min-height: 36px; }
+}
+
+.case-next-record { font-family: inherit; cursor: pointer; }

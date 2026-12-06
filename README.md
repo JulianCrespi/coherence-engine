@@ -60,7 +60,7 @@ If the port changes, open the newly printed URL.
 Start with **Follow Jules’ case**. The five chapters open original app records, dated agent assignments, and typed links from the archived Relate graph.
 Each timeline day opens a milestone or a daily work record. The last chapter identifies the Support owner and the publication task still open.
 
-Each record highlights one stored Relate relationship and names the next person who can act. The first-person reading notes are interpretations of the archive.
+Each record adds its verified links to the decision graph and names who can act. Earlier records stay visible as you advance, and their shared topics show how the supporting evidence connects. The first-person reading notes are interpretations of the archive.
 
 ### Open the full graph in Neo4j Browser
 
