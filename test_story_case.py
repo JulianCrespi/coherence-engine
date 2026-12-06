@@ -23,9 +23,15 @@ class FlintPierStoryTests(unittest.TestCase):
         for chapter in chapters:
             people = {row["name"]: row for row in chapter["people"]}
             nodes = {row["id"] for row in chapter["graph"]["nodes"]}
+            connected = {edge["id"] for edge in chapter["graph"]["edges"]}
             for record in chapter["evidence"]:
                 self.assertEqual(record["stamp"][:10], chapter["date"])
                 self.assertIn(record["author"], people)
+                self.assertIn(record["connection_id"], connected)
+                self.assertTrue(record["jules_focus"])
+                self.assertTrue(record["handoff"]["person"])
+                self.assertTrue(record["handoff"]["action"])
+            self.assertEqual(len(chapter["evidence"]), len({r["connection_id"] for r in chapter["evidence"]}))
             for edge in chapter["graph"]["edges"]:
                 self.assertTrue({edge["start"], edge["end"]} <= nodes)
                 self.assertLessEqual(edge["day"], chapter["day"])
@@ -83,6 +89,12 @@ class FlintPierStoryTests(unittest.TestCase):
         graph["edges"][0][1] = "SENT"
         with patch.dict(self.story.chapters[0], {"graph": graph}), self.assertRaisesRegex(ValueError, "native relationship"):
             self.story.read(1)
+
+    def test_missing_connection_cannot_be_presented_as_a_handoff(self):
+        source = self.story.chapters[0]["evidence"][0]
+        with patch.dict(source, {"connection": ["person:Jules", "SENT", source["node"]]}):
+            with self.assertRaisesRegex(ValueError, "connection is absent"):
+                self.story.read(1)
 
     def test_missing_quote_cannot_be_presented_as_an_archived_decision(self):
         source = self.story.chapters[3]["evidence"][0]

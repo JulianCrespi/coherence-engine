@@ -12,12 +12,12 @@ with two customer sites, North and South. In the judge viewer, change the North
 rename link, withhold or grant simulated Operations approval, and inspect the
 independent scheduler and inbox readback. The recorded replay remains available.
 The optional North Ask Both view runs a live, read-only comparison at Maya's cutoff.
-The viewer passed 42 tests, the three North scenarios and strict replay of all 12 recorded calls. The Flint Pier walkthrough passed desktop and portrait browser checks.
+The viewer passed 44 tests, the three North scenarios and strict replay of all 12 recorded calls. The Flint Pier walkthrough passed desktop and portrait browser checks.
 An attended browser walkthrough also reached the Verifier receipt and
 Product’s recorded Discover view. [Demo setup](README.md) ·
 [Build evidence](docs/BUILD.md#north-judge-controls-mvp)
 
-The redesigned Respond view pairs the editable Relate trace with the decision outcome. Judges can open the Cypher used by Delivery. The main walkthrough now opens with Flint Pier, a customer in the four-week simulation. Five chapters connect the Support handoff to original work and dated Relate links. The calendar opens all 20 workdays. The opening photo sequence and chapter illustrations show the equipment, outage and people. The two-clock exercise displays the example cutoff next to the recorded delay.
+The redesigned Respond view pairs the editable Relate trace with the decision outcome. Judges can open the Cypher used by Delivery. The main walkthrough now opens with Flint Pier, a customer in the four-week simulation. Five chapters connect the Support handoff to original work and dated Relate links. The calendar opens all 20 workdays. Selecting a record highlights its native relationship and identifies the next actor. The Relate Browser tab serves the official Browser JAR and connects it to the full read-only archive. The local check opened Jules’s graph and verified the connection with Relate 1.5.0. The opening photo sequence and chapter illustrations show the equipment, outage and people. The two-clock exercise displays the example cutoff next to the recorded delay.
 
 The paired evaluator follows a separate 20-business-day scenario at the
 same fictional company. It reports the first point where the evidence

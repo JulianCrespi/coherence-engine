@@ -15,7 +15,17 @@
         "title": "Working hypotheses",
         "author": "Jules",
         "quote": "If the timestamp or clause is unresolved, report the known delivery and connectivity facts and leave freshness unconfirmed.",
-        "path": "confluence/general/CONF-ENG-001.md"
+        "path": "confluence/general/CONF-ENG-001.md",
+        "connection": [
+          "observation:record:confluence/general/CONF-ENG-001.md:3ef839a375c79688",
+          "MENTIONS_CONCEPT",
+          "concept:Operator freshness"
+        ],
+        "jules_focus": "I need the device time and Flint Pier’s contract limit before calling a reading current.",
+        "handoff": {
+          "person": "Teo · Commercial",
+          "action": "Check which renewal clause applies before promising that a replayed reading is current."
+        }
       },
       {
         "node": "observation:slack:slack/channels/sales_marketing/2026-11-02.json:0:d8cd65cac6372248",
@@ -24,7 +34,17 @@
         "author": "Teo",
         "quote": "Can I call it current if it just landed, or does it still have to meet Flint Pier’s data-age clause?",
         "path": "slack/channels/sales_marketing/2026-11-02.json",
-        "pointer": 0
+        "pointer": 0,
+        "connection": [
+          "observation:slack:slack/channels/sales_marketing/2026-11-02.json:0:d8cd65cac6372248",
+          "MENTIONS_CONCEPT",
+          "concept:Operator freshness"
+        ],
+        "jules_focus": "Teo is asking about the same freshness rule I wrote down in Confluence. Sales needs the account’s cutoff.",
+        "handoff": {
+          "person": "Jules · Backend Engineering",
+          "action": "Use the Sales question to check the device timestamp against Flint Pier’s terms and flag any missing evidence."
+        }
       }
     ],
     "graph": {
@@ -44,6 +64,14 @@
         {
           "id": "source:corpus/confluence/general/CONF-ENG-001.md#L14",
           "label": "Confluence passage"
+        },
+        {
+          "id": "observation:slack:slack/channels/sales_marketing/2026-11-02.json:0:d8cd65cac6372248",
+          "label": "Sales’ freshness question"
+        },
+        {
+          "id": "concept:Operator freshness",
+          "label": "Operator freshness"
         }
       ],
       "edges": [
@@ -61,6 +89,16 @@
           "observation:record:confluence/general/CONF-ENG-001.md:3ef839a375c79688",
           "EVIDENCED_BY",
           "source:corpus/confluence/general/CONF-ENG-001.md#L14"
+        ],
+        [
+          "observation:record:confluence/general/CONF-ENG-001.md:3ef839a375c79688",
+          "MENTIONS_CONCEPT",
+          "concept:Operator freshness"
+        ],
+        [
+          "observation:slack:slack/channels/sales_marketing/2026-11-02.json:0:d8cd65cac6372248",
+          "MENTIONS_CONCEPT",
+          "concept:Operator freshness"
         ]
       ]
     }
@@ -81,7 +119,17 @@
         "author": "Imani",
         "quote": "Buffered Tideglass readings appeared current after reconnection even though they exceeded Flint Pier’s contractual freshness limit. Maren Holt confirmed that the console calculated data age from HarborQueue’s replay delivery time instead of the device timestamp (ENG-110).",
         "path": "slack/channels/incidents/2026-11-09.json",
-        "pointer": 1
+        "pointer": 1,
+        "connection": [
+          "observation:slack:slack/channels/incidents/2026-11-09.json:1:6a3db251b422eee7",
+          "REFERS_TO_RECORD",
+          "record:jira/ENG-110.json"
+        ],
+        "jules_focus": "Now I have a ticket that points to the exact timestamp error I warned about.",
+        "handoff": {
+          "person": "Jules · Backend Engineering",
+          "action": "Reproduce the issue from ENG-110. Compare the device time with the delivery time on an old replayed sample."
+        }
       }
     ],
     "graph": {
@@ -137,7 +185,17 @@
         "title": "Reply to HarborQueue about escalation ownership",
         "author": "Imani",
         "quote": "I received your note on HarborQueue replay escalation and am investigating the proposed ownership split and contact coverage. I’m using each reading’s source timestamp and the applicable account terms, including Flint Pier’s, to check how Support should assess freshness.",
-        "path": "emails/outbound/2026-11-19/imani.eml"
+        "path": "emails/outbound/2026-11-19/imani.eml",
+        "connection": [
+          "party:elias.voss@harborqueue.example",
+          "NAMED_AS_RECIPIENT",
+          "record:emails/outbound/2026-11-19/imani.eml"
+        ],
+        "jules_focus": "Imani is checking the proposed split with HarborQueue. I still need an agreed route for Support.",
+        "handoff": {
+          "person": "Elias · HarborQueue",
+          "action": "Use Imani’s reply to clarify the vendor’s contact coverage while Aster Harbor confirms who owns the case."
+        }
       }
     ],
     "graph": {
@@ -196,7 +254,17 @@
         "author": "Jules",
         "quote": "Yeah, I'll own it. If the same buffered reading comes in twice, attach both deliveries to the same case.",
         "path": "zoom/2026-11-26/zoom_2026-11-26_187708b0.md",
-        "pointer": "L20"
+        "pointer": "L20",
+        "connection": [
+          "person:Jules",
+          "SAID",
+          "observation:meeting:zoom_2026-11-26_187708b0:3ad71988931ea1f0"
+        ],
+        "jules_focus": "I can give Support one case owner and one place to keep duplicate deliveries.",
+        "handoff": {
+          "person": "Support",
+          "action": "Escalate a suspected miss to Jules. Attach both deliveries if HarborQueue replays the same reading twice."
+        }
       },
       {
         "node": "observation:meeting:zoom_2026-11-26_187708b0:70fc24d06178b8b0",
@@ -205,7 +273,17 @@
         "author": "Imani",
         "quote": "I'll verify the Flint Pier timestamp mapping and check the renewal wording with Product.",
         "path": "zoom/2026-11-26/zoom_2026-11-26_187708b0.md",
-        "pointer": "L24"
+        "pointer": "L24",
+        "connection": [
+          "person:Imani",
+          "SAID",
+          "observation:meeting:zoom_2026-11-26_187708b0:70fc24d06178b8b0"
+        ],
+        "jules_focus": "I can acknowledge the case while Imani checks the timestamp mapping and the renewal clause.",
+        "handoff": {
+          "person": "Jules · Backend Engineering",
+          "action": "Tell Support the case is open and the freshness assessment is pending."
+        }
       },
       {
         "node": "observation:meeting:zoom_2026-11-26_187708b0:f8ec0e35fee24c8b",
@@ -214,7 +292,17 @@
         "author": "Lian",
         "quote": "Jules owns Flint Pier freshness escalations from Support through resolution, and Imani owns the timestamp and renewal clause checks.",
         "path": "zoom/2026-11-26/zoom_2026-11-26_187708b0.md",
-        "pointer": "L26"
+        "pointer": "L26",
+        "connection": [
+          "person:Lian",
+          "SAID",
+          "observation:meeting:zoom_2026-11-26_187708b0:f8ec0e35fee24c8b"
+        ],
+        "jules_focus": "I own the case through resolution. Imani owns the checks, and Lian owns publishing the route.",
+        "handoff": {
+          "person": "Lian · Product",
+          "action": "Put the agreed ownership and the evidence Support needs to collect on the pilot acceptance page."
+        }
       }
     ],
     "graph": {
@@ -238,6 +326,14 @@
         {
           "id": "person:Lian",
           "label": "Lian"
+        },
+        {
+          "id": "observation:meeting:zoom_2026-11-26_187708b0:70fc24d06178b8b0",
+          "label": "Commits to the timestamp checks"
+        },
+        {
+          "id": "person:Imani",
+          "label": "Imani"
         }
       ],
       "edges": [
@@ -260,6 +356,16 @@
           "person:Lian",
           "SAID",
           "observation:meeting:zoom_2026-11-26_187708b0:f8ec0e35fee24c8b"
+        ],
+        [
+          "meeting:zoom_2026-11-26_187708b0",
+          "HAS_OBSERVATION",
+          "observation:meeting:zoom_2026-11-26_187708b0:70fc24d06178b8b0"
+        ],
+        [
+          "person:Imani",
+          "SAID",
+          "observation:meeting:zoom_2026-11-26_187708b0:70fc24d06178b8b0"
         ]
       ]
     }
@@ -281,7 +387,17 @@
         "author": "Inez",
         "quote": "I’ll coordinate Flint Pier operator escalations starting today, Day 20, until the Day 10 freshness check is complete and the incoming owner’s effective date is confirmed.",
         "path": "slack/channels/dm_inez_talia/2026-11-27.json",
-        "pointer": 2
+        "pointer": 2,
+        "connection": [
+          "observation:slack:slack/channels/dm_inez_talia/2026-11-27.json:2:73f8a19c45e31bd3",
+          "MENTIONS_CONCEPT",
+          "concept:Escalation ownership"
+        ],
+        "jules_focus": "Inez gives operators a temporary contact while my Support handoff moves forward.",
+        "handoff": {
+          "person": "Operators",
+          "action": "Route escalations through Inez while the freshness check and the incoming owner’s effective date are pending."
+        }
       },
       {
         "node": "record:jira/PROD-116.json",
@@ -291,7 +407,17 @@
         "quote": "Confirm the Flint Pier freshness escalation owner and record the agreed route on the pilot acceptance page",
         "path": "jira/PROD-116.json",
         "pointer": "title",
-        "attribution": "Assignee"
+        "attribution": "Assignee",
+        "connection": [
+          "observation:record:jira/PROD-116.json:ed7ff2eafca6a39b",
+          "MENTIONS_CONCEPT",
+          "concept:Escalation ownership"
+        ],
+        "jules_focus": "The Jira ticket still says To Do. I can point people to the decision and see that the route still needs publishing.",
+        "handoff": {
+          "person": "Lian · Product",
+          "action": "Complete PROD-116 by recording the agreed escalation route on the pilot acceptance page."
+        }
       }
     ],
     "graph": {

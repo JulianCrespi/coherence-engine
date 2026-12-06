@@ -1,0 +1,60 @@
+"use strict";
+
+(() => {
+  const status = document.querySelector("#relate-browser-status");
+  const ready = document.querySelector("#relate-browser-ready");
+  const setup = document.querySelector("#relate-browser-setup");
+  const query = document.querySelector("#relate-query");
+  const preview = document.querySelector("#relate-query-preview");
+  const launch = document.querySelector("#relate-browser-open");
+  const statements = {
+    jules: "MATCH (j:KGNode {id: 'person:Jules'})-[r]-(record)\nRETURN j, r, record LIMIT 60",
+    incident: "MATCH (report:KGNode)-[r:REFERS_TO_RECORD]->(ticket:KGNode {id: 'record:jira/ENG-110.json'})\nRETURN report, r, ticket LIMIT 60",
+    whole: "MATCH ()-[r]->()\nRETURN type(r) AS relationship, count(*) AS records\nORDER BY records DESC",
+  };
+  let bolt;
+  let request = 0;
+
+  function updateQuery() {
+    const statement = statements[query.value];
+    const url = new URL("/neo4j-browser/", window.location.origin);
+    url.search = new URLSearchParams({
+      dbms: bolt, db: "neo4j", preselectAuthMethod: "NO_AUTH", cmd: "edit", arg: statement,
+    });
+    preview.textContent = statement;
+    launch.href = url.href;
+  }
+  query.addEventListener("change", updateQuery);
+
+  async function show() {
+    const current = ++request;
+    ready.hidden = true;
+    setup.hidden = true;
+    status.textContent = "Checking the local archive connection…";
+    try {
+      const response = await fetch("/api/relate-browser");
+      if (!response.ok) throw new Error();
+      const data = await response.json();
+      if (current !== request) return;
+      bolt = data.bolt;
+      if (bolt) {
+        status.textContent = "Read-only archive ready at " + bolt;
+        updateQuery();
+        ready.hidden = false;
+      } else {
+        status.textContent = "The full Browser is disabled for this run.";
+        setup.hidden = false;
+      }
+    } catch {
+      if (current !== request) return;
+      const retry = document.createElement("button");
+      retry.type = "button";
+      retry.className = "secondary relate-retry";
+      retry.textContent = "Check again";
+      retry.addEventListener("click", show);
+      status.replaceChildren("The viewer could not check the local connection. ", retry);
+    }
+  }
+
+  window.officialBrowser = {show};
+})();

@@ -110,6 +110,9 @@ class NorthControlHTTPTest(unittest.TestCase):
             "action": action, "role": role, "run_id": current["run_id"], **fields,
         })
 
+    def test_relate_browser_reports_when_bolt_is_disabled(self):
+        self.assertEqual(self.request("/api/relate-browser"), (200, {"bolt": None}))
+
     def test_decision_chapter_serves_readback_and_refuses_invalid_selectors(self):
         code, chapter = self.request("/api/story?chapter=4")
         self.assertEqual((code, chapter["day"], chapter["evidence"][0]["author"]), (200, 19, "Jules"))

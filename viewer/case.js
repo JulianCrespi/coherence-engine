@@ -145,6 +145,8 @@
     const intro = el("div", "case-intro");
     const copy = el("div", "case-intro-copy");
     copy.append(h1, el("p", "case-summary", data.summary));
+    if (data.chapter === 1) copy.append(el("p", "case-lens-note",
+      "Read from Jules’s perspective. The guiding notes interpret the archive, and the quoted records show what people actually said."));
     intro.append(copy);
     header.append(band, intro, timeline(data));
     return header;
@@ -173,7 +175,7 @@
   // Keep one accessible figure. A narrow screen puts the archived quote first.
   function placeChapterPlate(figure = content.querySelector(".case-plate")) {
     if (!figure) return;
-    const slot = content.querySelector(wideChapter.matches ? ".case-intro" : ".case-record-column");
+    const slot = content.querySelector(wideChapter.matches ? ".case-intro" : ".case-context-column");
     slot?.append(figure);
   }
   wideChapter.addEventListener("change", () => placeChapterPlate());
@@ -227,7 +229,7 @@
     return context;
   }
 
-  function documentPanel(data) {
+  function documentPanel(data, selectConnection) {
     const evidence = data.evidence;
     const section = el("section", "case-document");
     section.setAttribute("aria-label", "Evidence from daily work");
@@ -235,6 +237,7 @@
     const app = el("div", "case-app");
     const sheet = el("div", "case-sheet");
     sheet.setAttribute("aria-live", "polite");
+    const recordButtons = [];
     function show(index) {
       const record = evidence[index];
       const mark = el("span", "case-app-mark");
@@ -248,17 +251,62 @@
       const context = appContext(record, data.graph);
       sheet.dataset.app = mark.dataset.app;
       if (mark.dataset.app === "email") byline.hidden = true;
-      sheet.replaceChildren(context, head, byline, passage, sourceDetails(record));
+      const focus = el("div", "case-jules-focus");
+      focus.append(el("strong", null, "Reading as Jules"),
+        el("p", null, record.jules_focus));
+      sheet.replaceChildren(context, head, byline, passage, sourceDetails(record), focus);
+      recordButtons.forEach((button, current) =>
+        button.setAttribute("aria-pressed", String(index === current)));
+      selectConnection(record);
     }
     bar.append(app);
+    section.append(bar);
     if (evidence.length > 1) {
-      bar.append(choice("Choose a source record", evidence.map((record, i) =>
-        [i, record.app + " · " + record.title]), 0, value => show(Number(value)),
-        value => "Record " + (Number(value) + 1) + " of " + evidence.length));
+      const records = el("div", "case-record-switch");
+      records.setAttribute("role", "group");
+      records.setAttribute("aria-label", "Open a work record");
+      evidence.forEach((record, index) => {
+        const button = el("button", "case-record-choice");
+        button.type = "button";
+        button.append(icon(appIcon(record.app)), el("span", null, record.title));
+        button.addEventListener("click", () => show(index));
+        recordButtons.push(button);
+        records.append(button);
+      });
+      section.append(records);
     }
-    section.append(bar, sheet);
+    section.append(sheet);
     show(0);
     return section;
+  }
+
+  function recordHandoff(graph, inspect) {
+    const panel = el("section", "case-record-handoff");
+    panel.setAttribute("aria-label", "Connection and next action");
+    panel.setAttribute("aria-live", "polite");
+    const connection = el("h2", null, "Connection in Relate");
+    const link = el("button", "case-record-link");
+    link.type = "button";
+    const next = el("h3", null, "Who can act next");
+    const actor = el("strong", "case-next-actor");
+    const action = el("p", "case-next-action");
+    panel.append(connection, link, next, actor, action);
+    let activeEdge;
+    link.addEventListener("click", () => inspect(activeEdge, true));
+    return {
+      panel,
+      show(record) {
+        activeEdge = record.connection_id;
+        const edge = graph.edges.find(edge => edge.id === activeEdge);
+        const from = graph.nodes.find(node => node.id === edge.start);
+        const to = graph.nodes.find(node => node.id === edge.end);
+        link.replaceChildren(el("span", null, from.label),
+          el("code", null, edge.label + " →"), el("span", null, to.label));
+        link.setAttribute("aria-label", "Inspect " + from.label + " " + edge.label + " " + to.label);
+        actor.textContent = record.handoff.person;
+        action.textContent = record.handoff.action;
+      },
+    };
   }
 
   function disposition(data) {
@@ -316,6 +364,19 @@
     }
     const junction = graph.nodes.find(node => neighbors.get(node.id).length === 3);
     board.classList.toggle("case-map-branched", Boolean(junction));
+    const branches = junction ? neighbors.get(junction.id).map(first => {
+      const branch = [first];
+      let parent = junction.id;
+      let next = neighbors.get(first).find(id => id !== parent);
+      while (next && next !== junction.id && !branch.includes(next)) {
+        parent = branch.at(-1);
+        branch.push(next);
+        next = neighbors.get(next).find(id => id !== parent);
+      }
+      return branch;
+    }) : [];
+    const shortTree = branches.length === 3 && graph.edges.length === graph.nodes.length - 1 &&
+      branches.every(branch => branch.length <= 2);
     const order = [];
     let id = graph.nodes.find(node => neighbors.get(node.id).length <= 1)?.id;
     while (id && !order.includes(id)) {
@@ -357,6 +418,13 @@
         const slots = narrow ? [[0, 0], [1, 1], [0, 2]] : [[0, 0], [1, 1], [2, 0]];
         points.set(junction.id, narrow ? [0, 1] : [1, 0]);
         neighbors.get(junction.id).forEach((id, i) => points.set(id, slots[i]));
+      } else if (shortTree) {
+        columns = narrow ? 2 : 3;
+        points.set(junction.id, narrow ? [0, 2] : [1, 1]);
+        const slots = narrow ?
+          [[[0, 1], [0, 0]], [[1, 2], [1, 1]], [[0, 3], [0, 4]]] :
+          [[[0, 1], [0, 0]], [[1, 2], [1, 3]], [[2, 1], [2, 0]]];
+        branches.forEach((branch, i) => branch.forEach((key, j) => points.set(key, slots[i][j])));
       } else if (order.length === graph.nodes.length) {
         columns = narrow ? 1 : Math.min(order.length, width >= 850 && order.length <= 4 ? 4 : 3);
         order.forEach((id, i) => {
@@ -414,17 +482,15 @@
     const detail = el("div", "case-node-detail");
     detail.setAttribute("aria-live", "polite");
     let selector;
-    const path = pathMap(graph, index => {
-      render(index);
-      if (selector) {
-        selector.querySelector("select").value = String(index);
-        selector.querySelector(".case-choice-text").textContent = linkCaption(index);
-      }
-    });
+    const path = pathMap(graph, render);
     releaseMap = path.stop;
     const linkCaption = index => "Link " + (Number(index) + 1) + " of " + graph.edges.length;
     function render(index) {
       path.select(index);
+      if (selector) {
+        selector.querySelector("select").value = String(index);
+        selector.querySelector(".case-choice-text").textContent = linkCaption(index);
+      }
       const edge = graph.edges[index];
       const from = graph.nodes.find(node => node.id === edge.start);
       const to = graph.nodes.find(node => node.id === edge.end);
@@ -478,13 +544,23 @@
       line.append(el("p", null, "This chapter has no relationship to inspect."));
       detail.hidden = true;
     }
-    const caption = el("p", "case-trace-caption", "This Relate graph was reconstructed after the simulation from dated work records. Select a relationship to inspect it.");
+    const caption = el("p", "case-trace-caption", "Relate reconstructed these connections from dated work records after the simulation. The highlighted link belongs to the selected record.");
     const inspector = el("div", "case-inspector-heading");
     inspector.append(el("h3", null, "Selected relationship"));
     if (selector) inspector.append(selector);
+    heading.tabIndex = -1;
     section.append(top, question, path.board, caption, inspector, line, detail);
     if (graph.edges.length) section.append(stored);
-    return section;
+    return {
+      section,
+      inspect(id, moveFocus = false) {
+        render(graph.edges.findIndex(edge => edge.id === id));
+        if (moveFocus) {
+          stored.open = true;
+          heading.focus();
+        }
+      },
+    };
   }
 
   function northCta() {
@@ -516,10 +592,17 @@
       if (id !== request) return;
       const body = el("div", "case-body");
       const column = el("div", "case-record-column");
-      column.append(documentPanel(data));
-      body.append(column, disposition(data));
+      const context = el("div", "case-context-column");
       releaseMap?.();
-      content.replaceChildren(chapterHeader(data), body, graphPanel(data));
+      const graph = graphPanel(data);
+      const handoff = recordHandoff(data.graph, graph.inspect);
+      column.append(documentPanel(data, record => {
+        handoff.show(record);
+        graph.inspect(record.connection_id);
+      }));
+      context.append(handoff.panel, disposition(data));
+      body.append(column, context);
+      content.replaceChildren(chapterHeader(data), body, graph.section);
       placeChapterPlate(chapterPlate(data.day));
       if (data.chapter === data.chapter_count) content.append(northCta());
       const workdays = window.workdayArchive?.between(data);

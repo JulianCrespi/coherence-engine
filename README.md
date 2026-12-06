@@ -60,7 +60,21 @@ If the port changes, open the newly printed URL.
 Start with **Follow Jules’ case**. The five chapters open original app records, dated agent assignments, and typed links from the archived Relate graph.
 Each timeline day opens a milestone or a daily work record. The last chapter identifies the Support owner and the publication task still open.
 
-For the separate notice experiment, choose **North notice test**.
+Each record highlights one stored Relate relationship and names the next person who can act. The first-person reading notes are interpretations of the archive.
+
+### Open the full graph in Neo4j Browser
+
+Install the [Relate CLI](https://relatedb.ai/docs/get-started/install/) and use an [official self-hosted Neo4j Browser JAR](https://neo4j.com/docs/browser/legacy/deployment-modes/dedicated-web-server/). The walkthrough serves the Browser files from the JAR.
+
+```sh
+.venv/bin/python -B judge_replay.py --serve --relate-cli relate --browser-jar /path/to/neo4j-browser.jar
+```
+
+Choose **Relate Browser** in the walkthrough, select a starter query, and open the official Browser. Select **Run** to draw the result. If prompted, choose **No authentication** with the prefilled Bolt address. The loopback Bolt listener serves the full synthetic archive in read-only mode. The Browser can also run other Cypher queries against that archive. It shuts down with the walkthrough server.
+
+### Run the North notice test
+
+Choose **North notice test**.
 
 1. In **Remember**, see the fresh Delivery session recover Maya’s partnership and Ari’s handoff. Open **Respond**.
 2. Inspect `north-critical` in the **Neo4j Relate graph** and read both source passages. Select **Disconnect rename** to remove `REVISED_BY`. **Inspect the Cypher** opens the traversal used by Delivery.

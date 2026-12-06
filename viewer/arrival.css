@@ -154,3 +154,16 @@
  .case-breadcrumb { padding-top:12px; }
 }
 @media(max-width:360px) { .orientation-tabs button { font-size:.72rem; } .orientation-tabs svg { display:none; } .global-nav { gap:15px; } }
+
+.relate-browser { max-width:1180px; margin:clamp(36px,6vw,84px) auto 0; }
+.relate-browser h1 { max-width:22ch; }
+.relate-browser > p { max-width:62ch; margin-top:14px; color:var(--muted); font-size:1rem; }
+#relate-browser-status { color:var(--green); font-weight:650; overflow-wrap:anywhere; }
+.relate-browser :is(#relate-browser-ready,#relate-browser-setup) { margin-block:24px; border-top:1px solid var(--rule); padding-top:24px; width:min(100%, 760px); }
+.relate-browser label { margin-right:10px; font-weight:630; }
+.relate-browser select { max-width:100%; padding:9px 12px; border:1px solid #a8bfb0; border-radius:5px; background:#fffefa; color:var(--ink); font:inherit; }
+.relate-browser pre { background:#112e33; color:#e8f5e9; white-space:pre-wrap; overflow-wrap:anywhere; padding:16px; border-radius:6px; font-size:.9rem; }
+.relate-connect-note { margin-top:12px; color:var(--muted); max-width:68ch; font-size:.89rem; }
+.relate-back { color:var(--green); font-weight:620; text-underline-offset:3px; }
+.relate-retry { border-radius:5px; padding:4px 9px; }
+@media (max-width: 680px) { .global-nav { flex-wrap:wrap; gap:0 14px; } .global-nav a { min-height:36px; } }

@@ -62,7 +62,7 @@ Bricolage Grotesque gives the case title and wordmark their shape. Use the local
 
 ## Layout
 
-The global header links the case, the workday archive and the North notice test. Place the relationship trace beside the decision and put the selected-node evidence next to the graph. Move the controls into the reading order on small screens. Every day on the chapter timeline opens a milestone or an original daily work record. A return link restores the chapter.
+The global header links the case, workday archive, North notice test and optional official Neo4j Browser. Place the relationship trace beside the decision and put the selected-node evidence next to the graph. Move the controls into the reading order on small screens. Every day on the chapter timeline opens a milestone or an original daily work record. A return link restores the chapter.
 
 ## Elevation & Depth
 
@@ -74,7 +74,7 @@ Use a circle or icon for a graph entity and a directed connector for a relations
 
 ## Components
 
-The viewpoint switch changes the authorized graph. The decision panel uses the active run’s result. Verifier reads the independent scheduler and inbox. The Flint Pier chapters pair source passages with day-bounded native links. The ending distinguishes agreed ownership, temporary coverage and open publication.
+The viewpoint switch changes the authorized graph. The decision panel uses the active run’s result. Verifier reads the independent scheduler and inbox. The Flint Pier chapters pair source passages with day-bounded native links. Selecting a record highlights its link and shows the next actor and available action beside the quote. The ending distinguishes agreed ownership, temporary coverage and open publication.
 
 ## Do's and Don'ts
 

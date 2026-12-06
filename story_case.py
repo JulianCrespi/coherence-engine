@@ -175,10 +175,15 @@ class StoryCase:
                 if (node["source"] != source or observed != node["stamp"] or
                         item["quote"] not in (node["text"] or node["name"])):
                     raise ValueError("The native node does not match the attributed source passage")
+                edge = next((edge for edge in projection["edges"]
+                             if [edge["start"], edge["label"], edge["end"]] == item["connection"]), None)
+                if edge is None:
+                    raise ValueError("The walkthrough connection is absent from the dated graph")
                 evidence.append({
                     "app": item["app"], "title": item["title"], "author": item["author"],
                     "attribution": item.get("attribution", "Author"), "excerpt": item["quote"],
                     "id": node["id"], "source": "corpus/" + item["path"], "stamp": observed,
+                    "connection_id": edge["id"], "jules_focus": item["jules_focus"], "handoff": item["handoff"],
                 })
             people = []
             with relate.connect(str(root / "startup.rl"), read_only=True) as graph:
@@ -202,6 +207,12 @@ class StoryCase:
             "chapters": [{"chapter": index, "day": row["day"], "title": row["title"]}
                          for index, row in enumerate(self.chapters, 1)],
         }
+
+    def native_store(self):
+        """Return the verified work graph while the archive reader is open."""
+        with self.lock:
+            self._prepare()
+            return Path(self.temp.name) / "work.rl"
 
     def close(self):
         with self.lock:

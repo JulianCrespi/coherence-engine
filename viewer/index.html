@@ -19,6 +19,7 @@
   <script src="/north-brief.js" defer></script>
   <script src="/arrival.js" defer></script>
   <script src="/case.js" defer></script>
+  <script src="/official-browser.js" defer></script>
   <script src="/viewer.js" defer></script>
 </head>
 <body>
@@ -30,6 +31,7 @@
         <a href="#story" data-surface="story">Case story</a>
         <a href="#daybook" data-surface="daybook">Workday archive</a>
         <a href="#remember" data-surface="north">North notice test</a>
+        <a href="#relate" data-surface="relate">Relate Browser</a>
       </nav>
       <span class="relate-credit"><svg aria-hidden="true"><use href="/story-icons.svg#graph"/></svg>Neo4j Relate</span>
     </div>
@@ -128,6 +130,28 @@
         <div class="case-content" hidden></div>
       </section>
     </div>
+    <section id="relate-browser" class="relate-browser" aria-labelledby="relate-browser-title" hidden>
+      <h1 id="relate-browser-title">Explore the full Relate graph</h1>
+      <p>Open the official Neo4j Browser to query the full 20-day Aster Harbor archive. Drag nodes, inspect properties or run your own read-only Cypher.</p>
+      <p id="relate-browser-status" role="status"></p>
+      <div id="relate-browser-ready" hidden>
+        <label for="relate-query">Start with</label>
+        <select id="relate-query">
+          <option value="jules">Jules and his connections</option>
+          <option value="incident">Flint Pier incident and Jira</option>
+          <option value="whole">Whole archive relationship counts</option>
+        </select>
+        <pre><code id="relate-query-preview"></code></pre>
+        <p class="relate-connect-note">Select <strong>Run</strong> in Neo4j Browser to draw the result. If prompted to connect, use the prefilled Bolt address and choose <strong>No authentication</strong>.</p>
+        <a id="relate-browser-open" class="begin-case" href="/neo4j-browser/" target="_blank" rel="noopener noreferrer">Open Neo4j Browser <span aria-hidden="true">↗</span></a>
+      </div>
+      <div id="relate-browser-setup" hidden>
+        <p>To connect the archive, install the official <a href="https://relatedb.ai/docs/get-started/install/" target="_blank" rel="noopener noreferrer">Relate CLI</a> and point the walkthrough to an official self-hosted Neo4j Browser JAR.</p>
+        <pre><code>.venv/bin/python -B judge_replay.py --serve --relate-cli relate --browser-jar /path/to/neo4j-browser.jar</code></pre>
+        <a href="https://relatedb.ai/playground/" target="_blank" rel="noopener noreferrer">Open the official Relate Playground with sample data ↗</a>
+      </div>
+      <a href="#story/1" class="relate-back">← Follow the decision with Jules</a>
+    </section>
     <section id="north-walkthrough" aria-label="North notice experiment" hidden>
       <div class="north-nav">
         <nav class="story" aria-label="North experiment scenes">

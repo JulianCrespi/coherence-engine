@@ -1,13 +1,20 @@
 """Replay the recorded Coherence Engine tools against a fresh local store."""
 
 import argparse
+from contextlib import contextmanager, nullcontext
 import hashlib
 import json
 from http.server import BaseHTTPRequestHandler, HTTPServer
+from mimetypes import guess_type
 from pathlib import Path
+import re
+import signal
+import subprocess
 from tempfile import TemporaryDirectory
+from time import monotonic, sleep
 from urllib.parse import parse_qs, urlsplit
 from uuid import uuid4
+from zipfile import BadZipFile, ZipFile
 
 import relate
 
@@ -171,6 +178,40 @@ class JudgeServer(HTTPServer):
                 self.story.close()
 
 
+@contextmanager
+def browser_bolt(cli, store, web_port):
+    """Serve only the pinned synthetic store via the official Relate CLI."""
+    with TemporaryDirectory(prefix="coherence-bolt-") as directory:
+        log = Path(directory) / "relate.log"
+        with log.open("wb") as output, subprocess.Popen([
+            cli, "serve", "--database", str(store), "--host", "127.0.0.1",
+            "--bolt", "0", "--bolt-identity", "Neo4j/5.26.0",
+            "--read-only", "--auth", "none",
+            "--ws-allow-origin", f"http://127.0.0.1:{web_port}",
+            "--ws-allow-origin", f"http://localhost:{web_port}",
+        ], stdout=output, stderr=subprocess.STDOUT, stdin=subprocess.DEVNULL) as process:
+            try:
+                deadline = monotonic() + 8
+                while monotonic() < deadline and process.poll() is None:
+                    match = re.search(r"Bolt enabled on 127\.0\.0\.1:(\d+)\.", log.read_text(errors="replace"))
+                    if match and int(match[1]) > 0:
+                        yield "bolt://127.0.0.1:" + match[1]
+                        return
+                    sleep(0.05)
+                raise OSError("Relate CLI did not open the Bolt port. Check the CLI version and archive.")
+            finally:
+                if process.poll() is None:
+                    process.terminate()
+                    try:
+                        process.wait(timeout=3)
+                    except subprocess.TimeoutExpired:
+                        process.kill()
+
+
+def stop_server(_signum, _frame):
+    raise KeyboardInterrupt
+
+
 def create_server(views, port):
     north = NorthControls()
     assets = {
@@ -185,6 +226,7 @@ def create_server(views, port):
         "/archive.css": ("archive.css", "text/css; charset=utf-8"),
         "/bricolage-bold.ttf": ("fonts/BricolageGrotesque-Bold.ttf", "font/ttf"),
         "/mark.svg": ("mark.svg", "image/svg+xml"),
+        "/official-browser.js": ("official-browser.js", "text/javascript; charset=utf-8"),
         "/case.js": ("case.js", "text/javascript; charset=utf-8"),
         "/case.css": ("case.css", "text/css; charset=utf-8"),
         "/north-brief.js": ("north-brief.js", "text/javascript; charset=utf-8"),
@@ -201,6 +243,28 @@ def create_server(views, port):
     class Handler(BaseHTTPRequestHandler):
         def do_GET(self):
             url = urlsplit(self.path)
+            if url.path == "/api/relate-browser":
+                bolt = self.server.browser_bolt if getattr(self.server, "browser_bundle", None) else None
+                self.send_json(200, {"bolt": bolt})
+                return
+            if url.path.startswith("/neo4j-browser/"):
+                bundle = getattr(self.server, "browser_bundle", None)
+                if not bundle:
+                    self.send_error(404)
+                    return
+                name = url.path.removeprefix("/neo4j-browser/") or "index.html"
+                try:
+                    payload = bundle.read("browser/" + name)
+                except KeyError:
+                    self.send_error(404)
+                    return
+                websocket = self.server.browser_bolt.replace("bolt://", "ws://", 1)
+                self.send_payload(200, payload, guess_type(name)[0] or "application/octet-stream",
+                                  csp="default-src 'self'; script-src 'self' 'unsafe-inline'; "
+                                      "style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; "
+                                      "worker-src 'self' blob:; object-src 'none'; frame-ancestors 'none'; "
+                                      f"connect-src 'self' {websocket}")
+                return
             if url.path == "/api/story":
                 query = parse_qs(url.query, keep_blank_values=True)
                 values = query.get("chapter", [])
@@ -313,14 +377,14 @@ def create_server(views, port):
             self.send_payload(code, json.dumps(value, ensure_ascii=False).encode(),
                               "application/json; charset=utf-8")
 
-        def send_payload(self, code, payload, content_type):
+        def send_payload(self, code, payload, content_type, *,
+                         csp="default-src 'self'; object-src 'none'; frame-ancestors 'none'"):
             self.send_response(code)
             self.send_header("Content-Type", content_type)
             self.send_header("Content-Length", str(len(payload)))
             self.send_header("Cache-Control", "no-store")
             self.send_header("X-Content-Type-Options", "nosniff")
-            self.send_header("Content-Security-Policy",
-                             "default-src 'self'; object-src 'none'; frame-ancestors 'none'")
+            self.send_header("Content-Security-Policy", csp)
             self.end_headers()
             self.wfile.write(payload)
 
@@ -333,7 +397,13 @@ def main():
     parser.add_argument("--trace", type=Path, help="Write a new verified replay trace.")
     parser.add_argument("--serve", action="store_true", help="Open a loopback judge view.")
     parser.add_argument("--port", type=int, default=PORT)
+    parser.add_argument("--relate-cli", help="Serve the full archive read-only for Neo4j Browser using this CLI.")
+    parser.add_argument("--browser-jar", type=Path, help="Official Neo4j Browser distribution JAR.")
     args = parser.parse_args()
+    if args.relate_cli and not args.serve:
+        parser.error("--relate-cli requires --serve")
+    if args.browser_jar and not args.relate_cli:
+        parser.error("--browser-jar requires --relate-cli")
     try:
         result = replay(args.recording, say=lambda line: print(line, flush=True))
         if args.trace:
@@ -343,12 +413,22 @@ def main():
         if args.serve:
             from judge_view import build_views
 
+            signal.signal(signal.SIGTERM, stop_server)
             with create_server(build_views(result), args.port) as server:
-                print(f"Judge view at http://127.0.0.1:{server.server_port}", flush=True)
-                server.serve_forever()
+                browser = ZipFile(args.browser_jar) if args.browser_jar else nullcontext()
+                with browser as bundle:
+                    if bundle:
+                        bundle.getinfo("browser/index.html")
+                    connection = (browser_bolt(args.relate_cli, server.story.native_store(), server.server_port)
+                                  if args.relate_cli else nullcontext())
+                    with connection as bolt:
+                        server.browser_bolt = bolt
+                        server.browser_bundle = bundle
+                        print(f"Judge view at http://127.0.0.1:{server.server_port}", flush=True)
+                        server.serve_forever()
     except KeyboardInterrupt:
         return 0
-    except (OSError, KeyError, ValueError, Denied, relate.Error) as error:
+    except (OSError, KeyError, ValueError, BadZipFile, Denied, relate.Error) as error:
         print(f"Replay stopped. {error}")
         return 1
     return 0

@@ -238,6 +238,7 @@ const surfaces = {
   reader: document.querySelector("#case-reader"),
   daybook: document.querySelector("#organization-archive"),
   north: document.querySelector("#north-walkthrough"),
+  relate: document.querySelector("#relate-browser"),
 };
 
 function selectHash(event) {
@@ -245,7 +246,8 @@ function selectHash(event) {
   const index = scenes.findIndex(item => item.id === path);
   const chapter = /^story\/([1-5])$/.exec(path);
   const archive = /^daybook(?:\/([1-9]|1[0-9]|20)(?:\/from\/([1-5]))?)?$/.exec(path);
-  const surface = index >= 0 ? "north" : chapter ? "reader" : archive ? "daybook" : "arrival";
+  const surface = index >= 0 ? "north" : chapter ? "reader" : archive ? "daybook" :
+    path === "relate" ? "relate" : "arrival";
   const navItem = surface === "arrival" || surface === "reader" ? "story" : surface;
   for (const [name, section] of Object.entries(surfaces)) section.hidden = name !== surface;
   for (const link of document.querySelectorAll(".global-nav a")) {
@@ -267,6 +269,9 @@ function selectHash(event) {
       back.textContent = archive[2] ? "← Return to chapter " + archive[2] : "← The Flint Pier escalation";
       document.title = "Workday archive | Coherence Engine";
       window.workdayArchive.show(archive[1] ? Number(archive[1]) : undefined);
+    } else if (surface === "relate") {
+      document.title = "Full Relate graph | Coherence Engine";
+      window.officialBrowser.show();
     } else {
       document.title = "The Flint Pier escalation | Coherence Engine";
     }

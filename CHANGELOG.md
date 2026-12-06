@@ -5,6 +5,9 @@ repository is the working home for the prototype and Aster Harbor research.
 
 ## 2026-12-06
 
+- Added Jules’s perspective to the case records. Each record highlights its stored Relate connection and identifies who can act on it next.
+- Added an official Neo4j Browser launcher for the full synthetic archive over read-only local Bolt.
+
 - Added illustrated close-ups of the Flint Pier signal loss, the delayed reading and the people following the case. The clock exercise compares the six-minute delay with the five-minute example limit.
 
 - Made the Flint Pier escalation the main walkthrough. Five chapters trace Jules through twenty simulated workdays with original app records and dated Relate relationships.

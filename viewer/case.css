@@ -313,11 +313,27 @@ a.case-day:hover { background: #e4ece3; }
 .case-intro .case-plate { margin-top: 12px; }
 .case-intro .case-plate img { max-height: 152px; }
 .case-intro .case-plate figcaption { margin-top: 6px; }
-.case-story .case-record-column .case-plate {
+.case-story .case-context-column .case-plate {
   display: grid;
   grid-template-columns: minmax(95px, 34%) minmax(0, 1fr);
   align-items: center;
   gap: 13px;
   margin-top: 12px;
 }
-.case-record-column .case-plate img { height: clamp(76px, 15vw, 108px); }
+.case-context-column .case-plate img { height: clamp(76px, 15vw, 108px); }
+
+.case-lens-note { margin-top: 9px !important; color: var(--case-muted); font-size: .8rem; max-width: 74ch; }
+.case-record-switch { display: flex; flex-wrap: wrap; gap: 6px; padding: 10px clamp(14px, 2vw, 23px) 0; }
+.case-record-choice { display: flex; align-items: center; gap: 6px; max-width: 100%; min-height: 36px; border: 1px solid #b9c9be; border-radius: 5px; padding: 5px 9px; background: #fffefa; color: #2c5349; font-size: .77rem; font-weight: 620; text-align: left; }
+.case-record-choice[aria-pressed="true"] { background: #dbede0; border-color: #6a907f; color: #17473d; }
+.case-record-choice .case-icon { width: 16px; height: 16px; }
+.case-sheet .case-jules-focus { margin-top: 15px; border-top: 1px solid var(--case-line); padding-top: 10px; font-size: .87rem; color: #36584e; }
+.case-jules-focus p { margin-top: 3px; }
+.case-record-handoff { border-bottom: 1px solid #becbc0; margin-bottom: 19px; padding: 2px 0 17px; color: #224b40; }
+.case-record-handoff h2 { display: flex; align-items: center; font: 700 1.25rem/1.15 var(--case-display); }
+.case-record-link { display: flex; flex-wrap: wrap; align-items: center; gap: 5px 12px; width: 100%; min-height: 42px; margin: 8px 0 13px; padding: 8px 11px; border: 1px solid #9cb7a5; border-radius: 6px; text-align: left; background: #edf4e9; color: #144f40; font-size: .88rem; font-weight: 650; }
+.case-record-link:hover { background: #dceee0; }
+.case-record-link code { color: #80520b; overflow-wrap: anywhere; font-size: .73rem; }
+.case-record-handoff h3 { font-size: .77rem; color: #4f6159; }
+.case-next-actor { display: block; font-size: .89rem; margin-top: 3px; }
+.case-record-handoff .case-next-action { margin-top: 4px; font-size: .93rem; }
