@@ -21,12 +21,13 @@
 
   function saveProgress(chapter, record) {
     if (!opened.has(chapter)) opened.set(chapter, new Set());
-    opened.get(chapter).delete(record.id);
+    const isNew = !opened.get(chapter).delete(record.id);
     opened.get(chapter).add(record.id);
     try {
       sessionStorage.setItem(progressKey, JSON.stringify(
         [...opened].map(([index, ids]) => [index, [...ids]])));
     } catch { /* The walkthrough also works with storage disabled. */ }
+    return isNew;
   }
 
   async function readChapter(chapter, signal) {
@@ -54,6 +55,7 @@
   let request = 0;
   let controller;
   let releaseGraph;
+  let animateNextChapter = false;
 
   function el(tag, cls, value) {
     const result = document.createElement(tag);
@@ -127,6 +129,7 @@
           tick.title = "Day " + day + " · " + milestone.title;
           tick.setAttribute("aria-label", tick.title);
           if (milestone.chapter === data.chapter) tick.setAttribute("aria-current", "step");
+          else tick.addEventListener("click", event => { animateNextChapter = event.detail > 0; });
         } else {
           tick.href = "#daybook/" + day + "/from/" + data.chapter;
           tick.title = "Day " + day + " · Open workday archive";
@@ -150,12 +153,13 @@
     prev.append(icon("arrow-right"), el("span", null, data.chapter > 1 ? "Previous chapter" : "Meet the company"));
     const next = el("a", "case-next");
     next.href = chapterHref(data.chapter + 1);
+    next.addEventListener("click", event => { animateNextChapter = event.detail > 0; });
     next.append(el("span", null, nextAction[data.chapter - 1]), icon("arrow-right"));
     const record = el("button", "case-next case-next-record");
     record.type = "button";
     record.append(el("span", null, "Open the next record"), icon("arrow-right"));
     let unread;
-    record.addEventListener("click", () => openRecord(unread));
+    record.addEventListener("click", event => openRecord(unread, event.detail > 0));
     nav.append(prev, next, record);
     return {
       nav,
@@ -264,7 +268,7 @@
     return context;
   }
 
-  function documentPanel(data, selectConnection) {
+  function documentPanel(data, selectConnection, animateFirst) {
     const evidence = data.evidence;
     const section = el("section", "case-document");
     section.setAttribute("aria-label", "Evidence from daily work");
@@ -273,7 +277,7 @@
     const sheet = el("div", "case-sheet");
     sheet.setAttribute("aria-live", "polite");
     const recordButtons = [];
-    function show(index, moveFocus = false) {
+    function show(index, moveFocus = false, animate = false) {
       const record = evidence[index];
       const mark = el("span", "case-app-mark");
       mark.dataset.app = appIcon(record.app);
@@ -293,8 +297,8 @@
       sheet.replaceChildren(context, head, byline, passage, sourceDetails(record), focus);
       recordButtons.forEach((button, current) =>
         button.setAttribute("aria-pressed", String(index === current)));
-      selectConnection(record);
-      if (moveFocus) head.focus();
+      selectConnection(record, animate);
+      if (moveFocus) head.focus({preventScroll: true});
     }
     bar.append(app);
     section.append(bar);
@@ -306,7 +310,7 @@
         const button = el("button", "case-record-choice");
         button.type = "button";
         button.append(icon(appIcon(record.app)), el("span", null, record.title));
-        button.addEventListener("click", () => show(index));
+        button.addEventListener("click", event => show(index, false, event.detail > 0));
         recordButtons.push(button);
         records.append(button);
       });
@@ -314,37 +318,20 @@
     }
     section.append(sheet);
     const lastSeen = [...(opened.get(data.chapter) || [])].at(-1);
-    show(Math.max(0, evidence.findIndex(record => record.id === lastSeen)));
+    show(Math.max(0, evidence.findIndex(record => record.id === lastSeen)), false, animateFirst);
     return {section, openRecord: show};
   }
 
-  function recordHandoff(graph, inspect) {
+  function recordHandoff() {
     const panel = el("section", "case-record-handoff");
-    panel.setAttribute("aria-label", "Connection and next action");
+    panel.setAttribute("aria-label", "Who can act next");
     panel.setAttribute("aria-live", "polite");
-    const connection = el("h2", null, "Connection in Relate");
-    const link = el("button", "case-record-link");
-    link.type = "button";
-    const next = el("h3", null, "Who can act next");
     const actor = el("strong", "case-next-actor");
     const action = el("p", "case-next-action");
-    const overview = el("button", "case-see-graph");
-    overview.type = "button";
-    panel.append(connection, link, next, actor, action, overview);
-    let activeEdge;
-    link.addEventListener("click", () => inspect(activeEdge, "graph"));
-    overview.addEventListener("click", () => inspect(activeEdge, "graph"));
+    panel.append(el("h2", null, "Who can act next"), actor, action);
     return {
       panel,
-      show(record, count, total) {
-        overview.textContent = "View decision graph · " + count + " of " + total + " records";
-        activeEdge = record.connection_id;
-        const edge = graph.edges.find(edge => edge.id === activeEdge);
-        const from = graph.nodes.find(node => node.id === edge.start);
-        const to = graph.nodes.find(node => node.id === edge.end);
-        link.replaceChildren(el("span", null, from.label),
-          el("code", null, edge.label + " →"), el("span", null, to.label));
-        link.setAttribute("aria-label", "Inspect " + from.label + " " + edge.label + " " + to.label);
+      show(record) {
         actor.textContent = record.handoff.person;
         action.textContent = record.handoff.action;
       },
@@ -395,13 +382,17 @@
   function graphPanel(total, reset) {
     const section = el("section", "case-relate case-build");
     const heading = el("h2", "case-relate-title");
-    heading.append(icon("graph"), el("span", null, "How the decision came together"));
+    heading.append(icon("graph"), el("span", null, "Decision graph"));
     heading.tabIndex = -1;
     const top = el("div", "case-relate-top");
     const restart = el("button", "case-restart", "Restart buildup");
     restart.type = "button";
     restart.addEventListener("click", reset);
-    top.append(heading, restart);
+    const toggle = el("button", "case-graph-toggle");
+    toggle.type = "button";
+    toggle.setAttribute("aria-controls", "case-graph-history");
+    toggle.setAttribute("aria-expanded", "false");
+    top.append(heading, toggle);
     const count = el("p", "case-build-count");
     count.setAttribute("role", "status");
     const board = el("div", "case-build-board");
@@ -410,17 +401,55 @@
     board.setAttribute("aria-label", "Opened records and their shared graph topics");
     const caption = el("p", "case-trace-caption",
       "Relate reconstructed these links from dated work records. Follow a shared topic to see how one record connects to earlier evidence.");
+    const stateLabel = el("p", "case-edge-state");
     const line = el("div", "case-edge");
+    line.setAttribute("aria-live", "polite");
+    line.setAttribute("aria-atomic", "true");
     const details = el("details", "case-stored");
     const note = el("div", "case-node-detail");
     note.hidden = true;
     note.setAttribute("aria-live", "polite");
-    const inspector = el("div", "case-inspector-heading");
-    const inspectorTitle = el("h3", null, "Selected relationship");
-    inspectorTitle.tabIndex = -1;
-    inspector.append(inspectorTitle);
     const extra = el("details", "case-other-links");
-    section.append(top, count, board, caption, inspector, line, note, details, extra);
+    const history = el("div", "case-graph-history");
+    history.id = "case-graph-history";
+    const viewport = el("div", "case-build-viewport");
+    viewport.setAttribute("role", "region");
+    viewport.setAttribute("aria-label", "Opened relationships");
+    viewport.tabIndex = 0;
+    viewport.append(board);
+    const actions = el("div", "case-graph-actions");
+    actions.append(details, extra, restart);
+    history.append(viewport, caption, actions);
+    section.append(top, count, stateLabel, line, note, history);
+    let expanded = false;
+    let countText = "";
+    let frame;
+    function updateToggle() {
+      toggle.textContent = expanded ? "Hide history" : "View links · " + countText;
+      toggle.setAttribute("aria-expanded", String(expanded));
+      section.toggleAttribute("data-expanded", expanded);
+    }
+    toggle.addEventListener("click", () => {
+      expanded = !expanded;
+      updateToggle();
+      if (expanded) followCurrent();
+    });
+    function followCurrent() {
+      cancelAnimationFrame(frame);
+      function align() {
+        const row = board.querySelector(".case-build-current");
+        if (!row || !viewport.clientHeight) return;
+        const bounds = viewport.getBoundingClientRect();
+        const rect = row.getBoundingClientRect();
+        if (rect.bottom > bounds.bottom) viewport.scrollTop += rect.bottom - bounds.bottom + 2;
+        else if (rect.top < bounds.top) {
+          const header = board.querySelector(".case-build-head");
+          viewport.scrollTop += rect.top - bounds.top - header.offsetHeight;
+        }
+      }
+      if (section.isConnected) align();
+      else frame = requestAnimationFrame(align);
+    }
 
     const edges = new Map();
     const links = [];
@@ -435,14 +464,15 @@
       ctx.scale(scale, scale);
       ctx.strokeStyle = "#95b3a2";
       ctx.lineWidth = 1;
-      const columns = [...board.querySelectorAll(".case-build-head strong")].map((column, index) => {
+      const header = board.querySelector(".case-build-head");
+      const columns = [...header.children].slice(1).map((column, index) => {
         const rect = column.getBoundingClientRect();
         const selectors = ".case-build-topic:nth-child(" + (index + 2) + ") button";
         const last = [...board.querySelectorAll(selectors)].at(-1);
         const end = last?.getBoundingClientRect();
         return {
           x: rect.left + rect.width / 2 - box.left,
-          start: rect.bottom - box.top,
+          start: header.offsetHeight,
           end: end ? end.top + end.height / 2 - box.top : 0,
         };
       });
@@ -476,12 +506,15 @@
     const observer = new ResizeObserver(drawRails);
     observer.observe(board);
 
-    function inspect(id, focus) {
+    function inspect(id, fromHistory = false, isNew = false, animate = false) {
       const item = edges.get(id);
       if (!item) return;
       const {edge, from, to, record, people} = item;
       for (const button of links) button.setAttribute("aria-pressed", String(button.dataset.edge === id));
-      details.open = Boolean(focus);
+      stateLabel.textContent = fromHistory ? "Inspecting connection" : isNew ? "Connection added" : "Current connection";
+      line.toggleAttribute("data-added", isNew);
+      line.toggleAttribute("data-reveal", isNew && animate);
+      details.open = false;
       const facts = el("dl");
       for (const [label, value] of [["Native relationship", edge.id], ["From", from.id], ["To", to.id], ["Recorded", "Day " + edge.day]]) {
         const pair = el("div");
@@ -516,11 +549,15 @@
         return button;
       }
       const relation = el("div", "case-predicate");
-      relation.append(el("code", null, edge.label), el("span", "case-edge-arrow"));
+      const type = el("code");
+      edge.label.split("_").forEach((token, index) => {
+        if (index) type.append("_", document.createElement("wbr"));
+        type.append(token);
+      });
+      relation.append(type, el("span", "case-edge-arrow"));
       line.replaceChildren(endpoint(from), relation, endpoint(to));
       note.hidden = true;
-      if (focus === "graph") heading.focus();
-      if (focus === "relationship") inspectorTitle.focus();
+
     }
 
     function linkFor(id, cls, title) {
@@ -530,12 +567,12 @@
       link.dataset.edge = id;
       link.setAttribute("aria-label", "Inspect " + from.label + " · " + edge.label + " · " + to.label);
       link.append(el("span", null, title));
-      link.addEventListener("click", () => inspect(id, "relationship"));
+      link.addEventListener("click", () => inspect(id, true));
       links.push(link);
       return link;
     }
 
-    function show(chapters, activeRecord) {
+    function show(chapters, activeRecord, isNew, animate) {
       const records = chapters.flatMap(data => data.evidence
         .filter(record => opened.get(data.chapter)?.has(record.id))
         .map(record => ({data, record})));
@@ -574,7 +611,9 @@
       }
       const rows = records.map(({data, record}) => {
         const row = el("div", "case-build-row");
-        row.classList.toggle("case-build-current", record.id === activeRecord.id);
+        const current = record.id === activeRecord.id;
+        row.classList.toggle("case-build-current", current);
+        row.toggleAttribute("data-reveal", current && isNew && animate);
         const card = el("div", "case-build-record");
         const meta = el("span", "case-build-meta");
         meta.append(icon(appIcon(record.app)), el("span", null, "Day " + data.day + " · " + record.app));
@@ -595,13 +634,18 @@
       });
       board.replaceChildren(rails, header, ...rows);
       drawRails();
+      countText = records.length + "/" + total;
       count.textContent = records.length + " of " + total + " records opened through Day " + chapters.at(-1).day;
+      updateToggle();
+      followCurrent();
       restart.hidden = records.length === 1 && chapters.at(-1).chapter === 1;
-      inspect(activeRecord.connection_id);
-      return records.length;
+      inspect(activeRecord.connection_id, false, isNew, animate);
     }
 
-    return {section, inspect, show, close: () => observer.disconnect()};
+    return {section, show, close() {
+      cancelAnimationFrame(frame);
+      observer.disconnect();
+    }};
   }
 
   function northCta() {
@@ -618,6 +662,8 @@
 
   async function show(step = 1) {
     const chapter = Number(step);
+    const animateFirst = animateNextChapter;
+    animateNextChapter = false;
     const id = ++request;
     controller?.abort();
     controller = new AbortController();
@@ -642,20 +688,20 @@
         else window.location.hash = chapterHref(1);
       });
       releaseGraph = graph.close;
-      const handoff = recordHandoff(data.graph, graph.inspect);
+      const handoff = recordHandoff();
       const finish = data.chapter === data.chapter_count ? northCta() : null;
-      const controls = navigation(data, index => documents.openRecord(index, true));
-      const documents = documentPanel(data, record => {
-        saveProgress(data.chapter, record);
-        const openedCount = graph.show([...earlier, data], record);
-        handoff.show(record, openedCount, data.record_count);
+      const controls = navigation(data, (index, animate) => documents.openRecord(index, true, animate));
+      const documents = documentPanel(data, (record, animate) => {
+        const isNew = saveProgress(data.chapter, record);
+        graph.show([...earlier, data], record, isNew, animate);
+        handoff.show(record);
         controls.update();
         if (finish) finish.hidden = data.evidence.some(item => !opened.get(data.chapter).has(item.id));
-      });
-      column.append(documents.section);
+      }, animateFirst);
       context.append(handoff.panel, disposition(data));
-      body.append(column, context);
-      content.replaceChildren(chapterHeader(data), body, controls.nav, graph.section);
+      column.append(controls.nav, documents.section, context);
+      body.append(column, graph.section);
+      content.replaceChildren(chapterHeader(data), body);
       placeChapterPlate(chapterPlate(data.day));
       if (finish) content.append(finish);
       const workdays = window.workdayArchive?.between(data);
@@ -678,5 +724,6 @@
   window.caseStory = {show, leave() {
     ++request;
     controller?.abort();
+    releaseGraph?.();
   }};
 })();
