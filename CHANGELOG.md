@@ -5,6 +5,8 @@ repository is the working home for the prototype and Aster Harbor research.
 
 ## 2026-12-06
 
+- Added illustrated close-ups of the Flint Pier signal loss, the delayed reading and the people following the case. The clock exercise compares the six-minute delay with the five-minute example limit.
+
 - Made the Flint Pier escalation the main walkthrough. Five chapters trace Jules through twenty simulated workdays with original app records and dated Relate relationships.
 - Added company and customer identities, a timestamp exercise, an employee-agent directory and direct navigation between story milestones and daily work.
 

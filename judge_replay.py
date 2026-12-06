@@ -191,6 +191,8 @@ def create_server(views, port):
         "/north-brief.css": ("north-brief.css", "text/css; charset=utf-8"),
         "/story-icons.svg": ("story-icons.svg", "image/svg+xml"),
         "/harbor-depot.jpg": ("harbor-depot.jpg", "image/jpeg"),
+        **{f"/scenes/{name}.webp": (f"scenes/{name}.webp", "image/webp")
+           for name in ("signal-loss", "reading-delay", "jules", "imani", "inez")},
         "/company.json": ("company.json", "application/json; charset=utf-8"),
         "/arrival.css": ("arrival.css", "text/css; charset=utf-8"),
         "/arrival.js": ("arrival.js", "text/javascript; charset=utf-8"),

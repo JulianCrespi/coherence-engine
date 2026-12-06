@@ -66,7 +66,7 @@ The global header links the case, the workday archive and the North notice test.
 
 ## Elevation & Depth
 
-The dark graph field separates relationships from prose. Fine borders group records and source passages. A depot illustration and company seal introduce Aster Harbor. App icons identify native records and a separate icon marks each assigned agent.
+The dark graph field separates relationships from prose. Fine borders group records and source passages. The depot and close-ups of its sensor and receiver introduce the incident. Readers choose each opening shot. Chapter illustrations identify people at work beside the source records. The clock exercise sets its timestamps, offset and cutoff in HTML. App icons identify native records and a separate icon marks each assigned agent.
 
 ## Shapes
 

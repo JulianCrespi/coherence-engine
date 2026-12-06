@@ -12,6 +12,19 @@
     "Who actually agreed? Inspect the meeting and the people behind its statements.",
     "What still needs publishing? Follow the shared topic from operator coverage to the open Jira task.",
   ];
+  const scenePlates = {
+    1: ["reading-delay", "A hand points at a cable between a sensor unit and a rugged handheld display.",
+      "A reading can arrive after the time it describes."],
+    6: ["signal-loss", "A sensor and network enclosure beside a refrigerated loading area.",
+      "A lost connection allows old readings to accumulate."],
+    14: ["imani", "Imani points to two signal traces on a workstation monitor.",
+      "Imani checks the replay timing and the proposed escalation route."],
+    19: ["jules", "Jules wears a headset while looking at signal traces on a monitor.",
+      "Jules takes ownership of Flint Pier escalations for Support."],
+    20: ["inez", "Inez uses a desk phone beside a monitor overlooking the loading area.",
+      "Inez provides temporary coverage for Flint Pier operators."],
+  };
+  const wideChapter = window.matchMedia("(min-width: 820px)");
   let request = 0;
   let controller;
   let releaseMap;
@@ -129,9 +142,41 @@
       value => { window.location.hash = chapterHref(value); }, value => "Chapter " + value + " of " + data.chapter_count));
     const h1 = el("h1", "case-title", data.title);
     h1.tabIndex = -1;
-    header.append(band, h1, el("p", "case-summary", data.summary), timeline(data));
+    const intro = el("div", "case-intro");
+    const copy = el("div", "case-intro-copy");
+    copy.append(h1, el("p", "case-summary", data.summary));
+    intro.append(copy);
+    header.append(band, intro, timeline(data));
     return header;
   }
+
+  function chapterPlate(day) {
+    const scene = scenePlates[day];
+    if (!scene) return null;
+    const [file, description, caption] = scene;
+    const figure = el("figure", "case-plate");
+    const image = el("img");
+    image.alt = description;
+    image.width = 640;
+    image.height = 360;
+    image.loading = "lazy";
+    image.decoding = "async";
+    image.fetchPriority = "low";
+    image.addEventListener("error", () => figure.remove(), {once: true});
+    image.src = "/scenes/" + file + ".webp";
+    const legend = el("figcaption");
+    legend.append(el("strong", null, "Illustrated scene"), el("span", null, caption));
+    figure.append(image, legend);
+    return figure;
+  }
+
+  // Keep one accessible figure. A narrow screen puts the archived quote first.
+  function placeChapterPlate(figure = content.querySelector(".case-plate")) {
+    if (!figure) return;
+    const slot = content.querySelector(wideChapter.matches ? ".case-intro" : ".case-record-column");
+    slot?.append(figure);
+  }
+  wideChapter.addEventListener("change", () => placeChapterPlate());
 
   function sourceDetails(record) {
     const details = el("details", "case-source-details");
@@ -470,9 +515,12 @@
       const data = await response.json();
       if (id !== request) return;
       const body = el("div", "case-body");
-      body.append(documentPanel(data), disposition(data));
+      const column = el("div", "case-record-column");
+      column.append(documentPanel(data));
+      body.append(column, disposition(data));
       releaseMap?.();
       content.replaceChildren(chapterHeader(data), body, graphPanel(data));
+      placeChapterPlate(chapterPlate(data.day));
       if (data.chapter === data.chapter_count) content.append(northCta());
       const workdays = window.workdayArchive?.between(data);
       if (workdays) content.append(workdays);

@@ -37,19 +37,42 @@
   <main id="main" tabindex="-1">
     <section id="company-arrival" aria-labelledby="arrival-title" hidden>
       <div class="arrival-split">
-        <div class="arrival-copy">
+        <div class="arrival-copy arrival-lead">
           <h1 id="arrival-title" tabindex="-1">When an old reading looks current.</h1>
-          <p>Aster Harbor Instruments builds temperature sensors for cold-storage depots. After an outage at Flint Pier Logistics, the depot operator’s screen showed an old temperature as current.</p>
+          <p>Aster Harbor Instruments builds temperature sensors for cold-storage depots. At Flint Pier Logistics, one of its customers, a network outage made an old temperature look current.</p>
+        </div>
+        <div class="arrival-copy arrival-follow">
           <p>Follow Jules, a reliability engineer, through 20 simulated workdays. Use Neo4j Relate to trace who takes the case when Support raises the alarm.</p>
           <a class="begin-case" href="#story/1">Follow Jules’ case <svg aria-hidden="true"><use href="/story-icons.svg#arrow-right"/></svg></a>
           <span class="case-dates"><svg aria-hidden="true"><use href="/story-icons.svg#calendar"/></svg>November 2–27, 2026</span>
         </div>
-        <figure class="company-plate">
-          <img src="/harbor-depot.jpg" width="1200" height="800" alt="Illustration of a temperature sensor mounted beside a refrigerated depot aisle">
-          <figcaption>
+        <figure class="company-plate" aria-label="Illustrated scenes from Aster Harbor">
+          <div class="scene-frame">
+            <img class="scene-photo" id="arrival-photo" src="/scenes/reading-delay.webp" width="1200" height="800" alt="A fingertip follows the cable between a temperature logger and a rugged receiving tablet.">
+            <dl class="scene-readout" id="delay-readout" aria-label="Timing from the DES-100 design example">
+              <div><dt>Sensor measured</dt><dd><time datetime="10:00">10:00</time></dd></div>
+              <div><dt>Console received</dt><dd><time datetime="10:06">10:06</time></dd></div>
+              <div><dt>Data age</dt><dd>6 min</dd></div>
+            </dl>
+            <dl class="scene-readout" id="outage-readout" aria-label="Equipment during signal loss" hidden>
+              <div><dt>Temperature logger</dt><dd>Recording</dd></div>
+              <div><dt>Network link</dt><dd>Offline</dd></div>
+            </dl>
+          </div>
+          <figcaption aria-live="polite" aria-atomic="true">
             <svg class="company-seal" aria-hidden="true"><use href="/story-icons.svg#aster"/></svg>
-            <span><strong>Aster Harbor Instruments</strong><small>Cold-chain monitoring · Fictional company</small></span>
+            <div><strong id="arrival-photo-title">An old reading arrives</strong>
+              <p id="arrival-photo-caption">Miro, Aster Harbor’s designer, uses a five-minute limit in this example. The reading arrives one minute too late.</p>
+              <a id="arrival-photo-source" href="#daybook/8">See the two-clock example in Jira</a>
+            </div>
           </figcaption>
+          <div class="scene-choices" role="group" aria-label="Choose an illustrated scene">
+            <button type="button" data-photo="depot" aria-pressed="false"><img alt="" src="/harbor-depot.jpg"><span>Depot</span></button>
+            <button type="button" data-photo="signal" aria-pressed="false"><img alt="" src="/scenes/signal-loss.webp"><span>Signal loss</span></button>
+            <button type="button" data-photo="delay" aria-pressed="true"><img alt="" src="/scenes/reading-delay.webp"><span>Reading delay</span></button>
+            <button type="button" data-photo="jules" aria-pressed="false"><img alt="" src="/scenes/jules.webp"><span>Jules</span></button>
+          </div>
+          <p class="photo-disclosure">Illustrations of the fictional company and its staff.</p>
         </figure>
       </div>
       <section class="orientation" aria-labelledby="orientation-title">
@@ -63,16 +86,20 @@
         <div class="orientation-panel clock-panel" id="panel-clocks" role="tabpanel" aria-labelledby="tab-clocks">
           <div class="clock-intro">
             <h3>One reading. Two clocks.</h3>
-            <p>A sensor keeps taking readings offline. When it reconnects, Tideglass, the screen depot operators use, receives the backlog. Try the two timestamps on the same reading.</p>
-            <small>From a Design team example in Jira, DES-100. The example uses a five-minute freshness limit.</small>
+            <p>The sensor measured a temperature at 10:00. Tideglass, the operators’ console, received it at 10:06. Choose which clock to use when judging freshness.</p>
+            <a class="clock-source" href="#daybook/8">Read Miro’s Jira example, DES-100</a>
           </div>
-          <div class="clock-lab">
+          <div class="clock-lab" data-limit-minutes="5">
             <div class="clock-switch" role="group" aria-label="Choose which timestamp measures age">
-              <button type="button" data-clock="device" aria-pressed="true"><span>Sensor measured</span><strong>10:00</strong></button>
+              <button type="button" data-clock="device" aria-pressed="true"><span>Sensor measured</span><strong><time datetime="10:00">10:00</time></strong></button>
               <svg class="clock-arrow" aria-hidden="true"><use href="/story-icons.svg#arrow-right"/></svg>
-              <button type="button" data-clock="arrival" aria-pressed="false"><span>Console received</span><strong>10:06</strong></button>
+              <button type="button" data-clock="arrival" aria-pressed="false"><span>Console received</span><strong><time datetime="10:06">10:06</time></strong></button>
             </div>
-            <p id="clock-result" role="status"><strong>6 minutes old.</strong> Using the sensor’s timestamp correctly marks this reading stale.</p>
+            <div class="clock-interval" role="img" aria-label="Six minutes elapsed, one minute beyond the example’s five-minute freshness limit.">
+              <div class="clock-interval-bar" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+              <div class="clock-interval-legend" aria-hidden="true"><span>5 min freshness limit</span><span>1 min over</span></div>
+            </div>
+            <p id="clock-result" role="status"><strong>6 minutes old.</strong> Device time puts the reading one minute beyond the limit. It is stale.</p>
           </div>
         </div>
         <div class="orientation-panel directory-panel" id="panel-people" role="tabpanel" aria-labelledby="tab-people" hidden>

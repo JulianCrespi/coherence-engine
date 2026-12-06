@@ -18,7 +18,9 @@
 #north-walkthrough .hero h1 { max-width:35ch; }
 #company-arrival { max-width:1328px; margin:auto; }
 #company-arrival svg { width:20px; height:20px; flex:none; }
-.arrival-split { display:grid; grid-template-columns:minmax(0,.92fr) minmax(0,1fr); gap:clamp(34px,5vw,80px); padding-block:clamp(35px,4vw,68px); align-items:center; }
+.arrival-split { display:grid; grid-template-columns:minmax(0,.92fr) minmax(0,1fr); gap:12px clamp(34px,5vw,80px); padding-block:clamp(35px,4vw,68px); align-items:center; }
+.arrival-lead { grid-area:1/1; align-self:end; }
+.arrival-follow { grid-area:2/1; align-self:start; }
 .arrival-copy h1 { color:var(--ink); font:700 clamp(3.1rem,5.6vw,5.65rem)/.99 var(--display); letter-spacing:-.057em; max-width:12ch; margin:0 0 21px; }
 .arrival-copy p { max-width:51ch; font-size:clamp(1rem,1.16vw,1.16rem); line-height:1.52; color:#374b4e; }
 .arrival-copy p+p { margin-top:12px; }
@@ -26,12 +28,33 @@
 .begin-case:hover { background:#084d45; }
 .case-dates { display:inline-flex; gap:7px; align-items:center; margin:14px 0 0 13px; color:#4a5e5c; font-size:.76rem; }
 #company-arrival .case-dates svg { width:16px; height:16px; }
-.company-plate { position:relative; margin:0; border-radius:12px; overflow:hidden; background:#143b3a; }
-.company-plate img { display:block; width:100%; height:clamp(286px,26.5vw,430px); object-fit:cover; object-position:48% 51%; }
+.company-plate { grid-area:1/2/3/3; min-width:0; position:relative; margin:0; border-radius:12px; overflow:hidden; background:#143b3a; }
+.company-plate .scene-photo { display:block; width:100%; height:clamp(255px,21.5vw,350px); object-fit:cover; object-position:48% 51%; }
+.scene-frame { position:relative; }
+.scene-readout { position:absolute; inset:auto 12px 12px; display:flex; width:fit-content; max-width:calc(100% - 24px); margin:0; padding:9px 12px; column-gap:14px; border:1px solid #92afa0; border-radius:5px; background:#132c2af2; color:#f9faf0; }
+.scene-readout div + div { padding-left:14px; border-left:1px solid #6b807b; }
+.scene-readout dt { color:#d1e2da; font-size:.68rem; line-height:1.2; }
+.scene-readout dd { margin:3px 0 0; font:650 clamp(1.08rem,1.6vw,1.35rem)/1.1 var(--display); font-variant-numeric:tabular-nums; }
+.scene-readout div:last-child dd { color:#f2d393; }
+@media(max-width:680px) {
+ .scene-readout { inset:auto 7px 7px; max-width:calc(100% - 14px); gap:8px; padding:7px 8px; }
+ .scene-readout div + div { padding-left:8px; }
+}
 .company-plate figcaption { position:relative; display:flex; align-items:center; gap:13px; padding:13px 20px 15px; color:#fbfaf0; background:#163b38; }
 #company-arrival .company-seal { width:43px; height:43px; color:#ebc574; }
 .company-plate figcaption strong { display:block; font:700 clamp(19px,1.8vw,26px)/1.12 var(--display); letter-spacing:-.023em; }
 .company-plate figcaption small { display:block; font-size:.74rem; letter-spacing:.025em; margin-top:4px; color:#e1e6d9; }
+.company-plate figcaption { align-items:flex-start; min-height:112px; }
+.company-plate figcaption p { max-width:61ch; margin-top:4px; color:#e0ebe3; font-size:.83rem; line-height:1.42; }
+.company-plate figcaption a { display:inline-block; margin-top:5px; color:#f4d897; font-size:.77rem; font-weight:620; text-underline-offset:3px; }
+.scene-choices { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:6px; padding:0 14px; }
+.scene-choices button { display:flex; flex-direction:column; gap:0; padding:3px; border:1px solid #69827b; border-radius:6px; background:#1c4440; color:#e4eee7; text-align:left; }
+.scene-choices button[aria-pressed=true] { border-color:#eddb9c; background:#f1e7ba; color:#173630; }
+.scene-choices button:hover:not([aria-pressed=true]) { background:#32564e; border-color:#b1c7b9; }
+.scene-choices button:focus-visible { outline-color:#fff3b7; outline-offset:2px; }
+.scene-choices img { display:block; width:100%; height:clamp(32px,3vw,47px); object-fit:cover; border-radius:3px; }
+.scene-choices span { padding:3px 3px 1px; font-size:.71rem; font-weight:650; line-height:1.3; }
+.photo-disclosure { padding:6px 17px 10px; color:#c9dad0; font-size:.67rem; line-height:1.4; }
 .orientation { border-top:1px solid #aebbb3; }
 .orientation-head { display:flex; align-items:center; justify-content:space-between; gap:20px; padding-block:22px 16px; }
 .orientation-head h2 { font:700 clamp(1.7rem,2.4vw,2.3rem)/1.12 var(--display); letter-spacing:-.04em; }
@@ -52,11 +75,19 @@
 .clock-switch strong { font:700 clamp(1.55rem,2.3vw,2rem)/1.15 var(--display); margin-top:5px; }
 .clock-arrow { color:#5b736d; }
 #clock-result { margin-top:12px; font-size:.86rem; }
+.clock-source { color:var(--green); text-underline-offset:3px; font-size:.8rem; font-weight:620; }
+.clock-interval { margin-top:16px; }
+.clock-interval-bar { display:grid; grid-template-columns:repeat(6,minmax(0,1fr)); gap:3px; }
+.clock-interval-bar i { height:7px; background:#4f8274; border-radius:2px; }
+.clock-interval-bar i:last-child { background:#9c621d; }
+.clock-interval-legend { display:grid; grid-template-columns:5fr 1fr; gap:3px; margin-top:5px; color:#3d5c52; font-size:.7rem; line-height:1.2; }
+.clock-interval-legend span:last-child { color:#85531a; white-space:nowrap; text-align:right; }
 .arrival-source { margin-top:10px; font-size:.77rem; color:#31594d; }
 .arrival-source summary { cursor:pointer; width:fit-content; padding:3px 0; font-weight:600; }
 .arrival-source code { display:block; margin-top:4px; white-space:pre-line; overflow-wrap:anywhere; }
 .directory-picker label { display:block; color:#4c625b; font-size:.77rem; font-weight:620; margin:16px 0 5px; }
 .directory-picker select { padding:9px 10px; width:min(100%,390px); border:1px solid #aebfb2; border-radius:5px; background:var(--page); color:var(--ink); font:inherit; font-size:.85rem; }
+.employee-portrait { display:block; width:64px; height:52px; object-fit:cover; border-radius:4px; }
 .record-name,.app-source,.agent-label { display:flex; align-items:center; gap:8px; font-weight:640; font-size:.82rem; color:var(--green); }
 .sample-record h4 { font:700 clamp(1.25rem,1.55vw,1.55rem)/1.13 var(--display); margin:9px 0 5px; }
 .sample-record .profile-work,.sample-record blockquote { margin:10px 0 14px; font-size:.94rem; line-height:1.55; color:#344c48; }
@@ -93,8 +124,8 @@
 .org-context { border-top:1px solid var(--rule); background:transparent; padding-inline:0; }
 @media(max-width:860px){
  .global-head-inner { gap:24px; } .relate-credit { font-size:.83rem; gap:6px; }
- .arrival-split { gap:25px; } .arrival-copy h1 { font-size:clamp(2.7rem,5.65vw,3.7rem); }
- .company-plate img { height:270px; } .case-dates { display:flex; margin:13px 0 0; }
+ .arrival-split { gap:12px 25px; } .arrival-copy h1 { font-size:clamp(2.7rem,5.65vw,3.7rem); }
+ .company-plate .scene-photo { height:270px; } .case-dates { display:flex; margin:13px 0 0; }
  .orientation-panel { grid-template-columns:.9fr 1.1fr; gap:20px; } .clock-switch { gap:7px; }
 }
 @media(max-width:680px){
@@ -102,13 +133,17 @@
  .brand strong { font-size:1.1rem; } .brand img { width:28px; height:28px; }
  .relate-credit { order:1; } .global-nav { order:2; flex-basis:100%; gap:22px; margin-top:6px; }
  .global-nav a { font-size:.79rem; min-height:39px; }
- .arrival-split { grid-template-columns:1fr; gap:24px; padding-block:31px 23px; }
+ .arrival-split { display:flex; flex-direction:column; align-items:stretch; gap:18px; padding-block:26px 22px; }
+ .arrival-lead,.arrival-follow { align-self:stretch; }
  .arrival-copy h1 { font-size:clamp(2.9rem,10vw,4.2rem); max-width:14ch; margin-bottom:15px; }
  .arrival-copy p { font-size:.96rem; } .begin-case { margin-top:18px; padding:10px 14px; }
  .case-dates { display:inline-flex; font-size:.7rem; margin:8px 0 0 8px; }
- .company-plate img { height:clamp(160px,40vw,238px); } .company-plate figcaption { padding:10px 14px; gap:9px; }
+ .company-plate .scene-photo { height:clamp(160px,40vw,238px); } .company-plate figcaption { padding:10px 14px; gap:9px; }
  #company-arrival .company-seal { width:32px; height:32px; } .company-plate figcaption strong { font-size:1.08rem; }
  .company-plate figcaption small { font-size:.67rem; }
+ .company-plate figcaption { min-height:102px; }
+ .scene-choices { gap:5px; padding:0 10px; }
+ .photo-disclosure { padding-left:13px; }
  .orientation-head { align-items:flex-start; flex-direction:column; gap:13px; padding:19px 0 12px; }
  .orientation-tabs { max-width:100%; } .orientation-tabs button { padding:8px 7px; gap:4px; font-size:.75rem; }
  .orientation-panel,.org-workdays { grid-template-columns:1fr; gap:16px; }

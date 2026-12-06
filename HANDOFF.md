@@ -17,7 +17,7 @@ An attended browser walkthrough also reached the Verifier receipt and
 Product’s recorded Discover view. [Demo setup](README.md) ·
 [Build evidence](docs/BUILD.md#north-judge-controls-mvp)
 
-The redesigned Respond view pairs the editable Relate trace with the decision outcome. Judges can open the Cypher used by Delivery. The main walkthrough now opens with Flint Pier, a customer in the four-week simulation. Five chapters connect the Support handoff to original work and dated Relate links. The calendar opens all 20 workdays.
+The redesigned Respond view pairs the editable Relate trace with the decision outcome. Judges can open the Cypher used by Delivery. The main walkthrough now opens with Flint Pier, a customer in the four-week simulation. Five chapters connect the Support handoff to original work and dated Relate links. The calendar opens all 20 workdays. The opening photo sequence and chapter illustrations show the equipment, outage and people. The two-clock exercise displays the example cutoff next to the recorded delay.
 
 The paired evaluator follows a separate 20-business-day scenario at the
 same fictional company. It reports the first point where the evidence
