@@ -314,3 +314,4 @@ a.case-day:hover { background: #e4ece3; }
 }
 
 .case-next-record { font-family: inherit; cursor: pointer; }
+.case-navigation + .case-build { margin-top: 18px; }

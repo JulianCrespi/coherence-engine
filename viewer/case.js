@@ -655,12 +655,11 @@
       column.append(documents.section);
       context.append(handoff.panel, disposition(data));
       body.append(column, context);
-      content.replaceChildren(chapterHeader(data), body, graph.section);
+      content.replaceChildren(chapterHeader(data), body, controls.nav, graph.section);
       placeChapterPlate(chapterPlate(data.day));
       if (finish) content.append(finish);
       const workdays = window.workdayArchive?.between(data);
       if (workdays) content.append(workdays);
-      content.append(controls.nav);
       content.hidden = false;
       status.hidden = true;
     } catch (error) {
