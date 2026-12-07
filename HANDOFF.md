@@ -17,7 +17,7 @@ An attended browser walkthrough also reached the Verifier receipt and
 Product’s recorded Discover view. [Demo setup](README.md) ·
 [Build evidence](docs/BUILD.md#north-judge-controls-mvp)
 
-The walkthrough opens with Flint Pier, a customer in the 20-workday simulation. Each of the five chapters shows a decision, the person who can act, and one archived Relate connection. The calendar opens in place. Each opened evidence record adds verified links to the graph beside it. On phones, a pinned preview shows the current link. On returning to an earlier chapter, the graph uses that day’s cutoff. Under **Explore → Neo4j Browser**, the official Browser connects to the full read-only archive. The North test pairs the editable Relate trace with the decision outcome and exposes the Cypher used by Delivery.
+The walkthrough opens with Flint Pier, a customer in the 20-workday simulation. The chapters show who can act and which Relate connection gives them context. The closeout shows temporary coverage, agreed ownership, and the checks and publication still open. The calendar opens in place. Each opened evidence record adds verified links to the graph beside it. On phones, a pinned preview shows the current link. On returning to an earlier chapter, the graph uses that day’s cutoff. Under **Explore → Neo4j Browser**, the official Browser connects to the full read-only archive. The North test pairs the editable Relate trace with the decision outcome and exposes the Cypher used by Delivery.
 
 The paired evaluator follows a separate 20-business-day scenario at the
 same fictional company. It reports the first point where the evidence

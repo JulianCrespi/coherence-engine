@@ -3,6 +3,10 @@
 Dates mark completed work and verified research milestones. This
 repository is the working home for the prototype and Aster Harbor research.
 
+## 2026-12-07
+
+- Summarized Flint Pier’s escalation outcome, cross-app Relate connections, and outstanding work in the Day 20 closeout.
+
 ## 2026-12-06
 
 - Put the people, next action, and one Relate connection at the center of each Flint Pier chapter. Moved the full graph and workday calendar into disclosures that keep the chapter open.

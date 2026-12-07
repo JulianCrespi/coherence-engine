@@ -74,7 +74,7 @@ Use a circle or icon for a graph entity and a directed connector for a relations
 
 ## Components
 
-The North test uses the active run’s result. Verifier reads the independent scheduler and inbox. In the Flint Pier case, opening a source updates the next action and the current Relate connection. The evidence panel keeps the decision graph beside the record on wide screens. On phones, a sticky preview shows the current connection and opens the accumulated graph. New links trace from their source in about 320 milliseconds. Reduced-motion mode and keyboard activation show the change immediately. Moving back restores the earlier day’s cutoff. The ending identifies the agreed ownership, temporary coverage, and the publication task still open.
+The North test uses the active run’s result. Verifier reads the independent scheduler and inbox. In the Flint Pier case, opening a source updates the next action and the current Relate connection. The evidence panel keeps the decision graph beside the record on wide screens. On phones, a sticky preview shows the current connection and opens the accumulated graph. New links trace from their source in about 320 milliseconds. Reduced-motion mode and keyboard activation show the change immediately. Moving back restores the earlier day’s cutoff. The Day 20 closeout leads with the contact available to the customer. Show the shared Relate topic across the meeting decision, temporary coverage, and Jira task. Keep pending checks, publication, and unverified resolution together.
 
 ## Do's and Don'ts
 

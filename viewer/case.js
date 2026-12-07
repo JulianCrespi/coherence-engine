@@ -24,12 +24,8 @@
       context: "Jules accepts Flint Pier’s escalations. Imani takes the timestamp and customer contract checks.",
       image: "jules", alt: "Jules wears a headset while reviewing data.",
       subject: "Jules", role: "Reliability engineer · Aster Harbor", action: "Send suspected misses to Jules. Include both deliveries if the same reading arrives twice.",
-      next: "See how the next shift is covered"},
-    {step: "Cover the shift", title: "Keep operators covered",
-      context: "Inez takes operator calls temporarily. Jira still shows the task to publish the route as open.",
-      image: "inez", alt: "Inez works at a monitor while speaking on the phone.",
-      subject: "Inez", role: "People Operations lead · Aster Harbor", action: "Route operator escalations to Inez while the handoff date and freshness check are pending.",
-      next: "Test a live handoff at North"},
+      next: "See the Flint Pier outcome"},
+    {step: "Case outcome"},
   ];
   const connections = {
     MENTIONS_CONCEPT: "Connects to topic",
@@ -196,7 +192,7 @@
     connection.append(brand, bridge);
 
     const forward = el("a", "case-next story-forward");
-    forward.href = data.chapter === data.chapter_count ? "#respond" : chapterHref(data.chapter + 1);
+    forward.href = chapterHref(data.chapter + 1);
     forward.addEventListener("click", event => { animateNextChapter = event.detail > 0; });
     forward.append(el("span", null, beat.next), icon("arrow-right"));
     const follow = el("div", "story-follow");
@@ -237,6 +233,57 @@
           "person" : appIcon(record.app)), relation, endpoint(target, nodeIcon(target.kind)));
       },
     };
+  }
+
+  function chapterOutcome(openPublicationTask) {
+    const chapter = el("section", "story-outcome");
+    const heading = el("h1", null, "Flint Pier has someone to call");
+    heading.tabIndex = -1;
+    chapter.append(heading, el("p", "outcome-context",
+      "The outage made old temperature readings look current."));
+
+    const summary = el("div", "outcome-summary");
+    const change = el("section", "outcome-part outcome-changed");
+    change.append(el("h2", null, "What changed for Flint Pier"));
+    const contacts = el("ul", "outcome-contacts");
+    for (const [name, responsibility] of [
+      ["Inez", "Temporary contact for operators"],
+      ["Jules", "Agreed Support escalation owner"],
+    ]) {
+      const row = el("li");
+      const person = el("div");
+      person.append(el("strong", null, name), el("p", null, responsibility));
+      row.append(actorMark(name), person);
+      contacts.append(row);
+    }
+    change.append(contacts);
+
+    const relate = el("section", "outcome-part outcome-relate");
+    const sources = el("ul", "outcome-apps");
+    for (const app of ["Zoom", "Slack", "Jira"]) {
+      const item = el("li");
+      item.append(icon(appIcon(app)), el("span", null, app));
+      sources.append(item);
+    }
+    relate.append(el("h2", null, "What Relate made possible"),
+      el("p", null, "Relate links the Zoom decision, Slack coverage, and Jira task."),
+      sources, el("p", "outcome-topic", "Escalation ownership"));
+
+    const open = el("section", "outcome-part outcome-open");
+    const task = el("button", "outcome-task", "View PROD-116 in Jira evidence");
+    task.type = "button";
+    task.addEventListener("click", event => openPublicationTask(event.detail > 0));
+    open.append(el("h2", null, "Still open"),
+      el("p", null, "Lian’s task to publish the route is still To Do."),
+      el("p", null, "Imani’s timestamp and contract checks and the handoff date are pending. Customer resolution remains unverified."),
+      task);
+    summary.append(change, relate, open);
+
+    const forward = el("a", "case-next story-forward", "Test a live handoff at North");
+    forward.href = "#respond";
+    forward.append(icon("arrow-right"));
+    chapter.append(summary, forward);
+    return chapter;
   }
 
   function disclosure(title, iconName, hint) {
@@ -687,12 +734,12 @@
         else window.location.hash = chapterHref(1);
       });
       releaseGraph = graph.close;
-      const scene = chapterScene(data);
+      const scene = data.chapter === data.chapter_count ? null : chapterScene(data);
       const evidence = disclosure("See the evidence", "document",
         data.evidence.length + (data.evidence.length === 1 ? " source record" : " source records"));
       const documents = documentPanel(data, (record, animate) => {
         const isNew = saveProgress(data.chapter, record);
-        scene.show(record, isNew && animate);
+        scene?.show(record, isNew && animate);
         graph.show([...earlier, data], record, isNew, animate);
       }, animateFirst);
       const evidenceBody = el("div", "case-body");
@@ -715,7 +762,13 @@
       companies.append(organizationMark("Aster Harbor", "Sensor maker", "aster"),
         organizationMark("Flint Pier Logistics", "Customer", "flint"));
       companies.append(el("p", "story-simulated", "Simulation · Day " + data.day + " of 20"));
-      content.replaceChildren(companies, caseSteps(data), scene.chapter, evidence.details, days.details);
+      const story = scene?.chapter ?? chapterOutcome(animate => {
+        const jira = data.evidence.findIndex(record => record.source === "corpus/jira/PROD-116.json");
+        evidence.details.open = true;
+        documents.openRecord(jira, true, animate);
+        evidence.details.scrollIntoView({block: "start", behavior: "instant"});
+      });
+      content.replaceChildren(companies, caseSteps(data), story, evidence.details, days.details);
       let selectedDay = workday ?? data.day;
       days.details.addEventListener("toggle", () => {
         if (!days.details.isConnected || panel.closest("[hidden]")) return;
