@@ -148,25 +148,30 @@
 }
 .home-card-note strong { color: var(--ink); font-weight: 660; }
 
-.home-impact-primary dd { display: flex; align-items: baseline; white-space: nowrap; }
-.home-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
-.home-impact-primary dd span { margin-left: 2px; font-size: .49em; font-weight: 620; }
-.home-impact-primary dd svg {
-  align-self: center;
-  width: clamp(15px, 2vw, 29px);
-  height: clamp(15px, 2vw, 29px);
-  flex: none;
-  margin-inline: .21em;
-  color: var(--card-ink);
-}
-.home-impact-note {
-  padding-top: 15px;
-  border-top: 1px solid var(--line);
+.home-impact-measure {
+  margin-top: 21px;
   color: var(--muted);
-  font-size: .87rem;
-  line-height: 1.5;
-  text-wrap: pretty;
+  font-size: .82rem;
+  font-weight: 570;
 }
+.home-impact-scores {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin-block: 7px 16px;
+}
+.home-impact-scores div { justify-content: flex-end; }
+.home-impact-scores dd { font-size: clamp(2rem, 3vw, 2.85rem); }
+.home-impact-scores dd span { font-size: .51em; font-weight: 620; letter-spacing: -.01em; }
+.home-impact-scores dt { font-size: .79rem; }
+.home-impact-note, .home-impact-case {
+  color: var(--muted);
+  font-size: .84rem;
+  line-height: 1.43;
+}
+.home-impact-note { padding-top: 13px; border-top: 1px solid var(--line); }
+.home-impact-case { margin-top: 10px; }
+.home-impact-case strong { color: var(--card-ink); font-weight: 690; }
 
 .home-actions { display: flex; flex-wrap: wrap; gap: 6px 13px; margin-top: auto; padding-top: 22px; }
 .home-action {
@@ -235,6 +240,8 @@
 }
 .home-findings { grid-template-columns: repeat(2,minmax(0,1fr)); margin-block: 4px 24px; }
 .home-comparison { padding-block: 4px 23px; }
+.home-comparison > h3:not(:first-child) { margin-top: 22px; }
+.home-evidence-links { display: flex; flex-wrap: wrap; gap: 6px 20px; }
 .home-comparison-stats { display: flex; flex-wrap: wrap; gap: 15px 30px; margin-block: 14px; }
 .home-comparison-stats dt { color: var(--muted); font-size: .78rem; }
 .home-comparison-stats dd { font-size: 1.14rem; font-weight: 650; }
