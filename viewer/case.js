@@ -523,7 +523,7 @@
       rails.height = Math.round(box.height * scale);
       const ctx = rails.getContext("2d");
       ctx.scale(scale, scale);
-      ctx.strokeStyle = "#95b3a2";
+      ctx.strokeStyle = getComputedStyle(section).getPropertyValue("--control").trim();
       ctx.lineWidth = 1;
       const header = board.querySelector(".case-build-head");
       const columns = [...header.children].slice(1).map((column, index) => {

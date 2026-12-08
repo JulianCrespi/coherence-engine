@@ -163,6 +163,9 @@ class NorthControls:
 
 
 class JudgeServer(HTTPServer):
+    # Queue simultaneous browser asset requests while keeping replay actions serial.
+    request_queue_size = 32
+
     def __init__(self, address, handler):
         self.roster = ArchiveRoster(ROOT)
         self.story = StoryCase(ROOT)
@@ -224,7 +227,8 @@ def create_server(views, port):
         "/decision.css": ("decision.css", "text/css; charset=utf-8"),
         "/archive.js": ("archive.js", "text/javascript; charset=utf-8"),
         "/archive.css": ("archive.css", "text/css; charset=utf-8"),
-        "/bricolage-bold.ttf": ("fonts/BricolageGrotesque-Bold.ttf", "font/ttf"),
+        "/instrument-sans.woff2": ("fonts/InstrumentSans-Latin.woff2", "font/woff2"),
+        "/instrument-sans-latin-ext.woff2": ("fonts/InstrumentSans-LatinExt.woff2", "font/woff2"),
         "/mark.svg": ("mark.svg", "image/svg+xml"),
         "/official-browser.js": ("official-browser.js", "text/javascript; charset=utf-8"),
         "/case.js": ("case.js", "text/javascript; charset=utf-8"),

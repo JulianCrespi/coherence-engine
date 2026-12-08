@@ -12,7 +12,7 @@ The [viewer design contract](../viewer/DESIGN.md) defines the layout, type, colo
 
 Show Maya’s name, Delivery role, and knowledge cutoff over the question. Place the Commercial Ops finding next to the deadline it changes. Provide one **Ask Both** action for the shared question.
 
-Show the two live answers side by side on wider screens and stack them on smaller screens. Give both answers equal space. Use the teal tint to identify the Relate answer. Put source passages and dated observations in expandable controls. Show the model, completion state, and input and output tokens. [Run the North slice](history/README.md#try-ask-both-as-maya)
+Show the two live answers side by side on wider screens and stack them on smaller screens. Give both answers equal space. Use the frost tint to identify the Relate answer. Put source passages and dated observations in expandable controls. Show the model, completion state, and input and output tokens. [Run the North slice](history/README.md#try-ask-both-as-maya)
 
 ## Research readback
 

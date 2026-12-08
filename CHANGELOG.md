@@ -3,6 +3,10 @@
 Dates mark completed work and verified research milestones. This
 repository is the working home for the prototype and Aster Harbor research.
 
+## 2026-12-08
+
+- Applied the Collective Intelligence reference to the walkthrough and live North comparison. Added the interlocking mark, Instrument Sans, cool palette, and layered cover. Added frosted surfaces to the desktop masthead, Explore menu, and pinned mobile graph preview.
+
 ## 2026-12-07
 
 - Summarized Flint Pier’s escalation outcome, cross-app Relate connections, and outstanding work in the Day 20 closeout.

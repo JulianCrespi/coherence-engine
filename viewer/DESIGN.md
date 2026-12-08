@@ -1,85 +1,120 @@
 ---
 version: alpha
-name: Coherence Engine judge walkthrough
-description: An interactive company casebook spanning twenty workdays and a hands-on customer notice experiment.
+name: Coherence Engine
+description: A cool, light visual system for the Coherence Engine casebook and Relate walkthrough.
 colors:
-  primary: "#142b38"
-  secondary: "#445c68"
-  tertiary: "#50666e"
-  neutral: "#f7f6f1"
-  surface: "#ffffff"
-  stage: "#11263c"
-  action: "#006b63"
-  signal: "#91e6d3"
+  primary: "#191f32"
+  muted: "#45546e"
+  canvas: "#f6f8fd"
+  paper: "#ffffff"
+  frost: "#eef2fc"
+  selected: "#e6eaff"
+  line: "#d5deed"
+  control: "#7381a7"
+  action: "#4240b4"
+  actionHover: "#312f91"
+  stage: "#191f3a"
+  stageText: "#dce6ff"
+  signal: "#a1e6fe"
+  pending: "#795021"
+  pendingSurface: "#fcf3e4"
+  verified: "#00665c"
+  verifiedSurface: "#e5f5ef"
+  unresolved: "#973e2d"
+  unresolvedSurface: "#fff1ed"
 typography:
-  h1:
-    fontFamily: Bricolage Grotesque
+  display:
+    fontFamily: Instrument Sans
     fontSize: 48px
     fontWeight: 700
     lineHeight: 1.05
     letterSpacing: -0.035em
   body:
-    fontFamily: system-ui
+    fontFamily: Instrument Sans
     fontSize: 16px
     fontWeight: 400
     lineHeight: 1.5
 rounded:
   panel: 12px
+  control: 7px
 spacing:
   control: 12px
   panel: 20px
   section: 32px
 components:
+  workspace:
+    backgroundColor: "{colors.canvas}"
+    textColor: "{colors.primary}"
+  divider:
+    backgroundColor: "{colors.line}"
+  controlOutline:
+    backgroundColor: "{colors.control}"
+  record:
+    backgroundColor: "{colors.paper}"
+    textColor: "{colors.primary}"
+    rounded: "{rounded.panel}"
+  context:
+    backgroundColor: "{colors.frost}"
+    textColor: "{colors.muted}"
+  selected:
+    backgroundColor: "{colors.selected}"
+    textColor: "{colors.action}"
   graph:
     backgroundColor: "{colors.stage}"
     textColor: "{colors.signal}"
-    rounded: "{rounded.panel}"
+  graphCaption:
+    backgroundColor: "{colors.stage}"
+    textColor: "{colors.stageText}"
   action:
     backgroundColor: "{colors.action}"
-    textColor: "{colors.surface}"
-  workspace:
-    backgroundColor: "{colors.neutral}"
-    textColor: "{colors.primary}"
-  evidence:
-    backgroundColor: "{colors.surface}"
-    textColor: "{colors.secondary}"
-  caption:
-    backgroundColor: "{colors.surface}"
-    textColor: "{colors.tertiary}"
+    textColor: "{colors.paper}"
+    rounded: "{rounded.control}"
+  actionHover:
+    backgroundColor: "{colors.actionHover}"
+    textColor: "{colors.paper}"
+  pending:
+    backgroundColor: "{colors.pendingSurface}"
+    textColor: "{colors.pending}"
+  verified:
+    backgroundColor: "{colors.verifiedSurface}"
+    textColor: "{colors.verified}"
+  unresolved:
+    backgroundColor: "{colors.unresolvedSurface}"
+    textColor: "{colors.unresolved}"
 ---
 
 ## Overview
 
-Introduce Aster Harbor and its customer through the Flint Pier freshness incident. Follow Jules from his first warning to the handoff and temporary Support coverage. Each chapter leads with the decision, identifies the next person to act, and shows the archived Relate connection behind that action. End with a separate North test where the judge can remove a relationship and rerun the decision.
+The *Coherence Engine · Collective Intelligence* reference uses interlocking loops, ink-dark type, cool whites, and a graph suspended over translucent plates. The open space gives the mark and title equal clarity. The glass layers and glow give depth to the network. Translate those cues to an interactive casebook for first-time judges. The cover and the Relate graph carry the strongest brand expression.
 
 ## Colors
 
-Use warm paper for the case, teal for actions and a dark caption band for illustrations. Give the sensor maker and customer distinct marks. In the North test, use navy for the graph and amber for a proposal awaiting approval. Label each state in words.
+Use ice white for the canvas, white for records and frost for grouped context. Use ink for headlines and slate for supporting copy. Use indigo for interactive states and focus. Run the gradient from cyan `#04cade` through blue `#4059f8` to violet `#862bf2` on the project mark and cover accent. Reserve the saturated cyan for the dark graph and decorative accents. Use amber for pending work, teal for verified results, and rust for unresolved states. Pair each status color with a text label. Use the line token for separators and the control token for boundaries that users need to identify.
 
 ## Typography
 
-Bricolage Grotesque gives the case title and wordmark their shape. Use the local system sans for controls and evidence. Use monospace for Cypher and source identifiers.
+Use Instrument Sans across the site. Give the wordmark and headings more weight than body text and keep the display tracking compact. The viewer serves both subsets locally with their SIL Open Font License. Use monospace for Cypher, source IDs, and typed relationships. Keep the cover headline compact and give explanatory text a comfortable line length.
 
 ## Layout
 
-Keep the case story in the main navigation. Group the standalone archive, North test, and official Neo4j Browser under Explore. Use one five-step timeline for the case. Open the 20-workday calendar inside the chapter and keep its selected day when the judge closes it. Put source records, the accumulated graph, and agent assignments behind disclosures. On small screens, place the illustration after the headline and before the next action.
+Keep the existing cover, five-step timeline, evidence panels, and inline calendar. Align the cover text and picture to the same page guides as the chapters. Keep the Day 20 closeout in three columns on wide screens and stack the sections on phones. Keep the current link above the open record on phones and alongside it on wider screens. Give the cover clear space around the title and use a single accent rule beneath it.
 
 ## Elevation & Depth
 
-Use one large illustration per scene, with a concise caption for the person and team. Use light borders to group the current connection and deeper evidence. The optional simulation orientation includes the depot, the outage, and a two-clock exercise. App icons identify records. A separate icon marks each assigned agent.
+Place two offset plates behind the cover photograph to borrow depth from the reference. Use opaque surfaces behind reading material. Use 91% frost and backdrop blur on the pinned desktop masthead, floating Explore menu, and pinned mobile graph. Follow the Link Lens treatment and use opaque frost when the system requests reduced transparency. Leave a gap between the desktop masthead and the pinned evidence graph. Use fine rules around evidence. Keep the simulation photographs and portraits in their original color. In North, keep the dark graph field visibly distinct from its white evidence and decision surfaces.
 
 ## Shapes
 
-Use a circle or icon for a graph entity and a directed connector for a relationship. Keep positions stable when a judge removes the rename link. Give disconnected sources enough space to remain individually selectable.
+Use two interlocking loops for the project mark. Give the canvas-fitting mark transparent outer space so it works in the header and favicon. Use restrained rounding for panels and tighter corners for document controls. Use directed connectors and clear node shapes in graphs. Keep node positions stable when a judge removes a link.
 
 ## Components
 
-The North test uses the active run’s result. Verifier reads the independent scheduler and inbox. In the Flint Pier case, opening a source updates the next action and the current Relate connection. The evidence panel keeps the decision graph beside the record on wide screens. On phones, a sticky preview shows the current connection and opens the accumulated graph. New links trace from their source in about 320 milliseconds. Reduced-motion mode and keyboard activation show the change immediately. Moving back restores the earlier day’s cutoff. The Day 20 closeout leads with the contact available to the customer. Show the shared Relate topic across the meeting decision, temporary coverage, and Jira task. Keep pending checks, publication, and unverified resolution together.
+The global navigation leads with the case story. Explore holds the archive, North notice test, and official Neo4j Browser launcher. In the case, record buttons reveal new connections while keeping earlier ones available. Use violet to identify a newly revealed link. Keep the existing 320 ms reveal and honor reduced motion. In the closeout, put temporary operator coverage and the agreed Support owner first. Show the Relate topic and pending work in adjacent sections. In North, distinguish an unresolved target, a proposal awaiting approval, and a verified receipt.
 
 ## Do's and Don'ts
 
-Show a proposed deadline as a proposal until Operations approves it. Show the actual effect from the independent readback. Keep the recorded Product trial pending. Use native buttons, visible keyboard focus, and touch-friendly graph targets.
+Use the gradient on the mark and cover accent. Use solid indigo under button text. Keep native app marks and the fictional companies’ identities distinct. Preserve generous gutters and visible keyboard focus. Show pending publications and unverified outcomes in the archived terms. Use 4.5:1 contrast for normal text and 3:1 for large text and essential graphics.
 
 ## Open Questions
 
-Can a first-time judge reach and explain the North receipt without help on another machine?
+Can a first-time judge trace the Flint Pier handoff and explain the North receipt without help?

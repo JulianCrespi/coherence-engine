@@ -31,6 +31,9 @@ ASSETS = {
     "/north.css": ("north.css", "text/css"),
     "/north.js": ("north.js", "text/javascript"),
     "/viewer.css": ("viewer.css", "text/css"),
+    "/mark.svg": ("mark.svg", "image/svg+xml"),
+    "/instrument-sans.woff2": ("fonts/InstrumentSans-Latin.woff2", "font/woff2"),
+    "/instrument-sans-latin-ext.woff2": ("fonts/InstrumentSans-LatinExt.woff2", "font/woff2"),
 }
 
 

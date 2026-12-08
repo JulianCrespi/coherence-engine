@@ -39,6 +39,8 @@ Every organization generates knowledge through conversations, decisions, custome
 
 Coherence Engine explores an organizational intelligence layer that preserves experience, connects knowledge, and helps teams act on what they collectively know. The hackathon prototype follows a contract change and cross-team discovery at Aster Harbor Instruments.
 
+The [viewer design contract](viewer/DESIGN.md) documents the reference artwork, palette, typography, and interaction states.
+
 ## Run the judge walkthrough
 
 Use Python 3.14. The North experiment and recorded replay run without an API key, model account, or model weights.

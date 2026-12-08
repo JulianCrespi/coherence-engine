@@ -124,13 +124,13 @@ function graphRoute(a, b, width) {
     label: [(a.x + b.x) / 2, a.y - 14]};
 }
 
-function graphLabel(ctx, label, [x, y], width, ink) {
+function graphLabel(ctx, label, [x, y], width, ink, surface) {
   ctx.font = '500 11px ui-monospace, Menlo, Consolas, monospace';
   ctx.textAlign = "center";
   ctx.textBaseline = "middle";
   const w = ctx.measureText(label).width + 9;
   x = Math.max(5 + w / 2, Math.min(width - 5 - w / 2, x));
-  ctx.fillStyle = "#11263c";
+  ctx.fillStyle = surface;
   ctx.fillRect(x - w / 2, y - 8, w, 16);
   ctx.fillStyle = ink;
   ctx.fillText(label, x, y);
@@ -152,6 +152,10 @@ function draw() {
   canvas.height = Math.round(height * ratio);
   ctx.scale(ratio, ratio);
   ctx.lineJoin = "round";
+  const palette = getComputedStyle(map);
+  const surface = palette.getPropertyValue("--navy").trim();
+  const signal = palette.getPropertyValue("--signal").trim();
+  const labelInk = palette.getPropertyValue("--stage-text").trim();
   for (const [id, point] of points) {
     const button = nodeButtons.get(id);
     button.style.left = point.x + "px";
@@ -161,7 +165,7 @@ function draw() {
     const {path, label} = graphRoute(points.get(edge.start), points.get(edge.end), width);
     const key = edge.label === "REVISED_BY";
     const active = edge.start === selected || edge.end === selected;
-    ctx.strokeStyle = key ? "#7ef1ce" : active ? "#a6dcd9" : "#89a8bb";
+    ctx.strokeStyle = key ? signal : active ? "#b7bafa" : "#9caad0";
     ctx.lineWidth = key ? 2 : 1.5;
     ctx.setLineDash(edge.copy ? [4, 4] : []);
     ctx.beginPath();
@@ -177,10 +181,10 @@ function draw() {
     ctx.lineTo(x, y);
     ctx.lineTo(x - 7 * Math.cos(angle + .48), y - 7 * Math.sin(angle + .48));
     ctx.stroke();
-    graphLabel(ctx, edge.label, label, width, key ? "#99f5d9" : "#c4d8e6");
+    graphLabel(ctx, edge.label, label, width, key ? signal : labelInk, surface);
   }
   if (hasMissingRename()) {
     const {label} = graphRoute(points.get("component"), points.get("change"), width);
-    graphLabel(ctx, "Link removed", label, width, "#ffcea1");
+    graphLabel(ctx, "Link removed", label, width, "#ffcea1", surface);
   }
 }
