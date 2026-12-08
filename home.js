@@ -34,5 +34,7 @@ window.projectHome = (() => {
   }
 
   retry.addEventListener("click", show);
+  const examples = home.querySelector("#impact-examples");
+  home.querySelector("#open-impact-examples").addEventListener("click", () => examples.showModal());
   return {show};
 })();
