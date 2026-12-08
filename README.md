@@ -106,7 +106,7 @@ After installing the local dependencies, run `.venv/bin/python -B build_pages.py
 
 To include the full Browser, prepare a directory containing these pinned upstream files.
 
-- `neo4j-browser-ce-2025.8.0.jar` from [Neo4j Community 2025.08.0](https://github.com/neo4j/neo4j/releases/tag/2025.08.0).
+- `neo4j-browser-ce-2025.8.0.jar` from [Neo4j Community 2025.08.0 archive](https://dist.neo4j.org/neo4j-community-2025.08.0-unix.tar.gz). The JAR is in the archive’s `lib/` directory.
 - `neo4j-browser-source.tar.gz` from the [matching Neo4j Browser source tag](https://codeload.github.com/neo4j/neo4j-browser/tar.gz/refs/tags/neo4j-2025.08.0).
 - `relate-relate-wasm-1.5.0.tgz` from [Relate WASM 1.5.0](https://www.npmjs.com/package/@relate/relate-wasm/v/1.5.0). Run `npm pack @relate/relate-wasm@1.5.0` in the asset directory.
 - `relate-license.txt` from the [Relate 1.5.0 license](https://raw.githubusercontent.com/relatedb/relate/v1.5.0/LICENSE).
