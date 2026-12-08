@@ -1,6 +1,12 @@
 "use strict";
 
 function renderNorthBrief(sceneId) {
+  const north = document.getElementById("north-walkthrough");
+  const details = document.getElementById("north-details");
+  if (north.dataset.scene !== sceneId) {
+    north.dataset.scene = sceneId;
+    details.open = sceneId !== "respond";
+  }
   const brief = document.getElementById("north-brief");
   brief.hidden = sceneId !== "remember" && sceneId !== "respond";
   if (brief.hidden) return;

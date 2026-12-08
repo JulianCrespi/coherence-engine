@@ -10,7 +10,16 @@ window.projectHome = (() => {
   let loading = false;
   let loaded = false;
 
-  async function show() {
+  function show(research = false) {
+    for (const section of home.querySelectorAll(":scope > .home-hero, :scope > .home-cards")) {
+      section.hidden = research;
+    }
+    home.querySelector("#research").hidden = !research;
+    home.setAttribute("aria-labelledby", research ? "experiment-overview-title" : "project-title");
+    void loadMetrics();
+  }
+
+  async function loadMetrics() {
     if (loaded || loading) return;
     loading = true;
     retry.hidden = true;
@@ -33,7 +42,7 @@ window.projectHome = (() => {
     }
   }
 
-  retry.addEventListener("click", show);
+  retry.addEventListener("click", loadMetrics);
   const examples = home.querySelector("#impact-examples");
   home.querySelector("#open-impact-examples").addEventListener("click", () => examples.showModal());
 
