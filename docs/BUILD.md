@@ -217,6 +217,10 @@ The worker caps a returned result at 1,000 rows. An unresponsive query can requi
 For release verification, launch the public graph from a new browser profile. Run the Jules starter and confirm the graph renders. Enter a custom count query and check 40,369 nodes and 73,189 relationships. Exercise a path query and a refused write. Verify that no query opens a remote Bolt connection.
 
 
+## Judge-first Home
+
+Home opens the North controls directly and keeps Flint Pier as a separate story path. The comparison in Respond uses the same role-bound controls as the graph and decision panels. The active state changes with the returned result. **Inspect North receipt** opens the independent inbox and scheduler readback. The route runs scripted controls in fresh local stores. GitHub Pages reads the verified scenario snapshots.
+
 ## Project Home metrics
 
 The Home snapshot and local API derive the same counts. The workday reader counts events assigned to the 20-day calendar and counts each source file once. The startup graph supplies employee and agent counts across the run. Native Relate queries count the full archive’s nodes, relationships, observations, embedded passages, and stored community summaries.

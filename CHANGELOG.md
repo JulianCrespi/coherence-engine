@@ -5,6 +5,8 @@ repository is the working home for the prototype and Aster Harbor research.
 
 ## 2026-12-08
 
+- Put the North experiment first on Home. Added an inline scenario comparison with shortcuts to the existing relationship, approval, and inbox controls.
+
 - Added the four-stage Home experiment stack. Neo4j Relate opens first, with original simulation evidence from Tideglass at every stage.
 
 - Put the original overnight notes beside the next-day follow-up records for Tideglass and Whitecap. Included the rejected reply and the saved observation.
