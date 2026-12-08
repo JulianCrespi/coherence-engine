@@ -221,4 +221,4 @@ For release verification, launch the public graph from a new browser profile. Ru
 
 The Home snapshot and local API derive the same counts. The workday reader counts events assigned to the 20-day calendar and counts each source file once. The startup graph supplies employee and agent counts across the run. Native Relate queries count the full archive’s nodes, relationships, observations, embedded passages, and stored community summaries.
 
-The Impact card describes the controlled North fixture. The workday traces and receiver replay give additional examples. The six-effect comparison remains a separate result with three unassessed outcomes.
+The Impact card leads with the six-effect comparison and its three unassessed outcomes. The controlled North notice remains a case-level result. The study details link to the earlier trial’s retrieval and reply counts and to the separate three-case replay.
