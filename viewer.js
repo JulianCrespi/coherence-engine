@@ -45,6 +45,10 @@ const renameButton = document.querySelector("#rename-control");
 const approveButton = document.querySelector("#approve");
 const northNext = document.querySelector("#north-next");
 const resetButton = document.querySelector("#reset");
+const comparison = document.querySelector("#north-scenarios");
+const scenarios = comparison.querySelectorAll("[data-scenario]");
+const scenarioRename = document.querySelector("#scenario-rename");
+const scenarioNext = document.querySelector("#scenario-next");
 const reloadButton = document.querySelector("#reload");
 const nodeButtons = new Map();
 
@@ -114,7 +118,7 @@ function updateRoles() {
   roleList.replaceChildren(...scenes[scene].roles.map(([id, label]) => {
     const button = textElement("button", label, "role");
     button.setAttribute("aria-pressed", String(id === role));
-    button.addEventListener("click", () => selectView(scene, id, true));
+    button.addEventListener("click", () => selectView(scene, id, "role"));
     return button;
   }));
 }
@@ -216,11 +220,15 @@ async function loadView(action = null, focus = "") {
       if (!runError && focus === "verification") document.querySelector("#verification-title")?.focus();
       if (!runError && focus === "next") northNext.focus();
       if (!runError && focus === "rename") renameButton.focus();
+      if (focus === "scenario-rename" || focus === "scenario-next") {
+        if (runError) (runId === null ? reloadButton : resetButton).focus();
+        else (focus === "scenario-rename" ? scenarioRename : scenarioNext).focus();
+      }
     }
   }
 }
 
-function selectView(index, selectedRole, keepRoleFocus = false) {
+function selectView(index, selectedRole, focus = "") {
   if (mutating) return;
   scene = index === 2 && !canDiscover() ? 1 : index;
   role = selectedRole || scenes[scene].roles[0][0];
@@ -229,8 +237,8 @@ function selectView(index, selectedRole, keepRoleFocus = false) {
   renderNorthBrief(scenes[scene].id);
   document.title = scenes[scene].label + " · North notice test | Coherence Engine";
   updateRoles();
-  if (keepRoleFocus) roleList.querySelector('[aria-pressed="true"]').focus();
-  loadView(null, role === "verifier" && !keepRoleFocus ? "verification" : "");
+  if (focus === "role") roleList.querySelector('[aria-pressed="true"]').focus();
+  loadView(null, focus || (role === "verifier" ? "verification" : ""));
 }
 
 document.querySelector("#north-hosted-note").hidden = !judgeSite.hosted;
@@ -305,20 +313,25 @@ for (const button of actButtons) {
 discoverAction.addEventListener("click", () => selectView(2));
 previous.addEventListener("click", () => selectView(scene - 1));
 next.addEventListener("click", () => selectView(1));
-renameButton.addEventListener("click", () => loadView(
-  experiment.rename_connected ? "disconnect" : "restore", "rename",
-));
-approveButton.addEventListener("click", () => loadView("approve", "next"));
-resetButton.addEventListener("click", () => {
-  role = "delivery";
-  updateRoles();
-  loadView("reset");
-});
-reloadButton.addEventListener("click", () => loadView());
-northNext.addEventListener("click", () => {
-  if (role === "verifier") selectView(1, "delivery");
-  else if (role === "delivery" && experiment.status === "approval_pending") selectView(1, "operations");
+function toggleRename(focus) {
+  loadView(experiment.rename_connected ? "disconnect" : "restore", focus);
+}
+
+function nextNorth(focus = "") {
+  if (role === "verifier") selectView(1, "delivery", focus);
+  else if (role === "delivery" && experiment.status === "approval_pending") selectView(1, "operations", focus);
   else selectView(1, "verifier");
+}
+
+renameButton.addEventListener("click", () => toggleRename("rename"));
+scenarioRename.addEventListener("click", () => toggleRename("scenario-rename"));
+approveButton.addEventListener("click", () => loadView("approve", "next"));
+resetButton.addEventListener("click", () => loadView("reset"));
+reloadButton.addEventListener("click", () => loadView());
+northNext.addEventListener("click", () => nextNorth());
+scenarioNext.addEventListener("click", () => {
+  if (role === "operations" && experiment.status === "approval_pending") loadView("approve", "scenario-next");
+  else nextNorth("scenario-next");
 });
 // Jumping to the main landmark must preserve the active scene.
 document.querySelector(".skip").addEventListener("click", event => {

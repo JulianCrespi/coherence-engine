@@ -1,6 +1,10 @@
 function renderNorth() {
   const readout = document.querySelector("#decision-readout");
   panel.hidden = scene !== 1;
+  comparison.hidden = panel.hidden;
+  for (const row of scenarios) row.removeAttribute("aria-current");
+  scenarioRename.hidden = true;
+  scenarioNext.hidden = true;
   pinned.hidden = true;
   verification.hidden = true;
   for (const region of [pinned, verification, outcomeItems, readout]) region.replaceChildren();
@@ -16,7 +20,9 @@ function renderNorth() {
   if (runError) {
     panel.dataset.state = "unresolved";
     experimentState.textContent = "Experiment unavailable";
-    experimentNote.textContent = "Check the local judge server, then reload the experiment.";
+    experimentNote.textContent = judgeSite.hosted
+      ? "Reload the experiment to try opening the replay again."
+      : "Check the local judge server, then reload the experiment.";
     resetButton.hidden = runId === null;
     reloadButton.hidden = runId !== null;
     if (runId !== null) experimentNote.textContent = "Reset the experiment to open a fresh run.";
@@ -108,6 +114,14 @@ function renderNorth() {
   else if (pending && role === "delivery") northNext.textContent = "Review as Operations";
   else if (pending && role === "operations") northNext.textContent = "Withhold approval and inspect";
   else northNext.textContent = "Inspect unchanged state";
+
+  comparison.querySelector(`[data-scenario="${experiment.status}"]`)?.setAttribute("aria-current", "true");
+  scenarioRename.hidden = renameButton.hidden;
+  scenarioRename.textContent = renameButton.textContent;
+  scenarioRename.classList.toggle("decision-alternate", experiment.rename_connected);
+  scenarioNext.hidden = northNext.hidden;
+  scenarioNext.classList.toggle("decision-alternate", !experiment.rename_connected && role === "delivery");
+  scenarioNext.textContent = approveButton.hidden ? northNext.textContent : approveButton.textContent;
 }
 
 function renderVerification({receipt, jobs}) {

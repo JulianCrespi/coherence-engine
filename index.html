@@ -55,8 +55,12 @@
         <div class="home-hero-art" aria-hidden="true"></div>
         <div class="home-hero-copy">
           <p class="home-company"><svg aria-hidden="true"><use href="story-icons.svg#aster"/></svg>Aster Harbor Instruments</p>
-          <h1 id="project-title">How a company remembers</h1>
-          <p>Follow a fictional sensor maker through a month of work. See how Neo4j Relate connects what teams know to the decisions they need to make.</p>
+          <h1 id="project-title">Can your teams keep up when a promise changes?</h1>
+          <p class="home-hero-summary">North’s notice deadline drops from <strong>48 to 24 hours</strong>. Use Neo4j Relate to trace the right scheduler job, then verify delivery in the simulated customer inbox.</p>
+          <div class="home-hero-actions">
+            <a class="begin-case" href="#respond">Try the North experiment <svg aria-hidden="true"><use href="story-icons.svg#arrow-right"/></svg></a>
+            <a class="home-hero-story" href="#story">Follow Flint Pier <svg aria-hidden="true"><use href="story-icons.svg#arrow-right"/></svg></a>
+          </div>
         </div>
       </header>
 
@@ -422,7 +426,7 @@
       <a href="#story/1" class="relate-back">← Follow the decision with Jules</a>
     </section>
     <section id="north-walkthrough" aria-label="North notice experiment" hidden>
-      <p id="north-hosted-note" class="relate-connect-note" hidden>North replays three verified simulations. The <a href="https://github.com/JulianCrespi/coherence-engine#run-the-judge-walkthrough">local walkthrough</a> runs the controls in Relate.</p>
+      <p id="north-hosted-note" class="relate-connect-note" hidden>This page replays three verified North scenarios. The <a href="https://github.com/JulianCrespi/coherence-engine#run-the-judge-walkthrough">local walkthrough</a> reruns the controls in fresh Relate and simulator stores.</p>
       <div class="north-nav">
         <nav class="story" aria-label="North experiment scenes">
           <button type="button" class="act" data-scene="remember"><span class="scene-index" aria-hidden="true">1</span>Remember</button>
@@ -437,6 +441,30 @@
           <p id="scene-summary"></p>
         </div>
       </div>
+      <section class="north-scenarios" id="north-scenarios" aria-labelledby="north-scenarios-title" hidden>
+        <h2 id="north-scenarios-title">Compare the three scenarios</h2>
+        <ol class="north-scenario-list">
+          <li data-scenario="unresolved">
+            <h3>Rename link missing</h3>
+            <p>Both records are visible. Delivery cannot resolve the scheduler job.</p>
+            <strong>0 proposals · 0 receipts</strong>
+          </li>
+          <li data-scenario="approval_pending">
+            <h3>Link intact, approval withheld</h3>
+            <p>Relate resolves the job. The proposed 24-hour window awaits Operations approval.</p>
+            <strong>1 proposal · 0 receipts</strong>
+          </li>
+          <li data-scenario="verified">
+            <h3>Exact change approved</h3>
+            <p>Operations approves the repair. The simulated inbox confirms delivery at 24 hours.</p>
+            <strong>1 proposal · 1 receipt</strong>
+          </li>
+        </ol>
+        <div class="north-scenario-actions">
+          <button type="button" class="decision-button decision-alternate" id="scenario-rename" hidden>Disconnect rename</button>
+          <button type="button" class="decision-button" id="scenario-next" hidden>Review as Operations</button>
+        </div>
+      </section>
       <section class="north-brief" id="north-brief" aria-labelledby="north-identity">
         <div class="north-intro">
           <div class="north-identity">
