@@ -12,15 +12,17 @@
     incident: "MATCH (report:KGNode)-[r:REFERS_TO_RECORD]->(ticket:KGNode {id: 'record:jira/ENG-110.json'})\nRETURN report, r, ticket LIMIT 60",
     whole: "MATCH ()-[r]->()\nRETURN type(r) AS relationship, count(*) AS records\nORDER BY records DESC",
   };
+  const embedded = document.querySelector('meta[name="coherence-browser"]')?.content === "embedded";
   let bolt;
   let request = 0;
 
   function updateQuery() {
     const statement = statements[query.value];
-    const url = new URL("/neo4j-browser/", window.location.origin);
+    const url = new URL(embedded ? "neo4j-browser/" : "/neo4j-browser/", document.baseURI);
     url.search = new URLSearchParams({
       dbms: bolt, db: "neo4j", preselectAuthMethod: "NO_AUTH", cmd: "edit", arg: statement,
     });
+    if (embedded) url.searchParams.set("discoveryURL", new URL("discovery.json", url).href);
     preview.textContent = statement;
     launch.href = url.href;
   }
@@ -30,6 +32,15 @@
     const current = ++request;
     ready.hidden = true;
     setup.hidden = true;
+    if (embedded) {
+      status.textContent = "The full archive opens read-only in this browser. Relate runs the queries on your device.";
+      bolt = "bolt://archive.coherence.invalid:7687";
+      updateQuery();
+      ready.hidden = false;
+      document.querySelector("#relate-connect-local").hidden = true;
+      document.querySelector("#relate-connect-embedded").hidden = false;
+      return;
+    }
     if (judgeSite.hosted) {
       status.textContent = "The full Neo4j Browser connects to Relate on your computer.";
       setup.hidden = false;

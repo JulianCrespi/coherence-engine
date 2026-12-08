@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
   <meta name="coherence-mode" content="pages">
+  <meta name="coherence-browser" content="embedded">
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f6f8fd">
@@ -153,7 +154,8 @@
           <option value="whole">Whole archive relationship counts</option>
         </select>
         <pre><code id="relate-query-preview"></code></pre>
-        <p class="relate-connect-note">Select <strong>Run</strong> in Neo4j Browser to draw the result. If prompted to connect, use the prefilled Bolt address and choose <strong>No authentication</strong>.</p>
+        <p class="relate-connect-note" id="relate-connect-local">Select <strong>Run</strong> in Neo4j Browser to draw the result. If prompted to connect, use the prefilled Bolt address and choose <strong>No authentication</strong>.</p>
+        <p class="relate-connect-note" id="relate-connect-embedded" hidden>The archive loads in a new tab. Select <strong>Run</strong> to draw the starter graph, or enter your own Cypher.</p>
         <a id="relate-browser-open" class="begin-case" href="/neo4j-browser/" target="_blank" rel="noopener noreferrer">Open Neo4j Browser <span aria-hidden="true">↗</span></a>
       </div>
       <div id="relate-browser-setup" hidden>
