@@ -30,7 +30,8 @@
 .home-company {
   display: flex;
   align-items: center;
-  gap: 9px;
+  flex-wrap: wrap;
+  gap: 2px 8px;
   margin-bottom: 17px;
   color: var(--action);
   font-size: .84rem;
@@ -38,6 +39,7 @@
   letter-spacing: .012em;
 }
 .home-company svg { width: 23px; height: 23px; }
+.home-company-role { color: var(--muted); font-weight: 570; }
 .home-hero h1 {
   max-width: 19ch;
   font-size: clamp(2.55rem, 4.55vw, 4.4rem);

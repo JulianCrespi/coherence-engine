@@ -113,7 +113,7 @@ The labeled Collective Intelligence reference arranges Capture, Connect, Reason,
 
 ## Shapes
 
-Use two interlocking loops for the project mark. Use a cyan beacon for Aster Harbor and a violet pier crane for Flint Pier. Give both company badges a white upper rim and a tinted base. Give the canvas-fitting mark transparent outer space so it works in the header and favicon. Use restrained rounding for panels and tighter corners for document controls. Use directed connectors and clear node shapes in graphs. Keep node positions stable when a judge removes a link.
+Use two interlocking loops for the project mark. Use a cyan beacon for Aster Harbor and a violet pier crane for Flint Pier. Give company badges a white upper rim and a tinted base. Pair each fictional organization’s mark with its role when the page first introduces it. Use matching site badges for North and South. Give the canvas-fitting mark transparent outer space so it works in the header and favicon. Use restrained rounding for panels and tighter corners for document controls. Use directed connectors and clear node shapes in graphs. Keep node positions stable when a judge removes a link.
 
 ## Components
 
@@ -123,7 +123,7 @@ In the workday archive, start on November 24. Show the total event count, source
 
 ## Do's and Don'ts
 
-Use the gradient on the mark and cover accent. Use solid indigo under button text. Keep native app marks and the fictional companies’ identities distinct. Preserve generous gutters and visible keyboard focus. Show pending publications and unverified outcomes in the archived terms. Use 4.5:1 contrast for normal text and 3:1 for large text and essential graphics.
+Use the gradient on the mark and cover accent. Use solid indigo under button text. Keep native app marks and the fictional companies’ identities distinct. Identify people by their role on first mention. Introduce products, services, and internal terms in plain language. Preserve the original wording of archived records. Preserve generous gutters and visible keyboard focus. Show pending publications and unverified outcomes in the archived terms. Use 4.5:1 contrast for normal text and 3:1 for large text and essential graphics.
 
 ## Open Questions
 

@@ -5,6 +5,8 @@ repository is the working home for the prototype and Aster Harbor research.
 
 ## 2026-12-08
 
+- Paired fictional companies with their marks and roles. Defined customer sites, the sensor console, the replay vendor, and employee roles where judges first meet them.
+
 - Introduced North as Aster Harbor’s fictional customer site on Home and in the decision walkthrough.
 
 - Put the North sources and rename control together. Lead with the verified simulated receipt, move comparative evidence to Research, and start Browser exploration at Flint Pier’s incident ticket.

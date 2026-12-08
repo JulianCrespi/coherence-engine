@@ -81,7 +81,8 @@ function renderNorth() {
       records.className = "source-pair";
       for (const source of experiment.sources) {
         const record = document.createElement("article");
-        const meta = textElement("p", source.author + " · Day " + source.recorded_day, "source-byline");
+        const author = source.source === "handoff-note" ? source.author + ", former Delivery lead" : source.author;
+        const meta = textElement("p", author + " · Day " + source.recorded_day, "source-byline");
         record.append(textElement("h3", sourceTitles[source.source] || source.source), meta,
           textElement("blockquote", source.passage), textElement("code", source.source + " / " + source.span));
         records.append(record);
@@ -152,7 +153,7 @@ function renderVerification({receipt, jobs}) {
     "The inbox read returned no receipt. The scheduler still holds these settings.";
   const table = document.createElement("table");
   const tableHead = table.createTHead().insertRow();
-  for (const label of ["Scheduler job", "Site", "Window"]) {
+  for (const label of ["Scheduler job", "Customer site", "Window"]) {
     const cell = textElement("th", label);
     cell.scope = "col";
     tableHead.append(cell);
@@ -164,7 +165,18 @@ function renderVerification({receipt, jobs}) {
     const row = body.insertRow();
     const name = textElement("th", job.id);
     name.scope = "row";
-    row.append(name, textElement("td", job.site[0].toUpperCase() + job.site.slice(1)));
+    const site = document.createElement("td");
+    const siteLabel = textElement("span", job.site[0].toUpperCase() + job.site.slice(1), "receipt-site");
+    if (job.site === "north" || job.site === "south") {
+      const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+      const use = document.createElementNS(svg.namespaceURI, "use");
+      use.setAttribute("href", "story-icons.svg#" + job.site);
+      svg.setAttribute("aria-hidden", "true");
+      svg.append(use);
+      siteLabel.prepend(svg);
+    }
+    site.append(siteLabel);
+    row.append(name, site);
     const windowCell = document.createElement("td");
     if (changed) windowCell.append(textElement("span", job.previous_hours + " h to ", "receipt-previous"));
     windowCell.append(textElement("strong", job.hours + " h"));

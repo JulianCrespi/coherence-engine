@@ -23,7 +23,7 @@ An attended browser walkthrough also reached the Verifier receipt and
 Product’s recorded Discover view. [Demo setup](README.md) ·
 [Build evidence](docs/BUILD.md#north-judge-controls-mvp)
 
-Home leads with the controlled North experiment and a separate Flint Pier story link. North shows Ari’s handoff and the scheduler rename beside the relationship control. The three cases share the same source passages. The full graph and role views open on demand. After exact approval, **Inspect North receipt** opens the independent inbox and scheduler readback.
+Home leads with the controlled North experiment and a separate Flint Pier story link. The viewer pairs its fictional organizations with marks and role labels. Chapter and research introductions explain the named systems and people. North shows Ari’s handoff and the scheduler rename beside the relationship control. The three cases share the same source passages. The full graph and role views open on demand. After exact approval, **Inspect North receipt** opens the independent inbox and scheduler readback.
 
 The Impact card shows the verified North result. **Research evidence** holds the paired results, the Tideglass walkthrough, and the overnight notes and follow-up records for Tideglass and Whitecap. The case story reconstructs Flint Pier from dated app records. Each opened record adds verified links to the graph under that chapter’s cutoff. **Explore → Neo4j Browser** opens the full read-only archive and starts with the records that refer to Flint Pier’s Jira ticket.
 
