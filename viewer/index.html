@@ -65,8 +65,10 @@
       <div class="home-stats-status" id="project-metric-status" role="status"><span>Loading verified archive counts…</span><button type="button" hidden>Try again</button></div>
       <div class="home-cards">
         <article class="home-card home-business" aria-labelledby="home-business">
-          <h2 id="home-business"><svg aria-hidden="true"><use href="story-icons.svg#organization"/></svg>Business</h2>
-          <dl class="home-stat-primary"><div><dt>Simulated workdays</dt><dd data-metric="workdays">—</dd></div></dl>
+          <div class="home-card-head">
+            <h2 id="home-business"><svg aria-hidden="true"><use href="story-icons.svg#organization"/></svg>Business</h2>
+            <dl class="home-stat-primary"><div><dt>Simulated workdays</dt><dd data-metric="workdays">—</dd></div></dl>
+          </div>
           <dl class="home-stats">
             <div><dt>People</dt><dd data-metric="people">—</dd></div>
             <div><dt>Employee agents</dt><dd data-metric="agents">—</dd></div>
@@ -79,8 +81,10 @@
         </article>
 
         <article class="home-card home-relate" aria-labelledby="home-relate">
-          <h2 id="home-relate"><svg aria-hidden="true"><use href="story-icons.svg#graph"/></svg>Relate</h2>
-          <dl class="home-stat-primary"><div><dt>Nodes in the archive</dt><dd data-metric="nodes">—</dd></div></dl>
+          <div class="home-card-head">
+            <h2 id="home-relate"><svg aria-hidden="true"><use href="story-icons.svg#graph"/></svg>Relate</h2>
+            <dl class="home-stat-primary"><div><dt>Nodes in the archive</dt><dd data-metric="nodes">—</dd></div></dl>
+          </div>
           <dl class="home-stats">
             <div><dt>Relationships</dt><dd data-metric="relationships">—</dd></div>
             <div><dt>Observations</dt><dd data-metric="observations">—</dd></div>
@@ -93,22 +97,20 @@
         </article>
 
         <article class="home-card home-impact" aria-labelledby="home-impact">
-          <h2 id="home-impact"><svg aria-hidden="true"><use href="story-icons.svg#evidence"/></svg>Impact</h2>
-          <dl class="home-stat-primary home-impact-primary">
-            <div><dt>Overnight suggestions found in later searches</dt><dd>35 <span>of 37</span></dd></div>
-          </dl>
-          <p class="home-impact-context">The suggestions resurfaced a dispatch warning and an unresolved customer handoff. The trial verified retrieval. Business outcomes remained unverified.</p>
-          <button class="home-impact-example-trigger" id="open-impact-examples" type="button" aria-haspopup="dialog" aria-controls="impact-examples">
-            Compare two cases <svg aria-hidden="true"><use href="story-icons.svg#arrow-right"/></svg>
-          </button>
+          <div class="home-card-head">
+            <h2 id="home-impact"><svg aria-hidden="true"><use href="story-icons.svg#evidence"/></svg>Impact</h2>
+            <dl class="home-stat-primary home-impact-primary">
+              <div><dt>Overnight suggestions retrieved</dt><dd>35 <span>of 37</span></dd></div>
+            </dl>
+          </div>
           <dl class="home-stats home-impact-stats">
-            <div><dt>North notice window in the control test</dt><dd>48 h to 24 h</dd></div>
-            <div><dt>Prior declines accepted on replay</dt><dd>2 of 3</dd></div>
+            <div><dt><a href="#respond">North notice test</a></dt><dd>48 h to 24 h</dd></div>
+            <div><dt>Declines accepted on replay</dt><dd>2 of 3</dd></div>
           </dl>
-          <p class="home-card-note">A separate inbox check confirmed North’s delivery at 24 hours.</p>
+          <p class="home-card-note">Searches surfaced a dispatch risk and a stalled handoff. Business outcomes remained unverified.</p>
           <div class="home-actions">
-            <a class="home-action" href="#story/1">Follow Jules <svg aria-hidden="true"><use href="story-icons.svg#arrow-right"/></svg></a>
-            <a class="home-action" href="#respond">Try the North test <svg aria-hidden="true"><use href="story-icons.svg#arrow-right"/></svg></a>
+            <button class="home-action" id="open-impact-examples" type="button" aria-haspopup="dialog" aria-controls="impact-examples">Compare two cases</button>
+            <a class="home-action" href="#story/1">Follow Jules</a>
           </div>
         </article>
       </div>
