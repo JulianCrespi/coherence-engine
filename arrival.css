@@ -209,6 +209,34 @@
   background: #efebff linear-gradient(147deg, #fff 10%, #f2edff 46%, #dbcef7);
   box-shadow: inset 0 1px 0 #fff, 0 3px 9px -5px #6651aab3;
 }
+.named-organization { display: flex; align-items: center; gap: 9px; min-width: 0; }
+.story-company-mark[data-company="whitecap"] {
+  border-color: #b4c7df;
+  color: #34567c;
+  background: linear-gradient(147deg, #fff, #e3edf9);
+}
+.story-company-mark[data-company="orchard"] {
+  border-color: #afd6c8;
+  color: #126657;
+  background: linear-gradient(147deg, #fff, #dff2e9);
+}
+.story-company-mark[data-company="harborqueue"] {
+  border-color: #b0c9ef;
+  color: #295993;
+  background: linear-gradient(147deg, #fff, #e1edff);
+}
+.story-company-mark[data-company="north"],
+.story-company-mark[data-company="south"] { width: 30px; height: 30px; }
+.story-company-mark[data-company="south"] {
+  border-color: #c6b9e9;
+  color: #594393;
+  background: linear-gradient(147deg, #fff, #ece5fc);
+}
+.named-organization .story-company-mark svg { width: 18px; height: 18px; }
+@media (max-width: 420px) {
+  #north-walkthrough[data-scene="respond"] .north-scene-heading h1 { font-size: 1.68rem; }
+  .north-scene-heading .story-company-mark { width: 27px; height: 27px; }
+}
 .story-scene-photo { margin: 0; min-width: 0; overflow: hidden; border-radius: 12px; border: 1px solid var(--line); background: var(--paper); }
 .story-scene-photo img {
   display: block; width: 100%; height: auto; aspect-ratio: 1.5; object-fit: cover; object-position: center 43%;

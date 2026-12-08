@@ -5,23 +5,23 @@
   const content = panel.querySelector(".case-content");
   const svgNS = "http://www.w3.org/2000/svg";
   const beats = [
-    {step: "Spot the risk", title: "Hold the freshness claim",
+    {step: "Spot the risk", title: "Check before calling the reading current",
       context: "A reading can arrive as soon as the network reconnects and still be too old for Flint Pier to use.",
       image: "jules", alt: "Jules looks at the sensor readings on his workstation.",
-      subject: "Jules", role: "Reliability engineer · Aster Harbor", action: "Check the account’s freshness clause before Sales calls the reading current.",
+      subject: "Jules", role: "Reliability engineer · Aster Harbor", action: "Check how old the reading can be under the customer’s contract before Sales calls it current.",
       next: "See what failed"},
     {step: "Find the error", title: "Trace the stale reading to its cause",
-      context: "At Flint Pier, the console used the time a reading arrived to decide how old it was.",
+      context: "Imani, Aster Harbor’s telemetry lead, found that the Tideglass sensor console used arrival time to estimate the reading’s age.",
       image: "signal-loss", alt: "A cold-storage temperature sensor and network enclosure at Flint Pier.",
       subject: "Flint Pier depot", role: "Incident reported by Imani · Telemetry lead", action: "Replay an old sample and compare its device time with its delivery time.",
       next: "Find who can respond"},
     {step: "Check coverage", title: "Work out who takes the call",
-      context: "Imani checks who can respond when operators report a reading that may be too old.",
+      context: "Imani checks who covers reports from operators. HarborQueue forwards stored readings when the network reconnects.",
       image: "imani", alt: "Imani points to two traces on her monitor.",
       subject: "Imani", role: "Telemetry platform lead · Aster Harbor", action: "Confirm HarborQueue’s contact coverage while Aster Harbor assigns an owner.",
       next: "See who takes ownership"},
     {step: "Name the owner", title: "Give Support one owner",
-      context: "Jules accepts Flint Pier’s escalations. Imani takes the timestamp and customer contract checks.",
+      context: "Jules takes ownership of reports from Flint Pier. Imani checks the timestamps and the customer’s contract.",
       image: "jules", alt: "Jules wears a headset while reviewing data.",
       subject: "Jules", role: "Reliability engineer · Aster Harbor", action: "Send suspected misses to Jules. Include both deliveries if the same reading arrives twice.",
       next: "See the Flint Pier outcome"},
@@ -164,7 +164,7 @@
 
   function fillAction(action, record, next) {
     const [name, role] = record.handoff.person.split(" · ");
-    const affiliation = name === "Elias" ? "HarborQueue vendor" : role ||
+    const affiliation = name === "Elias" ? "Vendor contact · HarborQueue" : role ||
       (name === "Operators" ? "Flint Pier" : "Aster Harbor");
     const person = el("div");
     person.append(el("strong", null, name), el("span", null, affiliation));
@@ -247,8 +247,8 @@
     change.append(el("h2", null, "What changed for Flint Pier"));
     const contacts = el("ul", "outcome-contacts");
     for (const [name, responsibility] of [
-      ["Inez", "Temporary contact for operators"],
-      ["Jules", "Agreed Support escalation owner"],
+      ["Inez", "People Operations lead · Temporary operator contact"],
+      ["Jules", "Reliability engineer · Owns escalations from Support"],
     ]) {
       const row = el("li");
       const person = el("div");
@@ -274,7 +274,7 @@
     task.type = "button";
     task.addEventListener("click", event => openPublicationTask(event.detail > 0));
     open.append(el("h2", null, "Still open"),
-      el("p", null, "Lian’s task to publish the route is still To Do."),
+      el("p", null, "Product lead Lian still needs to publish the support route."),
       el("p", null, "Imani’s timestamp and contract checks and the handoff date are pending. Customer resolution remains unverified."),
       task);
     summary.append(change, relate, open);
@@ -761,7 +761,8 @@
       const days = disclosure("Explore the 20 workdays", "calendar", "November 2–27");
       const companies = el("div", "story-companies");
       companies.append(organizationMark("Aster Harbor", "Sensor maker", "aster"),
-        organizationMark("Flint Pier Logistics", "Customer", "flint"));
+        organizationMark("Flint Pier Logistics", "Cold-storage customer", "flint"));
+      if (data.chapter === 3) companies.append(organizationMark("HarborQueue", "Sensor data delivery vendor", "harborqueue"));
       companies.append(el("p", "story-simulated", "Simulation · Day " + data.day + " of 20"));
       const story = scene?.chapter ?? chapterOutcome(animate => {
         const jira = data.evidence.findIndex(record => record.source === "corpus/jira/PROD-116.json");

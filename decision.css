@@ -206,6 +206,8 @@
 .receipt-record thead th { color: var(--muted); font-size: .75rem; font-weight: 560; }
 .receipt-record tbody th { font: .78rem/1.45 ui-monospace, SFMono-Regular, Consolas, monospace; }
 .receipt-record td strong { font-weight: 640; }
+.receipt-site { display: inline-flex; align-items: center; gap: 5px; }
+.receipt-site svg { width: 16px; height: 16px; flex: none; color: var(--action); }
 .receipt-previous { color: var(--muted); font-weight: 450; }
 @media (max-width: 650px) {
   .source-pair { grid-template-columns: 1fr; gap: 8px; }

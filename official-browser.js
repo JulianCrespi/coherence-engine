@@ -29,7 +29,7 @@
     if (embedded) url.searchParams.set("discoveryURL", new URL("discovery.json", url).href);
     preview.textContent = statement;
     summary.hidden = query.value !== "incident";
-    summary.textContent = "Follow REFERS_TO_RECORD from Imani’s Slack report to ENG-110, the Jira ticket tracking the delayed-reading incident.";
+    summary.textContent = "Imani, Aster Harbor’s telemetry lead, reported a delayed reading at cold-storage customer Flint Pier. REFERS_TO_RECORD links that Slack report to Jira ticket ENG-110.";
     launch.href = url.href;
   }
   query.addEventListener("change", updateQuery);
