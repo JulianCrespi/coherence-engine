@@ -5,6 +5,8 @@ repository is the working home for the prototype and Aster Harbor research.
 
 ## 2026-12-08
 
+- Added direct header buttons for all six walkthrough sections and highlighted the active section. The buttons wrap into two rows on phones.
+
 - Paired fictional companies with their marks and roles. Defined customer sites, the sensor console, the replay vendor, and employee roles where judges first meet them.
 
 - Introduced North as Aster Harbor’s fictional customer site on Home and in the decision walkthrough.

@@ -34,6 +34,16 @@ typography:
     fontSize: 16px
     fontWeight: 400
     lineHeight: 1.5
+  navigation:
+    fontFamily: Instrument Sans
+    fontSize: 14px
+    fontWeight: 620
+    lineHeight: 1.2
+  navigationCompact:
+    fontFamily: Instrument Sans
+    fontSize: 13px
+    fontWeight: 620
+    lineHeight: 1.2
 rounded:
   panel: 12px
   control: 7px
@@ -97,7 +107,7 @@ Use Instrument Sans across the site. Give the wordmark and headings more weight 
 
 ## Layout
 
-Open on Home with the existing glass hero and three equal-width cards for Business, Relate, and Impact. Put the primary North experiment action and secondary Flint Pier story link in the hero. On wide screens, align each card’s lead metric with its title. Tighten the hero spacing on short desktop viewports so the cards and their actions fit together. Keep the research evidence one level deeper. Begin that view with Why, How, and So what. Follow it with a four-layer stack beside one evidence panel. Put the layers above the panel on phones. Open Connect first and give Neo4j Relate the largest layer. Use disclosures for additional cases and the paired study. Keep the cover, five-step timeline, evidence panels, and inline calendar. In the standalone workday archive, place the calendar beside a chronological list and an inspector. Give app records their own view so a source file does not count as a second event. Leave clear gaps between the calendar, timeline, and inspector. Use a soft shadow and a pale highlight to lift the selected record panel. Align the cover text and picture to the same page guides as the chapters. Keep the Day 20 closeout in three columns on wide screens and stack the sections on phones. Keep the current link above the open record on phones and alongside it on wider screens. Give the cover clear space around the title and use a single accent rule beneath it. On desktop, leave at least 40px after a chapter scene before its evidence row.
+Open on Home with the existing glass hero and three equal-width cards for Business, Relate, and Impact. Put the primary North experiment action and secondary Flint Pier story link in the hero. On wide screens, align each card’s lead metric with its title. Tighten the hero spacing on short desktop viewports so the cards and their actions fit together. Give research evidence its own view. Begin with Why, How, and So what. Follow it with a four-layer stack beside one evidence panel. Put the layers above the panel on phones. Open Connect first and give Neo4j Relate the largest layer. Use disclosures for additional cases and the paired study. Keep the cover, five-step timeline, evidence panels, and inline calendar. In the standalone workday archive, place the calendar beside a chronological list and an inspector. Give app records their own view so a source file does not count as a second event. Leave clear gaps between the calendar, timeline, and inspector. Use a soft shadow and a pale highlight to lift the selected record panel. Align the cover text and picture to the same page guides as the chapters. Keep the Day 20 closeout in three columns on wide screens and stack the sections on phones. Keep the current link above the open record on phones and alongside it on wider screens. Give the cover clear space around the title and use a single accent rule beneath it. On desktop, leave at least 40px after a chapter scene before its evidence row.
 
 In the Impact comparison, read each case from the overnight note to the next-day record. Put the two sources side by side on desktop and stack them in that order on phones. State the recorded outcome next to the follow-up.
 
@@ -107,7 +117,7 @@ Light the desktop from the upper left. Fade white into cool blue across the page
 
 Set the photograph over two offset panes. Blend additive cyan and violet across the lower pane and keep the strongest reflections beneath the photograph. Carry those colors through the source and target of the current Relate connection. Keep the graph glow close to the selected node and use amber for selected proposals.
 
-Use 91% frost and backdrop blur on the pinned desktop masthead, floating Explore menu, and pinned mobile graph. Use opaque frost for reduced transparency. Keep the records on solid white and keep a gap between the desktop masthead and pinned evidence graph.
+Use 91% frost and backdrop blur on the pinned desktop masthead and pinned mobile graph. Use opaque frost for reduced transparency. Keep the records on solid white and keep a gap between the desktop masthead and pinned evidence graph.
 
 The labeled Collective Intelligence reference arranges Capture, Connect, Reason, and Discover as a stack. Give the four Home layers white rim lights and staggered depth. Use the brightest cyan-to-violet wash on Connect and keep the evidence on a near-white surface. In the comparison, use the reference’s violet and cyan glass rims to distinguish the overnight analysis from the follow-up. Join them with a narrow lit edge for the Relate retrieval. Keep the layers flat and the text on near-white so judges can read the records at a glance.
 
@@ -117,7 +127,7 @@ Use two interlocking loops for the project mark. Use a cyan beacon for Aster Har
 
 ## Components
 
-The global navigation leads with Home, followed by the case story. Explore holds the archive, North notice test, and official Neo4j Browser launcher. On Pages, the launcher opens the read-only archive in a separate tab with a prefilled query. In the case, record buttons reveal new connections while keeping earlier ones available. Use violet to identify a newly revealed link. Keep the existing 320 ms reveal and honor reduced motion. In the closeout, put temporary operator coverage and the agreed Support owner first. Show the Relate topic and pending work in adjacent sections. In North, place the two original passages and the rename relationship beside their controls. Keep the three scenario outcomes in view and highlight the active one. Open the full graph and role views on demand. Move focus to the independent inbox record when the judge selects the receipt.
+The header gives every section a direct link. Home and North experiment lead, followed by Flint Pier story, Workday archive, Neo4j Browser, and Research evidence. Highlight the active section. Keep the links in one row on wide desktops and use two rows on phones. On Pages, the launcher opens the read-only archive in a separate tab with a prefilled query. In the case, record buttons reveal new connections while keeping earlier ones available. Use violet to identify a newly revealed link. Keep the existing 320 ms reveal and honor reduced motion. In the closeout, put temporary operator coverage and the agreed Support owner first. Show the Relate topic and pending work in adjacent sections. In North, place the two original passages and the rename relationship beside their controls. Keep the three scenario outcomes in view and highlight the active one. Open the full graph and role views on demand. Move focus to the independent inbox record when the judge selects the receipt.
 
 In the workday archive, start on November 24. Show the total event count, source file count, and number of team plans. Label the recorded date when an event crosses the simulator’s assigned day. Keep the full event data and its archived source files discoverable from the inspector. Use names and types to filter the chronology. Open the full day on the standalone route and make it expandable inside a story chapter.
 

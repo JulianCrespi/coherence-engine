@@ -49,7 +49,7 @@ The [viewer design contract](viewer/DESIGN.md) documents the reference artwork, 
 
 [Open the GitHub Pages demo](https://juliancrespi.github.io/coherence-engine/). Select **Try the North experiment** to compare a missing rename link, a proposal awaiting approval, and an approved repair. Choose **Inspect North receipt** after approval. The independent simulated inbox confirms North’s 24-hour notice, and the scheduler readback shows South and both monthly jobs at their original windows. GitHub Pages replays verified scenarios. To run the controls in fresh stores, use the local walkthrough.
 
-Select **Follow Flint Pier** for the five-chapter reconstruction from dated app records. Use **Explore → Research evidence** for the paired study, Tideglass and Whitecap follow-ups, and the four-stage Tideglass walkthrough.
+The header links directly to Home, North experiment, Flint Pier story, Workday archive, Neo4j Browser, and Research evidence. Open **Research evidence** for the paired study, Tideglass and Whitecap follow-ups, and the four-stage Tideglass walkthrough.
 
 Use Python 3.14. The North experiment and recorded replay run without an API key, model account, or model weights.
 
@@ -67,7 +67,7 @@ Keep the terminal running while you use the viewer. If it displays **Failed to f
 restart the server. Select **Reload experiment** if the URL stays the same.
 If the port changes, open the newly printed URL.
 
-Choose **Case story** in the navigation, then **Follow Jules’ case**. In five chapters, see who takes the next action and the Relate connection that gives them context. The last chapter shows Flint Pier’s temporary contact, the Relate connections across apps, and the checks and publication still open.
+Choose **Flint Pier story** in the header, then **Follow Jules’ case**. In five chapters, see who takes the next action and the Relate connection that gives them context. The last chapter shows Flint Pier’s temporary contact, the Relate connections across apps, and the checks and publication still open.
 
 Open **See the evidence** to read the original app records and see their connections accumulate. Each record updates the next action. The first-person reading notes interpret the archive. **Explore the 20 workdays** opens the calendar inside the chapter.
 
@@ -81,11 +81,11 @@ To use the local Relate Bolt server, install the [Relate CLI](https://relatedb.a
 .venv/bin/python -B judge_replay.py --serve --relate-cli relate --browser-jar /path/to/neo4j-browser.jar
 ```
 
-Choose **Explore → Neo4j Browser** in the walkthrough, select a starter query, and open the official Browser. Select **Run** to draw the result. If prompted, choose **No authentication** with the prefilled Bolt address. The loopback Bolt listener serves the full synthetic archive in read-only mode. The Browser can also run other Cypher queries against that archive. It shuts down with the walkthrough server.
+Choose **Neo4j Browser** in the header, select a starter query, and open the official Browser. Select **Run** to draw the result. If prompted, choose **No authentication** with the prefilled Bolt address. The loopback Bolt listener serves the full synthetic archive in read-only mode. The Browser can also run other Cypher queries against that archive. It shuts down with the walkthrough server.
 
 ### Run the North notice test
 
-Choose **Try the North experiment** on Home. The source passages and rename control appear together. Use **Explore the full graph and role views** for the surrounding graph.
+Choose **North experiment** in the header. The source passages and rename control appear together. Use **Explore the full graph and role views** for the surrounding graph.
 
 1. Read Ari’s handoff and the scheduler rename. Select **Disconnect rename**. Both records stay visible and the target becomes unresolved. **Inspect the Cypher** opens the traversal.
 2. Select **Restore rename**. Relate resolves `notify-8` and creates one pending proposal.
@@ -93,7 +93,7 @@ Choose **Try the North experiment** on Home. The source passages and rename cont
 4. Select **Back to decision**, review as Operations again, and approve the 24-hour North repair for `notify-8`.
 5. Select **Inspect North receipt**. Check the 24-hour delivery, South’s 48-hour window, and both unchanged 720-hour monthly jobs.
 
-Choose **Explore → Workday archive** to browse all logged events for each of the 20 simulated workdays. It opens on **November 24, Day 17**. Inspect an event or switch to **App records**. The timeline groups records by their original timestamp, including events recorded after the assigned date. App files can be dated on the selected day or referenced by its events. Historical Jira, Git, and Salesforce records carry a final-export label. The featured record still shows an employee-agent assignment read from the packaged Relate startup graph.
+Choose **Workday archive** in the header to browse all logged events for each of the 20 simulated workdays. It opens on **November 24, Day 17**. Inspect an event or switch to **App records**. The timeline groups records by their original timestamp, including events recorded after the assigned date. App files can be dated on the selected day or referenced by its events. Historical Jira, Git, and Salesforce records carry a final-export label. The featured record still shows an employee-agent assignment read from the packaged Relate startup graph.
 
 **Reset experiment** restores the pending proposal and the original schedule. In the local walkthrough, each control runs the scripted fixture in a new temporary Relate store and SQLite simulator.
 Approval reruns the fixture through approval and verification in one execution. **Verifier** displays the independent readback already produced by that run.
