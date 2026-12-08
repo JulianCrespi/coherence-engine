@@ -6,14 +6,16 @@
 
 *Relate by Neo4j Hackathon 2026 · Research prototype · Proprietary software*
 
-**[Open the interactive demo on GitHub Pages](https://juliancrespi.github.io/coherence-engine/)**
+**[Open the interactive demo](https://juliancrespi.github.io/coherence-engine/)** · [Query the full Relate graph](https://juliancrespi.github.io/coherence-engine/#relate)
 
-Follow the Flint Pier decision through 20 simulated workdays. Inspect the app records and their Relate connections, then replay the North notice test.
+Follow the Flint Pier decision through 20 simulated workdays. Inspect the app records, run Cypher in Neo4j Browser, and replay the North notice test. The hosted archive runs read-only in your browser.
 
 Aster Harbor Instruments is the fictional company featured in the public demo and research. North and South are its two customer sites in the demo. See the
 [project checkpoint](HANDOFF.md) for ongoing work. The [documentation index](docs/README.md) covers the design, decisions, and research evidence.
 
 ## Project status
+
+The [walkthrough branch](https://github.com/JulianCrespi/coherence-engine/tree/codex/relate-judge-walkthrough) contains the Pages exporter and the [demo source layout](https://github.com/JulianCrespi/coherence-engine/blob/codex/relate-judge-walkthrough/docs/README.md#repository-layout).
 
 The [judge review and implementation plan](docs/hackathon-review/README.md)
 records the November 29 clean run, the three North decision checks, and a
