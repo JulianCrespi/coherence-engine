@@ -258,16 +258,6 @@ const surfaces = {
   relate: document.querySelector("#relate-browser"),
 };
 
-const explore = document.querySelector(".suite-explore");
-explore.addEventListener("click", event => {
-  if (event.target.closest("a")) explore.open = false;
-});
-explore.addEventListener("keydown", event => {
-  if (event.key !== "Escape" || !explore.open) return;
-  explore.open = false;
-  explore.querySelector("summary").focus();
-});
-
 function selectHash(event) {
   const path = window.location.hash.slice(1);
   const index = scenes.findIndex(item => item.id === path);
@@ -282,7 +272,6 @@ function selectHash(event) {
     else link.removeAttribute("aria-current");
   }
   if (surface !== "daybook") window.workdayArchive.leave();
-  explore.open = false;
   if (surface !== "reader") window.caseStory.leave();
   if (surface === "north") {
     if (mutating) document.title = scenes[index].label + " · North notice test | Coherence Engine";
