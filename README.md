@@ -6,7 +6,7 @@
 
 *Relate by Neo4j Hackathon 2026 · Research prototype · Proprietary software*
 
-**[Open the interactive demo on GitHub Pages](https://juliancrespi.github.io/coherence-engine/)**
+**[Open the interactive demo](https://juliancrespi.github.io/coherence-engine/)** · [Query the full Relate graph](https://juliancrespi.github.io/coherence-engine/#relate)
 
 Aster Harbor Instruments is the fictional company featured in the public demo and research. North and South are its two customer sites in the demo. See the
 [project checkpoint](HANDOFF.md) for ongoing work. The [documentation index](docs/README.md) covers the design, decisions, and research evidence.
@@ -47,7 +47,7 @@ The [viewer design contract](viewer/DESIGN.md) documents the reference artwork, 
 
 ## Run the judge walkthrough
 
-[Open the GitHub Pages demo](https://juliancrespi.github.io/coherence-engine/) to follow the Flint Pier case, browse all 20 workdays, and replay the three verified North scenarios. To rerun the controls or query Relate in the official Neo4j Browser, run the walkthrough locally.
+[Open the GitHub Pages demo](https://juliancrespi.github.io/coherence-engine/) to follow the Flint Pier case, browse all 20 workdays, and replay the three verified North scenarios. The Neo4j Browser tab loads the full synthetic Relate archive in your browser. To rerun the North controls in fresh stores, run the walkthrough locally.
 
 Use Python 3.14. The North experiment and recorded replay run without an API key, model account, or model weights.
 
@@ -71,7 +71,9 @@ Open **See the evidence** to read the original app records and see their connect
 
 ### Open the full graph in Neo4j Browser
 
-Install the [Relate CLI](https://relatedb.ai/docs/get-started/install/) and use an [official self-hosted Neo4j Browser JAR](https://neo4j.com/docs/browser/legacy/deployment-modes/dedicated-web-server/). The walkthrough serves the Browser files from the JAR.
+Open the [Neo4j Browser tab](https://juliancrespi.github.io/coherence-engine/#relate), select a starter query, and open the Browser. Select **Run** to draw the graph or enter your own Cypher. The page loads the read-only archive into a Relate WebAssembly worker. Queries run on your device. Add `LIMIT` or aggregate a result that exceeds 1,000 rows.
+
+To use the local Relate Bolt server, install the [Relate CLI](https://relatedb.ai/docs/get-started/install/) and use an [official self-hosted Neo4j Browser JAR](https://neo4j.com/docs/browser/legacy/deployment-modes/dedicated-web-server/). The walkthrough serves the Browser files from the JAR.
 
 ```sh
 .venv/bin/python -B judge_replay.py --serve --relate-cli relate --browser-jar /path/to/neo4j-browser.jar
@@ -100,7 +102,21 @@ Licensing remains on hold. [Expected North outcomes](docs/hackathon-review/READM
 
 ### Build the GitHub Pages export
 
-After installing the local dependencies, run `.venv/bin/python -B build_pages.py /path/to/empty-directory`. The export contains the viewer assets, archived app records, Relate graph excerpts, and verified replay snapshots. GitHub Pages serves the export from the root of the `gh-pages` branch.
+After installing the local dependencies, run `.venv/bin/python -B build_pages.py /path/to/empty-directory` to export the walkthrough, app records, and replay snapshots. GitHub Pages serves the generated files from the root of the `gh-pages` branch.
+
+To include the full Browser, prepare a directory containing these pinned upstream files.
+
+- `neo4j-browser-ce-2025.8.0.jar` from [Neo4j Community 2025.08.0](https://github.com/neo4j/neo4j/releases/tag/2025.08.0).
+- `neo4j-browser-source.tar.gz` from the [matching Neo4j Browser source tag](https://codeload.github.com/neo4j/neo4j-browser/tar.gz/refs/tags/neo4j-2025.08.0).
+- `relate-relate-wasm-1.5.0.tgz` from [Relate WASM 1.5.0](https://www.npmjs.com/package/@relate/relate-wasm/v/1.5.0). Run `npm pack @relate/relate-wasm@1.5.0` in the asset directory.
+- `relate-license.txt` from the [Relate 1.5.0 license](https://raw.githubusercontent.com/relatedb/relate/v1.5.0/LICENSE).
+
+```sh
+.venv/bin/python -B build_pages.py /path/to/empty-directory \
+  --browser-assets /path/to/upstream-files --relate-cli /path/to/relate
+```
+
+The builder checks the upstream hashes and requires Relate CLI 1.5.0 to clone the reviewed archive. The resulting Browser distribution includes the upstream notices and corresponding Neo4j Browser source. [Implementation and release checks](docs/BUILD.md#github-pages-graph-exploration)
 
 ## How it uses Relate
 

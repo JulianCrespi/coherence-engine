@@ -7,6 +7,7 @@ from shutil import copyfile
 
 from coherence_engine.archive_activity import WorkdayArchive
 from coherence_engine.archive_roster import ArchiveRoster
+from coherence_engine.browser_export import bundle_browser
 from judge_replay import ROOT, VIEWER_ASSETS, replay
 from coherence_engine.judge_view import NORTH_ROLES, build_north_view, build_views
 from coherence_engine.north_judge_controls import APPROVED, DISCONNECTED, PENDING, run_north_scenario
@@ -20,7 +21,7 @@ def write_snapshot(output, path, data):
                       encoding="utf-8")
 
 
-def build(output):
+def build(output, *, browser_assets=None, relate_cli=None):
     output.mkdir(parents=True, exist_ok=True)
     if any(output.iterdir()):
         raise ValueError("Choose an empty output directory.")
@@ -33,14 +34,19 @@ def build(output):
     copyfile(ROOT / "LICENSE", output / "LICENSE")
     index = output / "index.html"
     html = index.read_text(encoding="utf-8")
-    index.write_text(html.replace("<head>", '<head>\n  <meta name="coherence-mode" content="pages">', 1),
-                     encoding="utf-8")
+    meta = '<meta name="coherence-mode" content="pages">'
+    if browser_assets:
+        meta += '\n  <meta name="coherence-browser" content="embedded">'
+    index.write_text(html.replace("<head>", "<head>\n  " + meta, 1), encoding="utf-8")
     (output / ".nojekyll").touch()
 
     story = StoryCase(ROOT)
     roster = ArchiveRoster(ROOT)
     archive = WorkdayArchive(ROOT)
     try:
+        if browser_assets:
+            bundle_browser(output / "neo4j-browser", story.native_store(),
+                           browser_assets, relate_cli, viewer / "hosted-browser")
         for chapter in range(1, 6):
             write_snapshot(output, f"story/{chapter}", story.read(chapter))
         for day in range(1, 21):
@@ -72,8 +78,12 @@ def build(output):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("output", type=Path, help="Empty output directory.")
+    parser.add_argument("--browser-assets", type=Path, help="Directory of pinned upstream browser files.")
+    parser.add_argument("--relate-cli", help="Relate 1.5.0 executable for the browser archive.")
     args = parser.parse_args()
-    build(args.output)
+    if bool(args.browser_assets) != bool(args.relate_cli):
+        parser.error("--browser-assets and --relate-cli must be provided together")
+    build(args.output, browser_assets=args.browser_assets, relate_cli=args.relate_cli)
 
 
 if __name__ == "__main__":

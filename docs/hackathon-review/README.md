@@ -8,6 +8,8 @@
 
 ## Reproduce the North experiment
 
+[Open the GitHub Pages walkthrough](https://juliancrespi.github.io/coherence-engine/) for the recorded North scenarios and the [full Relate graph in Neo4j Browser](https://juliancrespi.github.io/coherence-engine/#relate). Use the local walkthrough to rerun the North experiment.
+
 Use the [judge setup](../../README.md#run-the-judge-walkthrough) to start the loopback server without an API key. If the default port is busy, add `--port 0` and open the printed URL.
 From **Remember**, open **Respond** and read both passages before changing the relationship.
 

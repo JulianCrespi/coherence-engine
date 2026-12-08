@@ -207,3 +207,11 @@ From the project root, verify all 20 excerpts, dates, authors, and assignments:
 ```
 
 The redesign passed 34 unit tests, all three North controls, and the strict 12-call replay. An automated Chrome walkthrough at 1440px and 390px exercised all 20 roster lookups, withheld approval, the verified receipt, and the gated Product replay. An unaided first-time judge and a second machine remain outstanding.
+
+## GitHub Pages graph exploration
+
+The official Neo4j Browser 2025.8.0 queries a read-only Relate 1.5.0 WebAssembly worker on GitHub Pages. The export clones the SHA-verified synthetic archive through Relate. It packages the clone as compressed snapshot slots and opens those slots in memory. Both the Browser UI and its Bolt workers share the same Relate instance inside the tab.
+
+The worker caps a returned result at 1,000 rows. An unresponsive query can require reloading the tab. The local Bolt route and the hosted North scenario replay use their existing runtimes. [Build the export](../README.md#build-the-github-pages-export)
+
+For release verification, launch the public graph from a new browser profile. Run the Jules starter and confirm the graph renders. Enter a custom count query and check 40,369 nodes and 73,189 relationships. Exercise a path query and a refused write. Verify that no query opens a remote Bolt connection.

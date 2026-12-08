@@ -113,7 +113,7 @@ Use two interlocking loops for the project mark. Use a cyan beacon for Aster Har
 
 ## Components
 
-The global navigation leads with the case story. Explore holds the archive, North notice test, and official Neo4j Browser launcher. In the case, record buttons reveal new connections while keeping earlier ones available. Use violet to identify a newly revealed link. Keep the existing 320 ms reveal and honor reduced motion. In the closeout, put temporary operator coverage and the agreed Support owner first. Show the Relate topic and pending work in adjacent sections. In North, distinguish an unresolved target, a proposal awaiting approval, and a verified receipt.
+The global navigation leads with the case story. Explore holds the archive, North notice test, and official Neo4j Browser launcher. On Pages, the launcher opens the read-only archive in a separate tab with a prefilled query. In the case, record buttons reveal new connections while keeping earlier ones available. Use violet to identify a newly revealed link. Keep the existing 320 ms reveal and honor reduced motion. In the closeout, put temporary operator coverage and the agreed Support owner first. Show the Relate topic and pending work in adjacent sections. In North, distinguish an unresolved target, a proposal awaiting approval, and a verified receipt.
 
 In the workday archive, start on November 24. Show the total event count, source file count, and number of team plans. Label the recorded date when an event crosses the simulator’s assigned day. Keep the full event data and its archived source files discoverable from the inspector. Use names and types to filter the chronology. Open the full day on the standalone route and make it expandable inside a story chapter.
 

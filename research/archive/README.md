@@ -6,6 +6,8 @@ the day-by-day record, and the audited business view. Its data is synthetic.
 
 ## Run the viewer
 
+For judge-facing Cypher exploration, [open the archive in Neo4j Browser on GitHub Pages](https://juliancrespi.github.io/coherence-engine/#relate). Use the research viewer below for its archive validation, historical cutoffs, and detailed source inspection.
+
 From the repository root, install the viewer dependencies and extract the
 bundled archive. The viewer binds to loopback and reads the extracted files.
 
