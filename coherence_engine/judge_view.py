@@ -240,12 +240,11 @@ def north_delivery(result, proposal):
 
     hours = result["pulse"]["hours"]
     previous = result["prior_window_hours"]
-    summary = (
-        f"A signed amendment cuts North’s critical notice window from {previous} to {hours} hours. "
-        "Maya’s Delivery agent must trace Ari’s handoff to a renamed scheduler job before Operations can act."
+    summary = "North is a fictional customer site of Aster Harbor. " + (
+        f"Its critical notice deadline drops from {previous} to {hours} hours. "
+        "Maya’s agent uses Ari’s handoff to trace the renamed scheduler job."
         if result["target"] else
-        "Delivery can still read both source passages. Removing the rename link leaves Maya’s agent "
-        "without a job it can propose changing."
+        "Delivery can read both passages. With the rename link missing, Maya’s agent has no job it can propose changing."
     )
     return view(f"North’s {hours}-hour deadline", summary, "component", nodes, edges)
 

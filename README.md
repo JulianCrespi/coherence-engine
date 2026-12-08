@@ -8,7 +8,7 @@
 
 **[Try the North decision](https://juliancrespi.github.io/coherence-engine/#respond)** · [Follow Flint Pier](https://juliancrespi.github.io/coherence-engine/#story) · [Explore the graph](https://juliancrespi.github.io/coherence-engine/#relate)
 
-At fictional Aster Harbor Instruments, incoming Delivery lead Maya inherits Ari’s handoff. Neo4j Relate checks whether the dated records trace North’s changed deadline to one permitted scheduler job. Operations can approve that exact repair. A separate simulated inbox verifies delivery at 24 hours.
+North is a fictional customer site of Aster Harbor Instruments. Incoming Delivery lead Maya inherits Ari’s handoff. Neo4j Relate checks whether the dated records trace North’s changed deadline to one permitted scheduler job. Operations can approve that exact repair. A separate simulated inbox verifies delivery at 24 hours.
 
 GitHub Pages opens verified replay snapshots. The [key-free local walkthrough](#run-the-judge-walkthrough) reruns the checks in fresh stores. [Research evidence and limitations](https://juliancrespi.github.io/coherence-engine/#research) · [Project checkpoint](HANDOFF.md)
 
