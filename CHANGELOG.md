@@ -5,6 +5,8 @@ repository is the working home for the prototype and Aster Harbor research.
 
 ## 2026-12-08
 
+- Refined desktop lighting with white highlights, colored rims, translucent panes, and localized glows around Relate connections. Loosened desktop title tracking, increased vertical spacing, and drew matching badges for Aster Harbor and Flint Pier.
+
 - Applied the Collective Intelligence reference to the walkthrough and live North comparison. Added the interlocking mark, Instrument Sans, cool palette, and layered cover. Added frosted surfaces to the desktop masthead, Explore menu, and pinned mobile graph preview.
 
 ## 2026-12-07

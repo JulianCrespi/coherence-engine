@@ -93,19 +93,23 @@ Use ice white for the canvas, white for records and frost for grouped context. U
 
 ## Typography
 
-Use Instrument Sans across the site. Give the wordmark and headings more weight than body text and keep the display tracking compact. The viewer serves both subsets locally with their SIL Open Font License. Use monospace for Cypher, source IDs, and typed relationships. Keep the cover headline compact and give explanatory text a comfortable line length.
+Use Instrument Sans across the site. Give the wordmark and headings more weight than body text and use `-.038em` tracking for the main desktop headlines. The viewer serves both subsets locally with their SIL Open Font License. Use monospace for Cypher, source IDs, and typed relationships. Keep the cover headline compact and give explanatory text a comfortable line length.
 
 ## Layout
 
-Keep the existing cover, five-step timeline, evidence panels, and inline calendar. Align the cover text and picture to the same page guides as the chapters. Keep the Day 20 closeout in three columns on wide screens and stack the sections on phones. Keep the current link above the open record on phones and alongside it on wider screens. Give the cover clear space around the title and use a single accent rule beneath it.
+Keep the existing cover, five-step timeline, evidence panels, and inline calendar. Align the cover text and picture to the same page guides as the chapters. Keep the Day 20 closeout in three columns on wide screens and stack the sections on phones. Keep the current link above the open record on phones and alongside it on wider screens. Give the cover clear space around the title and use a single accent rule beneath it. On desktop, leave at least 40px after a chapter scene before its evidence row.
 
 ## Elevation & Depth
 
-Place two offset plates behind the cover photograph to borrow depth from the reference. Use opaque surfaces behind reading material. Use 91% frost and backdrop blur on the pinned desktop masthead, floating Explore menu, and pinned mobile graph. Follow the Link Lens treatment and use opaque frost when the system requests reduced transparency. Leave a gap between the desktop masthead and the pinned evidence graph. Use fine rules around evidence. Keep the simulation photographs and portraits in their original color. In North, keep the dark graph field visibly distinct from its white evidence and decision surfaces.
+Light the desktop from the upper left. Fade white into cool blue across the page and keep the shadows cool and soft. Put a clean white highlight on the upper edge of glass. Use cyan `#79badd` and violet `#a79aeb` for the rims where layers separate.
+
+Set the photograph over two offset panes. Blend additive cyan and violet across the lower pane and keep the strongest reflections beneath the photograph. Carry those colors through the source and target of the current Relate connection. Keep the graph glow close to the selected node and use amber for selected proposals.
+
+Use 91% frost and backdrop blur on the pinned desktop masthead, floating Explore menu, and pinned mobile graph. Use opaque frost for reduced transparency. Keep the records on solid white and keep a gap between the desktop masthead and pinned evidence graph.
 
 ## Shapes
 
-Use two interlocking loops for the project mark. Give the canvas-fitting mark transparent outer space so it works in the header and favicon. Use restrained rounding for panels and tighter corners for document controls. Use directed connectors and clear node shapes in graphs. Keep node positions stable when a judge removes a link.
+Use two interlocking loops for the project mark. Use a cyan beacon for Aster Harbor and a violet pier crane for Flint Pier. Give both company badges a white upper rim and a tinted base. Give the canvas-fitting mark transparent outer space so it works in the header and favicon. Use restrained rounding for panels and tighter corners for document controls. Use directed connectors and clear node shapes in graphs. Keep node positions stable when a judge removes a link.
 
 ## Components
 

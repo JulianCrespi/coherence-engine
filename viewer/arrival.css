@@ -32,7 +32,7 @@
  .scene-readout div + div { padding-left:8px; }
 }
 .company-plate figcaption { position:relative; display:flex; align-items:center; gap:13px; padding:13px 20px 15px; color:var(--paper); background:var(--navy); }
-#company-arrival .company-seal { width:43px; height:43px; color:#ebc574; }
+#company-arrival .company-seal { width:43px; height:43px; color:var(--signal); }
 .company-plate figcaption strong { display:block; font:700 clamp(19px,1.8vw,26px)/1.12 var(--sans); letter-spacing:-.023em; }
 .company-plate figcaption small { display:block; font-size:.74rem; letter-spacing:.025em; margin-top:4px; color:var(--stage-text); }
 .company-plate figcaption { align-items:flex-start; min-height:112px; }
@@ -142,6 +142,8 @@
     background: var(--glass-fill); backdrop-filter: var(--glass-filter);
   }
   .global-head-inner { min-height: calc(var(--header-height) - 1px); }
+  .global-head, .suite-explore > div { background-image: var(--glass-highlight); }
+  .global-head { box-shadow: inset 0 1px 0 var(--paper), 0 6px 24px -20px #263a8466; }
   .story-disclosure { scroll-margin-top: calc(var(--header-height) + 12px); }
   .case-build { top: calc(var(--header-height) + 12px); }
 }
@@ -160,7 +162,7 @@
 .suite-explore > div {
   position: absolute; top: 100%; left: -12px; z-index: 5; min-width: 168px; padding: 5px;
   background: var(--glass-fill); backdrop-filter: var(--glass-filter);
-  border: 1px solid var(--line); border-radius: 8px; box-shadow: 0 8px 24px #20294920;
+  border: 1px solid var(--line); border-radius: 9px; box-shadow: inset 0 1px 0 var(--paper), var(--glass-shadow);
 }
 .global-nav .suite-explore a {
   display: flex; align-items: center; min-height: 42px; padding: 6px 10px;
@@ -198,9 +200,15 @@
 .story-brand small { margin-top: 3px; font-size: .73rem; color: var(--muted); }
 .story-company-mark {
   display: grid; place-items: center; flex: none; width: 33px; height: 33px;
-  border-radius: 7px; background: #263650; color: #f2db9b;
+  border: 1px solid #9acbe8; border-radius: 8px; color: #164f78;
+  background: #e2f5fc linear-gradient(147deg, #fff 10%, #e7f7fe 46%, #bfdef4);
+  box-shadow: inset 0 1px 0 #fff, 0 3px 9px -5px #3279a9b0;
 }
-.story-company-mark[data-company="flint"] { background: #884626; color: #fff1d5; }
+.story-company-mark[data-company="flint"] {
+  border-color: #bca9eb; color: #49358d;
+  background: #efebff linear-gradient(147deg, #fff 10%, #f2edff 46%, #dbcef7);
+  box-shadow: inset 0 1px 0 #fff, 0 3px 9px -5px #6651aab3;
+}
 .story-scene-photo { margin: 0; min-width: 0; overflow: hidden; border-radius: 12px; border: 1px solid var(--line); background: var(--paper); }
 .story-scene-photo img {
   display: block; width: 100%; height: auto; aspect-ratio: 1.5; object-fit: cover; object-position: center 43%;
@@ -230,4 +238,80 @@
       6px 9px 0 -2px #e0e9fc, 7px 10px 0 -2px #cbd7f1;
   }
   .story-cover-photo img { aspect-ratio: 1.65; }
+}
+
+/* The photograph sits above two edge-lit panes. Keep their light below the caption. */
+@media (min-width: 861px) {
+  body:has(#company-arrival:not([hidden]), #case-reader:not([hidden])) {
+    background-image:
+      linear-gradient(transparent 68%, var(--page)),
+      radial-gradient(ellipse 82% 580px at 1% 6%, #fff, #ffffffae 59%, transparent 93%),
+      radial-gradient(ellipse 75% 740px at 101% 0%, #c7d4ef, #e5ebfa 60%, transparent 97%),
+      radial-gradient(ellipse 51% 250px at 79% 78%, #d8e5fc 8%, transparent 95%);
+    background-size: 100% 800px;
+    background-repeat: no-repeat;
+  }
+  .story-cover {
+    position: relative; isolation: isolate;
+    padding-block-end: clamp(46px, 4.5vw, 64px);
+  }
+  .story-cover h1, .story-scene .story-title, .story-outcome h1 {
+    letter-spacing: -.038em;
+  }
+  .story-cover h1 { margin-bottom: 21px; line-height: 1.01; }
+  .story-cover h1::after { margin-top: .23em; }
+  .story-cover p { letter-spacing: .008em; }
+  .story-cover p + p { margin-top: 15px; }
+  .story-cover .begin-case { margin-top: 26px; }
+  .story-cover::before {
+    inset: auto 0 28px 41%;
+    height: 44%;
+    background:
+      radial-gradient(ellipse at 29% 74%, #55cef456, transparent 63%),
+      radial-gradient(ellipse at 79% 48%, #ad91f779, transparent 62%);
+    filter: blur(24px);
+  }
+  .story-scene-photo {
+    position: relative; isolation: isolate; overflow: visible;
+    border-color: #ffffffeb;
+    box-shadow: 0 1px 1px #23346b3d, 0 14px 28px -15px #141f5a76;
+  }
+  .story-scene-photo img { border-radius: 11px 11px 0 0; }
+  .story-scene-photo figcaption {
+    position: relative; border-radius: 0 0 11px 11px;
+    background: linear-gradient(125deg, #fff 26%, #f6f9ff 67%, #eaf0ff);
+    box-shadow: inset 0 1px 0 #fff, inset -1px 0 #dce5fd;
+  }
+  .story-scene-photo::before, .story-scene-photo::after {
+    content: ""; position: absolute; pointer-events: none;
+    border: 1px solid transparent; border-radius: 16px;
+  }
+  .story-scene-photo::before {
+    inset: 24px -24px -26px 24px; z-index: -2;
+    transform: skewX(-4deg) rotate(-.8deg);
+    background:
+      radial-gradient(ellipse at 14% 85%, #3dcffb80, transparent 58%) padding-box,
+      radial-gradient(ellipse at 88% 75%, #aa7efbaa, transparent 59%) padding-box,
+      linear-gradient(145deg, #f9fcff 8%, #cfdbfa 56%, #a3b7de) padding-box,
+      linear-gradient(149deg, #fff 12%, #a8ebff 42%, #9b9de6 84%, #e3f0ff) border-box;
+    background-blend-mode: screen, screen, normal, normal;
+    box-shadow: 0 20px 34px -21px #2c4d8c76, 4px 7px 24px -8px #9583fc50;
+  }
+  .story-scene-photo::after {
+    inset: 12px -13px -14px 12px; z-index: -1;
+    transform: skewX(-2deg);
+    border-color: #ffffffe6 #a2b2eab8 #dfe9fff2 #e8faff;
+    background: linear-gradient(157deg, #fff 8%, #e2f1fbac 53%, #d0d9fa66);
+    backdrop-filter: var(--glass-filter);
+    box-shadow: inset 0 1px 1px #ffffffee, 0 3px 9px #263f8e26;
+  }
+  .begin-case:not(:hover), .case-next:not(:hover) {
+    background-image: linear-gradient(150deg, #5351c8, #3b3ab0 70%);
+    box-shadow: inset 0 1px 0 #afafff66, 0 8px 18px -10px #312f916e;
+  }
+}
+
+@media (prefers-reduced-transparency: reduce), (forced-colors: active) {
+  .global-head, .suite-explore > div { background-image: none; }
+  .story-cover::before { display: none; }
 }

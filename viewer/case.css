@@ -174,7 +174,7 @@
 .case-build-head :is(strong, span) { padding: 7px 8px; }
 .case-build-head span { font-weight: 630; }
 .case-build-head strong { text-align: center; justify-self: center; margin: 5px 3px; padding: 4px; line-height: 1.22; border: 1px solid var(--control); border-radius: 5px; background: var(--paper); font-weight: 680; }
-.case-build-head strong[data-empty] { opacity: .73; border-style: dashed; }
+.case-build-head strong[data-empty] { color: var(--muted); border-style: dashed; }
 .case-build-row { border-top: 1px solid var(--line); }
 .case-build-record { align-self: center; padding: 8px 10px; min-width: 0; margin: 5px 0 5px 5px; border: 1px solid var(--line); border-radius: 4px; background: var(--paper); }
 .case-build-current { background: #e6eaff80; }
@@ -514,4 +514,60 @@
   .story-outcome .outcome-context { font-size: .875rem; }
   .outcome-part { padding: 11px 12px; }
   .outcome-part .outcome-apps { margin-top: 9px; }
+}
+
+/* Light follows the real connection from the source to its selected target. */
+@media (min-width: 861px) {
+  .story-beat { min-height: 60px; }
+  .story-scene {
+    row-gap: 23px;
+    padding-block: clamp(28px, 3.5vw, 48px) 40px;
+  }
+  .story-follow { gap: 18px; }
+  .story-scene .story-decision { margin-top: 12px; }
+  .story-scene .story-decision, .story-outcome .outcome-context { letter-spacing: .008em; }
+  .story-disclosure > summary { min-height: 52px; }
+  .story-outcome { padding-block-end: 29px; }
+  .story-connection {
+    border-color: transparent; border-radius: 10px;
+    background:
+      radial-gradient(ellipse at 0 0, #fff, #f5f8ff 52%, #edf0ff) padding-box,
+      linear-gradient(117deg, #bbd4ed, #e5ecfb 43%, var(--rim-violet)) border-box;
+    box-shadow: inset 0 1px 0 #fff, 0 9px 21px -16px #273f7875;
+  }
+  .story-bridge-node {
+    border-color: var(--rim-cyan);
+    background: linear-gradient(145deg, #fff, #f2faff);
+    box-shadow: inset 0 1px 0 #fff, 0 4px 8px -6px #2a7d9e88;
+  }
+  .story-bridge-node:last-child {
+    border-color: #b8aceb;
+    background: linear-gradient(145deg, #fdfcff, #e8e5fc);
+    box-shadow: inset 0 1px 0 #fff, 0 4px 9px -5px #6554b985;
+  }
+  .story-bridge .case-edge-arrow {
+    height: 2px; border-radius: 3px;
+    background: linear-gradient(90deg, #2782a9, #614cbd);
+    box-shadow: 0 1px 6px #465cca50;
+  }
+  .case-build {
+    background-image: linear-gradient(142deg, #fffffff2, #ffffff00 58%, #dce2ff9c);
+    border-color: #c1ccec;
+    box-shadow: inset 0 1px 0 #fff, var(--glass-shadow);
+  }
+  .case-edge[data-added] .case-node:last-child {
+    background-image: linear-gradient(145deg, #faf8ff, #e6e2fb);
+    box-shadow: inset 0 1px 0 #fff, 0 3px 10px -5px #6554b97b;
+  }
+  .case-edge[data-added] .case-edge-arrow { box-shadow: 0 1px 6px #7c64dd69; }
+  .outcome-summary {
+    border-color: #c7d1eb; box-shadow: var(--glass-shadow);
+  }
+  .outcome-changed {
+    background-image: radial-gradient(ellipse at 95% 0, #3f4e89, transparent 73%),
+      linear-gradient(147deg, #242c52, var(--navy));
+  }
+  .outcome-relate { background-image: linear-gradient(150deg, #fff, #edf2ff 75%); }
+  .outcome-apps li { box-shadow: inset 0 1px 0 #fff, 0 3px 9px -7px #4664a899; }
+  .outcome-open { background-image: linear-gradient(150deg, #fffaf1, var(--pending-surface) 78%); }
 }

@@ -108,3 +108,25 @@
   padding: 8px 12px;
 }
 #map.compact-graph .graph-node { width: 36%; }
+
+@media (min-width: 861px) {
+  #map {
+    background-image:
+      radial-gradient(circle, #5e75b085 .75px, transparent 1px),
+      radial-gradient(ellipse at 14% 9%, #30446695, transparent 69%),
+      radial-gradient(ellipse at 81% 96%, #3e358483, transparent 61%);
+    background-position: 9px 9px, center, center;
+    background-size: 18px 18px, 100% 100%, 100% 100%;
+  }
+  #map .node-symbol {
+    background-image: radial-gradient(ellipse at 27% 0, #c2e6ff4b, transparent 71%);
+    box-shadow: inset 0 1px 0 #eafaef50, 0 4px 14px #0c112f85;
+  }
+  #map .graph-node[aria-pressed="true"] .node-symbol {
+    background-image: radial-gradient(ellipse at 26% 0, #ffffffb5, transparent 71%);
+    box-shadow: inset 0 1px 1px #fff, 0 0 15px #91d8ff88, 0 5px 17px #151b4aad;
+  }
+  #map .graph-node[data-kind="proposal"][aria-pressed="true"] .node-symbol {
+    box-shadow: inset 0 1px 1px #fff9e9, 0 0 15px #e9ad6d88, 0 5px 17px #151b4aad;
+  }
+}
