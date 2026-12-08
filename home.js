@@ -36,5 +36,45 @@ window.projectHome = (() => {
   retry.addEventListener("click", show);
   const examples = home.querySelector("#impact-examples");
   home.querySelector("#open-impact-examples").addEventListener("click", () => examples.showModal());
+
+  const layers = home.querySelector(".home-stack-layers");
+  const tabs = Array.from(layers.querySelectorAll('[role="tab"]'));
+
+  function selectStage(selected) {
+    for (const tab of tabs) {
+      const active = tab === selected;
+      tab.setAttribute("aria-selected", String(active));
+      tab.tabIndex = active ? 0 : -1;
+      document.getElementById(tab.getAttribute("aria-controls")).hidden = !active;
+    }
+  }
+
+  for (const tab of tabs) {
+    tab.addEventListener("click", event => {
+      selectStage(tab);
+      const panel = document.getElementById(tab.getAttribute("aria-controls"));
+      if (event.detail > 0 && panel.getBoundingClientRect().top > window.innerHeight - 160) {
+        panel.scrollIntoView({block: "nearest"});
+      }
+    });
+  }
+
+  layers.addEventListener("keydown", event => {
+    const index = tabs.indexOf(event.target);
+    if (index === -1) return;
+    const last = tabs.length - 1;
+    const keys = {
+      ArrowUp: index === 0 ? last : index - 1,
+      ArrowDown: index === last ? 0 : index + 1,
+      Home: 0,
+      End: last,
+    };
+    if (!Object.hasOwn(keys, event.key)) return;
+    event.preventDefault();
+    const next = tabs[keys[event.key]];
+    selectStage(next);
+    next.focus();
+  });
+
   return {show};
 })();
