@@ -80,7 +80,9 @@ def run_north_scenario(scenario, *, expected_proposal=None):
         raise Denied("The observed North decision does not match the selected fixture")
     events = trace.record["events"]
     verified = next((event for event in events if event["event"] == "verified_notice"), None)
+    clocks = next(event for event in events if event["event"] == "amendment_clocks")
     return {
+        "prior_window_hours": clocks["known_on_effective_day"]["hours"],
         "scenario": scenario,
         "status": status,
         "component": component,

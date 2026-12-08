@@ -1,6 +1,9 @@
 """Project verified replay results into scoped walkthrough views."""
 
 
+from demo_store import DEPENDENCY
+
+
 def node(key, title, kind, x, y, detail, facts=()):
     return dict(id=key, title=title, kind=kind, x=x, y=y, detail=detail, facts=facts)
 
@@ -235,11 +238,16 @@ def north_delivery(result, proposal):
         ])
         edges.extend([edge("change", "job", "NAMES"), edge("job", "proposal", "target")])
 
-    deadline = f"The signed North amendment sets a {result['pulse']['hours']}-hour window."
-    dependency = ("Relate links Ari’s handoff to the current scheduler job." if result["target"] else
-                  "Without REVISED_BY, Delivery cannot resolve a target.")
-    return view("Can Maya safely change the scheduler?", f"{deadline} {dependency}",
-                "component", nodes, edges)
+    hours = result["pulse"]["hours"]
+    previous = result["prior_window_hours"]
+    summary = (
+        f"A signed amendment cuts North’s critical notice window from {previous} to {hours} hours. "
+        "Maya’s Delivery agent must trace Ari’s handoff to a renamed scheduler job before Operations can act."
+        if result["target"] else
+        "Delivery can still read both source passages. Removing the rename link leaves Maya’s agent "
+        "without a job it can propose changing."
+    )
+    return view(f"North’s {hours}-hour deadline", summary, "component", nodes, edges)
 
 
 def north_operations(result, proposal):
@@ -302,6 +310,7 @@ def build_north_view(result, role):
     if role == "delivery":
         response["view"] = north_delivery(result, proposal)
         response["sources"] = result["sources"]
+        response["dependency_query"] = DEPENDENCY.strip()
     elif role == "operations":
         response["view"] = north_operations(result, proposal)
         response["proposal"] = proposal

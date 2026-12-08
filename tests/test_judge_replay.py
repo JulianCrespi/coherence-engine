@@ -2,15 +2,19 @@
 
 import io
 import json
+import tarfile
 import unittest
 from pathlib import Path
 from tempfile import TemporaryDirectory
 from types import SimpleNamespace
 from unittest.mock import patch
 
+from coherence_engine.archive_activity import EVENTS, WorkdayArchive
+from coherence_engine.archive_roster import ArchiveRoster
 from judge_replay import RECORDING, ReplayMismatch, create_server, replay
-from judge_view import build_views
-from north_judge_controls import run_north_scenario
+from coherence_engine.judge_view import build_views
+from coherence_engine.north_judge_controls import run_north_scenario
+from coherence_engine.story_case import StoryCase
 
 
 class JudgeReplayTest(unittest.TestCase):
@@ -80,7 +84,12 @@ class JudgeReplayTest(unittest.TestCase):
 class NorthControlHTTPTest(unittest.TestCase):
     def setUp(self):
         # Feed HTTP requests through the real handler without binding a test port.
-        with patch("judge_replay.HTTPServer", side_effect=lambda address, handler: handler):
+        self.roster = ArchiveRoster(Path(__file__).resolve().parents[1])
+        self.addCleanup(self.roster.close)
+        self.story = StoryCase(Path(__file__).resolve().parents[1])
+        self.activity = WorkdayArchive(Path(__file__).resolve().parents[1])
+        self.addCleanup(self.story.close)
+        with patch("judge_replay.JudgeServer", side_effect=lambda address, handler: handler):
             self.handler = create_server(build_views(replay(say=lambda _: None)), 0)
 
     def request(self, path, payload=None, headers=None):
@@ -95,7 +104,7 @@ class NorthControlHTTPTest(unittest.TestCase):
         stream = io.BytesIO(request.encode() + b"\r\n" + body)
         client = SimpleNamespace(makefile=lambda *_: stream, sendall=output.write)
         with patch.object(self.handler, "log_message"):
-            self.handler(client, ("127.0.0.1", 0), SimpleNamespace(server_port=8765))
+            self.handler(client, ("127.0.0.1", 0), SimpleNamespace(server_port=8765, roster=self.roster, story=self.story, activity=self.activity))
         head, data = output.getvalue().split(b"\r\n\r\n", 1)
         return int(head.split()[1]), json.loads(data)
 
@@ -103,6 +112,60 @@ class NorthControlHTTPTest(unittest.TestCase):
         return self.request("/api/north-control", {
             "action": action, "role": role, "run_id": current["run_id"], **fields,
         })
+
+    def test_relate_browser_reports_when_bolt_is_disabled(self):
+        self.assertEqual(self.request("/api/relate-browser"), (200, {"bolt": None}))
+
+    def test_workdays_return_all_assigned_events_and_only_admitted_sources(self):
+        bundle = self.activity.root / "aster-harbor-archive.tar.gz"
+        with tarfile.open(bundle) as package, package.extractfile(EVENTS) as source:
+            originals = json.load(source)
+        for day in range(1, 21):
+            status, payload = self.request(f"/api/workday?day={day}")
+            self.assertEqual(status, 200)
+            expected = [event for event in originals if event["day"] == day]
+            self.assertCountEqual([row["_id"] for row in payload["events"]],
+                                  [row["_id"] for row in expected])
+            keys = {record["id"] for record in payload["records"]}
+            self.assertTrue(all(set(row["records"]) <= keys for row in payload["events"]))
+        _, day17 = self.request("/api/workday?day=17")
+        self.assertEqual((day17["date"], len(day17["events"]), len(day17["records"])),
+                         ("2026-11-24", 54, 29))
+        self.assertEqual(sum(row["timestamp"].startswith("2026-11-25") for row in day17["events"]), 19)
+        incident = next(row for row in day17["events"] if row["type"] == "incident_opened")
+        ids = {record["id"]: record for record in day17["records"]}
+        self.assertEqual({ids[key]["app"] for key in incident["records"]}, {"Slack", "Jira"})
+        jira = next(key for key in incident["records"] if ids[key]["app"] == "Jira")
+        status, record = self.request(f"/api/workday-record?day=17&record={jira}")
+        self.assertEqual(status, 200)
+        self.assertTrue(record["final_export"])
+        self.assertIn("ENG-124", record["content"])
+        self.assertEqual(self.request(f"/api/workday-record?day=1&record={jira}")[0], 404)
+        self.assertEqual(self.request("/api/workday?day=24")[0], 400)
+        self.assertEqual(self.request("/api/workday-record?day=17&record=../outside")[0], 400)
+
+    def test_decision_chapter_serves_readback_and_refuses_invalid_selectors(self):
+        code, chapter = self.request("/api/story?chapter=4")
+        self.assertEqual((code, chapter["day"], chapter["evidence"][0]["author"]), (200, 19, "Jules"))
+        for query in ("", "chapter=0", "chapter=6", "chapter=abc", "chapter=1&chapter=3",
+                      "chapter=4&owner=Jules", "chapter=04"):
+            with self.subTest(query=query):
+                self.assertEqual(self.request("/api/story?" + query)[0], 400)
+        with patch.object(self.story, "read", side_effect=ValueError("internal source path")):
+            code, unavailable = self.request("/api/story?chapter=2")
+            self.assertEqual(code, 503)
+            self.assertNotIn("internal source path", str(unavailable))
+
+    def test_organization_day_queries_the_archive_independently_of_north(self):
+        _, before = self.request("/api/north-control")
+        code, assignment = self.request("/api/organization-roster?day=20")
+        self.assertEqual((code, assignment["owner"], assignment["day"]), (200, "Inez", 20))
+        self.assertEqual(assignment["agent_id"], "agent:aster-harbor:inez")
+        for invalid in ("", "day=0", "day=21", "day=two", "day=1&day=20", "day=1&owner=Inez"):
+            self.assertEqual(self.request("/api/organization-roster?" + invalid)[0], 400)
+        with patch.object(self.roster, "read", side_effect=OSError("fixture unavailable")):
+            self.assertEqual(self.request("/api/organization-roster?day=1")[0], 503)
+        self.assertEqual(self.request("/api/north-control")[1]["run_id"], before["run_id"])
 
     def test_controls_run_fresh_role_scoped_experiments(self):
         self.assertEqual(self.request("/api/view?scene=respond&role=legal")[0], 200)

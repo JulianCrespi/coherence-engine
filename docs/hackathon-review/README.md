@@ -8,6 +8,8 @@
 
 ## Reproduce the North experiment
 
+[Open the GitHub Pages walkthrough](https://juliancrespi.github.io/coherence-engine/) for the recorded North scenarios and the [full Relate graph in Neo4j Browser](https://juliancrespi.github.io/coherence-engine/#relate). Use the local walkthrough to rerun the North experiment.
+
 Use the [judge setup](../../README.md#run-the-judge-walkthrough) to start the loopback server without an API key. If the default port is busy, add `--port 0` and open the printed URL.
 From **Remember**, open **Respond** and read both passages before changing the relationship.
 
@@ -53,7 +55,7 @@ The hands-on audit used a clean public checkout of [revision `e8fde4c46b6dc488f4
 
 **Ran.** Python 3.14.4 on macOS arm64 installed pinned Relate 1.2.0. All 27 demo tests passed. The replay reproduced 12 recorded model tool requests against fresh Relate and simulator state. Port 8765 was occupied on the review machine. Adding `--serve --port 0` printed a working loopback address. The packaged and rebuilt North graph snapshots agreed at both cutoffs. Maya saw 48 hours on Day 13, then 24 hours on Day 14, when the Day 10 amendment became known. The extracted archive reader verified 20/20 daily checkpoints. The reviewer did not run the live model comparison or regenerate the historical study. [Setup](../../README.md) · [Replay](../../judge_replay.py) · [North graph](../../north_memory.py) · [Archive](../../research/archive/README.md)
 
-**Used in the browser.** The walkthrough opened on Maya’s agent and session identity. Respond exposed Ari’s note, the later rename, Stan’s approval, and a separate inbox receipt. Selecting the rename replaced Ari’s passage, although the storyboard called for both passages together. The primary **Next · Discover** button bypassed Verifier. A judge could finish the walkthrough without seeing delivery. The Product view did distinguish the verified handoff from Noor’s pending trial. [Projection](../../judge_view.py) · [Scene controls](../../viewer/viewer.js) · [Original storyboard](../DEMO.md)
+**Used in the browser.** The walkthrough opened on Maya’s agent and session identity. Respond exposed Ari’s note, the later rename, Stan’s approval, and a separate inbox receipt. Selecting the rename replaced Ari’s passage, although the storyboard called for both passages together. The primary **Next · Discover** button bypassed Verifier. A judge could finish the walkthrough without seeing delivery. The Product view did distinguish the verified handoff from Noor’s pending trial. [Projection](../../coherence_engine/judge_view.py) · [Scene controls](../../viewer/viewer.js) · [Original storyboard](../DEMO.md)
 
 **The decision.** Can Maya propose changing North’s `notify-8` to 24 hours? The signed amendment gives the obligation. Ari’s note identifies component `north-critical`. The later Operations record names its current job. Relate follows these relationships using Maya’s permissions and cutoff. Stan owns approval. A separate simulated recipient inbox establishes whether delivery happened. [Gateway and simulator](../../demo_store.py)
 
@@ -67,7 +69,7 @@ The reviewer ran three cases with a deterministic tool driver. Each opened a fre
 | Only the component-to-rename `REVISED_BY` relationship omitted | 0 | Target unresolved. Zero effects and receipts. Both critical jobs kept 48 hours. |
 | Complete path with Operations approval withheld | 1 pending | Zero effects and receipts. Both critical jobs kept 48 hours. |
 
-South kept 48 hours and both monthly jobs kept 720 hours in every case. Existing tests also withhold each source separately. The relationship-only case isolates what this implementation needs to propose a repair. A competent search system could also reason from the same records. Testing comparative advantage requires a separate experiment. [Source controls and retry checks](../../test_demo.py)
+South kept 48 hours and both monthly jobs kept 720 hours in every case. Existing tests also withhold each source separately. The relationship-only case isolates what this implementation needs to propose a repair. A competent search system could also reason from the same records. Testing comparative advantage requires a separate experiment. [Source controls and retry checks](../../tests/test_demo.py)
 
 To reproduce the three cases, install the pinned project dependency, then run this command from the repository root:
 
@@ -75,7 +77,7 @@ To reproduce the three cases, install the pinned project dependency, then run th
 .venv/bin/python -B docs/hackathon-review/verify_north_decision.py
 ```
 
-**Inspected.** The replay checks recorded requests, applies the recorded synthetic Operations approval, and compares newly executed effects with the trace. The viewer renders role-scoped projections from that run. A reviewer can inspect observed states. Interactive withholding, approval, and rerunning a disconnected graph are proposed product changes. [Replay](../../judge_replay.py) · [Viewer](../../judge_view.py)
+**Inspected.** The replay checks recorded requests, applies the recorded synthetic Operations approval, and compares newly executed effects with the trace. The viewer renders role-scoped projections from that run. A reviewer can inspect observed states. Interactive withholding, approval, and rerunning a disconnected graph are proposed product changes. [Replay](../../judge_replay.py) · [Viewer](../../coherence_engine/judge_view.py)
 
 ## 3. Position in the reviewed field
 

@@ -71,13 +71,13 @@ Run from this directory with the Relate virtual environment. The walkthrough use
 
 Run `.venv/bin/python -B judge_replay.py` to verify the recorded walkthrough without starting a model. To exercise the controls interactively, run `.venv/bin/python -B demo.py --scripted --discover` and review the separate Operations approval prompt. Add `--withhold handoff-note` or `--withhold scheduler-change` to exercise the handoff controls.
 
-Run the test suites with `.venv/bin/python -B -m unittest -v test_demo.py test_discovery.py test_judge_replay.py test_relate_compatibility.py`. The tests cover the simulator, exact approval, evidence boundaries, replay, and reopening before acknowledgment. [Handoff tests](../test_demo.py) · [Discovery tests](../test_discovery.py) · [Replay tests](../test_judge_replay.py)
+Run the test suites with `.venv/bin/python -B -m unittest -v tests.test_demo tests.test_discovery tests.test_judge_replay tests.test_relate_compatibility`. The tests cover the simulator, exact approval, evidence boundaries, replay, and reopening before acknowledgment. [Handoff tests](../tests/test_demo.py) · [Discovery tests](../tests/test_discovery.py) · [Replay tests](../tests/test_judge_replay.py)
 
 The recorded live tool probe passed with the original local model. The run delivered one simulated North notice after 24 hours and left South and the routine schedules intact. Two fresh live controls each withheld one source. Both stopped before proposal and left the simulator unchanged.
 
 ### Product discovery
 
-After the verified handoff, Noor’s Product agent reads the same company from a fresh context. A Delivery shift note and a later Customer Success ticket describe two separate gaps in acknowledgment visibility. A forwarded copy shares the shift note’s originating event. Relate also returns an existing pilot alert for the same workflow. [Discovery source](../demo_discovery.py)
+After the verified handoff, Noor’s Product agent reads the same company from a fresh context. A Delivery shift note and a later Customer Success ticket describe two separate gaps in acknowledgment visibility. A forwarded copy shares the shift note’s originating event. Relate also returns an existing pilot alert for the same workflow. [Discovery source](../coherence_engine/demo_discovery.py)
 
 In the live run, the agent saved one proposed North trial for Noor and asked whether North’s connector supports the pilot. A fresh authorized read recovered the proposal, its three sources, and the verified handoff. The trial awaits Product review, and the scheduler and inbox stayed unchanged throughout discovery.
 
@@ -95,7 +95,7 @@ In the original development copy, the server built a disposable Relate store and
 
 `north_memory.py` stores attributed observations with typed dates, day links, and versioned source locators. The watch records its routine, Commercial Ops agent, scheduled time, surfaced observation, and recipient. It keeps the 48-hour record and links the North replacement to it.
 
-The browser verified 48 hours on Day 13 and 24 on Day 14. The signed amendment applies from Day 10. The scheduled observation and notification become visible on Day 14. For a Day 12 effective date, the tests return 48 or 24 hours depending on whether the knowledge cutoff is Day 13 or 14. [Observation and watch code](../north_memory.py) · [North tests](../test_north_ask.py)
+The browser verified 48 hours on Day 13 and 24 on Day 14. The signed amendment applies from Day 10. The scheduled observation and notification become visible on Day 14. For a Day 12 effective date, the tests return 48 or 24 hours depending on whether the knowledge cutoff is Day 13 or 14. [Observation and watch code](../north_memory.py) · [North tests](../tests/test_north_ask.py)
 
 `north_ask.py` binds Maya outside the model. Both fresh Sol Low calls receive the same question, role, cutoff, and source packet. The connected call also receives the scoped rule, dependency path, observations, and watch activity. The interface displays the model's answer, citations, and token counts.
 
@@ -157,7 +157,7 @@ The [existing review](goldfish_review_report.md), current Relate documentation, 
 
 ## Evidence in hand
 
-The [original probe receipt](../relate_probe_result.txt) reproduced on November 24 with `relate-db` 1.2.0, Python 3.14.4, and macOS arm64. The existing local wheel matched the [published PyPI checksum](https://pypi.org/project/relate-db/1.2.0/). The run used that reviewed release in a disposable store.
+The [original probe receipt](history/relate_probe_result.txt) reproduced on November 24 with `relate-db` 1.2.0, Python 3.14.4, and macOS arm64. The existing local wheel matched the [published PyPI checksum](https://pypi.org/project/relate-db/1.2.0/). The run used that reviewed release in a disposable store.
 
 The seed contained two paths and returned only the permitted one. After a child exited before commit, reopen returned the 48-hour rule and no pending marker. After a committed exit, reopen returned the 24-hour rule, the historical 48-hour rule, and one pending marker. This checks one scoped query and two process-exit boundaries. Principal authentication, revocation, delivery, receiver deduplication, agent decisions, and power-loss behavior remain untested. [Probe source](../relate_probe.py)
 
@@ -174,7 +174,7 @@ python3 -m venv .venv
 .venv/bin/python -B relate_probe.py
 ```
 
-All seven [compatibility tests](../test_relate_compatibility.py) passed on macOS arm64 with Python 3.14.4. The installed binding also reproduced the historical recovery receipt byte for byte. The fresh download failed due to DNS in the sandbox. Installation used the previously downloaded PyPI wheel after checksum verification.
+All seven [compatibility tests](../tests/test_relate_compatibility.py) passed on macOS arm64 with Python 3.14.4. The installed binding also reproduced the historical recovery receipt byte for byte. The fresh download failed due to DNS in the sandbox. Installation used the previously downloaded PyPI wheel after checksum verification.
 
 The tests exercise persisted agent context, scoped dependency paths, separate effective and recorded dates, and repeated publication of one pulse. A second writable open failed, and the connection rejected calls from another thread. The prototype gateway must keep its connection on the owning thread. These fixtures leave actual principal authentication, live model calls, simulator effects, and receiver deduplication open.
 
@@ -193,3 +193,25 @@ Start a fresh session with the [project handoff](../HANDOFF.md). Use the live No
 The [rehearsed cut](DEMO.md) keeps both Respond records, separate Operations approval, the simulated inbox receipt, and Product discovery. The uncoached Codex viewer recalled the pending trial but omitted that Product also recovered the verified handoff. The viewer examined six captioned shots. For the next cut, show the recovered handoff and pending proposal as separate readback results. Human-viewer rehearsal and the founder’s submission decision remain open.
 
 Use the [ADR Forge scope](#architecture-decision-to-route-through-adr-forge) before promoting the shared-store prototype’s architecture.
+
+## Judge viewer and daily archive
+
+In Respond, remove the scheduler rename from the Relate graph and inspect the two source passages. Restore the relationship, withhold or grant Operations approval, and inspect the independent North inbox. Delivery can display the parameterized Cypher used to resolve the job.
+
+The calendar opens one attributed excerpt for each of the 20 business days in the separate OrgForge archive. Selecting a day calls the existing employee startup reader against the packaged read-only Relate graph. The reader resolves the agent’s owner and active assignment at that day’s cutoff.
+
+From the project root, verify all 20 excerpts, dates, authors, and assignments:
+
+```sh
+.venv/bin/python -B docs/hackathon-review/verify_organization_archive.py
+```
+
+The redesign passed 34 unit tests, all three North controls, and the strict 12-call replay. An automated Chrome walkthrough at 1440px and 390px exercised all 20 roster lookups, withheld approval, the verified receipt, and the gated Product replay. An unaided first-time judge and a second machine remain outstanding.
+
+## GitHub Pages graph exploration
+
+The official Neo4j Browser 2025.8.0 queries a read-only Relate 1.5.0 WebAssembly worker on GitHub Pages. The export clones the SHA-verified synthetic archive through Relate. It packages the clone as compressed snapshot slots and opens those slots in memory. Both the Browser UI and its Bolt workers share the same Relate instance inside the tab.
+
+The worker caps a returned result at 1,000 rows. An unresponsive query can require reloading the tab. The local Bolt route and the hosted North scenario replay use their existing runtimes. [Build the export](../README.md#build-the-github-pages-export)
+
+For release verification, launch the public graph from a new browser profile. Run the Jules starter and confirm the graph renders. Enter a custom count query and check 40,369 nodes and 73,189 relationships. Exercise a path query and a refused write. Verify that no query opens a remote Bolt connection.

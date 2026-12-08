@@ -18,6 +18,8 @@ and the local redirect before closing the session.
 
 ## Choose the work and its proof
 
+For a judge website release, build and test the [GitHub Pages export](BUILD.md#github-pages-graph-exploration). Keep the hosted graph read-only and verify a custom query in a clean browser profile. Verify the ordinary walkthrough and local Bolt launch separately.
+
 - **Demo or implementation.** Start with the [judge walkthrough](../README.md#run-the-judge-walkthrough) and its [three-case check](hackathon-review/verify_north_decision.py). Verify the affected role, cutoff, and evidence. Check the browser path through Verifier before opening Discover. Preserve the original recording and earlier rehearsal receipts. [Film and storyboard](DEMO.md)
 - **Live comparison.** Ask Both is read-only. Hold role, question, cutoff, model, and admitted sources constant. The Relate arm receives extra graph context. Keep the actual answers and evidence before making comparative claims.
 - **Research or durable architecture.** Read the [public validation roadmap](https://github.com/JulianCrespi/coherence-engine/blob/main/research/VALIDATION_ROADMAP.md). Use `adr-forge` for consequential choices. Track functional evidence, comparative benefit, and observed use separately.

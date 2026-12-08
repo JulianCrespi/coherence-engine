@@ -144,7 +144,7 @@ inside each connector.
 Native readback passed 42 checks across all 20 checkpoints. A separate
 stdio client exercised eight replay read tools. The browser used the
 actual 8768 viewer, confirmed native rendering, and changed from Day 20
-to Day 1 and back. See [the receipt manifest](../relate-evidence.json).
+to Day 1 and back. See [the receipt manifest](evidence/archive-and-preview/relate-evidence.json).
 The manifest binds the local evidence files to digests for later readback.
 
 ## Archived graph business perspective

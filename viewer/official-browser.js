@@ -1,0 +1,77 @@
+"use strict";
+
+(() => {
+  const status = document.querySelector("#relate-browser-status");
+  const ready = document.querySelector("#relate-browser-ready");
+  const setup = document.querySelector("#relate-browser-setup");
+  const query = document.querySelector("#relate-query");
+  const preview = document.querySelector("#relate-query-preview");
+  const launch = document.querySelector("#relate-browser-open");
+  const statements = {
+    jules: "MATCH (j:KGNode {id: 'person:Jules'})-[r]-(record)\nRETURN j, r, record LIMIT 60",
+    incident: "MATCH (report:KGNode)-[r:REFERS_TO_RECORD]->(ticket:KGNode {id: 'record:jira/ENG-110.json'})\nRETURN report, r, ticket LIMIT 60",
+    whole: "MATCH ()-[r]->()\nRETURN type(r) AS relationship, count(*) AS records\nORDER BY records DESC",
+  };
+  const embedded = document.querySelector('meta[name="coherence-browser"]')?.content === "embedded";
+  let bolt;
+  let request = 0;
+
+  function updateQuery() {
+    const statement = statements[query.value];
+    const url = new URL(embedded ? "neo4j-browser/" : "/neo4j-browser/", document.baseURI);
+    url.search = new URLSearchParams({
+      dbms: bolt, db: "neo4j", preselectAuthMethod: "NO_AUTH", cmd: "edit", arg: statement,
+    });
+    if (embedded) url.searchParams.set("discoveryURL", new URL("discovery.json", url).href);
+    preview.textContent = statement;
+    launch.href = url.href;
+  }
+  query.addEventListener("change", updateQuery);
+
+  async function show() {
+    const current = ++request;
+    ready.hidden = true;
+    setup.hidden = true;
+    if (embedded) {
+      status.textContent = "The full archive opens read-only in this browser. Relate runs the queries on your device.";
+      bolt = "bolt://archive.coherence.invalid:7687";
+      updateQuery();
+      ready.hidden = false;
+      document.querySelector("#relate-connect-local").hidden = true;
+      document.querySelector("#relate-connect-embedded").hidden = false;
+      return;
+    }
+    if (judgeSite.hosted) {
+      status.textContent = "The full Neo4j Browser connects to Relate on your computer.";
+      setup.hidden = false;
+      document.querySelector("#relate-hosted-setup").hidden = false;
+      return;
+    }
+    status.textContent = "Checking the local archive connection…";
+    try {
+      const response = await judgeSite.request("/api/relate-browser");
+      if (!response.ok) throw new Error();
+      const data = await response.json();
+      if (current !== request) return;
+      bolt = data.bolt;
+      if (bolt) {
+        status.textContent = "Read-only archive ready at " + bolt;
+        updateQuery();
+        ready.hidden = false;
+      } else {
+        status.textContent = "The full Browser is disabled for this run.";
+        setup.hidden = false;
+      }
+    } catch {
+      if (current !== request) return;
+      const retry = document.createElement("button");
+      retry.type = "button";
+      retry.className = "secondary relate-retry";
+      retry.textContent = "Check again";
+      retry.addEventListener("click", show);
+      status.replaceChildren("The viewer could not check the local connection. ", retry);
+    }
+  }
+
+  window.officialBrowser = {show};
+})();

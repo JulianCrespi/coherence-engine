@@ -7,16 +7,27 @@ the next study.
 
 ## What works
 
+The default branch contains the walkthrough source and Pages exporter. GitHub Pages serves the generated site from `gh-pages`. [Build and deployment](README.md#build-the-github-pages-export)
+
+The [repository layout](docs/README.md#repository-layout) maps the demo commands, application modules, tests, and research artifacts. Historical study runners and their pinned evidence remain at their recorded paths.
+
+The [GitHub Pages demo](https://juliancrespi.github.io/coherence-engine/) presents the Flint Pier case and 20 workdays from the synthetic archive. North controls open verified scenario snapshots. The [hosted Neo4j Browser](https://juliancrespi.github.io/coherence-engine/#relate) runs read-only Cypher against the complete Relate archive in a browser worker. The local walkthrough reruns the controls and can serve the archive over Bolt. [Build the Pages export](README.md#build-the-github-pages-export)
+
 The public demo follows Aster Harbor Instruments, a fictional company
 with two customer sites, North and South. In the judge viewer, change the North
 rename link, withhold or grant simulated Operations approval, and inspect the
 independent scheduler and inbox readback. The recorded replay remains available.
 The optional North Ask Both view runs a live, read-only comparison at Maya's cutoff.
-The candidate passed 33 tests, the three-case check, and strict replay of
-all 12 recorded calls. Desktop Chrome and a 390px viewport check passed.
+The viewer passed 45 tests, the three North scenarios and strict replay of all 12 recorded calls. The Flint Pier walkthrough passed desktop and portrait browser checks.
 An attended browser walkthrough also reached the Verifier receipt and
 Product’s recorded Discover view. [Demo setup](README.md) ·
 [Build evidence](docs/BUILD.md#north-judge-controls-mvp)
+
+The walkthrough opens with Flint Pier, a customer in the 20-workday simulation. The chapters show who can act and which Relate connection gives them context. The closeout shows temporary coverage, agreed ownership, and the checks and publication still open. The calendar opens in place. Each opened evidence record adds verified links to the graph beside it. On phones, a pinned preview shows the current link. On returning to an earlier chapter, the graph uses that day’s cutoff. Under **Explore → Neo4j Browser**, the official Browser opens the full read-only archive on GitHub Pages or through local Bolt. The North test pairs the editable Relate trace with the decision outcome and exposes the Cypher used by Delivery.
+
+The viewer uses the interlocking mark and cool palette from the Collective Intelligence reference. Desktop scenes use offset frosted panes, soft shadows, and edge lighting to frame the photos and active Relate connection. The [design contract](viewer/DESIGN.md) covers the casebook, North test, and live comparison.
+
+The Workday archive shows the complete evaluator event log by assigned day. November 24 is Day 17 and contains 54 logged events and 29 dated or linked source files. The browser labels final app exports and separates the 19 events recorded on November 25 from events recorded on November 24.
 
 The paired evaluator follows a separate 20-business-day scenario at the
 same fictional company. It reports the first point where the evidence

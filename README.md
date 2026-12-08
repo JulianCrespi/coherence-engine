@@ -15,16 +15,12 @@ Aster Harbor Instruments is the fictional company featured in the public demo an
 
 ## Project status
 
-The [walkthrough branch](https://github.com/JulianCrespi/coherence-engine/tree/codex/relate-judge-walkthrough) contains the Pages exporter and the [demo source layout](https://github.com/JulianCrespi/coherence-engine/blob/codex/relate-judge-walkthrough/docs/README.md#repository-layout).
-
 The [judge review and implementation plan](docs/hackathon-review/README.md)
 records the November 29 clean run, the three North decision checks, and a
 comparison with [12 other entries](docs/hackathon-review/FIELD.md).
 
-The judge walkthrough lets you reproduce all three North outcomes in the
-browser. Disconnect one Relate relationship, withhold or grant simulated
-Operations approval, then inspect the independent inbox receipt.
-[Run the walkthrough](#run-the-judge-walkthrough) ·
+In the North notice test, disconnect a Relate relationship, then restore it and review the proposal. Grant or withhold simulated Operations approval and inspect the independent inbox receipt.
+[Run the walkthrough locally](#run-the-judge-walkthrough) ·
 [Build evidence](docs/BUILD.md#north-judge-controls-mvp)
 
 The public research workspace includes the paired evaluator, its receipts,
@@ -48,7 +44,11 @@ Every organization generates knowledge through conversations, decisions, custome
 
 Coherence Engine explores an organizational intelligence layer that preserves experience, connects knowledge, and helps teams act on what they collectively know. The hackathon prototype follows a contract change and cross-team discovery at Aster Harbor Instruments.
 
+The [viewer design contract](viewer/DESIGN.md) documents the reference artwork, palette, typography, and interaction states.
+
 ## Run the judge walkthrough
+
+[Open the GitHub Pages demo](https://juliancrespi.github.io/coherence-engine/) to follow the Flint Pier case, browse all 20 workdays, and replay the three verified North scenarios. The Neo4j Browser tab loads the full synthetic Relate archive in your browser. To rerun the North controls in fresh stores, run the walkthrough locally.
 
 Use Python 3.14. The North experiment and recorded replay run without an API key, model account, or model weights.
 
@@ -66,11 +66,33 @@ Keep the terminal running while you use the viewer. If it displays **Failed to f
 restart the server. Select **Reload experiment** if the URL stays the same.
 If the port changes, open the newly printed URL.
 
+Start with **Follow Jules’ case**. In five chapters, see who takes the next action and the Relate connection that gives them context. The last chapter shows Flint Pier’s temporary contact, the Relate connections across apps, and the checks and publication still open.
+
+Open **See the evidence** to read the original app records and see their connections accumulate. Each record updates the next action. The first-person reading notes interpret the archive. **Explore the 20 workdays** opens the calendar inside the chapter.
+
+### Open the full graph in Neo4j Browser
+
+Open the [Neo4j Browser tab](https://juliancrespi.github.io/coherence-engine/#relate), select a starter query, and open the Browser. Select **Run** to draw the graph or enter your own Cypher. The page loads the read-only archive into a Relate WebAssembly worker. Queries run on your device. Add `LIMIT` or aggregate a result that exceeds 1,000 rows.
+
+To use the local Relate Bolt server, install the [Relate CLI](https://relatedb.ai/docs/get-started/install/) and use an [official self-hosted Neo4j Browser JAR](https://neo4j.com/docs/browser/legacy/deployment-modes/dedicated-web-server/). The walkthrough serves the Browser files from the JAR.
+
+```sh
+.venv/bin/python -B judge_replay.py --serve --relate-cli relate --browser-jar /path/to/neo4j-browser.jar
+```
+
+Choose **Explore → Neo4j Browser** in the walkthrough, select a starter query, and open the official Browser. Select **Run** to draw the result. If prompted, choose **No authentication** with the prefilled Bolt address. The loopback Bolt listener serves the full synthetic archive in read-only mode. The Browser can also run other Cypher queries against that archive. It shuts down with the walkthrough server.
+
+### Run the North notice test
+
+Choose **Explore → North notice test** or **Test a live handoff at North** at the end of the case.
+
 1. In **Remember**, see the fresh Delivery session recover Maya’s partnership and Ari’s handoff. Open **Respond**.
-2. Read both passages and inspect `north-critical` in the graph. Select **Disconnect rename** to remove the `REVISED_BY` link.
+2. Inspect `north-critical` in the **Neo4j Relate graph** and read both source passages. Select **Disconnect rename** to remove `REVISED_BY`. **Inspect the Cypher** opens the traversal used by Delivery.
 3. Select **Restore rename** to recover one pending proposal. Open **Verifier** to see the unchanged scheduler and empty inbox while approval is withheld.
 4. Select **Operations · simulated** and approve the exact North repair for `notify-8`, revision `north-v2`, and 24 hours.
 5. Select **Inspect North receipt**. The inbox confirms one delivery at 24 hours. South stays at 48 hours, and both monthly jobs stay at 720 hours.
+
+Choose **Explore → Workday archive** to browse all logged events for each of the 20 simulated workdays. It opens on **November 24, Day 17**. Inspect an event or switch to **App records**. The timeline groups records by their original timestamp, including events recorded after the assigned date. App files can be dated on the selected day or referenced by its events. Historical Jira, Git, and Salesforce records carry a final-export label. The featured record still shows an employee-agent assignment read from the packaged Relate startup graph.
 
 **Reset experiment** restores the pending proposal and the original schedule. Each control runs the scripted fixture against a new temporary Relate store and SQLite simulator.
 Approval reruns the fixture through approval and verification in one execution. **Verifier** displays the independent readback already produced by that run.
@@ -78,6 +100,24 @@ Approval reruns the fixture through approval and verification in one execution. 
 **Remember** and optional **Discover** show the original recorded model replay. The replay reruns its graph and simulator operations and compares them with the recording.
 **Respond** uses deterministic scripted tool calls for the interactive experiment. All people, records, and business systems in this demo are fictional.
 Licensing remains on hold. [Expected North outcomes](docs/hackathon-review/README.md#reproduce-the-north-experiment)
+
+### Build the GitHub Pages export
+
+After installing the local dependencies, run `.venv/bin/python -B build_pages.py /path/to/empty-directory` to export the walkthrough, app records, and replay snapshots. The source lives on `main`. GitHub Pages serves the generated files from the root of `gh-pages`.
+
+To include the full Browser, prepare a directory containing these pinned upstream files.
+
+- `neo4j-browser-ce-2025.8.0.jar` from [Neo4j Community 2025.08.0 archive](https://dist.neo4j.org/neo4j-community-2025.08.0-unix.tar.gz). The JAR is in the archive’s `lib/` directory.
+- `neo4j-browser-source.tar.gz` from the [matching Neo4j Browser source tag](https://codeload.github.com/neo4j/neo4j-browser/tar.gz/refs/tags/neo4j-2025.08.0).
+- `relate-relate-wasm-1.5.0.tgz` from [Relate WASM 1.5.0](https://www.npmjs.com/package/@relate/relate-wasm/v/1.5.0). Run `npm pack @relate/relate-wasm@1.5.0` in the asset directory.
+- `relate-license.txt` from the [Relate 1.5.0 license](https://raw.githubusercontent.com/relatedb/relate/v1.5.0/LICENSE).
+
+```sh
+.venv/bin/python -B build_pages.py /path/to/empty-directory \
+  --browser-assets /path/to/upstream-files --relate-cli /path/to/relate
+```
+
+The builder checks the upstream hashes and requires Relate CLI 1.5.0 to clone the reviewed archive. The resulting Browser distribution includes the upstream notices and corresponding Neo4j Browser source. [Implementation and release checks](docs/BUILD.md#github-pages-graph-exploration)
 
 ## How it uses Relate
 
@@ -113,6 +153,8 @@ For live answers, install the Codex CLI and sign in to ChatGPT. Ask a fictional 
 The tests check permissions, temporal cutoffs, watch retries, replay, and simulated effects. They also compare the included graph with a fresh fixture at both Maya cutoffs.
 
 ## Maintain the prototype
+
+The root contains the demo commands. The implementation modules live in [coherence_engine](coherence_engine/), the browser assets in [viewer](viewer/), and the demo tests in [tests](tests/). The [documentation index](docs/README.md#repository-layout) maps the archive, research evidence, and historical records.
 
 See [AGENTS.md](AGENTS.md) for source boundaries, verification commands, and how to record changes to the demo.
 

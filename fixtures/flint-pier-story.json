@@ -1,0 +1,615 @@
+[
+  {
+    "day": 1,
+    "title": "Jules separates arrival from freshness",
+    "summary": "A sensor can reconnect and deliver an old temperature reading. Jules writes down what Support needs to know. Teo asks what Sales can promise Flint Pier.",
+    "decision": "Jules calls for device time, delivery time and the customer’s freshness clause before anyone calls the reading current.",
+    "people": [
+      "Jules",
+      "Teo"
+    ],
+    "evidence": [
+      {
+        "node": "observation:record:confluence/general/CONF-ENG-001.md:3ef839a375c79688",
+        "app": "Confluence",
+        "title": "Working hypotheses",
+        "author": "Jules",
+        "quote": "If the timestamp or clause is unresolved, report the known delivery and connectivity facts and leave freshness unconfirmed.",
+        "path": "confluence/general/CONF-ENG-001.md",
+        "connection": [
+          "observation:record:confluence/general/CONF-ENG-001.md:3ef839a375c79688",
+          "MENTIONS_CONCEPT",
+          "concept:Operator freshness"
+        ],
+        "jules_focus": "I need the device time and Flint Pier’s contract limit before calling a reading current.",
+        "handoff": {
+          "person": "Teo · Commercial",
+          "action": "Check which renewal clause applies before promising that a replayed reading is current."
+        },
+        "threads": [
+          [
+            "observation:record:confluence/general/CONF-ENG-001.md:3ef839a375c79688",
+            "MENTIONS_CONCEPT",
+            "concept:Operator freshness"
+          ],
+          [
+            "observation:record:confluence/general/CONF-ENG-001.md:3ef839a375c79688",
+            "MENTIONS_CONCEPT",
+            "concept:Buffered replay"
+          ]
+        ]
+      },
+      {
+        "node": "observation:slack:slack/channels/sales_marketing/2026-11-02.json:0:d8cd65cac6372248",
+        "app": "Slack",
+        "title": "Flint Pier renewal question",
+        "author": "Teo",
+        "quote": "Can I call it current if it just landed, or does it still have to meet Flint Pier’s data-age clause?",
+        "path": "slack/channels/sales_marketing/2026-11-02.json",
+        "pointer": 0,
+        "connection": [
+          "observation:slack:slack/channels/sales_marketing/2026-11-02.json:0:d8cd65cac6372248",
+          "MENTIONS_CONCEPT",
+          "concept:Operator freshness"
+        ],
+        "jules_focus": "Teo is asking about the same freshness rule I wrote down in Confluence. Sales needs the account’s cutoff.",
+        "handoff": {
+          "person": "Jules · Backend Engineering",
+          "action": "Use the Sales question to check the device timestamp against Flint Pier’s terms and flag any missing evidence."
+        },
+        "threads": [
+          [
+            "observation:slack:slack/channels/sales_marketing/2026-11-02.json:0:d8cd65cac6372248",
+            "MENTIONS_CONCEPT",
+            "concept:Operator freshness"
+          ]
+        ]
+      }
+    ],
+    "graph": {
+      "nodes": [
+        {
+          "id": "person:Jules",
+          "label": "Jules"
+        },
+        {
+          "id": "record:confluence/general/CONF-ENG-001.md",
+          "label": "Working hypotheses"
+        },
+        {
+          "id": "observation:record:confluence/general/CONF-ENG-001.md:3ef839a375c79688",
+          "label": "Outage recovery guidance"
+        },
+        {
+          "id": "source:corpus/confluence/general/CONF-ENG-001.md#L14",
+          "label": "Confluence passage"
+        },
+        {
+          "id": "observation:slack:slack/channels/sales_marketing/2026-11-02.json:0:d8cd65cac6372248",
+          "label": "Sales’ freshness question"
+        },
+        {
+          "id": "concept:Operator freshness",
+          "label": "Operator freshness"
+        },
+        {
+          "id": "concept:Buffered replay",
+          "label": "Buffered replay"
+        }
+      ],
+      "edges": [
+        [
+          "person:Jules",
+          "AUTHORED",
+          "record:confluence/general/CONF-ENG-001.md"
+        ],
+        [
+          "record:confluence/general/CONF-ENG-001.md",
+          "HAS_OBSERVATION",
+          "observation:record:confluence/general/CONF-ENG-001.md:3ef839a375c79688"
+        ],
+        [
+          "observation:record:confluence/general/CONF-ENG-001.md:3ef839a375c79688",
+          "EVIDENCED_BY",
+          "source:corpus/confluence/general/CONF-ENG-001.md#L14"
+        ],
+        [
+          "observation:record:confluence/general/CONF-ENG-001.md:3ef839a375c79688",
+          "MENTIONS_CONCEPT",
+          "concept:Operator freshness"
+        ],
+        [
+          "observation:slack:slack/channels/sales_marketing/2026-11-02.json:0:d8cd65cac6372248",
+          "MENTIONS_CONCEPT",
+          "concept:Operator freshness"
+        ],
+        [
+          "observation:record:confluence/general/CONF-ENG-001.md:3ef839a375c79688",
+          "MENTIONS_CONCEPT",
+          "concept:Buffered replay"
+        ]
+      ]
+    }
+  },
+  {
+    "day": 6,
+    "title": "Flint Pier sees old readings marked current",
+    "summary": "Imani reports the failure Jules had described. HarborQueue, the system that delivers readings after an outage, sent an old sample. The console treated its arrival time as the measurement time.",
+    "decision": "Engineering now has a concrete check. Replay an old sample and see whether the console marks it stale.",
+    "people": [
+      "Imani"
+    ],
+    "evidence": [
+      {
+        "node": "observation:slack:slack/channels/incidents/2026-11-09.json:1:6a3db251b422eee7",
+        "app": "Slack",
+        "title": "Flint Pier incident report",
+        "author": "Imani",
+        "quote": "Buffered Tideglass readings appeared current after reconnection even though they exceeded Flint Pier’s contractual freshness limit. Maren Holt confirmed that the console calculated data age from HarborQueue’s replay delivery time instead of the device timestamp (ENG-110).",
+        "path": "slack/channels/incidents/2026-11-09.json",
+        "pointer": 1,
+        "connection": [
+          "observation:slack:slack/channels/incidents/2026-11-09.json:1:6a3db251b422eee7",
+          "REFERS_TO_RECORD",
+          "record:jira/ENG-110.json"
+        ],
+        "jules_focus": "Now I have a ticket that points to the exact timestamp error I warned about.",
+        "handoff": {
+          "person": "Jules · Backend Engineering",
+          "action": "Reproduce the issue from ENG-110. Compare the device time with the delivery time on an old replayed sample."
+        },
+        "threads": [
+          [
+            "observation:slack:slack/channels/incidents/2026-11-09.json:1:6a3db251b422eee7",
+            "MENTIONS_CONCEPT",
+            "concept:Operator freshness"
+          ]
+        ]
+      }
+    ],
+    "graph": {
+      "nodes": [
+        {
+          "id": "person:Imani",
+          "label": "Imani"
+        },
+        {
+          "id": "slack:slack/channels/incidents/2026-11-09.json:1",
+          "label": "Incident channel"
+        },
+        {
+          "id": "observation:slack:slack/channels/incidents/2026-11-09.json:1:6a3db251b422eee7",
+          "label": "Stale reading report"
+        },
+        {
+          "id": "record:jira/ENG-110.json",
+          "label": "Jira ENG-110"
+        },
+        {
+          "id": "concept:Operator freshness",
+          "label": "Operator freshness"
+        }
+      ],
+      "edges": [
+        [
+          "person:Imani",
+          "AUTHORED",
+          "slack:slack/channels/incidents/2026-11-09.json:1"
+        ],
+        [
+          "slack:slack/channels/incidents/2026-11-09.json:1",
+          "HAS_OBSERVATION",
+          "observation:slack:slack/channels/incidents/2026-11-09.json:1:6a3db251b422eee7"
+        ],
+        [
+          "observation:slack:slack/channels/incidents/2026-11-09.json:1:6a3db251b422eee7",
+          "REFERS_TO_RECORD",
+          "record:jira/ENG-110.json"
+        ],
+        [
+          "observation:slack:slack/channels/incidents/2026-11-09.json:1:6a3db251b422eee7",
+          "MENTIONS_CONCEPT",
+          "concept:Operator freshness"
+        ]
+      ]
+    }
+  },
+  {
+    "day": 14,
+    "title": "The escalation route is still a proposal",
+    "summary": "Imani replies to HarborQueue about who will take the call. Support needs the original sample time and the terms that apply to Flint Pier.",
+    "decision": "Imani is checking the proposed ownership split. This message records the investigation, before anyone accepts the Support handoff.",
+    "people": [
+      "Imani"
+    ],
+    "evidence": [
+      {
+        "node": "observation:record:emails/outbound/2026-11-19/imani.eml:0b38739a538a00d0",
+        "app": "Email",
+        "title": "Reply to HarborQueue about escalation ownership",
+        "author": "Imani",
+        "quote": "I received your note on HarborQueue replay escalation and am investigating the proposed ownership split and contact coverage. I’m using each reading’s source timestamp and the applicable account terms, including Flint Pier’s, to check how Support should assess freshness.",
+        "path": "emails/outbound/2026-11-19/imani.eml",
+        "connection": [
+          "party:elias.voss@harborqueue.example",
+          "NAMED_AS_RECIPIENT",
+          "record:emails/outbound/2026-11-19/imani.eml"
+        ],
+        "jules_focus": "Imani is checking the proposed split with HarborQueue. I still need an agreed route for Support.",
+        "handoff": {
+          "person": "Elias · HarborQueue",
+          "action": "Use Imani’s reply to clarify the vendor’s contact coverage while Aster Harbor confirms who owns the case."
+        },
+        "threads": [
+          [
+            "observation:record:emails/outbound/2026-11-19/imani.eml:0b38739a538a00d0",
+            "MENTIONS_CONCEPT",
+            "concept:Operator freshness"
+          ],
+          [
+            "observation:record:emails/outbound/2026-11-19/imani.eml:0b38739a538a00d0",
+            "MENTIONS_CONCEPT",
+            "concept:Escalation ownership"
+          ]
+        ]
+      }
+    ],
+    "graph": {
+      "nodes": [
+        {
+          "id": "person:Imani",
+          "label": "Imani"
+        },
+        {
+          "id": "record:emails/outbound/2026-11-19/imani.eml",
+          "label": "Escalation email"
+        },
+        {
+          "id": "party:elias.voss@harborqueue.example",
+          "label": "Elias at HarborQueue"
+        },
+        {
+          "id": "observation:record:emails/outbound/2026-11-19/imani.eml:0b38739a538a00d0",
+          "label": "Ownership under review"
+        },
+        {
+          "id": "concept:Operator freshness",
+          "label": "Operator freshness"
+        },
+        {
+          "id": "concept:Escalation ownership",
+          "label": "Escalation ownership"
+        }
+      ],
+      "edges": [
+        [
+          "person:Imani",
+          "SENT",
+          "record:emails/outbound/2026-11-19/imani.eml"
+        ],
+        [
+          "party:elias.voss@harborqueue.example",
+          "NAMED_AS_RECIPIENT",
+          "record:emails/outbound/2026-11-19/imani.eml"
+        ],
+        [
+          "record:emails/outbound/2026-11-19/imani.eml",
+          "HAS_OBSERVATION",
+          "observation:record:emails/outbound/2026-11-19/imani.eml:0b38739a538a00d0"
+        ],
+        [
+          "observation:record:emails/outbound/2026-11-19/imani.eml:0b38739a538a00d0",
+          "MENTIONS_CONCEPT",
+          "concept:Operator freshness"
+        ],
+        [
+          "observation:record:emails/outbound/2026-11-19/imani.eml:0b38739a538a00d0",
+          "MENTIONS_CONCEPT",
+          "concept:Escalation ownership"
+        ]
+      ]
+    }
+  },
+  {
+    "day": 19,
+    "title": "Jules takes the Support handoff",
+    "summary": "Lian, the Product lead, asks who will take the next report of an old reading. Jules accepts responsibility and tells Support to keep duplicate deliveries in one case.",
+    "decision": "Jules owns the case. Imani will check timestamp mapping and renewal wording. Lian commits to publishing the route.",
+    "people": [
+      "Jules",
+      "Imani",
+      "Lian"
+    ],
+    "evidence": [
+      {
+        "node": "observation:meeting:zoom_2026-11-26_187708b0:3ad71988931ea1f0",
+        "app": "Zoom",
+        "title": "Jules accepts the escalation",
+        "author": "Jules",
+        "quote": "Yeah, I'll own it. If the same buffered reading comes in twice, attach both deliveries to the same case.",
+        "path": "zoom/2026-11-26/zoom_2026-11-26_187708b0.md",
+        "pointer": "L20",
+        "connection": [
+          "person:Jules",
+          "SAID",
+          "observation:meeting:zoom_2026-11-26_187708b0:3ad71988931ea1f0"
+        ],
+        "jules_focus": "I can give Support one case owner and one place to keep duplicate deliveries.",
+        "handoff": {
+          "person": "Support",
+          "action": "Escalate a suspected miss to Jules. Attach both deliveries if HarborQueue replays the same reading twice."
+        },
+        "threads": [
+          [
+            "observation:meeting:zoom_2026-11-26_187708b0:3ad71988931ea1f0",
+            "MENTIONS_CONCEPT",
+            "concept:Buffered replay"
+          ]
+        ]
+      },
+      {
+        "node": "observation:meeting:zoom_2026-11-26_187708b0:70fc24d06178b8b0",
+        "app": "Zoom",
+        "title": "Imani takes the evidence checks",
+        "author": "Imani",
+        "quote": "I'll verify the Flint Pier timestamp mapping and check the renewal wording with Product.",
+        "path": "zoom/2026-11-26/zoom_2026-11-26_187708b0.md",
+        "pointer": "L24",
+        "connection": [
+          "person:Imani",
+          "SAID",
+          "observation:meeting:zoom_2026-11-26_187708b0:70fc24d06178b8b0"
+        ],
+        "jules_focus": "I can acknowledge the case while Imani checks the timestamp mapping and the renewal clause.",
+        "handoff": {
+          "person": "Jules · Backend Engineering",
+          "action": "Tell Support the case is open and the freshness assessment is pending."
+        },
+        "threads": [
+          [
+            "observation:meeting:zoom_2026-11-26_187708b0:70fc24d06178b8b0",
+            "MENTIONS_CONCEPT",
+            "concept:Operator freshness"
+          ]
+        ]
+      },
+      {
+        "node": "observation:meeting:zoom_2026-11-26_187708b0:f8ec0e35fee24c8b",
+        "app": "Zoom",
+        "title": "Lian confirms the decision",
+        "author": "Lian",
+        "quote": "Jules owns Flint Pier freshness escalations from Support through resolution, and Imani owns the timestamp and renewal clause checks.",
+        "path": "zoom/2026-11-26/zoom_2026-11-26_187708b0.md",
+        "pointer": "L26",
+        "connection": [
+          "person:Lian",
+          "SAID",
+          "observation:meeting:zoom_2026-11-26_187708b0:f8ec0e35fee24c8b"
+        ],
+        "jules_focus": "I own the case through resolution. Imani owns the checks, and Lian owns publishing the route.",
+        "handoff": {
+          "person": "Lian · Product",
+          "action": "Put the agreed ownership and the evidence Support needs to collect on the pilot acceptance page."
+        },
+        "threads": [
+          [
+            "observation:meeting:zoom_2026-11-26_187708b0:f8ec0e35fee24c8b",
+            "MENTIONS_CONCEPT",
+            "concept:Escalation ownership"
+          ]
+        ]
+      }
+    ],
+    "graph": {
+      "nodes": [
+        {
+          "id": "person:Jules",
+          "label": "Jules"
+        },
+        {
+          "id": "observation:meeting:zoom_2026-11-26_187708b0:3ad71988931ea1f0",
+          "label": "Accepts Support handoff"
+        },
+        {
+          "id": "meeting:zoom_2026-11-26_187708b0",
+          "label": "Flint Pier meeting"
+        },
+        {
+          "id": "observation:meeting:zoom_2026-11-26_187708b0:f8ec0e35fee24c8b",
+          "label": "Confirms the owners"
+        },
+        {
+          "id": "person:Lian",
+          "label": "Lian"
+        },
+        {
+          "id": "observation:meeting:zoom_2026-11-26_187708b0:70fc24d06178b8b0",
+          "label": "Commits to the timestamp checks"
+        },
+        {
+          "id": "person:Imani",
+          "label": "Imani"
+        },
+        {
+          "id": "concept:Buffered replay",
+          "label": "Buffered replay"
+        },
+        {
+          "id": "concept:Operator freshness",
+          "label": "Operator freshness"
+        },
+        {
+          "id": "concept:Escalation ownership",
+          "label": "Escalation ownership"
+        }
+      ],
+      "edges": [
+        [
+          "person:Jules",
+          "SAID",
+          "observation:meeting:zoom_2026-11-26_187708b0:3ad71988931ea1f0"
+        ],
+        [
+          "meeting:zoom_2026-11-26_187708b0",
+          "HAS_OBSERVATION",
+          "observation:meeting:zoom_2026-11-26_187708b0:3ad71988931ea1f0"
+        ],
+        [
+          "meeting:zoom_2026-11-26_187708b0",
+          "HAS_OBSERVATION",
+          "observation:meeting:zoom_2026-11-26_187708b0:f8ec0e35fee24c8b"
+        ],
+        [
+          "person:Lian",
+          "SAID",
+          "observation:meeting:zoom_2026-11-26_187708b0:f8ec0e35fee24c8b"
+        ],
+        [
+          "meeting:zoom_2026-11-26_187708b0",
+          "HAS_OBSERVATION",
+          "observation:meeting:zoom_2026-11-26_187708b0:70fc24d06178b8b0"
+        ],
+        [
+          "person:Imani",
+          "SAID",
+          "observation:meeting:zoom_2026-11-26_187708b0:70fc24d06178b8b0"
+        ],
+        [
+          "observation:meeting:zoom_2026-11-26_187708b0:3ad71988931ea1f0",
+          "MENTIONS_CONCEPT",
+          "concept:Buffered replay"
+        ],
+        [
+          "observation:meeting:zoom_2026-11-26_187708b0:70fc24d06178b8b0",
+          "MENTIONS_CONCEPT",
+          "concept:Operator freshness"
+        ],
+        [
+          "observation:meeting:zoom_2026-11-26_187708b0:f8ec0e35fee24c8b",
+          "MENTIONS_CONCEPT",
+          "concept:Escalation ownership"
+        ]
+      ]
+    }
+  },
+  {
+    "day": 20,
+    "title": "Operators get temporary coverage",
+    "summary": "Inez, the People Operations lead, takes calls from operators while they wait for the handoff date and freshness check. The Jira export still lists Lian’s task to publish the agreed route as To Do.",
+    "decision": "Support has a named owner and operators have temporary cover. The archived records leave publication and a resolved customer case unverified.",
+    "people": [
+      "Inez",
+      "Lian"
+    ],
+    "evidence": [
+      {
+        "node": "observation:slack:slack/channels/dm_inez_talia/2026-11-27.json:2:73f8a19c45e31bd3",
+        "app": "Slack",
+        "title": "Temporary coverage for operators",
+        "author": "Inez",
+        "quote": "I’ll coordinate Flint Pier operator escalations starting today, Day 20, until the Day 10 freshness check is complete and the incoming owner’s effective date is confirmed.",
+        "path": "slack/channels/dm_inez_talia/2026-11-27.json",
+        "pointer": 2,
+        "connection": [
+          "observation:slack:slack/channels/dm_inez_talia/2026-11-27.json:2:73f8a19c45e31bd3",
+          "MENTIONS_CONCEPT",
+          "concept:Escalation ownership"
+        ],
+        "jules_focus": "Inez gives operators a temporary contact while my Support handoff moves forward.",
+        "handoff": {
+          "person": "Operators",
+          "action": "Route escalations through Inez while the freshness check and the incoming owner’s effective date are pending."
+        },
+        "threads": [
+          [
+            "observation:slack:slack/channels/dm_inez_talia/2026-11-27.json:2:73f8a19c45e31bd3",
+            "MENTIONS_CONCEPT",
+            "concept:Escalation ownership"
+          ]
+        ]
+      },
+      {
+        "node": "record:jira/PROD-116.json",
+        "app": "Jira",
+        "title": "PROD-116 · To Do",
+        "author": "Lian",
+        "quote": "Confirm the Flint Pier freshness escalation owner and record the agreed route on the pilot acceptance page",
+        "path": "jira/PROD-116.json",
+        "pointer": "title",
+        "attribution": "Assignee",
+        "connection": [
+          "observation:record:jira/PROD-116.json:ed7ff2eafca6a39b",
+          "MENTIONS_CONCEPT",
+          "concept:Escalation ownership"
+        ],
+        "jules_focus": "The Jira ticket still says To Do. I can point people to the decision and see that the route still needs publishing.",
+        "handoff": {
+          "person": "Lian · Product",
+          "action": "Complete PROD-116 by recording the agreed escalation route on the pilot acceptance page."
+        },
+        "threads": [
+          [
+            "observation:record:jira/PROD-116.json:ed7ff2eafca6a39b",
+            "MENTIONS_CONCEPT",
+            "concept:Escalation ownership"
+          ]
+        ]
+      }
+    ],
+    "graph": {
+      "nodes": [
+        {
+          "id": "person:Inez",
+          "label": "Inez"
+        },
+        {
+          "id": "slack:slack/channels/dm_inez_talia/2026-11-27.json:2",
+          "label": "Operator coverage message"
+        },
+        {
+          "id": "observation:slack:slack/channels/dm_inez_talia/2026-11-27.json:2:73f8a19c45e31bd3",
+          "label": "Temporary coverage"
+        },
+        {
+          "id": "concept:Escalation ownership",
+          "label": "Escalation ownership"
+        },
+        {
+          "id": "observation:record:jira/PROD-116.json:ed7ff2eafca6a39b",
+          "label": "Publication task snapshot"
+        },
+        {
+          "id": "record:jira/PROD-116.json",
+          "label": "Jira PROD-116"
+        }
+      ],
+      "edges": [
+        [
+          "person:Inez",
+          "AUTHORED",
+          "slack:slack/channels/dm_inez_talia/2026-11-27.json:2"
+        ],
+        [
+          "slack:slack/channels/dm_inez_talia/2026-11-27.json:2",
+          "HAS_OBSERVATION",
+          "observation:slack:slack/channels/dm_inez_talia/2026-11-27.json:2:73f8a19c45e31bd3"
+        ],
+        [
+          "observation:slack:slack/channels/dm_inez_talia/2026-11-27.json:2:73f8a19c45e31bd3",
+          "MENTIONS_CONCEPT",
+          "concept:Escalation ownership"
+        ],
+        [
+          "observation:record:jira/PROD-116.json:ed7ff2eafca6a39b",
+          "MENTIONS_CONCEPT",
+          "concept:Escalation ownership"
+        ],
+        [
+          "record:jira/PROD-116.json",
+          "HAS_OBSERVATION",
+          "observation:record:jira/PROD-116.json:ed7ff2eafca6a39b"
+        ]
+      ]
+    }
+  }
+]

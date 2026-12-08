@@ -10,7 +10,7 @@ from types import SimpleNamespace
 
 import relate
 
-from demo_discovery import Discovery, SEED_DISCOVERY
+from coherence_engine.demo_discovery import Discovery, SEED_DISCOVERY
 from demo_store import (
     Denied,
     Gateway,

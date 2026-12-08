@@ -1,26 +1,65 @@
 """Replay the recorded Coherence Engine tools against a fresh local store."""
 
 import argparse
+from contextlib import contextmanager, nullcontext
 import hashlib
 import json
 from http.server import BaseHTTPRequestHandler, HTTPServer
+from mimetypes import guess_type
 from pathlib import Path
+import re
+import signal
+import subprocess
 from tempfile import TemporaryDirectory
+from time import monotonic, sleep
 from urllib.parse import parse_qs, urlsplit
 from uuid import uuid4
+from zipfile import BadZipFile, ZipFile
 
 import relate
 
+from coherence_engine.archive_activity import UnknownWorkdayRecord, WorkdayArchive
+from coherence_engine.archive_roster import ArchiveRoster, UnknownArchiveDay
 from demo import FIXTURE, Trace, run_demo, run_discovery
 from demo_store import Denied, approval_token
-from judge_view import NORTH_ROLES, build_north_view
-from north_judge_controls import APPROVED, DISCONNECTED, PENDING, run_north_scenario
+from coherence_engine.judge_view import NORTH_ROLES, build_north_view
+from coherence_engine.north_judge_controls import APPROVED, DISCONNECTED, PENDING, run_north_scenario
+from coherence_engine.story_case import StoryCase, UnknownStoryChapter
 
 
 ROOT = Path(__file__).resolve().parent
 RECORDING = ROOT / "fixtures" / "live-walkthrough.json"
 PORT = 8765
 SESSION_KEYS = {"session", "prior_session", "author_session", "reader_session"}
+
+VIEWER_ASSETS = {
+    "/": ("index.html", "text/html; charset=utf-8"),
+    "/viewer.css": ("viewer.css", "text/css; charset=utf-8"),
+    "/site-api.js": ("site-api.js", "text/javascript; charset=utf-8"),
+    "/viewer.js": ("viewer.js", "text/javascript; charset=utf-8"),
+    "/graph.js": ("graph.js", "text/javascript; charset=utf-8"),
+    "/graph.css": ("graph.css", "text/css; charset=utf-8"),
+    "/decision.js": ("decision.js", "text/javascript; charset=utf-8"),
+    "/decision.css": ("decision.css", "text/css; charset=utf-8"),
+    "/archive.js": ("archive.js", "text/javascript; charset=utf-8"),
+    "/workday-activity.js": ("workday-activity.js", "text/javascript; charset=utf-8"),
+    "/archive.css": ("archive.css", "text/css; charset=utf-8"),
+    "/instrument-sans.woff2": ("fonts/InstrumentSans-Latin.woff2", "font/woff2"),
+    "/instrument-sans-latin-ext.woff2": ("fonts/InstrumentSans-LatinExt.woff2", "font/woff2"),
+    "/mark.svg": ("mark.svg", "image/svg+xml"),
+    "/official-browser.js": ("official-browser.js", "text/javascript; charset=utf-8"),
+    "/case.js": ("case.js", "text/javascript; charset=utf-8"),
+    "/case.css": ("case.css", "text/css; charset=utf-8"),
+    "/north-brief.js": ("north-brief.js", "text/javascript; charset=utf-8"),
+    "/north-brief.css": ("north-brief.css", "text/css; charset=utf-8"),
+    "/story-icons.svg": ("story-icons.svg", "image/svg+xml"),
+    "/harbor-depot.jpg": ("harbor-depot.jpg", "image/jpeg"),
+    **{f"/scenes/{name}.webp": (f"scenes/{name}.webp", "image/webp")
+       for name in ("signal-loss", "reading-delay", "jules", "imani", "inez")},
+    "/company.json": ("company.json", "application/json; charset=utf-8"),
+    "/arrival.css": ("arrival.css", "text/css; charset=utf-8"),
+    "/arrival.js": ("arrival.js", "text/javascript; charset=utf-8"),
+}
 
 
 class ReplayMismatch(ValueError):
@@ -153,21 +192,151 @@ class NorthControls:
             raise Denied("This action is unavailable in this run or viewpoint.")
 
 
+class JudgeServer(HTTPServer):
+    # Queue simultaneous browser asset requests while keeping replay actions serial.
+    request_queue_size = 32
+
+    def __init__(self, address, handler):
+        self.roster = ArchiveRoster(ROOT)
+        self.activity = WorkdayArchive(ROOT)
+        self.story = StoryCase(ROOT)
+        super().__init__(address, handler)
+
+    def server_close(self):
+        try:
+            super().server_close()
+        finally:
+            try:
+                self.roster.close()
+            finally:
+                self.story.close()
+
+
+@contextmanager
+def browser_bolt(cli, store, web_port):
+    """Serve only the pinned synthetic store via the official Relate CLI."""
+    with TemporaryDirectory(prefix="coherence-bolt-") as directory:
+        log = Path(directory) / "relate.log"
+        with log.open("wb") as output, subprocess.Popen([
+            cli, "serve", "--database", str(store), "--host", "127.0.0.1",
+            "--bolt", "0", "--bolt-identity", "Neo4j/5.26.0",
+            "--read-only", "--auth", "none",
+            "--ws-allow-origin", f"http://127.0.0.1:{web_port}",
+            "--ws-allow-origin", f"http://localhost:{web_port}",
+        ], stdout=output, stderr=subprocess.STDOUT, stdin=subprocess.DEVNULL) as process:
+            try:
+                deadline = monotonic() + 8
+                while monotonic() < deadline and process.poll() is None:
+                    match = re.search(r"Bolt enabled on 127\.0\.0\.1:(\d+)\.", log.read_text(errors="replace"))
+                    if match and int(match[1]) > 0:
+                        yield "bolt://127.0.0.1:" + match[1]
+                        return
+                    sleep(0.05)
+                raise OSError("Relate CLI did not open the Bolt port. Check the CLI version and archive.")
+            finally:
+                if process.poll() is None:
+                    process.terminate()
+                    try:
+                        process.wait(timeout=3)
+                    except subprocess.TimeoutExpired:
+                        process.kill()
+
+
+def stop_server(_signum, _frame):
+    raise KeyboardInterrupt
+
+
 def create_server(views, port):
     north = NorthControls()
-    assets = {
-        "/": ("index.html", "text/html; charset=utf-8"),
-        "/viewer.css": ("viewer.css", "text/css; charset=utf-8"),
-        "/viewer.js": ("viewer.js", "text/javascript; charset=utf-8"),
-    }
 
     class Handler(BaseHTTPRequestHandler):
         def do_GET(self):
             url = urlsplit(self.path)
+            if url.path == "/api/relate-browser":
+                bolt = self.server.browser_bolt if getattr(self.server, "browser_bundle", None) else None
+                self.send_json(200, {"bolt": bolt})
+                return
+            if url.path.startswith("/neo4j-browser/"):
+                bundle = getattr(self.server, "browser_bundle", None)
+                if not bundle:
+                    self.send_error(404)
+                    return
+                name = url.path.removeprefix("/neo4j-browser/") or "index.html"
+                try:
+                    payload = bundle.read("browser/" + name)
+                except KeyError:
+                    self.send_error(404)
+                    return
+                websocket = self.server.browser_bolt.replace("bolt://", "ws://", 1)
+                self.send_payload(200, payload, guess_type(name)[0] or "application/octet-stream",
+                                  csp="default-src 'self'; script-src 'self' 'unsafe-inline'; "
+                                      "style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; "
+                                      "worker-src 'self' blob:; object-src 'none'; frame-ancestors 'none'; "
+                                      f"connect-src 'self' {websocket}")
+                return
+            if url.path == "/api/story":
+                query = parse_qs(url.query, keep_blank_values=True)
+                values = query.get("chapter", [])
+                if (set(query) != {"chapter"} or len(values) != 1 or len(values[0]) != 1
+                        or not values[0].isascii() or not values[0].isdigit()):
+                    self.send_json(400, {"error": "Select a chapter from 1 to 5."})
+                    return
+                try:
+                    chapter = self.server.story.read(int(values[0]))
+                except UnknownStoryChapter:
+                    self.send_json(400, {"error": "Select a chapter from 1 to 5."})
+                except Exception as error:
+                    self.log_error("Archived decision lookup failed: %s", error)
+                    self.send_json(503, {"error": "The archived decision evidence is unavailable."})
+                else:
+                    self.send_json(200, chapter)
+                return
+            if url.path in {"/api/workday", "/api/workday-record"}:
+                query = parse_qs(url.query, keep_blank_values=True)
+                keys = {"day", "record"} if url.path == "/api/workday-record" else {"day"}
+                if (set(query) != keys or any(
+                        len(values) != 1 or len(values[0]) > 4
+                        or not values[0].isascii() or not values[0].isdigit()
+                        for values in query.values())):
+                    self.send_json(400, {"error": "Select a workday and, for a source, its record number."})
+                    return
+                try:
+                    day = int(query["day"][0])
+                    if "record" in query:
+                        result = self.server.activity.record(day, int(query["record"][0]))
+                    else:
+                        result = self.server.activity.read(day)
+                except UnknownArchiveDay as error:
+                    self.send_json(400, {"error": str(error)})
+                except UnknownWorkdayRecord:
+                    self.send_json(404, {"error": "This record is outside the selected workday."})
+                except Exception as error:
+                    self.log_error("Workday activity lookup failed: %s", error)
+                    self.send_json(503, {"error": "The published workday archive is unavailable."})
+                else:
+                    self.send_json(200, result)
+                return
+            if url.path == "/api/organization-roster":
+                query = parse_qs(url.query, keep_blank_values=True)
+                values = query.get("day", [])
+                if (set(query) != {"day"} or len(values) != 1 or len(values[0]) > 2
+                        or not values[0].isascii() or not values[0].isdigit()):
+                    self.send_json(400, {"error": "Select a business day from 1 to 20."})
+                    return
+                try:
+                    assignment = self.server.roster.read(int(values[0]))
+                except UnknownArchiveDay:
+                    self.send_json(400, {"error": "Select a business day from 1 to 20."})
+                except Exception as error:
+                    self.log_error("Archive roster lookup failed: %s", error)
+                    self.send_json(503, {"error": "The archived Relate roster is unavailable."})
+                else:
+                    self.send_json(200, assignment)
+                return
             if url.path == "/api/north-control":
                 role = parse_qs(url.query).get("role", ["delivery"])[0]
                 if role not in NORTH_ROLES:
-                    self.north_json(400, {"error": "Unknown North viewpoint."})
+                    self.send_json(400, {"error": "Unknown North viewpoint."})
                     return
                 if north.run_id is None:
                     try:
@@ -184,9 +353,13 @@ def create_server(views, port):
                     return
                 payload = json.dumps(views[key], ensure_ascii=False).encode()
                 content_type = "application/json; charset=utf-8"
-            elif url.path in assets:
-                name, content_type = assets[url.path]
-                payload = (ROOT / "viewer" / name).read_bytes()
+            elif url.path in VIEWER_ASSETS:
+                name, content_type = VIEWER_ASSETS[url.path]
+                try:
+                    payload = (ROOT / "viewer" / name).read_bytes()
+                except FileNotFoundError:
+                    self.send_error(404)
+                    return
             else:
                 self.send_error(404)
                 return
@@ -200,7 +373,7 @@ def create_server(views, port):
                        f"http://localhost:{self.server.server_port}"}
             origin = self.headers.get("Origin")
             if origin is not None and origin not in origins:
-                self.north_json(403, {"error": "North controls require the local viewer."})
+                self.send_json(403, {"error": "North controls require the local viewer."})
                 return
             try:
                 length = int(self.headers.get("Content-Length", ""))
@@ -213,7 +386,7 @@ def create_server(views, port):
                         or data["action"] not in ("disconnect", "restore", "approve", "reset")):
                     raise ValueError
             except (ValueError, TypeError):
-                self.north_json(400, {"error": "Invalid North control request."})
+                self.send_json(400, {"error": "Invalid North control request."})
                 return
 
             previous = north.run_id
@@ -221,7 +394,7 @@ def create_server(views, port):
                 north.apply(**data)
             except Denied as error:
                 if north.run_id == previous:
-                    self.north_json(409, {"error": str(error)})
+                    self.send_json(409, {"error": str(error)})
                     return
                 self.log_error("North run failed: %s", error)
             except Exception as error:
@@ -230,26 +403,26 @@ def create_server(views, port):
 
         def north_view(self, role):
             if north.result is None:
-                self.north_json(500, {"run_id": north.run_id, "error": "North run failed. Reset to retry."})
+                self.send_json(500, {"run_id": north.run_id, "error": "North run failed. Reset to retry."})
                 return
-            self.north_json(200, {"run_id": north.run_id, **build_north_view(north.result, role)})
+            self.send_json(200, {"run_id": north.run_id, **build_north_view(north.result, role)})
 
-        def north_json(self, code, value):
+        def send_json(self, code, value):
             self.send_payload(code, json.dumps(value, ensure_ascii=False).encode(),
                               "application/json; charset=utf-8")
 
-        def send_payload(self, code, payload, content_type):
+        def send_payload(self, code, payload, content_type, *,
+                         csp="default-src 'self'; object-src 'none'; frame-ancestors 'none'"):
             self.send_response(code)
             self.send_header("Content-Type", content_type)
             self.send_header("Content-Length", str(len(payload)))
             self.send_header("Cache-Control", "no-store")
             self.send_header("X-Content-Type-Options", "nosniff")
-            self.send_header("Content-Security-Policy",
-                             "default-src 'self'; object-src 'none'; frame-ancestors 'none'")
+            self.send_header("Content-Security-Policy", csp)
             self.end_headers()
             self.wfile.write(payload)
 
-    return HTTPServer(("127.0.0.1", port), Handler)
+    return JudgeServer(("127.0.0.1", port), Handler)
 
 
 def main():
@@ -258,7 +431,13 @@ def main():
     parser.add_argument("--trace", type=Path, help="Write a new verified replay trace.")
     parser.add_argument("--serve", action="store_true", help="Open a loopback judge view.")
     parser.add_argument("--port", type=int, default=PORT)
+    parser.add_argument("--relate-cli", help="Serve the full archive read-only for Neo4j Browser using this CLI.")
+    parser.add_argument("--browser-jar", type=Path, help="Official Neo4j Browser distribution JAR.")
     args = parser.parse_args()
+    if args.relate_cli and not args.serve:
+        parser.error("--relate-cli requires --serve")
+    if args.browser_jar and not args.relate_cli:
+        parser.error("--browser-jar requires --relate-cli")
     try:
         result = replay(args.recording, say=lambda line: print(line, flush=True))
         if args.trace:
@@ -266,14 +445,24 @@ def main():
                 json.dump(result, stream, indent=2)
                 stream.write("\n")
         if args.serve:
-            from judge_view import build_views
+            from coherence_engine.judge_view import build_views
 
+            signal.signal(signal.SIGTERM, stop_server)
             with create_server(build_views(result), args.port) as server:
-                print(f"Judge view at http://127.0.0.1:{server.server_port}", flush=True)
-                server.serve_forever()
+                browser = ZipFile(args.browser_jar) if args.browser_jar else nullcontext()
+                with browser as bundle:
+                    if bundle:
+                        bundle.getinfo("browser/index.html")
+                    connection = (browser_bolt(args.relate_cli, server.story.native_store(), server.server_port)
+                                  if args.relate_cli else nullcontext())
+                    with connection as bolt:
+                        server.browser_bolt = bolt
+                        server.browser_bundle = bundle
+                        print(f"Judge view at http://127.0.0.1:{server.server_port}", flush=True)
+                        server.serve_forever()
     except KeyboardInterrupt:
         return 0
-    except (OSError, KeyError, ValueError, Denied, relate.Error) as error:
+    except (OSError, KeyError, ValueError, BadZipFile, Denied, relate.Error) as error:
         print(f"Replay stopped. {error}")
         return 1
     return 0

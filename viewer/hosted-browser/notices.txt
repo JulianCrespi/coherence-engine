@@ -1,0 +1,13 @@
+Neo4j Browser 2025.8.0
+Copyright Neo4j Sweden AB
+License: GNU GPL version 3 or later. See LICENSE, NOTICE.txt, and LICENSES.txt.
+Corresponding upstream source: neo4j-browser-source.tar.gz
+Upstream tag: https://github.com/neo4j/neo4j-browser/tree/neo4j-2025.08.0
+The Pages launcher changes the HTML entry point to install a local transport.
+See coherence_engine/browser_export.py in the Coherence Engine source.
+
+Relate WebAssembly 1.5.0
+License: Apache License 2.0. See relate/LICENSE.
+Source: https://github.com/relatedb/relate/tree/v1.5.0
+Package: https://www.npmjs.com/package/@relate/relate-wasm/v/1.5.0
+The Pages build replaces the OPFS adapter with immutable in-memory slots.

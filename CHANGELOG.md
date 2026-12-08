@@ -3,6 +3,45 @@
 Dates mark completed work and verified research milestones. This
 repository is the working home for the prototype and Aster Harbor research.
 
+## 2026-12-08
+
+- Merged the reorganized walkthrough source and Pages exporter into the default branch. Linked the hosted viewer to the default setup guide.
+
+- Opened the full synthetic Relate graph in official Neo4j Browser on GitHub Pages. Added read-only Cypher queries in the browser and kept the local Bolt launch available.
+
+- Moved walkthrough implementation modules and tests into dedicated directories. Filed the Relate probe receipt and archive readback manifest with their evidence.
+
+- Published the Flint Pier case, workday archive, and North scenario replay on GitHub Pages. Added the Collective Intelligence header and demo link to the README.
+
+- Added a searchable timeline and source inspector for every logged OrgForge workday, opening on November 24.
+
+- Refined desktop lighting with white highlights, colored rims, translucent panes, and localized glows around Relate connections. Loosened desktop title tracking, increased vertical spacing, and drew matching badges for Aster Harbor and Flint Pier.
+
+- Applied the Collective Intelligence reference to the walkthrough and live North comparison. Added the interlocking mark, Instrument Sans, cool palette, and layered cover. Added frosted surfaces to the desktop masthead, Explore menu, and pinned mobile graph preview.
+
+## 2026-12-07
+
+- Summarized Flint Pier’s escalation outcome, cross-app Relate connections, and outstanding work in the Day 20 closeout.
+
+## 2026-12-06
+
+- Put the people, next action, and one Relate connection at the center of each Flint Pier chapter. Moved the full graph and workday calendar into disclosures that keep the chapter open.
+
+- Kept the decision graph beside the selected record. Opening a record reveals its new links and advances the graph within its own panel. Phones keep the current link visible in a compact preview.
+
+- Made the Flint Pier decision graph build up as judges open records. The graph keeps prior evidence visible and connects records through verified shared topics.
+
+- Added Jules’s perspective to the case records. Each record highlights its stored Relate connection and identifies who can act on it next.
+- Added an official Neo4j Browser launcher for the full synthetic archive over read-only local Bolt.
+
+- Added illustrated close-ups of the Flint Pier signal loss, the delayed reading and the people following the case. The clock exercise compares the six-minute delay with the five-minute example limit.
+
+- Made the Flint Pier escalation the main walkthrough. Five chapters trace Jules through twenty simulated workdays with original app records and dated Relate relationships.
+- Added company and customer identities, a timestamp exercise, an employee-agent directory and direct navigation between story milestones and daily work.
+
+- Redesigned the judge walkthrough around the North relationship trace, simulated approval, and independent receipt. The Delivery view exposes the Cypher used to resolve the target.
+- Added a calendar with one original work passage for each of the 20 business days in the companion OrgForge archive. Selecting a day reads the author’s assignment from the archived Relate startup graph.
+
 ## 2026-12-04
 
 - Added interactive North judge controls for the scheduler rename relationship,
