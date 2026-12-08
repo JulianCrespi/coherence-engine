@@ -93,6 +93,10 @@
           <dl class="home-stat-primary home-impact-primary">
             <div><dt>Overnight suggestions found in later searches</dt><dd>35 <span>of 37</span></dd></div>
           </dl>
+          <p class="home-impact-context">The suggestions resurfaced a dispatch warning and an unresolved customer handoff. The trial verified retrieval. Business outcomes remained unverified.</p>
+          <button class="home-impact-example-trigger" id="open-impact-examples" type="button" aria-haspopup="dialog" aria-controls="impact-examples">
+            Open two examples <svg aria-hidden="true"><use href="story-icons.svg#arrow-right"/></svg>
+          </button>
           <dl class="home-stats home-impact-stats">
             <div><dt>North notice window in the control test</dt><dd>48 h to 24 h</dd></div>
             <div><dt>Prior declines accepted on replay</dt><dd>2 of 3</dd></div>
@@ -104,6 +108,41 @@
           </div>
         </article>
       </div>
+
+      <dialog class="home-impact-dialog" id="impact-examples" aria-labelledby="impact-examples-title">
+        <header class="home-impact-dialog-head">
+          <h2 id="impact-examples-title">Where the suggestions resurfaced</h2>
+          <form method="dialog"><button class="home-impact-dialog-close" autofocus>Close</button></form>
+        </header>
+        <div class="home-impact-examples">
+          <article aria-labelledby="impact-tideglass-title">
+            <p class="home-impact-example-team">Product</p>
+            <h3 id="impact-tideglass-title">Tideglass’s dispatch warning</h3>
+            <dl>
+              <div><dt>Day 11 · Product reply</dt><dd>Lian proposed separate <strong>Measured</strong> and <strong>Received</strong> labels. A recently received reading can still be old. Lian asked teams to hold dispatch use until they verified the display and freshness rule.</dd></div>
+              <div><dt>Night 12 → Day 13 · Search</dt><dd>The overnight suggestion brought the timestamp question back into Lian’s search.</dd></div>
+              <div><dt>Still open</dt><dd>The deployed display behavior and approved dispatch rule remained unverified.</dd></div>
+            </dl>
+            <div class="home-impact-example-sources">
+              <a href="https://github.com/JulianCrespi/coherence-engine/blob/main/research/evidence/paired-development/aster-harbor-full-loop/live08-handoffs-through-20.json#L1379" target="_blank" rel="noopener">Product reply</a>
+              <a href="https://github.com/JulianCrespi/coherence-engine/blob/main/research/evidence/paired-development/aster-harbor-full-loop/live08-final-verification/what-night-changed.json#L979" target="_blank" rel="noopener">Day 13 search record</a>
+            </div>
+          </article>
+          <article aria-labelledby="impact-whitecap-title">
+            <p class="home-impact-example-team">Commercial</p>
+            <h3 id="impact-whitecap-title">Whitecap’s expired handoff</h3>
+            <dl>
+              <div><dt>Day 13 · Staffing change</dt><dd>Ava left before Whitecap’s customer-facing timestamp wording had an approved answer.</dd></div>
+              <div><dt>Night 17 → Day 18 · Search</dt><dd>The overnight suggestion brought the unresolved wording back into the Commercial Lead’s search.</dd></div>
+              <div><dt>What the workflow did</dt><dd>The assignment check refused a reply to Ava’s expired assignment. It sent no message. Approval of the wording stayed open.</dd></div>
+            </dl>
+            <div class="home-impact-example-sources">
+              <a href="https://github.com/JulianCrespi/coherence-engine/blob/main/research/evidence/paired-development/aster-harbor-full-loop/live08-final-verification/what-night-changed.json#L1642" target="_blank" rel="noopener">Day 18 search record</a>
+              <a href="https://github.com/JulianCrespi/coherence-engine/blob/main/research/evidence/paired-development/aster-harbor-full-loop/LIVE08-PAIRED-READOUT.md#L30" target="_blank" rel="noopener">Handoff readback</a>
+            </div>
+          </article>
+        </div>
+      </dialog>
 
       <section class="home-experiment" aria-labelledby="experiment-overview-title">
         <header>

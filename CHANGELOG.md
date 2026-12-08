@@ -5,6 +5,8 @@ repository is the working home for the prototype and Aster Harbor research.
 
 ## 2026-12-08
 
+- Added openable Tideglass and Whitecap evidence traces to the Impact card. Explained what the overnight suggestions brought back into view and where the trial left business outcomes open.
+
 - Featured evidence retrieval, the verified North notice, and receiver replay on Home. Moved the paired outcome comparison into the study details.
 
 - Put the paired deadline results on Home and added retrieval and receiver replay counts to the study details.
