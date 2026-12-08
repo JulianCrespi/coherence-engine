@@ -18,6 +18,7 @@ from zipfile import BadZipFile, ZipFile
 
 import relate
 
+from archive_activity import UnknownWorkdayRecord, WorkdayArchive
 from archive_roster import ArchiveRoster, UnknownArchiveDay
 from demo import FIXTURE, Trace, run_demo, run_discovery
 from demo_store import Denied, approval_token
@@ -168,6 +169,7 @@ class JudgeServer(HTTPServer):
 
     def __init__(self, address, handler):
         self.roster = ArchiveRoster(ROOT)
+        self.activity = WorkdayArchive(ROOT)
         self.story = StoryCase(ROOT)
         super().__init__(address, handler)
 
@@ -226,6 +228,7 @@ def create_server(views, port):
         "/decision.js": ("decision.js", "text/javascript; charset=utf-8"),
         "/decision.css": ("decision.css", "text/css; charset=utf-8"),
         "/archive.js": ("archive.js", "text/javascript; charset=utf-8"),
+        "/workday-activity.js": ("workday-activity.js", "text/javascript; charset=utf-8"),
         "/archive.css": ("archive.css", "text/css; charset=utf-8"),
         "/instrument-sans.woff2": ("fonts/InstrumentSans-Latin.woff2", "font/woff2"),
         "/instrument-sans-latin-ext.woff2": ("fonts/InstrumentSans-LatinExt.woff2", "font/woff2"),
@@ -285,6 +288,31 @@ def create_server(views, port):
                     self.send_json(503, {"error": "The archived decision evidence is unavailable."})
                 else:
                     self.send_json(200, chapter)
+                return
+            if url.path in {"/api/workday", "/api/workday-record"}:
+                query = parse_qs(url.query, keep_blank_values=True)
+                keys = {"day", "record"} if url.path == "/api/workday-record" else {"day"}
+                if (set(query) != keys or any(
+                        len(values) != 1 or len(values[0]) > 4
+                        or not values[0].isascii() or not values[0].isdigit()
+                        for values in query.values())):
+                    self.send_json(400, {"error": "Select a workday and, for a source, its record number."})
+                    return
+                try:
+                    day = int(query["day"][0])
+                    if "record" in query:
+                        result = self.server.activity.record(day, int(query["record"][0]))
+                    else:
+                        result = self.server.activity.read(day)
+                except UnknownArchiveDay as error:
+                    self.send_json(400, {"error": str(error)})
+                except UnknownWorkdayRecord:
+                    self.send_json(404, {"error": "This record is outside the selected workday."})
+                except Exception as error:
+                    self.log_error("Workday activity lookup failed: %s", error)
+                    self.send_json(503, {"error": "The published workday archive is unavailable."})
+                else:
+                    self.send_json(200, result)
                 return
             if url.path == "/api/organization-roster":
                 query = parse_qs(url.query, keep_blank_values=True)

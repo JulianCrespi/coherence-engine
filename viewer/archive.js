@@ -46,7 +46,10 @@
   const roster = archive.querySelector(".org-roster");
   const rosterStatus = archive.querySelector(".org-roster-status");
   const retry = archive.querySelector(".org-retry");
-  let selectedDay = 0;
+  let selectedDay = 16;
+  const activity = window.createWorkdayActivity(workdays);
+  const featured = workdays.querySelector(".org-featured");
+  const log = workdays.querySelector(".org-log");
   let lookup;
 
   async function loadAssignment(index) {
@@ -99,7 +102,9 @@
     if (!embedded) history.replaceState(null, "", "#daybook/" + (index + 1));
     const record = records[index];
     const dateLabel = calendarFormat.format(calendarDate(record));
-    workdays.querySelector(".org-day-date").textContent = "Day " + (index + 1) + " of 20 · " + dateLabel;
+    workdays.querySelector(".org-day-date").textContent = "Day " + (index + 1) + " of 20";
+    workdays.querySelector(".org-calendar-date").textContent = dateLabel;
+    activity.show(index + 1);
     workdays.querySelector(".org-day-title").textContent = record.title;
     workdays.querySelector(".org-byline").textContent =
       record.author + " (" + (departments[record.department] || record.department) + ") · " + record.record;
@@ -137,17 +142,24 @@
 
   function leave() {
     lookup?.abort();
+    activity.leave();
     if (embedded) placeholder.after(workdays);
+    workdays.removeAttribute("data-embedded");
     embedded = false;
   }
 
   window.workdayArchive = {
     show(day) {
       leave();
+      log.open = true;
+      featured.open = false;
       showDay(day === undefined ? selectedDay : day - 1);
     },
     embed(host, day) {
       embedded = true;
+      workdays.setAttribute("data-embedded", "");
+      log.open = false;
+      featured.open = true;
       host.append(workdays);
       showDay(day - 1);
     },

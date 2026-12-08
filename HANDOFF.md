@@ -21,6 +21,8 @@ The walkthrough opens with Flint Pier, a customer in the 20-workday simulation. 
 
 The viewer uses the interlocking mark and cool palette from the Collective Intelligence reference. Desktop scenes use offset frosted panes, soft shadows, and edge lighting to frame the photos and active Relate connection. The [design contract](viewer/DESIGN.md) covers the casebook, North test, and live comparison.
 
+The Workday archive shows the complete evaluator event log by assigned day. November 24 is Day 17 and contains 54 logged events and 29 dated or linked source files. The browser labels final app exports and separates the 19 events recorded on November 25 from events recorded on November 24.
+
 The paired evaluator follows a separate 20-business-day scenario at the
 same fictional company. It reports the first point where the evidence
 chain breaks and records the receiver's decision separately. Scripted

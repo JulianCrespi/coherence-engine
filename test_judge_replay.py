@@ -2,12 +2,14 @@
 
 import io
 import json
+import tarfile
 import unittest
 from pathlib import Path
 from tempfile import TemporaryDirectory
 from types import SimpleNamespace
 from unittest.mock import patch
 
+from archive_activity import EVENTS, WorkdayArchive
 from archive_roster import ArchiveRoster
 from judge_replay import RECORDING, ReplayMismatch, create_server, replay
 from judge_view import build_views
@@ -85,6 +87,7 @@ class NorthControlHTTPTest(unittest.TestCase):
         self.roster = ArchiveRoster(Path(__file__).resolve().parent)
         self.addCleanup(self.roster.close)
         self.story = StoryCase(Path(__file__).resolve().parent)
+        self.activity = WorkdayArchive(Path(__file__).resolve().parent)
         self.addCleanup(self.story.close)
         with patch("judge_replay.JudgeServer", side_effect=lambda address, handler: handler):
             self.handler = create_server(build_views(replay(say=lambda _: None)), 0)
@@ -101,7 +104,7 @@ class NorthControlHTTPTest(unittest.TestCase):
         stream = io.BytesIO(request.encode() + b"\r\n" + body)
         client = SimpleNamespace(makefile=lambda *_: stream, sendall=output.write)
         with patch.object(self.handler, "log_message"):
-            self.handler(client, ("127.0.0.1", 0), SimpleNamespace(server_port=8765, roster=self.roster, story=self.story))
+            self.handler(client, ("127.0.0.1", 0), SimpleNamespace(server_port=8765, roster=self.roster, story=self.story, activity=self.activity))
         head, data = output.getvalue().split(b"\r\n\r\n", 1)
         return int(head.split()[1]), json.loads(data)
 
@@ -112,6 +115,34 @@ class NorthControlHTTPTest(unittest.TestCase):
 
     def test_relate_browser_reports_when_bolt_is_disabled(self):
         self.assertEqual(self.request("/api/relate-browser"), (200, {"bolt": None}))
+
+    def test_workdays_return_all_assigned_events_and_only_admitted_sources(self):
+        bundle = self.activity.root / "aster-harbor-archive.tar.gz"
+        with tarfile.open(bundle) as package, package.extractfile(EVENTS) as source:
+            originals = json.load(source)
+        for day in range(1, 21):
+            status, payload = self.request(f"/api/workday?day={day}")
+            self.assertEqual(status, 200)
+            expected = [event for event in originals if event["day"] == day]
+            self.assertCountEqual([row["_id"] for row in payload["events"]],
+                                  [row["_id"] for row in expected])
+            keys = {record["id"] for record in payload["records"]}
+            self.assertTrue(all(set(row["records"]) <= keys for row in payload["events"]))
+        _, day17 = self.request("/api/workday?day=17")
+        self.assertEqual((day17["date"], len(day17["events"]), len(day17["records"])),
+                         ("2026-11-24", 54, 29))
+        self.assertEqual(sum(row["timestamp"].startswith("2026-11-25") for row in day17["events"]), 19)
+        incident = next(row for row in day17["events"] if row["type"] == "incident_opened")
+        ids = {record["id"]: record for record in day17["records"]}
+        self.assertEqual({ids[key]["app"] for key in incident["records"]}, {"Slack", "Jira"})
+        jira = next(key for key in incident["records"] if ids[key]["app"] == "Jira")
+        status, record = self.request(f"/api/workday-record?day=17&record={jira}")
+        self.assertEqual(status, 200)
+        self.assertTrue(record["final_export"])
+        self.assertIn("ENG-124", record["content"])
+        self.assertEqual(self.request(f"/api/workday-record?day=1&record={jira}")[0], 404)
+        self.assertEqual(self.request("/api/workday?day=24")[0], 400)
+        self.assertEqual(self.request("/api/workday-record?day=17&record=../outside")[0], 400)
 
     def test_decision_chapter_serves_readback_and_refuses_invalid_selectors(self):
         code, chapter = self.request("/api/story?chapter=4")

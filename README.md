@@ -83,7 +83,7 @@ Choose **Explore → North notice test** or **Test a live handoff at North** at 
 4. Select **Operations · simulated** and approve the exact North repair for `notify-8`, revision `north-v2`, and 24 hours.
 5. Select **Inspect North receipt**. The inbox confirms one delivery at 24 hours. South stays at 48 hours, and both monthly jobs stay at 720 hours.
 
-Choose **Explore → Workday archive** to browse the four-week simulation independently. Each day opens an attributed work record and reads its author’s active employee-agent assignment from the packaged Relate graph. The source details identify the original record and timestamp. The [archive verification script](docs/hackathon-review/verify_organization_archive.py) checks the excerpts against the published package.
+Choose **Explore → Workday archive** to browse all logged events for each of the 20 simulated workdays. It opens on **November 24, Day 17**. Inspect an event or switch to **App records**. The timeline groups records by their original timestamp, including events recorded after the assigned date. App files can be dated on the selected day or referenced by its events. Historical Jira, Git, and Salesforce records carry a final-export label. The featured record still shows an employee-agent assignment read from the packaged Relate startup graph.
 
 **Reset experiment** restores the pending proposal and the original schedule. Each control runs the scripted fixture against a new temporary Relate store and SQLite simulator.
 Approval reruns the fixture through approval and verification in one execution. **Verifier** displays the independent readback already produced by that run.

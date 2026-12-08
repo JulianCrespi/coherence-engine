@@ -242,7 +242,7 @@
 
 /* The photograph sits above two edge-lit panes. Keep their light below the caption. */
 @media (min-width: 861px) {
-  body:has(#company-arrival:not([hidden]), #case-reader:not([hidden])) {
+  body:has(#company-arrival:not([hidden]), #case-reader:not([hidden]), #organization-archive:not([hidden])) {
     background-image:
       linear-gradient(transparent 68%, var(--page)),
       radial-gradient(ellipse 82% 580px at 1% 6%, #fff, #ffffffae 59%, transparent 93%),

@@ -16,6 +16,7 @@
   <link rel="stylesheet" href="/arrival.css">
   <script src="/graph.js" defer></script>
   <script src="/decision.js" defer></script>
+  <script src="/workday-activity.js" defer></script>
   <script src="/archive.js" defer></script>
   <script src="/north-brief.js" defer></script>
   <script src="/arrival.js" defer></script>
@@ -259,8 +260,8 @@
     <section id="organization-archive" class="org-archive" aria-labelledby="org-title" hidden>
       <nav class="case-breadcrumb" aria-label="Return to the case"><a id="daybook-return" href="#story">← The Flint Pier escalation</a></nav>
       <header class="org-intro">
-        <h1 id="org-title">Twenty workdays at Aster Harbor</h1>
-        <p>At this fictional sensor company, the work continued between milestones. Pick a day to open an original record and meet the person and agent on duty.</p>
+        <h1 id="org-title">Aster Harbor workday archive</h1>
+        <p>Browse 20 simulated workdays. Open an OrgForge event to inspect its original app records.</p>
       </header>
       <div class="org-workdays">
         <section class="org-calendar" aria-labelledby="org-month">
@@ -268,23 +269,56 @@
           <div class="org-weekdays" aria-hidden="true"><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span></div>
           <div class="org-days" role="group" aria-label="Business days in November 2026"></div>
         </section>
-        <article class="org-day" aria-live="polite" aria-atomic="true">
-          <p class="org-day-date"></p>
-          <h3 class="org-day-title"></h3>
-          <p class="org-byline"></p>
-          <blockquote class="org-quote"></blockquote>
-          <p class="org-roster-status" role="status"></p>
-          <dl class="org-roster" aria-label="Native Relate startup assignment" hidden></dl>
-          <button class="org-retry" type="button" hidden>Retry roster lookup</button>
-          <details class="org-source">
-            <summary>Source record</summary>
-            <code></code>
+        <div class="org-workday-main">
+          <header class="org-date-head">
+            <p class="org-day-date"></p>
+            <h2 class="org-calendar-date"></h2>
+          </header>
+          <details class="org-log" open>
+            <summary>All activity for this day</summary>
+            <div class="org-activity">
+              <p class="org-theme"></p>
+              <div class="org-day-facts"></div>
+              <p class="org-activity-status" role="status"></p>
+              <div class="org-activity-ready" hidden>
+                <div class="org-activity-tools">
+                  <div class="org-modes" role="group" aria-label="Workday view">
+                    <button type="button" data-mode="events" aria-pressed="true">Timeline</button>
+                    <button type="button" data-mode="records" aria-pressed="false">App records</button>
+                  </div>
+                  <label class="org-activity-search"><span>Search</span><input type="search" placeholder="People, topics or source IDs"></label>
+                  <label class="org-activity-filter"><span id="org-filter-label">Event type</span><select aria-labelledby="org-filter-label"></select></label>
+                </div>
+                <div class="org-activity-grid">
+                  <section class="org-activity-panel" aria-label="Activity list">
+                    <p class="org-result-count" aria-live="polite"></p>
+                    <div class="org-scroll" tabindex="0" role="region" aria-label="Scrollable activity list"><ol class="org-activity-list"></ol></div>
+                  </section>
+                  <section class="org-inspector" aria-label="Activity inspector" tabindex="-1"></section>
+                </div>
+              </div>
+            </div>
           </details>
-        </article>
+          <details class="org-featured">
+            <summary>Featured record and Relate assignment</summary>
+            <article class="org-day" aria-live="polite" aria-atomic="true">
+              <h3 class="org-day-title"></h3>
+              <p class="org-byline"></p>
+              <blockquote class="org-quote"></blockquote>
+              <p class="org-roster-status" role="status"></p>
+              <dl class="org-roster" aria-label="Native Relate startup assignment" hidden></dl>
+              <button class="org-retry" type="button" hidden>Retry roster lookup</button>
+              <details class="org-source">
+                <summary>Source record</summary>
+                <code></code>
+              </details>
+            </article>
+          </details>
+        </div>
       </div>
       <footer class="org-context">
         <h3>Where Relate fits</h3>
-        <p>OrgForge simulated the staff and their work. Afterward, Relate connected the records. Choosing a day queries the packaged Relate startup graph for the speaker’s agent and active role. A separate test checked 14 agent identities across all 20 rosters.</p>
+        <p>OrgForge generated the events and app records. “Featured record and Relate assignment” reads the speaker’s agent and role from the packaged Relate startup graph. Explore the full Neo4j Browser to inspect how Relate connected the work.</p>
         <p>The North amendment is a separate, interactive experiment at the same fictional company.</p>
       </footer>
     </section>
