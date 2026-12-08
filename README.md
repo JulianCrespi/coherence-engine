@@ -73,7 +73,7 @@ Open **See the evidence** to read the original app records and see their connect
 
 ### Open the full graph in Neo4j Browser
 
-Open the [Neo4j Browser tab](https://juliancrespi.github.io/coherence-engine/#relate), then select **Open Neo4j Browser** and **Run**. The default query traces which records reference the Flint Pier incident ticket, ENG-110. You can choose another starter or enter your own Cypher. The page loads the read-only archive into a Relate WebAssembly worker. Queries run on your device. Add `LIMIT` or aggregate a result that exceeds 1,000 rows.
+Open the [Neo4j Browser tab](https://juliancrespi.github.io/coherence-engine/#relate), then select **Open Neo4j Browser** and **Run**. The default query traces Imani’s Slack report to the Flint Pier incident ticket, ENG-110. You can choose another starter or enter your own Cypher. The page loads the read-only archive into a Relate WebAssembly worker. Queries run on your device. Add `LIMIT` or aggregate a result that exceeds 1,000 rows.
 
 To use the local Relate Bolt server, install the [Relate CLI](https://relatedb.ai/docs/get-started/install/) and use an [official self-hosted Neo4j Browser JAR](https://neo4j.com/docs/browser/legacy/deployment-modes/dedicated-web-server/). The walkthrough serves the Browser files from the JAR.
 

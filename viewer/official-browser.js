@@ -10,7 +10,9 @@
   const launch = document.querySelector("#relate-browser-open");
   const statements = {
     jules: "MATCH (j:KGNode {id: 'person:Jules'})-[r]-(record)\nRETURN j, r, record LIMIT 60",
-    incident: "MATCH (report:KGNode)-[r:REFERS_TO_RECORD]->(ticket:KGNode {id: 'record:jira/ENG-110.json'})\nRETURN report, r, ticket LIMIT 60",
+    incident: "MATCH (report:KGNode {id: 'observation:slack:slack/channels/incidents/2026-11-09.json:1:6a3db251b422eee7'})\n" +
+      "      -[r:REFERS_TO_RECORD]->(ticket:KGNode {id: 'record:jira/ENG-110.json'})\n" +
+      "RETURN report, r, ticket",
     whole: "MATCH ()-[r]->()\nRETURN type(r) AS relationship, count(*) AS records\nORDER BY records DESC",
     topics: "MATCH (group:CommunitySummary)\nOPTIONAL MATCH (record)-[:IN_COMMUNITY]->(group)\nRETURN group.id AS id, group.name AS topic, count(record) AS records\nORDER BY records DESC, topic",
   };
@@ -27,7 +29,7 @@
     if (embedded) url.searchParams.set("discoveryURL", new URL("discovery.json", url).href);
     preview.textContent = statement;
     summary.hidden = query.value !== "incident";
-    summary.textContent = "Follow REFERS_TO_RECORD from a work record to ENG-110, the Jira ticket tracking Flint Pier’s delayed-reading incident.";
+    summary.textContent = "Follow REFERS_TO_RECORD from Imani’s Slack report to ENG-110, the Jira ticket tracking the delayed-reading incident.";
     launch.href = url.href;
   }
   query.addEventListener("change", updateQuery);

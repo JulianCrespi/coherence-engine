@@ -214,12 +214,12 @@ The official Neo4j Browser 2025.8.0 queries a read-only Relate 1.5.0 WebAssembly
 
 The worker caps a returned result at 1,000 rows. An unresponsive query can require reloading the tab. The local Bolt route and the hosted North scenario replay use their existing runtimes. [Build the export](../README.md#build-the-github-pages-export)
 
-For release verification, launch the public graph from a new browser profile. Run the incident starter and confirm the graph connects original work records to ENG-110. Enter a custom count query and check 40,369 nodes and 73,189 relationships. Exercise a path query and a refused write. Verify that no query opens a remote Bolt connection.
+For release verification, launch the public graph from a new browser profile. Run the incident starter and confirm the graph connects Imani’s Slack report to ENG-110. Enter a custom count query and check 40,369 nodes and 73,189 relationships. Exercise a path query and a refused write. Verify that no query opens a remote Bolt connection.
 
 
 ## Judge-first Home
 
-Home opens the North controls directly and keeps Flint Pier as a separate story path. Respond shows the two Delivery source passages, the rename relationship, and the resolved job beside the control. Use **Explore the full graph and role views** for the detailed workbench. **Inspect North receipt** opens the independent inbox and scheduler readback. The route runs scripted controls in fresh local stores. GitHub Pages reads the verified scenario snapshots.
+Home opens the North controls directly and keeps Flint Pier as a separate story path. Respond shows the two Delivery source passages, the rename relationship, and the resolved job beside the control. Use **Explore the full graph and role views** for the detailed workbench. **Inspect North receipt** opens the independent inbox and scheduler readback. The route runs scripted controls in fresh local stores. GitHub Pages reads the verified scenario snapshots. A clean macOS checkout with a new Python 3.14 environment passed the recorded replay and reached the simulated inbox in Chrome. The first-time human rehearsal and second-machine check remain open.
 
 ## Project Home metrics
 
