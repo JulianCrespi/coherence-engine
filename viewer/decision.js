@@ -5,9 +5,16 @@ function renderNorth() {
   for (const row of scenarios) row.removeAttribute("aria-current");
   scenarioRename.hidden = true;
   scenarioNext.hidden = true;
-  pinned.hidden = true;
+  scenarioWithhold.hidden = true;
+  const keepSources = scene === 1 && role === "delivery" && loading && mutating;
+  if (!keepSources) {
+    pinned.hidden = true;
+    proofRoute.hidden = true;
+    pinned.replaceChildren();
+  }
   verification.hidden = true;
-  for (const region of [pinned, verification, outcomeItems, readout]) region.replaceChildren();
+  primaryState.textContent = "";
+  for (const region of [verification, outcomeItems, readout]) region.replaceChildren();
   for (const button of [renameButton, approveButton, northNext, resetButton, reloadButton]) button.hidden = true;
   experimentState.textContent = "";
   experimentNote.textContent = "";
@@ -15,6 +22,8 @@ function renderNorth() {
   if (panel.hidden) return;
   if (loading) {
     experimentState.textContent = "Reading experiment…";
+    if (keepSources) proofTarget.textContent = "Checking the target…";
+    else primaryState.textContent = "Reading experiment…";
     return;
   }
   if (runError) {
@@ -26,6 +35,8 @@ function renderNorth() {
     resetButton.hidden = runId === null;
     reloadButton.hidden = runId !== null;
     if (runId !== null) experimentNote.textContent = "Reset the experiment to open a fresh run.";
+    queryDetail.hidden = true;
+    primaryState.textContent = experimentState.textContent + ". " + experimentNote.textContent;
     return;
   }
   if (!experiment) return;
@@ -75,8 +86,14 @@ function renderNorth() {
           textElement("blockquote", source.passage), textElement("code", source.source + " / " + source.span));
         records.append(record);
       }
-      pinned.append(textElement("h2", "Delivery’s source records"), records);
+      pinned.replaceChildren(records);
       pinned.hidden = false;
+      document.querySelector("#proof-component").textContent = experiment.view.nodes.find(node => node.id === "component").title;
+      document.querySelector("#proof-change").textContent = experiment.view.nodes.find(node => node.id === "change").title;
+      proofRoute.dataset.connected = String(experiment.rename_connected);
+      document.querySelector("#proof-edge-state").textContent = experiment.rename_connected ? "Connected" : "Disconnected";
+      proofTarget.textContent = target ? "Resolved job · " + target : "Target unresolved · no proposal";
+      proofRoute.hidden = false;
       renameButton.textContent = experiment.rename_connected ? "Disconnect rename" : "Restore rename";
       renameButton.hidden = false;
       experimentNote.textContent = approved ?
@@ -122,6 +139,8 @@ function renderNorth() {
   scenarioNext.hidden = northNext.hidden;
   scenarioNext.classList.toggle("decision-alternate", !experiment.rename_connected && role === "delivery");
   scenarioNext.textContent = approveButton.hidden ? northNext.textContent : approveButton.textContent;
+  scenarioWithhold.hidden = approveButton.hidden;
+  if (role === "operations") primaryState.textContent = experimentNote.textContent;
 }
 
 function renderVerification({receipt, jobs}) {

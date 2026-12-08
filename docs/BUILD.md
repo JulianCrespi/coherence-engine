@@ -214,17 +214,17 @@ The official Neo4j Browser 2025.8.0 queries a read-only Relate 1.5.0 WebAssembly
 
 The worker caps a returned result at 1,000 rows. An unresponsive query can require reloading the tab. The local Bolt route and the hosted North scenario replay use their existing runtimes. [Build the export](../README.md#build-the-github-pages-export)
 
-For release verification, launch the public graph from a new browser profile. Run the Jules starter and confirm the graph renders. Enter a custom count query and check 40,369 nodes and 73,189 relationships. Exercise a path query and a refused write. Verify that no query opens a remote Bolt connection.
+For release verification, launch the public graph from a new browser profile. Run the incident starter and confirm the graph connects original work records to ENG-110. Enter a custom count query and check 40,369 nodes and 73,189 relationships. Exercise a path query and a refused write. Verify that no query opens a remote Bolt connection.
 
 
 ## Judge-first Home
 
-Home opens the North controls directly and keeps Flint Pier as a separate story path. The comparison in Respond uses the same role-bound controls as the graph and decision panels. The active state changes with the returned result. **Inspect North receipt** opens the independent inbox and scheduler readback. The route runs scripted controls in fresh local stores. GitHub Pages reads the verified scenario snapshots.
+Home opens the North controls directly and keeps Flint Pier as a separate story path. Respond shows the two Delivery source passages, the rename relationship, and the resolved job beside the control. Use **Explore the full graph and role views** for the detailed workbench. **Inspect North receipt** opens the independent inbox and scheduler readback. The route runs scripted controls in fresh local stores. GitHub Pages reads the verified scenario snapshots.
 
 ## Project Home metrics
 
 The Home snapshot and local API derive the same counts. The workday reader counts events assigned to the 20-day calendar and counts each source file once. The startup graph supplies employee and agent counts across the run. Native Relate queries count the full archive’s nodes, relationships, observations, embedded passages, and stored community summaries.
 
-The Home experiment opens on Connect and follows Tideglass through Capture, Connect, Reason, and Discover. Its graph shows two of the verified source-version links for the Night 12 review. Use the linked receipts to verify the original Jira input, overnight note, and Day 13 search and rejected reply.
+The research walkthrough opens on Connect and follows Tideglass through Capture, Connect, Reason, and Discover. Its graph shows two of the verified source-version links for the Night 12 review. Use the linked receipts to verify the original Jira input, overnight note, and Day 13 search and rejected reply.
 
-The Impact card leads with the earlier trial’s candidate retrieval rate. Its Tideglass and Whitecap examples display the original overnight notes beside the next-day tool records. The [follow-up excerpts](../research/evidence/paired-development/aster-harbor-full-loop/LIVE08-FOLLOW-UP-EXCERPTS.md) identify the rejected Product reply and the saved Commercial observation. The trial left downstream business effects unverified. It also shows the controlled North notice result and the separate three-case receiver replay. The six-effect comparison and its unassessed outcomes remain in the study details.
+The Impact card leads with North’s verified simulated notice. Research reports the 35 of 37 overnight retrieval result with the two cases that had no later employee session. It also reports the separate replay of three selected historical declines and the six-effect comparison with its unassessed outcomes. The [Tideglass and Whitecap follow-up excerpts](../research/evidence/paired-development/aster-harbor-full-loop/LIVE08-FOLLOW-UP-EXCERPTS.md) show where retrieval and action diverged.

@@ -175,9 +175,12 @@
 }
 .home-card-note strong { color: var(--ink); font-weight: 660; }
 
-.home-impact-primary dd span { font-size: .53em; font-weight: 620; letter-spacing: -.01em; }
-.home-impact-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-.home-impact-stats a { color: var(--card-ink); text-underline-offset: 3px; }
+.home-outcome-note {
+  margin-top: 0;
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+}
+
 .home-impact-dialog {
   width: min(1056px, calc(100% - 28px));
   max-height: calc(100dvh - 32px);
@@ -370,7 +373,7 @@
   .home-cards { margin-top: 23px; }
 }
 
-.home-experiment { margin-top: clamp(47px, 5.6vw, 83px); }
+.home-experiment { padding-block: 0 24px; }
 .home-experiment > header {
   padding-bottom: 24px;
   border-bottom: 1px solid var(--line);
@@ -620,8 +623,8 @@
   list-style: none;
 }
 .home-disclosure summary::-webkit-details-marker { display: none; }
-.home-disclosure[open] summary svg { transform: rotate(180deg); }
-.home-disclosure a {
+.home-disclosure[open] > summary svg { transform: rotate(180deg); }
+.home-findings a {
   display: inline-block;
   margin-top: 11px;
   color: var(--action);
@@ -629,13 +632,23 @@
   font-weight: 650;
   text-underline-offset: 3px;
 }
+.home-impact-example-trigger {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 42px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--action);
+  font-weight: 650;
+}
+.home-impact-example-trigger:hover { text-decoration: underline; text-underline-offset: 3px; }
+.home-impact-example-trigger svg { width: 16px; height: 16px; }
+.home-experiment h4 { margin: 0 0 7px; font-size: .97rem; }
+.home-stack-disclosure .home-stack { margin-top: 10px; }
 .home-findings { grid-template-columns: repeat(2,minmax(0,1fr)); margin-block: 4px 24px; }
 .home-comparison { padding-block: 4px 23px; }
-.home-comparison > h3:not(:first-child) { margin-top: 22px; }
-.home-evidence-links { display: flex; flex-wrap: wrap; gap: 6px 20px; }
-.home-comparison-stats { display: flex; flex-wrap: wrap; gap: 15px 30px; margin-block: 14px; }
-.home-comparison-stats dt { color: var(--muted); font-size: .78rem; }
-.home-comparison-stats dd { font-size: 1.14rem; font-weight: 650; }
 
 @media (min-width: 861px) {
   body:has(#project-home:not([hidden])) {

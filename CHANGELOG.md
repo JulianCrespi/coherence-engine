@@ -5,6 +5,8 @@ repository is the working home for the prototype and Aster Harbor research.
 
 ## 2026-12-08
 
+- Put the North sources and rename control together. Lead with the verified simulated receipt, move comparative evidence to Research, and start Browser exploration at Flint Pier’s incident ticket.
+
 - Shortened the Business, Relate, and Impact cards to fit their metrics and actions in a laptop viewport.
 
 - Put the North experiment first on Home. Added an inline scenario comparison with shortcuts to the existing relationship, approval, and inbox controls.

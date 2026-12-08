@@ -9,20 +9,11 @@ What if a company could learn from its own experience? Every employee has a pers
 
 ## Judge walkthrough and film
 
-Start in **Remember**, then open **Respond**. Read Ari’s note and the scheduler
-rename together. Disconnect `REVISED_BY` and show the target disappear while
-both passages stay visible. Restore it and open Verifier while approval is
-withheld. Show that all schedules retain their initial windows.
+Open **Try the North experiment** from Home. Read Ari’s handoff and the scheduler rename together. Disconnect `REVISED_BY` and show the target disappear while both records stay visible. Restore the edge. In Operations, select **Withhold approval and inspect** to see the unchanged scheduler and empty inbox.
 
-In **Operations · simulated**, approve North, `notify-8`, revision `north-v2`,
-and 24 hours. Open **Inspect North receipt**. End the cut on the inbox receipt
-and the three unchanged jobs. Label the simulated systems and the replay where
-they appear. [Timed film plan](hackathon-review/README.md#6-film-the-decision-in-110-seconds)
+Return to the decision and approve the exact North repair. Select **Inspect North receipt**. End the cut on the simulated inbox receipt and the three unchanged jobs. Keep the replay or scripted-run label visible. The original recorded Product scene remains supporting material.
 
-After inspecting the receipt, you can open **Discover**. Product’s recorded
-replay shows two independent reports, a forwarded copy, and a pending North
-trial with the connector question open. The final film and first-time
-rehearsal remain open.
+The final film and unaided rehearsal remain open.
 
 ## Original two-minute storyboard
 

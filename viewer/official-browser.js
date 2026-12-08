@@ -6,6 +6,7 @@
   const setup = document.querySelector("#relate-browser-setup");
   const query = document.querySelector("#relate-query");
   const preview = document.querySelector("#relate-query-preview");
+  const summary = document.querySelector("#relate-query-summary");
   const launch = document.querySelector("#relate-browser-open");
   const statements = {
     jules: "MATCH (j:KGNode {id: 'person:Jules'})-[r]-(record)\nRETURN j, r, record LIMIT 60",
@@ -25,6 +26,8 @@
     });
     if (embedded) url.searchParams.set("discoveryURL", new URL("discovery.json", url).href);
     preview.textContent = statement;
+    summary.hidden = query.value !== "incident";
+    summary.textContent = "Follow REFERS_TO_RECORD from a work record to ENG-110, the Jira ticket tracking Flint Pier’s delayed-reading incident.";
     launch.href = url.href;
   }
   query.addEventListener("change", updateQuery);

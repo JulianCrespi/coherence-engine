@@ -22,7 +22,6 @@ const previous = document.querySelector("#previous");
 const next = document.querySelector("#next");
 const queryDetail = document.querySelector("#query-detail");
 const discoverAction = document.querySelector("#open-discover");
-const discoverHint = document.querySelector("#discover-hint");
 const actButtons = [...document.querySelectorAll(".act")];
 let scene = 0;
 let role = "delivery";
@@ -49,6 +48,10 @@ const comparison = document.querySelector("#north-scenarios");
 const scenarios = comparison.querySelectorAll("[data-scenario]");
 const scenarioRename = document.querySelector("#scenario-rename");
 const scenarioNext = document.querySelector("#scenario-next");
+const scenarioWithhold = document.querySelector("#scenario-withhold");
+const proofRoute = document.querySelector("#north-proof-route");
+const proofTarget = document.querySelector("#proof-target");
+const primaryState = document.querySelector("#north-judge-state");
 const reloadButton = document.querySelector("#reload");
 const nodeButtons = new Map();
 
@@ -106,7 +109,7 @@ function updateNavigation() {
     else button.removeAttribute("aria-current");
   }
   discoverAction.hidden = scene !== 1 || !canDiscover();
-  discoverHint.hidden = scene !== 1 || canDiscover();
+  previous.textContent = scene === 1 ? "Remember the handoff" : "Back to the North decision";
   previous.hidden = scene === 0;
   previous.disabled = scene === 0 || mutating;
   next.hidden = scene !== 0;
@@ -135,9 +138,11 @@ async function loadView(action = null, focus = "") {
     inspectedRunId = null;
   }
   experiment = null;
-  queryDetail.hidden = true;
-  queryDetail.open = false;
-  document.querySelector("#dependency-query").textContent = "";
+  if (!mutating || role !== "delivery") {
+    queryDetail.hidden = true;
+    queryDetail.open = false;
+    document.querySelector("#dependency-query").textContent = "";
+  }
   updateNavigation();
   renderNorth();
   view = null;
@@ -242,6 +247,7 @@ function selectView(index, selectedRole, focus = "") {
 }
 
 document.querySelector("#north-hosted-note").hidden = !judgeSite.hosted;
+document.querySelector("#north-local-note").hidden = judgeSite.hosted;
 
 const surfaces = {
   home: document.querySelector("#project-home"),
@@ -269,7 +275,7 @@ function selectHash(event) {
   const archive = /^daybook(?:\/([1-9]|1[0-9]|20)(?:\/from\/([1-5]))?)?$/.exec(path);
   const surface = index >= 0 ? "north" : chapter || archive?.[2] ? "reader" : archive ? "daybook" :
     path === "relate" ? "relate" : path === "story" ? "arrival" : "home";
-  const navItem = surface === "arrival" || surface === "reader" ? "story" : surface;
+  const navItem = path === "research" ? "research" : surface === "arrival" || surface === "reader" ? "story" : surface;
   for (const [name, section] of Object.entries(surfaces)) section.hidden = name !== surface;
   for (const link of document.querySelectorAll(".global-nav a")) {
     if (link.dataset.surface === navItem) link.setAttribute("aria-current", "page");
@@ -296,8 +302,9 @@ function selectHash(event) {
       document.title = "Full Relate graph | Coherence Engine";
       window.officialBrowser.show();
     } else if (surface === "home") {
-      document.title = "Coherence Engine | Project overview";
-      window.projectHome.show();
+      const research = path === "research";
+      document.title = research ? "Research and evidence | Coherence Engine" : "Coherence Engine | Project overview";
+      window.projectHome.show(research);
     } else {
       document.title = "The Flint Pier escalation | Coherence Engine";
     }
@@ -329,6 +336,7 @@ approveButton.addEventListener("click", () => loadView("approve", "next"));
 resetButton.addEventListener("click", () => loadView("reset"));
 reloadButton.addEventListener("click", () => loadView());
 northNext.addEventListener("click", () => nextNorth());
+scenarioWithhold.addEventListener("click", () => nextNorth());
 scenarioNext.addEventListener("click", () => {
   if (role === "operations" && experiment.status === "approval_pending") loadView("approve", "scenario-next");
   else nextNorth("scenario-next");
