@@ -53,8 +53,8 @@
         <div class="home-hero-art" aria-hidden="true"></div>
         <div class="home-hero-copy">
           <p class="home-company"><svg aria-hidden="true"><use href="story-icons.svg#aster"/></svg>Aster Harbor Instruments</p>
-          <h1 id="project-title">Can your teams keep up when a promise changes?</h1>
-          <p class="home-hero-summary">North’s notice deadline drops from <strong>48 to 24 hours</strong>. Use Neo4j Relate to trace the right scheduler job, then verify delivery in the simulated customer inbox.</p>
+          <h1 id="project-title">When a customer promise changes</h1>
+          <p class="home-hero-summary">North’s notice deadline drops from <strong>48 to 24 hours</strong>. Trace the right scheduler job in Neo4j Relate, then check North’s simulated inbox.</p>
           <div class="home-hero-actions">
             <a class="begin-case" href="#respond">Try the North experiment <svg aria-hidden="true"><use href="story-icons.svg#arrow-right"/></svg></a>
             <a class="home-hero-story" href="#story">Follow Flint Pier <svg aria-hidden="true"><use href="story-icons.svg#arrow-right"/></svg></a>
@@ -444,17 +444,17 @@
         <ol class="north-scenario-list">
           <li data-scenario="unresolved">
             <h3>Rename link missing</h3>
-            <p>Both records are visible. Delivery cannot resolve the scheduler job.</p>
+            <p>Delivery can read both records. The job stays unresolved.</p>
             <strong>0 proposals · 0 receipts</strong>
           </li>
           <li data-scenario="approval_pending">
-            <h3>Link intact, approval withheld</h3>
-            <p>Relate resolves the job. The proposed 24-hour window awaits Operations approval.</p>
+            <h3>Approval withheld</h3>
+            <p>Relate finds the job. The 24-hour proposal stays pending.</p>
             <strong>1 proposal · 0 receipts</strong>
           </li>
           <li data-scenario="verified">
-            <h3>Exact change approved</h3>
-            <p>Operations approves the repair. The simulated inbox confirms delivery at 24 hours.</p>
+            <h3>Operations approves</h3>
+            <p>North’s simulated inbox confirms delivery at 24 hours.</p>
             <strong>1 proposal · 1 receipt</strong>
           </li>
         </ol>
