@@ -221,4 +221,6 @@ For release verification, launch the public graph from a new browser profile. Ru
 
 The Home snapshot and local API derive the same counts. The workday reader counts events assigned to the 20-day calendar and counts each source file once. The startup graph supplies employee and agent counts across the run. Native Relate queries count the full archive’s nodes, relationships, observations, embedded passages, and stored community summaries.
 
+The Home experiment opens on Connect and follows Tideglass through Capture, Connect, Reason, and Discover. Its graph shows two of the verified source-version links for the Night 12 review. Use the linked receipts to verify the original Jira input, overnight note, and Day 13 search and rejected reply.
+
 The Impact card leads with the earlier trial’s candidate retrieval rate. Its Tideglass and Whitecap examples display the original overnight notes beside the next-day tool records. The [follow-up excerpts](../research/evidence/paired-development/aster-harbor-full-loop/LIVE08-FOLLOW-UP-EXCERPTS.md) identify the rejected Product reply and the saved Commercial observation. The trial left downstream business effects unverified. It also shows the controlled North notice result and the separate three-case receiver replay. The six-effect comparison and its unassessed outcomes remain in the study details.

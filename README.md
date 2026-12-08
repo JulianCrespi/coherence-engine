@@ -48,7 +48,7 @@ The [viewer design contract](viewer/DESIGN.md) documents the reference artwork, 
 
 ## Run the judge walkthrough
 
-[Open the GitHub Pages demo](https://juliancrespi.github.io/coherence-engine/). Home summarizes the simulation, the Relate graph, and the observed impact. From there, open the workday archive, Neo4j Browser, Jules’s case, or the North notice test. The Neo4j Browser tab loads the full synthetic Relate archive in your browser. To rerun the North controls in fresh stores, run the walkthrough locally.
+[Open the GitHub Pages demo](https://juliancrespi.github.io/coherence-engine/). Home summarizes the simulation, the Relate graph, and the observed impact. The experiment stack shows how a Tideglass Jira record reached an overnight review and a later Product search. From there, open the workday archive, Neo4j Browser, Jules’s case, or the North notice test. The Neo4j Browser tab loads the full synthetic Relate archive in your browser. To rerun the North controls in fresh stores, run the walkthrough locally.
 
 Use Python 3.14. The North experiment and recorded replay run without an API key, model account, or model weights.
 

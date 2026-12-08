@@ -180,13 +180,89 @@
           </article>
           <article>
             <h3>How</h3>
-            <p>OrgForge simulated <strong data-metric="workdays">—</strong> workdays with <strong data-metric="people">—</strong> people. Archive readers captured daily work from Slack, Jira, Confluence, Zoom, and other tools. Relate linked the records, and role-bound agents could read the evidence available to them.</p>
+            <p>OrgForge simulated <strong data-metric="workdays">—</strong> workdays with <strong data-metric="people">—</strong> people. Archive readers captured daily work across Jira, Slack, Confluence, and other apps.</p>
           </article>
           <article>
             <h3>So what</h3>
             <p>The controlled North test showed why one relationship mattered. Jules’s case shows how a meeting, a Slack message, and a Jira task clarify who handles an escalation. The broader paired trial left comparative benefit open.</p>
           </article>
         </div>
+
+        <section class="home-stack" aria-labelledby="home-stack-title">
+          <header class="home-stack-head">
+            <h3 id="home-stack-title">Which clock can Tideglass trust?</h3>
+            <p>A delayed sensor reading can look current. Follow Tideglass’s status-card decision through four stages.</p>
+          </header>
+          <div class="home-stack-layout">
+            <div class="home-stack-layers" role="tablist" aria-orientation="vertical" aria-label="Experiment stages">
+              <button class="home-stack-layer" type="button" role="tab" id="stack-capture-tab" aria-controls="stack-capture" aria-selected="false" tabindex="-1">
+                <svg aria-hidden="true"><use href="story-icons.svg#document"/></svg>
+                <span><strong>Capture</strong><small>Keep the original work</small></span>
+                <svg aria-hidden="true"><use href="story-icons.svg#arrow-right"/></svg>
+              </button>
+              <button class="home-stack-layer home-stack-relate" type="button" role="tab" id="stack-connect-tab" aria-controls="stack-connect" aria-selected="true">
+                <svg aria-hidden="true"><use href="story-icons.svg#graph"/></svg>
+                <span><strong>Connect</strong><small>Neo4j Relate links the sources</small></span>
+                <svg aria-hidden="true"><use href="story-icons.svg#arrow-right"/></svg>
+              </button>
+              <button class="home-stack-layer" type="button" role="tab" id="stack-reason-tab" aria-controls="stack-reason" aria-selected="false" tabindex="-1">
+                <svg aria-hidden="true"><use href="story-icons.svg#agent"/></svg>
+                <span><strong>Reason</strong><small>Review what the records mean</small></span>
+                <svg aria-hidden="true"><use href="story-icons.svg#arrow-right"/></svg>
+              </button>
+              <button class="home-stack-layer" type="button" role="tab" id="stack-discover-tab" aria-controls="stack-discover" aria-selected="false" tabindex="-1">
+                <svg aria-hidden="true"><use href="story-icons.svg#verifier"/></svg>
+                <span><strong>Discover</strong><small>Bring the gap back into view</small></span>
+                <svg aria-hidden="true"><use href="story-icons.svg#arrow-right"/></svg>
+              </button>
+            </div>
+            <div class="home-stack-panels">
+              <section class="home-stack-panel" id="stack-capture" role="tabpanel" aria-labelledby="stack-capture-tab" tabindex="0" hidden>
+                <h4>Operations asks which time to trust</h4>
+                <p class="home-stack-meta"><svg aria-hidden="true"><use href="story-icons.svg#jira"/></svg> Day 11 · Jira · Tideglass status card</p>
+                <blockquote>Operations asks which label they can rely on for dispatch and what happens if either time is unknown.</blockquote>
+                <p>The Jira record captures the difference between when the sensor took the reading and when the service received it.</p>
+                <a class="home-stack-link" href="https://github.com/JulianCrespi/coherence-engine/blob/main/research/pilots/orgforge-paired/actor-scenario.json#L87-L94" target="_blank" rel="noopener">Read the original Jira input</a>
+              </section>
+              <section class="home-stack-panel" id="stack-connect" role="tabpanel" aria-labelledby="stack-connect-tab" tabindex="0">
+                <h4>Neo4j Relate connects the evidence</h4>
+                <p>The graph ties the review to exact versions of the Jira question and Engineering’s two-clock explanation.</p>
+                <figure class="home-stack-graph">
+                  <figcaption>Two evidence links from the Night 12 review</figcaption>
+                  <div class="home-stack-graph-root">
+                    <svg aria-hidden="true"><use href="story-icons.svg#graph"/></svg> Tideglass review
+                  </div>
+                  <ul class="home-stack-witnesses">
+                    <li><span><svg aria-hidden="true"><use href="story-icons.svg#jira"/></svg> Jira</span>Status-card question</li>
+                    <li><span><svg aria-hidden="true"><use href="story-icons.svg#confluence"/></svg> Confluence</span>Engineering’s timing notes</li>
+                  </ul>
+                </figure>
+                <div class="home-stack-links">
+                  <a class="home-stack-link" href="https://github.com/JulianCrespi/coherence-engine/blob/main/research/evidence/paired-development/aster-harbor-full-loop/live08-final-verification/nightly-native-readback.json#L1720-L1799" target="_blank" rel="noopener">Inspect the linked sources</a>
+                  <a class="home-stack-link" href="#relate">Explore the full archive <svg aria-hidden="true"><use href="story-icons.svg#arrow-right"/></svg></a>
+                </div>
+              </section>
+              <section class="home-stack-panel" id="stack-reason" role="tabpanel" aria-labelledby="stack-reason-tab" tabindex="0" hidden>
+                <h4>The overnight pass flags an open decision</h4>
+                <p class="home-stack-meta"><svg aria-hidden="true"><use href="story-icons.svg#agent"/></svg> Night 12 · Coherence Pass · Product scope</p>
+                <blockquote>The records distinguish measurement time from arrival time. The status card review leaves open which event should anchor the elapsed time shown to operators.</blockquote>
+                <p>The pass saves this as a suggestion for Product review. Dispatch policy remains open.</p>
+                <a class="home-stack-link" href="https://github.com/JulianCrespi/coherence-engine/blob/main/research/evidence/paired-development/aster-harbor-full-loop/live08-final-verification/nightly-native-readback.json#L1717-L1723" target="_blank" rel="noopener">Read the overnight note</a>
+              </section>
+              <section class="home-stack-panel" id="stack-discover" role="tabpanel" aria-labelledby="stack-discover-tab" tabindex="0" hidden>
+                <h4>Product finds the gap the next morning</h4>
+                <p class="home-stack-meta"><svg aria-hidden="true"><use href="story-icons.svg#person"/></svg> Day 13 · Lian’s agent · Product</p>
+                <p>Relate returned the same review in Lian’s search. The agent drafted this reply:</p>
+                <blockquote>My proposal is for reading age to use device time and show unknown when that time is unavailable or invalid.</blockquote>
+                <p>The reply was rejected. The deployed behavior and dispatch rule stayed unverified.</p>
+                <div class="home-stack-links">
+                  <a class="home-stack-link" href="https://github.com/JulianCrespi/coherence-engine/blob/main/research/evidence/paired-development/aster-harbor-full-loop/live08-final-verification/what-night-changed.json#L1029-L1035" target="_blank" rel="noopener">Read the search record</a>
+                  <a class="home-stack-link" href="https://github.com/JulianCrespi/coherence-engine/blob/main/research/evidence/paired-development/aster-harbor-full-loop/LIVE08-FOLLOW-UP-EXCERPTS.md#tideglass" target="_blank" rel="noopener">Read the attempted reply</a>
+                </div>
+              </section>
+            </div>
+          </div>
+        </section>
 
         <details class="home-disclosure">
           <summary>Two more moments worth following <svg aria-hidden="true"><use href="story-icons.svg#chevron"/></svg></summary>
