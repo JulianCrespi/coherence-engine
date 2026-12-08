@@ -183,6 +183,15 @@ class WorkdayArchive:
         self.records = all_records
         self.days = day_index
 
+    def totals(self):
+        self.prepare()
+        return {
+            "workdays": len(self.days),
+            "events": sum(len(day["events"]) for day in self.days.values()),
+            "records": len(self.records),
+            "apps": len({record["app"] for record, _, _ in self.records.values()}),
+        }
+
     def read(self, day):
         if type(day) is not int or not 1 <= day <= 20:
             raise UnknownArchiveDay("Choose a business day from 1 through 20.")

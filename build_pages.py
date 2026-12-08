@@ -11,6 +11,7 @@ from coherence_engine.browser_export import bundle_browser
 from judge_replay import ROOT, VIEWER_ASSETS, replay
 from coherence_engine.judge_view import NORTH_ROLES, build_north_view, build_views
 from coherence_engine.north_judge_controls import APPROVED, DISCONNECTED, PENDING, run_north_scenario
+from coherence_engine.project_summary import read_project_summary
 from coherence_engine.story_case import StoryCase
 
 
@@ -44,6 +45,7 @@ def build(output, *, browser_assets=None, relate_cli=None):
     roster = ArchiveRoster(ROOT)
     archive = WorkdayArchive(ROOT)
     try:
+        write_snapshot(output, "project-summary", read_project_summary(archive, roster, story))
         if browser_assets:
             bundle_browser(output / "neo4j-browser", story.native_store(),
                            browser_assets, relate_cli, viewer / "hosted-browser")

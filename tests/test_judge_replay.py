@@ -104,7 +104,8 @@ class NorthControlHTTPTest(unittest.TestCase):
         stream = io.BytesIO(request.encode() + b"\r\n" + body)
         client = SimpleNamespace(makefile=lambda *_: stream, sendall=output.write)
         with patch.object(self.handler, "log_message"):
-            self.handler(client, ("127.0.0.1", 0), SimpleNamespace(server_port=8765, roster=self.roster, story=self.story, activity=self.activity))
+            self.handler(client, ("127.0.0.1", 0), SimpleNamespace(server_port=8765, roster=self.roster, story=self.story,
+                                 activity=self.activity, project_summary=None))
         head, data = output.getvalue().split(b"\r\n\r\n", 1)
         return int(head.split()[1]), json.loads(data)
 
@@ -143,6 +144,19 @@ class NorthControlHTTPTest(unittest.TestCase):
         self.assertEqual(self.request(f"/api/workday-record?day=1&record={jira}")[0], 404)
         self.assertEqual(self.request("/api/workday?day=24")[0], 400)
         self.assertEqual(self.request("/api/workday-record?day=17&record=../outside")[0], 400)
+
+    def test_project_summary_reads_the_published_archive_and_roster(self):
+        with patch("judge_replay.run_north_scenario", side_effect=AssertionError("North must stay independent")):
+            code, summary = self.request("/api/project-summary")
+        self.assertEqual(code, 200)
+        self.assertEqual(summary, {
+            "workdays": 20, "events": 1178, "records": 396, "apps": 10,
+            "people": 14, "agents": 14, "nodes": 40369, "relationships": 73189,
+            "observations": 12332, "communities": 8, "embedded_passages": 1771,
+        })
+        with patch.object(self.story, "native_store", side_effect=OSError("private path")):
+            self.assertEqual(self.request("/api/project-summary"),
+                             (503, {"error": "Archive counts are unavailable."}))
 
     def test_decision_chapter_serves_readback_and_refuses_invalid_selectors(self):
         code, chapter = self.request("/api/story?chapter=4")

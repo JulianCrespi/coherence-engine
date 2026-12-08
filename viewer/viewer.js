@@ -236,6 +236,7 @@ function selectView(index, selectedRole, keepRoleFocus = false) {
 document.querySelector("#north-hosted-note").hidden = !judgeSite.hosted;
 
 const surfaces = {
+  home: document.querySelector("#project-home"),
   arrival: document.querySelector("#company-arrival"),
   reader: document.querySelector("#case-reader"),
   daybook: document.querySelector("#organization-archive"),
@@ -259,7 +260,7 @@ function selectHash(event) {
   const chapter = /^story\/([1-5])$/.exec(path);
   const archive = /^daybook(?:\/([1-9]|1[0-9]|20)(?:\/from\/([1-5]))?)?$/.exec(path);
   const surface = index >= 0 ? "north" : chapter || archive?.[2] ? "reader" : archive ? "daybook" :
-    path === "relate" ? "relate" : "arrival";
+    path === "relate" ? "relate" : path === "story" ? "arrival" : "home";
   const navItem = surface === "arrival" || surface === "reader" ? "story" : surface;
   for (const [name, section] of Object.entries(surfaces)) section.hidden = name !== surface;
   for (const link of document.querySelectorAll(".global-nav a")) {
@@ -281,14 +282,14 @@ function selectHash(event) {
       document.title = "Chapter " + chapterNumber + " · Flint Pier | Coherence Engine";
       window.caseStory.show(chapterNumber, workday);
     } else if (surface === "daybook") {
-      const back = document.querySelector("#daybook-return");
-      back.href = "#story";
-      back.textContent = "← Back to the case overview";
       document.title = "Workday archive | Coherence Engine";
       window.workdayArchive.show(archive[1] ? Number(archive[1]) : undefined);
     } else if (surface === "relate") {
       document.title = "Full Relate graph | Coherence Engine";
       window.officialBrowser.show();
+    } else if (surface === "home") {
+      document.title = "Coherence Engine | Project overview";
+      window.projectHome.show();
     } else {
       document.title = "The Flint Pier escalation | Coherence Engine";
     }

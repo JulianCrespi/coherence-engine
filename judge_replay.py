@@ -24,6 +24,7 @@ from demo import FIXTURE, Trace, run_demo, run_discovery
 from demo_store import Denied, approval_token
 from coherence_engine.judge_view import NORTH_ROLES, build_north_view
 from coherence_engine.north_judge_controls import APPROVED, DISCONNECTED, PENDING, run_north_scenario
+from coherence_engine.project_summary import read_project_summary
 from coherence_engine.story_case import StoryCase, UnknownStoryChapter
 
 
@@ -35,6 +36,9 @@ SESSION_KEYS = {"session", "prior_session", "author_session", "reader_session"}
 VIEWER_ASSETS = {
     "/": ("index.html", "text/html; charset=utf-8"),
     "/viewer.css": ("viewer.css", "text/css; charset=utf-8"),
+    "/home.css": ("home.css", "text/css; charset=utf-8"),
+    "/home.js": ("home.js", "text/javascript; charset=utf-8"),
+    "/project-art.webp": ("../docs/assets/coherence-engine-header.webp", "image/webp"),
     "/site-api.js": ("site-api.js", "text/javascript; charset=utf-8"),
     "/viewer.js": ("viewer.js", "text/javascript; charset=utf-8"),
     "/graph.js": ("graph.js", "text/javascript; charset=utf-8"),
@@ -200,6 +204,7 @@ class JudgeServer(HTTPServer):
         self.roster = ArchiveRoster(ROOT)
         self.activity = WorkdayArchive(ROOT)
         self.story = StoryCase(ROOT)
+        self.project_summary = None
         super().__init__(address, handler)
 
     def server_close(self):
@@ -252,6 +257,18 @@ def create_server(views, port):
     class Handler(BaseHTTPRequestHandler):
         def do_GET(self):
             url = urlsplit(self.path)
+            if url.path == "/api/project-summary":
+                try:
+                    if self.server.project_summary is None:
+                        self.server.project_summary = read_project_summary(
+                            self.server.activity, self.server.roster, self.server.story
+                        )
+                except Exception as error:
+                    self.log_error("Project summary lookup failed: %s", error)
+                    self.send_json(503, {"error": "Archive counts are unavailable."})
+                else:
+                    self.send_json(200, self.server.project_summary)
+                return
             if url.path == "/api/relate-browser":
                 bolt = self.server.browser_bolt if getattr(self.server, "browser_bundle", None) else None
                 self.send_json(200, {"bolt": bolt})

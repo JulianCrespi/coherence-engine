@@ -215,3 +215,10 @@ The official Neo4j Browser 2025.8.0 queries a read-only Relate 1.5.0 WebAssembly
 The worker caps a returned result at 1,000 rows. An unresponsive query can require reloading the tab. The local Bolt route and the hosted North scenario replay use their existing runtimes. [Build the export](../README.md#build-the-github-pages-export)
 
 For release verification, launch the public graph from a new browser profile. Run the Jules starter and confirm the graph renders. Enter a custom count query and check 40,369 nodes and 73,189 relationships. Exercise a path query and a refused write. Verify that no query opens a remote Bolt connection.
+
+
+## Project Home metrics
+
+The Home snapshot and local API derive the same counts. The workday reader counts events assigned to the 20-day calendar and counts each source file once. The startup graph supplies employee and agent counts across the run. Native Relate queries count the full archive’s nodes, relationships, observations, embedded passages, and stored community summaries.
+
+The Impact card describes the controlled North fixture. The workday traces and receiver replay give additional examples. The six-effect comparison remains a separate result with three unassessed outcomes.

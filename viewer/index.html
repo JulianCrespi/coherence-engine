@@ -14,6 +14,7 @@
   <link rel="stylesheet" href="north-brief.css">
   <link rel="stylesheet" href="case.css">
   <link rel="stylesheet" href="arrival.css">
+  <link rel="stylesheet" href="home.css">
   <script src="site-api.js" defer></script>
   <script src="graph.js" defer></script>
   <script src="decision.js" defer></script>
@@ -23,14 +24,16 @@
   <script src="arrival.js" defer></script>
   <script src="case.js" defer></script>
   <script src="official-browser.js" defer></script>
+  <script src="home.js" defer></script>
   <script src="viewer.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to the walkthrough</a>
   <header class="global-head">
     <div class="global-head-inner">
-      <a class="brand" href="#story" aria-label="Coherence Engine home"><img src="mark.svg" alt="" width="34" height="34"><strong>Coherence Engine</strong></a>
-      <nav class="global-nav" aria-label="Walkthrough">
+      <a class="brand" href="#home" aria-label="Coherence Engine home"><img src="mark.svg" alt="" width="34" height="34"><strong>Coherence Engine</strong></a>
+      <nav class="global-nav" aria-label="Main navigation">
+        <a href="#home" data-surface="home">Home</a>
         <a href="#story" data-surface="story">Case story</a>
         <details class="suite-explore">
           <summary>Explore <svg aria-hidden="true"><use href="story-icons.svg#chevron"/></svg></summary>
@@ -45,6 +48,105 @@
     </div>
   </header>
   <main id="main" tabindex="-1">
+    <section id="project-home" aria-labelledby="project-title" hidden>
+      <header class="home-hero">
+        <div class="home-hero-art" aria-hidden="true"></div>
+        <div class="home-hero-copy">
+          <p class="home-company"><svg aria-hidden="true"><use href="story-icons.svg#aster"/></svg>Aster Harbor Instruments</p>
+          <h1 id="project-title">How a company remembers</h1>
+          <p>Follow a fictional sensor maker through a month of work. See how Neo4j Relate connects what teams know to the decisions they need to make.</p>
+        </div>
+      </header>
+
+      <div class="home-stats-status" id="project-metric-status" role="status"><span>Loading verified archive counts…</span><button type="button" hidden>Try again</button></div>
+      <div class="home-cards">
+        <article class="home-card home-business" aria-labelledby="home-business">
+          <h2 id="home-business"><svg aria-hidden="true"><use href="story-icons.svg#organization"/></svg>Business</h2>
+          <dl class="home-stat-primary"><div><dt>Simulated workdays</dt><dd data-metric="workdays">—</dd></div></dl>
+          <dl class="home-stats">
+            <div><dt>People</dt><dd data-metric="people">—</dd></div>
+            <div><dt>Employee agents</dt><dd data-metric="agents">—</dd></div>
+            <div><dt>Logged events</dt><dd data-metric="events">—</dd></div>
+          </dl>
+          <p class="home-card-note"><strong data-metric="records">—</strong> source files across <strong data-metric="apps">—</strong> work apps and data sources.</p>
+          <div class="home-actions">
+            <a class="home-action" href="#daybook">Explore the workdays <svg aria-hidden="true"><use href="story-icons.svg#arrow-right"/></svg></a>
+          </div>
+        </article>
+
+        <article class="home-card home-relate" aria-labelledby="home-relate">
+          <h2 id="home-relate"><svg aria-hidden="true"><use href="story-icons.svg#graph"/></svg>Relate</h2>
+          <dl class="home-stat-primary"><div><dt>Nodes in the archive</dt><dd data-metric="nodes">—</dd></div></dl>
+          <dl class="home-stats">
+            <div><dt>Relationships</dt><dd data-metric="relationships">—</dd></div>
+            <div><dt>Observations</dt><dd data-metric="observations">—</dd></div>
+            <div><dt>Topic groups</dt><dd data-metric="communities">—</dd></div>
+          </dl>
+          <p class="home-card-note"><strong data-metric="embedded_passages">—</strong> source passages with embeddings for semantic search.</p>
+          <div class="home-actions">
+            <a class="home-action" href="#relate">Open Neo4j Browser <svg aria-hidden="true"><use href="story-icons.svg#arrow-right"/></svg></a>
+          </div>
+        </article>
+
+        <article class="home-card home-impact" aria-labelledby="home-impact">
+          <h2 id="home-impact"><svg aria-hidden="true"><use href="story-icons.svg#evidence"/></svg>Impact</h2>
+          <dl class="home-stat-primary home-impact-primary"><div><dt>North’s simulated notice window</dt><dd>48<span> h</span><span class="home-sr"> to </span><svg aria-hidden="true"><use href="story-icons.svg#arrow-right"/></svg>24<span> h</span></dd></div></dl>
+          <p class="home-impact-note">One missing link blocked the repair. With the link restored and Operations approval, North’s simulated inbox confirmed delivery at 24 hours.</p>
+          <div class="home-actions">
+            <a class="home-action" href="#story/1">Follow Jules <svg aria-hidden="true"><use href="story-icons.svg#arrow-right"/></svg></a>
+            <a class="home-action" href="#respond">Try the North test <svg aria-hidden="true"><use href="story-icons.svg#arrow-right"/></svg></a>
+          </div>
+        </article>
+      </div>
+
+      <section class="home-experiment" aria-labelledby="experiment-overview-title">
+        <header>
+          <h2 id="experiment-overview-title">The experiment</h2>
+        </header>
+        <div class="home-experiment-body">
+          <article>
+            <h3>Why</h3>
+            <p>Aster Harbor’s sensors alert customers when storage conditions change. When a delayed reading looks current, Support needs to know who can act and which evidence to trust.</p>
+          </article>
+          <article>
+            <h3>How</h3>
+            <p>OrgForge simulated <strong data-metric="workdays">—</strong> workdays with <strong data-metric="people">—</strong> people. Archive readers captured daily work from Slack, Jira, Confluence, Zoom, and other tools. Relate linked the records, and role-bound agents could read the evidence available to them.</p>
+          </article>
+          <article>
+            <h3>So what</h3>
+            <p>The controlled North test showed why one relationship mattered. Jules’s case shows how a meeting, a Slack message, and a Jira task clarify who handles an escalation. The broader paired trial left comparative benefit open.</p>
+          </article>
+        </div>
+
+        <details class="home-disclosure">
+          <summary>Two more moments worth following <svg aria-hidden="true"><use href="story-icons.svg#chevron"/></svg></summary>
+          <div class="home-findings">
+            <article>
+              <h3>Orchard Span’s reply</h3>
+              <p>Relate traces Ava’s departure to Teo’s handoff and the email he sent to Orchard Span. Slack also names Flint Pier under the same ticket, making the email’s recipient important evidence.</p>
+              <a href="#daybook/17">Open the day Teo sent the email</a>
+            </article>
+            <article>
+              <h3>HarborQueue’s replay</h3>
+              <p>Two receivers opened the same replay evidence. One accepted it and kept field recovery open. The other requested an independent rerun. The evidence uses two clocks. Labeling the measurement and receipt orders separately would make the difference visible.</p>
+              <a href="https://github.com/JulianCrespi/coherence-engine/blob/main/research/pilots/orgforge-paired/RECEIVER-READBACK.md" target="_blank" rel="noopener">Read the receiver evidence</a>
+            </article>
+          </div>
+        </details>
+        <details class="home-disclosure">
+          <summary>Compare record search with Relate <svg aria-hidden="true"><use href="story-icons.svg#chevron"/></svg></summary>
+          <div class="home-comparison">
+            <p>The separate 20-day study compared record search with Relate plus the Coherence Pass. An independent verifier checked six due outcomes in each arm.</p>
+            <dl class="home-comparison-stats">
+              <div><dt>Record search</dt><dd>5 of 6 on time</dd></div>
+              <div><dt>Relate plus Coherence Pass</dt><dd>4 of 6 on time</dd></div>
+            </dl>
+            <p>Three outcomes across the two arms remain unassessed.</p>
+            <a href="https://github.com/JulianCrespi/coherence-engine/blob/main/research/RESULTS.md#six-effect-study" target="_blank" rel="noopener">Read the paired study</a>
+          </div>
+        </details>
+      </section>
+    </section>
     <section id="company-arrival" aria-labelledby="arrival-title" hidden>
       <div class="story-cover">
         <div class="story-cover-copy">
@@ -150,6 +252,7 @@
           <option value="jules">Jules and his connections</option>
           <option value="incident">Flint Pier incident and Jira</option>
           <option value="whole">Whole archive relationship counts</option>
+          <option value="topics">Archive topic groups</option>
         </select>
         <pre><code id="relate-query-preview"></code></pre>
         <p class="relate-connect-note" id="relate-connect-local">Select <strong>Run</strong> in Neo4j Browser to draw the result. If prompted to connect, use the prefilled Bolt address and choose <strong>No authentication</strong>.</p>
@@ -262,7 +365,7 @@
       </footer>
     </section>
     <section id="organization-archive" class="org-archive" aria-labelledby="org-title" hidden>
-      <nav class="case-breadcrumb" aria-label="Return to the case"><a id="daybook-return" href="#story">← The Flint Pier escalation</a></nav>
+      <nav class="case-breadcrumb" aria-label="Return from the archive"><a id="daybook-return" href="#home">← Back to Home</a></nav>
       <header class="org-intro">
         <h1 id="org-title">Aster Harbor workday archive</h1>
         <p>Browse 20 simulated workdays. Open an OrgForge event to inspect its original app records.</p>

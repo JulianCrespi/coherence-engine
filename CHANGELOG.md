@@ -5,6 +5,8 @@ repository is the working home for the prototype and Aster Harbor research.
 
 ## 2026-12-08
 
+- Added a project Home with archive-backed Business and Relate counts, observed impact, and the paired study results.
+
 - Merged the reorganized walkthrough source and Pages exporter into the default branch. Linked the hosted viewer to the default setup guide.
 
 - Opened the full synthetic Relate graph in official Neo4j Browser on GitHub Pages. Added read-only Cypher queries in the browser and kept the local Bolt launch available.

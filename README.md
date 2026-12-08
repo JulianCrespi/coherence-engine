@@ -48,7 +48,7 @@ The [viewer design contract](viewer/DESIGN.md) documents the reference artwork, 
 
 ## Run the judge walkthrough
 
-[Open the GitHub Pages demo](https://juliancrespi.github.io/coherence-engine/) to follow the Flint Pier case, browse all 20 workdays, and replay the three verified North scenarios. The Neo4j Browser tab loads the full synthetic Relate archive in your browser. To rerun the North controls in fresh stores, run the walkthrough locally.
+[Open the GitHub Pages demo](https://juliancrespi.github.io/coherence-engine/). Home summarizes the simulation, the Relate graph, and the observed impact. From there, open the workday archive, Neo4j Browser, Jules’s case, or the North notice test. The Neo4j Browser tab loads the full synthetic Relate archive in your browser. To rerun the North controls in fresh stores, run the walkthrough locally.
 
 Use Python 3.14. The North experiment and recorded replay run without an API key, model account, or model weights.
 
@@ -66,7 +66,7 @@ Keep the terminal running while you use the viewer. If it displays **Failed to f
 restart the server. Select **Reload experiment** if the URL stays the same.
 If the port changes, open the newly printed URL.
 
-Start with **Follow Jules’ case**. In five chapters, see who takes the next action and the Relate connection that gives them context. The last chapter shows Flint Pier’s temporary contact, the Relate connections across apps, and the checks and publication still open.
+Choose **Case story** in the navigation, then **Follow Jules’ case**. In five chapters, see who takes the next action and the Relate connection that gives them context. The last chapter shows Flint Pier’s temporary contact, the Relate connections across apps, and the checks and publication still open.
 
 Open **See the evidence** to read the original app records and see their connections accumulate. Each record updates the next action. The first-person reading notes interpret the archive. **Explore the 20 workdays** opens the calendar inside the chapter.
 

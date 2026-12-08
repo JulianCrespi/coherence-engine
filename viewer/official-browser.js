@@ -11,6 +11,7 @@
     jules: "MATCH (j:KGNode {id: 'person:Jules'})-[r]-(record)\nRETURN j, r, record LIMIT 60",
     incident: "MATCH (report:KGNode)-[r:REFERS_TO_RECORD]->(ticket:KGNode {id: 'record:jira/ENG-110.json'})\nRETURN report, r, ticket LIMIT 60",
     whole: "MATCH ()-[r]->()\nRETURN type(r) AS relationship, count(*) AS records\nORDER BY records DESC",
+    topics: "MATCH (group:CommunitySummary)\nOPTIONAL MATCH (record)-[:IN_COMMUNITY]->(group)\nRETURN group.id AS id, group.name AS topic, count(record) AS records\nORDER BY records DESC, topic",
   };
   const embedded = document.querySelector('meta[name="coherence-browser"]')?.content === "embedded";
   let bolt;

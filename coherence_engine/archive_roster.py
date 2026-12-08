@@ -55,6 +55,12 @@ class ArchiveRoster:
         self.temp = temp
         return store
 
+    def population(self):
+        with self.lock, relate.connect(str(self._store_path()), read_only=True) as graph:
+            people = graph.execute("MATCH (e:Employee) RETURN count(e) AS total").single()["total"]
+            agents = graph.execute("MATCH (a:EmployeeAgent) RETURN count(a) AS total").single()["total"]
+        return {"people": people, "agents": agents}
+
     def read(self, day):
         if type(day) is not int or not 1 <= day <= len(DAY_AUTHORS):
             raise UnknownArchiveDay("Choose a business day from 1 through 20.")
