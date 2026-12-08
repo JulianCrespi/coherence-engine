@@ -77,7 +77,7 @@ The recorded live tool probe passed with the original local model. The run deliv
 
 ### Product discovery
 
-After the verified handoff, Noor’s Product agent reads the same company from a fresh context. A Delivery shift note and a later Customer Success ticket describe two separate gaps in acknowledgment visibility. A forwarded copy shares the shift note’s originating event. Relate also returns an existing pilot alert for the same workflow. [Discovery source](../demo_discovery.py)
+After the verified handoff, Noor’s Product agent reads the same company from a fresh context. A Delivery shift note and a later Customer Success ticket describe two separate gaps in acknowledgment visibility. A forwarded copy shares the shift note’s originating event. Relate also returns an existing pilot alert for the same workflow. [Discovery source](../coherence_engine/demo_discovery.py)
 
 In the live run, the agent saved one proposed North trial for Noor and asked whether North’s connector supports the pilot. A fresh authorized read recovered the proposal, its three sources, and the verified handoff. The trial awaits Product review, and the scheduler and inbox stayed unchanged throughout discovery.
 

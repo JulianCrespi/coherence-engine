@@ -69,7 +69,7 @@ The reviewer ran three cases with a deterministic tool driver. Each opened a fre
 | Only the component-to-rename `REVISED_BY` relationship omitted | 0 | Target unresolved. Zero effects and receipts. Both critical jobs kept 48 hours. |
 | Complete path with Operations approval withheld | 1 pending | Zero effects and receipts. Both critical jobs kept 48 hours. |
 
-South kept 48 hours and both monthly jobs kept 720 hours in every case. Existing tests also withhold each source separately. The relationship-only case isolates what this implementation needs to propose a repair. A competent search system could also reason from the same records. Testing comparative advantage requires a separate experiment. [Source controls and retry checks](../../test_demo.py)
+South kept 48 hours and both monthly jobs kept 720 hours in every case. Existing tests also withhold each source separately. The relationship-only case isolates what this implementation needs to propose a repair. A competent search system could also reason from the same records. Testing comparative advantage requires a separate experiment. [Source controls and retry checks](../../tests/test_demo.py)
 
 To reproduce the three cases, install the pinned project dependency, then run this command from the repository root:
 
