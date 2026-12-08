@@ -62,7 +62,7 @@
 
   async function readChapter(chapter, signal) {
     if (!archive.has(chapter)) {
-      const response = await fetch("/api/story?chapter=" + chapter, {signal});
+      const response = await judgeSite.request("/api/story?chapter=" + chapter, {signal});
       if (!response.ok) throw new Error("Unavailable chapter");
       archive.set(chapter, await response.json());
     }
@@ -87,7 +87,7 @@
     svg.setAttribute("class", "case-icon");
     svg.setAttribute("aria-hidden", "true");
     const use = document.createElementNS(svgNS, "use");
-    use.setAttribute("href", "/story-icons.svg#" + id);
+    use.setAttribute("href", "story-icons.svg#" + id);
     svg.append(use);
     return svg;
   }
@@ -153,7 +153,7 @@
     const avatar = el("span", "story-avatar");
     if (portraits[name]) {
       const image = el("img");
-      image.src = "/scenes/" + portraits[name] + ".webp";
+      image.src = "scenes/" + portraits[name] + ".webp";
       image.alt = "";
       avatar.append(image);
     } else {
@@ -200,7 +200,7 @@
 
     const photo = el("figure", "story-scene-photo");
     const image = el("img");
-    image.src = "/scenes/" + beat.image + ".webp";
+    image.src = "scenes/" + beat.image + ".webp";
     image.alt = beat.alt;
     image.width = 1200;
     image.height = 800;
@@ -279,7 +279,8 @@
       task);
     summary.append(change, relate, open);
 
-    const forward = el("a", "case-next story-forward", "Test a live handoff at North");
+    const forward = el("a", "case-next story-forward",
+      judgeSite.hosted ? "Replay the North handoff" : "Test a live handoff at North");
     forward.href = "#respond";
     forward.append(icon("arrow-right"));
     chapter.append(summary, forward);

@@ -1,8 +1,12 @@
 # Coherence Engine
 
+![Coherence Engine. Turning organizational memory into collective intelligence.](docs/assets/coherence-engine-header.webp)
+
 **Turning organizational memory into proactive collective intelligence.**
 
 *Relate by Neo4j Hackathon 2026 · Research prototype · Proprietary software*
+
+**[Open the interactive demo on GitHub Pages](https://juliancrespi.github.io/coherence-engine/)**
 
 Aster Harbor Instruments is the fictional company featured in the public demo and research. North and South are its two customer sites in the demo. See the
 [project checkpoint](HANDOFF.md) for ongoing work. The [documentation index](docs/README.md) covers the design, decisions, and research evidence.
@@ -15,7 +19,7 @@ comparison with [12 other entries](docs/hackathon-review/FIELD.md).
 
 The judge walkthrough opens with the Flint Pier case. Follow a reliability engineer through 20 simulated workdays, then reproduce all three North outcomes in the browser. Disconnect one Relate relationship, withhold or grant simulated
 Operations approval, then inspect the independent inbox receipt.
-[Run the walkthrough](#run-the-judge-walkthrough) ·
+[Run the walkthrough locally](#run-the-judge-walkthrough) ·
 [Build evidence](docs/BUILD.md#north-judge-controls-mvp)
 
 The public research workspace includes the paired evaluator, its receipts,
@@ -43,10 +47,12 @@ The [viewer design contract](viewer/DESIGN.md) documents the reference artwork, 
 
 ## Run the judge walkthrough
 
+[Open the GitHub Pages demo](https://juliancrespi.github.io/coherence-engine/) to follow the Flint Pier case, browse all 20 workdays, and replay the three verified North scenarios. To rerun the controls or query Relate in the official Neo4j Browser, run the walkthrough locally.
+
 Use Python 3.14. The North experiment and recorded replay run without an API key, model account, or model weights.
 
 ```sh
-git clone https://github.com/JulianCrespi/coherence-engine.git
+git clone --branch codex/relate-judge-walkthrough https://github.com/JulianCrespi/coherence-engine.git
 cd coherence-engine
 python3 -m venv .venv
 .venv/bin/python -m pip install -r requirements.txt
@@ -91,6 +97,10 @@ Approval reruns the fixture through approval and verification in one execution. 
 **Remember** and optional **Discover** show the original recorded model replay. The replay reruns its graph and simulator operations and compares them with the recording.
 **Respond** uses deterministic scripted tool calls for the interactive experiment. All people, records, and business systems in this demo are fictional.
 Licensing remains on hold. [Expected North outcomes](docs/hackathon-review/README.md#reproduce-the-north-experiment)
+
+### Build the GitHub Pages export
+
+After installing the local dependencies, run `.venv/bin/python -B build_pages.py /path/to/empty-directory`. The export contains the viewer assets, archived app records, Relate graph excerpts, and verified replay snapshots. GitHub Pages serves the export from the root of the `gh-pages` branch.
 
 ## How it uses Relate
 
@@ -174,7 +184,3 @@ Copyright © 2026 Julián Crespi. All rights reserved.
 **Coherence Engine is proprietary software.**
 
 The [license](LICENSE) describes the permissions for hackathon organizers and judges.
-
-## Commercial inquiries
-
-For licensing, research collaboration, partnerships, or commercial inquiries, please contact [Julián Crespi through GitHub](https://github.com/JulianCrespi).

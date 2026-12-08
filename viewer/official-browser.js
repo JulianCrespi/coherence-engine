@@ -30,9 +30,15 @@
     const current = ++request;
     ready.hidden = true;
     setup.hidden = true;
+    if (judgeSite.hosted) {
+      status.textContent = "The full Neo4j Browser connects to Relate on your computer.";
+      setup.hidden = false;
+      document.querySelector("#relate-hosted-setup").hidden = false;
+      return;
+    }
     status.textContent = "Checking the local archive connection…";
     try {
-      const response = await fetch("/api/relate-browser");
+      const response = await judgeSite.request("/api/relate-browser");
       if (!response.ok) throw new Error();
       const data = await response.json();
       if (current !== request) return;

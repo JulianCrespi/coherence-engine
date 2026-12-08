@@ -7,6 +7,8 @@ the next study.
 
 ## What works
 
+The [GitHub Pages demo](https://juliancrespi.github.io/coherence-engine/) presents the Flint Pier case and 20 workdays from the synthetic archive. North controls open verified scenario snapshots. The local walkthrough reruns the controls and can serve the full graph to Neo4j Browser. [Build the Pages export](README.md#build-the-github-pages-export)
+
 The public demo follows Aster Harbor Instruments, a fictional company
 with two customer sites, North and South. In the judge viewer, change the North
 rename link, withhold or grant simulated Operations approval, and inspect the

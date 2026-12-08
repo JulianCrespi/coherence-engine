@@ -48,7 +48,7 @@ window.createWorkdayActivity = workdays => {
     const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
     svg.setAttribute("aria-hidden", "true");
     const use = document.createElementNS(svg.namespaceURI, "use");
-    use.setAttribute("href", "/story-icons.svg#" + (iconNames[name] || "document"));
+    use.setAttribute("href", "story-icons.svg#" + (iconNames[name] || "document"));
     svg.append(use);
     return svg;
   }
@@ -128,7 +128,7 @@ window.createWorkdayActivity = workdays => {
     const result = el("div", "org-source-body", "Opening archive record…");
     result.setAttribute("aria-live", "polite");
     inspector.append(result);
-    fetch("/api/workday-record?" + new URLSearchParams({day, record: record.id}), {signal: controller.signal})
+    judgeSite.request("/api/workday-record?" + new URLSearchParams({day, record: record.id}), {signal: controller.signal})
       .then(response => {
         if (!response.ok) throw new Error("Source unavailable");
         return response.json();
@@ -285,7 +285,7 @@ window.createWorkdayActivity = workdays => {
     status.textContent = "Opening workday activity…";
     try {
       if (!dayCache.has(number)) {
-        const response = await fetch("/api/workday?day=" + number, {signal: controller.signal});
+        const response = await judgeSite.request("/api/workday?day=" + number, {signal: controller.signal});
         if (!response.ok) throw new Error("Workday activity unavailable");
         const data = await response.json();
         if (data.day !== number || !Array.isArray(data.events) || !Array.isArray(data.records)) {

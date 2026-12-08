@@ -60,9 +60,10 @@
     roster.hidden = true;
     roster.replaceChildren();
     retry.hidden = true;
-    rosterStatus.textContent = "Reading the assignment from Relate…";
+    rosterStatus.textContent = judgeSite.hosted
+      ? "Loading the archived Relate assignment…" : "Reading the assignment from Relate…";
     try {
-      const response = await fetch("/api/organization-roster?day=" + (index + 1), {
+      const response = await judgeSite.request("/api/organization-roster?day=" + (index + 1), {
         signal: controller.signal, cache: "no-store",
       });
       if (!response.ok) throw new Error("Roster lookup failed");
@@ -92,7 +93,8 @@
       source.querySelector("code").textContent += "\n" + result.assignment_id;
     } catch (error) {
       if (controller.signal.aborted) return;
-      rosterStatus.textContent = "Relate could not read this day’s assignment.";
+      rosterStatus.textContent = judgeSite.hosted
+        ? "This day’s archived assignment could not load." : "Relate could not read this day’s assignment.";
       retry.hidden = false;
     }
   }

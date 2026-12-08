@@ -49,7 +49,7 @@
     const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
     svg.setAttribute("aria-hidden", "true");
     const use = document.createElementNS(svg.namespaceURI, "use");
-    use.setAttribute("href", "/story-icons.svg#" + name);
+    use.setAttribute("href", "story-icons.svg#" + name);
     svg.append(use);
     return svg;
   }
@@ -95,7 +95,7 @@
     const portrait = employeePortraits[record.name];
     if (portrait) {
       const img = document.createElement("img");
-      img.src = "/scenes/" + portrait + ".webp";
+      img.src = "scenes/" + portrait + ".webp";
       img.alt = "Illustrated portrait of " + record.name;
       img.className = "employee-portrait";
       img.width = 64;
@@ -125,7 +125,7 @@
     const target = activePanel.id === "panel-people" ? employeeRecord : appRecord;
     target.textContent = "Opening company records…";
     try {
-      request = fetch("/company.json");
+      request = fetch("company.json");
       const response = await request;
       if (!response.ok) throw new Error();
       data = await response.json();

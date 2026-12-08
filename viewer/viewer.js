@@ -144,7 +144,7 @@ async function loadView(action = null, focus = "") {
   sceneTitle.textContent = scenes[scene].label;
   sceneSummary.textContent = "";
   evidence.replaceChildren(textElement("p", "Select a graph node.", "placeholder"));
-  mapStatus.textContent = mutating ? "Running experiment" : "Loading graph";
+  mapStatus.textContent = mutating && !judgeSite.hosted ? "Running experiment" : "Loading graph";
   mapStatus.hidden = false;
   map.setAttribute("aria-busy", "true");
   status.removeAttribute("data-error");
@@ -162,7 +162,7 @@ async function loadView(action = null, focus = "") {
       if (!isNorth) url.searchParams.set("scene", scenes[scene].id);
     }
     if (scene === 2) {
-      const current = await fetch("/api/north-control?role=delivery");
+      const current = await judgeSite.request("/api/north-control?role=delivery");
       const decision = await current.json();
       if (request !== requestId) return;
       if (!current.ok || decision.run_id !== inspectedRunId || decision.status !== "verified") {
@@ -171,7 +171,7 @@ async function loadView(action = null, focus = "") {
         return;
       }
     }
-    const response = await fetch(url, options);
+    const response = await judgeSite.request(url, options);
     const data = await response.json().catch(() => ({}));
     if (request !== requestId) return;
     if (!response.ok) {
@@ -187,7 +187,7 @@ async function loadView(action = null, focus = "") {
         queryDetail.hidden = !data.dependency_query;
       }
       if (role === "verifier" && data.status === "verified") inspectedRunId = runId;
-      status.textContent = "Scripted experiment";
+      status.textContent = judgeSite.hosted ? "Scenario replay" : "Scripted experiment";
     } else {
       render(data);
       status.textContent = "Recorded replay";
@@ -200,7 +200,7 @@ async function loadView(action = null, focus = "") {
     runError = true;
     status.dataset.error = "";
     status.textContent = isNorth ? "Experiment unavailable" : "Replay unavailable";
-    mapStatus.textContent = isNorth ? error.message : "Start the local judge server and refresh this page.";
+    mapStatus.textContent = isNorth ? error.message : "Reload this page to retry the replay.";
   } finally {
     if (request === requestId) {
       loading = false;
@@ -232,6 +232,8 @@ function selectView(index, selectedRole, keepRoleFocus = false) {
   if (keepRoleFocus) roleList.querySelector('[aria-pressed="true"]').focus();
   loadView(null, role === "verifier" && !keepRoleFocus ? "verification" : "");
 }
+
+document.querySelector("#north-hosted-note").hidden = !judgeSite.hosted;
 
 const surfaces = {
   arrival: document.querySelector("#company-arrival"),

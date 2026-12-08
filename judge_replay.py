@@ -32,6 +32,35 @@ RECORDING = ROOT / "fixtures" / "live-walkthrough.json"
 PORT = 8765
 SESSION_KEYS = {"session", "prior_session", "author_session", "reader_session"}
 
+VIEWER_ASSETS = {
+    "/": ("index.html", "text/html; charset=utf-8"),
+    "/viewer.css": ("viewer.css", "text/css; charset=utf-8"),
+    "/site-api.js": ("site-api.js", "text/javascript; charset=utf-8"),
+    "/viewer.js": ("viewer.js", "text/javascript; charset=utf-8"),
+    "/graph.js": ("graph.js", "text/javascript; charset=utf-8"),
+    "/graph.css": ("graph.css", "text/css; charset=utf-8"),
+    "/decision.js": ("decision.js", "text/javascript; charset=utf-8"),
+    "/decision.css": ("decision.css", "text/css; charset=utf-8"),
+    "/archive.js": ("archive.js", "text/javascript; charset=utf-8"),
+    "/workday-activity.js": ("workday-activity.js", "text/javascript; charset=utf-8"),
+    "/archive.css": ("archive.css", "text/css; charset=utf-8"),
+    "/instrument-sans.woff2": ("fonts/InstrumentSans-Latin.woff2", "font/woff2"),
+    "/instrument-sans-latin-ext.woff2": ("fonts/InstrumentSans-LatinExt.woff2", "font/woff2"),
+    "/mark.svg": ("mark.svg", "image/svg+xml"),
+    "/official-browser.js": ("official-browser.js", "text/javascript; charset=utf-8"),
+    "/case.js": ("case.js", "text/javascript; charset=utf-8"),
+    "/case.css": ("case.css", "text/css; charset=utf-8"),
+    "/north-brief.js": ("north-brief.js", "text/javascript; charset=utf-8"),
+    "/north-brief.css": ("north-brief.css", "text/css; charset=utf-8"),
+    "/story-icons.svg": ("story-icons.svg", "image/svg+xml"),
+    "/harbor-depot.jpg": ("harbor-depot.jpg", "image/jpeg"),
+    **{f"/scenes/{name}.webp": (f"scenes/{name}.webp", "image/webp")
+       for name in ("signal-loss", "reading-delay", "jules", "imani", "inez")},
+    "/company.json": ("company.json", "application/json; charset=utf-8"),
+    "/arrival.css": ("arrival.css", "text/css; charset=utf-8"),
+    "/arrival.js": ("arrival.js", "text/javascript; charset=utf-8"),
+}
+
 
 class ReplayMismatch(ValueError):
     """The execution could not reproduce the captured walkthrough."""
@@ -219,33 +248,6 @@ def stop_server(_signum, _frame):
 
 def create_server(views, port):
     north = NorthControls()
-    assets = {
-        "/": ("index.html", "text/html; charset=utf-8"),
-        "/viewer.css": ("viewer.css", "text/css; charset=utf-8"),
-        "/viewer.js": ("viewer.js", "text/javascript; charset=utf-8"),
-        "/graph.js": ("graph.js", "text/javascript; charset=utf-8"),
-        "/graph.css": ("graph.css", "text/css; charset=utf-8"),
-        "/decision.js": ("decision.js", "text/javascript; charset=utf-8"),
-        "/decision.css": ("decision.css", "text/css; charset=utf-8"),
-        "/archive.js": ("archive.js", "text/javascript; charset=utf-8"),
-        "/workday-activity.js": ("workday-activity.js", "text/javascript; charset=utf-8"),
-        "/archive.css": ("archive.css", "text/css; charset=utf-8"),
-        "/instrument-sans.woff2": ("fonts/InstrumentSans-Latin.woff2", "font/woff2"),
-        "/instrument-sans-latin-ext.woff2": ("fonts/InstrumentSans-LatinExt.woff2", "font/woff2"),
-        "/mark.svg": ("mark.svg", "image/svg+xml"),
-        "/official-browser.js": ("official-browser.js", "text/javascript; charset=utf-8"),
-        "/case.js": ("case.js", "text/javascript; charset=utf-8"),
-        "/case.css": ("case.css", "text/css; charset=utf-8"),
-        "/north-brief.js": ("north-brief.js", "text/javascript; charset=utf-8"),
-        "/north-brief.css": ("north-brief.css", "text/css; charset=utf-8"),
-        "/story-icons.svg": ("story-icons.svg", "image/svg+xml"),
-        "/harbor-depot.jpg": ("harbor-depot.jpg", "image/jpeg"),
-        **{f"/scenes/{name}.webp": (f"scenes/{name}.webp", "image/webp")
-           for name in ("signal-loss", "reading-delay", "jules", "imani", "inez")},
-        "/company.json": ("company.json", "application/json; charset=utf-8"),
-        "/arrival.css": ("arrival.css", "text/css; charset=utf-8"),
-        "/arrival.js": ("arrival.js", "text/javascript; charset=utf-8"),
-    }
 
     class Handler(BaseHTTPRequestHandler):
         def do_GET(self):
@@ -351,8 +353,8 @@ def create_server(views, port):
                     return
                 payload = json.dumps(views[key], ensure_ascii=False).encode()
                 content_type = "application/json; charset=utf-8"
-            elif url.path in assets:
-                name, content_type = assets[url.path]
+            elif url.path in VIEWER_ASSETS:
+                name, content_type = VIEWER_ASSETS[url.path]
                 try:
                     payload = (ROOT / "viewer" / name).read_bytes()
                 except FileNotFoundError:

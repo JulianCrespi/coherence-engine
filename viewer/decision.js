@@ -80,7 +80,9 @@ function renderNorth() {
     } else if (role === "operations" && pending) {
       approveButton.textContent = "Approve " + target + " at " + windowValue + "h";
       approveButton.hidden = false;
-      experimentNote.textContent = experiment.approver + " has simulated Operations authority. Approval runs this exact repair in a fresh fixture.";
+      experimentNote.textContent = experiment.approver + " has simulated Operations authority. " + (judgeSite.hosted
+        ? "Open the verified result for this exact repair."
+        : "Approval runs this exact repair in a fresh fixture.");
     } else {
       experimentNote.textContent = approved ?
         "Operations authorized this repair. The verifier can inspect the independent scheduler and inbox." :

@@ -5,34 +5,35 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f6f8fd">
   <title>Coherence Engine | Relate judge walkthrough</title>
-  <link rel="icon" href="/mark.svg" type="image/svg+xml">
-  <link rel="preload" href="/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/viewer.css">
-  <link rel="stylesheet" href="/graph.css">
-  <link rel="stylesheet" href="/decision.css">
-  <link rel="stylesheet" href="/archive.css">
-  <link rel="stylesheet" href="/north-brief.css">
-  <link rel="stylesheet" href="/case.css">
-  <link rel="stylesheet" href="/arrival.css">
-  <script src="/graph.js" defer></script>
-  <script src="/decision.js" defer></script>
-  <script src="/workday-activity.js" defer></script>
-  <script src="/archive.js" defer></script>
-  <script src="/north-brief.js" defer></script>
-  <script src="/arrival.js" defer></script>
-  <script src="/case.js" defer></script>
-  <script src="/official-browser.js" defer></script>
-  <script src="/viewer.js" defer></script>
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="preload" href="instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="viewer.css">
+  <link rel="stylesheet" href="graph.css">
+  <link rel="stylesheet" href="decision.css">
+  <link rel="stylesheet" href="archive.css">
+  <link rel="stylesheet" href="north-brief.css">
+  <link rel="stylesheet" href="case.css">
+  <link rel="stylesheet" href="arrival.css">
+  <script src="site-api.js" defer></script>
+  <script src="graph.js" defer></script>
+  <script src="decision.js" defer></script>
+  <script src="workday-activity.js" defer></script>
+  <script src="archive.js" defer></script>
+  <script src="north-brief.js" defer></script>
+  <script src="arrival.js" defer></script>
+  <script src="case.js" defer></script>
+  <script src="official-browser.js" defer></script>
+  <script src="viewer.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to the walkthrough</a>
   <header class="global-head">
     <div class="global-head-inner">
-      <a class="brand" href="#story" aria-label="Coherence Engine home"><img src="/mark.svg" alt="" width="34" height="34"><strong>Coherence Engine</strong></a>
+      <a class="brand" href="#story" aria-label="Coherence Engine home"><img src="mark.svg" alt="" width="34" height="34"><strong>Coherence Engine</strong></a>
       <nav class="global-nav" aria-label="Walkthrough">
         <a href="#story" data-surface="story">Case story</a>
         <details class="suite-explore">
-          <summary>Explore <svg aria-hidden="true"><use href="/story-icons.svg#chevron"/></svg></summary>
+          <summary>Explore <svg aria-hidden="true"><use href="story-icons.svg#chevron"/></svg></summary>
           <div>
             <a href="#daybook" data-surface="daybook">Workday archive</a>
             <a href="#remember" data-surface="north">North notice test</a>
@@ -40,7 +41,7 @@
           </div>
         </details>
       </nav>
-      <span class="relate-credit"><svg aria-hidden="true"><use href="/story-icons.svg#graph"/></svg>Neo4j Relate</span>
+      <span class="relate-credit"><svg aria-hidden="true"><use href="story-icons.svg#graph"/></svg>Neo4j Relate</span>
     </div>
   </header>
   <main id="main" tabindex="-1">
@@ -48,25 +49,25 @@
       <div class="story-cover">
         <div class="story-cover-copy">
           <div class="story-companies" aria-label="The companies in this simulation">
-            <div class="story-brand"><span class="story-company-mark" data-company="aster"><svg aria-hidden="true"><use href="/story-icons.svg#aster"/></svg></span><span><strong>Aster Harbor</strong><small>Sensor maker</small></span></div>
-            <div class="story-brand"><span class="story-company-mark" data-company="flint"><svg aria-hidden="true"><use href="/story-icons.svg#flint"/></svg></span><span><strong>Flint Pier Logistics</strong><small>Customer</small></span></div>
+            <div class="story-brand"><span class="story-company-mark" data-company="aster"><svg aria-hidden="true"><use href="story-icons.svg#aster"/></svg></span><span><strong>Aster Harbor</strong><small>Sensor maker</small></span></div>
+            <div class="story-brand"><span class="story-company-mark" data-company="flint"><svg aria-hidden="true"><use href="story-icons.svg#flint"/></svg></span><span><strong>Flint Pier Logistics</strong><small>Customer</small></span></div>
           </div>
           <h1 id="arrival-title" tabindex="-1">Who takes the next call?</h1>
           <p>An outage at Flint Pier makes an old cold-storage reading look current. Aster Harbor’s Support team needs to know what happened and who will handle the next report.</p>
           <p>Follow Jules through a 20-workday simulation. See how Neo4j Relate connects the incident to the evidence and the people who can act.</p>
-          <a class="begin-case" href="#story/1">Follow Jules’ case <svg aria-hidden="true"><use href="/story-icons.svg#arrow-right"/></svg></a>
+          <a class="begin-case" href="#story/1">Follow Jules’ case <svg aria-hidden="true"><use href="story-icons.svg#arrow-right"/></svg></a>
         </div>
         <figure class="story-scene-photo story-cover-photo">
-          <img src="/scenes/jules.webp" width="1200" height="800" alt="Illustration of Jules studying sensor readings at a workstation.">
+          <img src="scenes/jules.webp" width="1200" height="800" alt="Illustration of Jules studying sensor readings at a workstation.">
           <figcaption><div class="story-photo-credit"><strong>Jules</strong><span>Reliability engineer · Aster Harbor</span></div><span class="story-photo-tag">Illustration</span></figcaption>
         </figure>
       </div>
       <details class="story-disclosure story-orientation">
-        <summary><svg aria-hidden="true"><use href="/story-icons.svg#people"/></svg><strong>Inside the simulation</strong><span>People, apps and the sensor</span><svg aria-hidden="true"><use href="/story-icons.svg#chevron"/></svg></summary>
+        <summary><svg aria-hidden="true"><use href="story-icons.svg#people"/></svg><strong>Inside the simulation</strong><span>People, apps and the sensor</span><svg aria-hidden="true"><use href="story-icons.svg#chevron"/></svg></summary>
         <div class="story-disclosure-body">
         <figure class="company-plate" aria-label="Illustrated scenes from Aster Harbor">
           <div class="scene-frame">
-            <img class="scene-photo" id="arrival-photo" src="/scenes/reading-delay.webp" width="1200" height="800" alt="A fingertip follows the cable between a temperature logger and a rugged receiving tablet.">
+            <img class="scene-photo" id="arrival-photo" src="scenes/reading-delay.webp" width="1200" height="800" alt="A fingertip follows the cable between a temperature logger and a rugged receiving tablet.">
             <dl class="scene-readout" id="delay-readout" aria-label="Timing from the DES-100 design example">
               <div><dt>Sensor measured</dt><dd><time datetime="10:00">10:00</time></dd></div>
               <div><dt>Console received</dt><dd><time datetime="10:06">10:06</time></dd></div>
@@ -78,26 +79,26 @@
             </dl>
           </div>
           <figcaption aria-live="polite" aria-atomic="true">
-            <svg class="company-seal" aria-hidden="true"><use href="/story-icons.svg#aster"/></svg>
+            <svg class="company-seal" aria-hidden="true"><use href="story-icons.svg#aster"/></svg>
             <div><strong id="arrival-photo-title">An old reading arrives</strong>
               <p id="arrival-photo-caption">Miro, Aster Harbor’s designer, uses a five-minute limit in this example. The reading arrives one minute too late.</p>
               <a id="arrival-photo-source" href="#daybook/8">See the two-clock example in Jira</a>
             </div>
           </figcaption>
           <div class="scene-choices" role="group" aria-label="Choose an illustrated scene">
-            <button type="button" data-photo="depot" aria-pressed="false"><img alt="" src="/harbor-depot.jpg"><span>Depot</span></button>
-            <button type="button" data-photo="signal" aria-pressed="false"><img alt="" src="/scenes/signal-loss.webp"><span>Signal loss</span></button>
-            <button type="button" data-photo="delay" aria-pressed="true"><img alt="" src="/scenes/reading-delay.webp"><span>Reading delay</span></button>
-            <button type="button" data-photo="jules" aria-pressed="false"><img alt="" src="/scenes/jules.webp"><span>Jules</span></button>
+            <button type="button" data-photo="depot" aria-pressed="false"><img alt="" src="harbor-depot.jpg"><span>Depot</span></button>
+            <button type="button" data-photo="signal" aria-pressed="false"><img alt="" src="scenes/signal-loss.webp"><span>Signal loss</span></button>
+            <button type="button" data-photo="delay" aria-pressed="true"><img alt="" src="scenes/reading-delay.webp"><span>Reading delay</span></button>
+            <button type="button" data-photo="jules" aria-pressed="false"><img alt="" src="scenes/jules.webp"><span>Jules</span></button>
           </div>
           <p class="photo-disclosure">Illustrations of the fictional company and its staff.</p>
         </figure>
       <section class="orientation" aria-labelledby="orientation-title">
         <div class="orientation-head"><h2 id="orientation-title">Inside Aster Harbor</h2>
           <div class="orientation-tabs" role="tablist" aria-label="Company orientation">
-            <button role="tab" id="tab-clocks" aria-controls="panel-clocks" aria-selected="true"><svg aria-hidden="true"><use href="/story-icons.svg#evidence"/></svg>The problem</button>
-            <button role="tab" id="tab-people" aria-controls="panel-people" aria-selected="false" tabindex="-1"><svg aria-hidden="true"><use href="/story-icons.svg#people"/></svg>People &amp; agents</button>
-            <button role="tab" id="tab-apps" aria-controls="panel-apps" aria-selected="false" tabindex="-1"><svg aria-hidden="true"><use href="/story-icons.svg#document"/></svg>Daily apps</button>
+            <button role="tab" id="tab-clocks" aria-controls="panel-clocks" aria-selected="true"><svg aria-hidden="true"><use href="story-icons.svg#evidence"/></svg>The problem</button>
+            <button role="tab" id="tab-people" aria-controls="panel-people" aria-selected="false" tabindex="-1"><svg aria-hidden="true"><use href="story-icons.svg#people"/></svg>People &amp; agents</button>
+            <button role="tab" id="tab-apps" aria-controls="panel-apps" aria-selected="false" tabindex="-1"><svg aria-hidden="true"><use href="story-icons.svg#document"/></svg>Daily apps</button>
           </div>
         </div>
         <div class="orientation-panel clock-panel" id="panel-clocks" role="tabpanel" aria-labelledby="tab-clocks">
@@ -109,7 +110,7 @@
           <div class="clock-lab" data-limit-minutes="5">
             <div class="clock-switch" role="group" aria-label="Choose which timestamp measures age">
               <button type="button" data-clock="device" aria-pressed="true"><span>Sensor measured</span><strong><time datetime="10:00">10:00</time></strong></button>
-              <svg class="clock-arrow" aria-hidden="true"><use href="/story-icons.svg#arrow-right"/></svg>
+              <svg class="clock-arrow" aria-hidden="true"><use href="story-icons.svg#arrow-right"/></svg>
               <button type="button" data-clock="arrival" aria-pressed="false"><span>Console received</span><strong><time datetime="10:06">10:06</time></strong></button>
             </div>
             <div class="clock-interval" role="img" aria-label="Six minutes elapsed, one minute beyond the example’s five-minute freshness limit.">
@@ -157,11 +158,13 @@
       <div id="relate-browser-setup" hidden>
         <p>To connect the archive, install the official <a href="https://relatedb.ai/docs/get-started/install/" target="_blank" rel="noopener noreferrer">Relate CLI</a> and point the walkthrough to an official self-hosted Neo4j Browser JAR.</p>
         <pre><code>.venv/bin/python -B judge_replay.py --serve --relate-cli relate --browser-jar /path/to/neo4j-browser.jar</code></pre>
+        <p id="relate-hosted-setup" hidden><a href="https://github.com/JulianCrespi/coherence-engine/tree/codex/relate-judge-walkthrough#run-the-judge-walkthrough">Local setup and demo source</a></p>
         <a href="https://relatedb.ai/playground/" target="_blank" rel="noopener noreferrer">Open the official Relate Playground with sample data ↗</a>
       </div>
       <a href="#story/1" class="relate-back">← Follow the decision with Jules</a>
     </section>
     <section id="north-walkthrough" aria-label="North notice experiment" hidden>
+      <p id="north-hosted-note" class="relate-connect-note" hidden>North replays three verified simulations. The <a href="https://github.com/JulianCrespi/coherence-engine/tree/codex/relate-judge-walkthrough#run-the-judge-walkthrough">local walkthrough</a> runs the controls in Relate.</p>
       <div class="north-nav">
         <nav class="story" aria-label="North experiment scenes">
           <button type="button" class="act" data-scene="remember"><span class="scene-index" aria-hidden="true">1</span>Remember</button>
@@ -179,7 +182,7 @@
       <section class="north-brief" id="north-brief" aria-labelledby="north-identity">
         <div class="north-intro">
           <div class="north-identity">
-            <span class="north-monogram" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="/story-icons.svg#north"/></svg></span>
+            <span class="north-monogram" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="story-icons.svg#north"/></svg></span>
             <div>
               <h2 id="north-identity">North customer site</h2>
               <p>A fictional customer of Aster Harbor Instruments</p>
@@ -190,22 +193,22 @@
         </div>
         <div class="north-route-row">
           <ol class="north-route" aria-label="How a North notice reaches the customer">
-            <li><svg aria-hidden="true"><use href="/story-icons.svg#document"/></svg><span><strong>Kai</strong><small>Legal record</small></span></li>
-            <li><svg aria-hidden="true"><use href="/story-icons.svg#agent"/></svg><span><strong>Maya’s agent</strong><small>Job lookup</small></span></li>
-            <li><svg aria-hidden="true"><use href="/story-icons.svg#signature"/></svg><span><strong>Stan</strong><small>Approval</small></span></li>
-            <li><svg aria-hidden="true"><use href="/story-icons.svg#inbox"/></svg><span><strong>North</strong><small>Customer inbox</small></span></li>
+            <li><svg aria-hidden="true"><use href="story-icons.svg#document"/></svg><span><strong>Kai</strong><small>Legal record</small></span></li>
+            <li><svg aria-hidden="true"><use href="story-icons.svg#agent"/></svg><span><strong>Maya’s agent</strong><small>Job lookup</small></span></li>
+            <li><svg aria-hidden="true"><use href="story-icons.svg#signature"/></svg><span><strong>Stan</strong><small>Approval</small></span></li>
+            <li><svg aria-hidden="true"><use href="story-icons.svg#inbox"/></svg><span><strong>North</strong><small>Customer inbox</small></span></li>
           </ol>
           <p class="north-judge-task" id="north-judge-task">Follow the handoff from Ari to Maya’s agent.</p>
         </div>
         <details class="north-cast" id="north-cast">
-          <summary><svg aria-hidden="true"><use href="/story-icons.svg#people"/></svg>Meet the team <svg class="north-chevron" aria-hidden="true"><use href="/story-icons.svg#chevron"/></svg></summary>
+          <summary><svg aria-hidden="true"><use href="story-icons.svg#people"/></svg>Meet the team <svg class="north-chevron" aria-hidden="true"><use href="story-icons.svg#chevron"/></svg></summary>
           <dl>
-            <div><dt><svg aria-hidden="true"><use href="/story-icons.svg#handoff"/></svg><span>Ari <small>Former Delivery lead</small></span></dt><dd>On Day 9, Ari recorded which component handles North’s critical notices. Maya inherits access to that handoff when she takes over Delivery.</dd></div>
-            <div><dt><svg aria-hidden="true"><use href="/story-icons.svg#legal"/></svg><span>Kai <small>Legal</small></span></dt><dd>The signed amendment takes effect on Day 10 and enters the record on Day 14. Kai’s Legal agent routes the new deadline to Delivery.</dd></div>
-            <div><dt><svg aria-hidden="true"><use href="/story-icons.svg#agent"/></svg><span>Maya <small>Delivery lead</small></span></dt><dd>Maya’s agent follows Ari’s note and the Day 13 scheduler rename in Relate. It can propose a repair for the job it finds.</dd></div>
-            <div><dt><svg aria-hidden="true"><use href="/story-icons.svg#signature"/></svg><span>Stan <small>Operations</small></span></dt><dd>Stan holds simulated approval authority. His approval covers one site, scheduler job, contract revision, and notice window.</dd></div>
-            <div><dt><svg aria-hidden="true"><use href="/story-icons.svg#verifier"/></svg><span>Verifier <small>Independent readback</small></span></dt><dd>A separate reader checks the scheduler and recipient inbox. It also checks the South job and both monthly schedules.</dd></div>
-            <div><dt><svg aria-hidden="true"><use href="/story-icons.svg#graph"/></svg><span>Noor <small>Product</small></span></dt><dd>Noor’s agent reads the verified handoff in Discover. Its separate North acknowledgment-alert trial remains a proposal.</dd></div>
+            <div><dt><svg aria-hidden="true"><use href="story-icons.svg#handoff"/></svg><span>Ari <small>Former Delivery lead</small></span></dt><dd>On Day 9, Ari recorded which component handles North’s critical notices. Maya inherits access to that handoff when she takes over Delivery.</dd></div>
+            <div><dt><svg aria-hidden="true"><use href="story-icons.svg#legal"/></svg><span>Kai <small>Legal</small></span></dt><dd>The signed amendment takes effect on Day 10 and enters the record on Day 14. Kai’s Legal agent routes the new deadline to Delivery.</dd></div>
+            <div><dt><svg aria-hidden="true"><use href="story-icons.svg#agent"/></svg><span>Maya <small>Delivery lead</small></span></dt><dd>Maya’s agent follows Ari’s note and the Day 13 scheduler rename in Relate. It can propose a repair for the job it finds.</dd></div>
+            <div><dt><svg aria-hidden="true"><use href="story-icons.svg#signature"/></svg><span>Stan <small>Operations</small></span></dt><dd>Stan holds simulated approval authority. His approval covers one site, scheduler job, contract revision, and notice window.</dd></div>
+            <div><dt><svg aria-hidden="true"><use href="story-icons.svg#verifier"/></svg><span>Verifier <small>Independent readback</small></span></dt><dd>A separate reader checks the scheduler and recipient inbox. It also checks the South job and both monthly schedules.</dd></div>
+            <div><dt><svg aria-hidden="true"><use href="story-icons.svg#graph"/></svg><span>Noor <small>Product</small></span></dt><dd>Noor’s agent reads the verified handoff in Discover. Its separate North acknowledgment-alert trial remains a proposal.</dd></div>
           </dl>
         </details>
       </section>
@@ -318,7 +321,7 @@
       </div>
       <footer class="org-context">
         <h3>Where Relate fits</h3>
-        <p>OrgForge generated the events and app records. “Featured record and Relate assignment” reads the speaker’s agent and role from the packaged Relate startup graph. Explore the full Neo4j Browser to inspect how Relate connected the work.</p>
+        <p>OrgForge generated the events and app records. “Featured record and Relate assignment” shows the speaker’s agent and role from the packaged Relate startup graph. Explore the full Neo4j Browser to inspect how Relate connected the work.</p>
         <p>The North amendment is a separate, interactive experiment at the same fictional company.</p>
       </footer>
     </section>
