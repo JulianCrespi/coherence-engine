@@ -1,8 +1,14 @@
 # Coherence Engine
 
+![Coherence Engine. Turning organizational memory into collective intelligence.](docs/assets/coherence-engine-header.webp)
+
 **Turning organizational memory into proactive collective intelligence.**
 
 *Relate by Neo4j Hackathon 2026 · Research prototype · Proprietary software*
+
+**[Open the interactive demo on GitHub Pages](https://juliancrespi.github.io/coherence-engine/)**
+
+Follow the Flint Pier decision through 20 simulated workdays. Inspect the app records and their Relate connections, then replay the North notice test.
 
 Aster Harbor Instruments is the fictional company featured in the public demo and research. North and South are its two customer sites in the demo. See the
 [project checkpoint](HANDOFF.md) for ongoing work. The [documentation index](docs/README.md) covers the design, decisions, and research evidence.
@@ -153,7 +159,3 @@ Copyright © 2026 Julián Crespi. All rights reserved.
 **Coherence Engine is proprietary software.**
 
 The [license](LICENSE) describes the permissions for hackathon organizers and judges.
-
-## Commercial inquiries
-
-For licensing, research collaboration, partnerships, or commercial inquiries, please contact [Julián Crespi through GitHub](https://github.com/JulianCrespi).
