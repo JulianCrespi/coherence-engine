@@ -148,30 +148,8 @@
 }
 .home-card-note strong { color: var(--ink); font-weight: 660; }
 
-.home-impact-measure {
-  margin-top: 21px;
-  color: var(--muted);
-  font-size: .82rem;
-  font-weight: 570;
-}
-.home-impact-scores {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 12px;
-  margin-block: 7px 16px;
-}
-.home-impact-scores div { justify-content: flex-end; }
-.home-impact-scores dd { font-size: clamp(2rem, 3vw, 2.85rem); }
-.home-impact-scores dd span { font-size: .51em; font-weight: 620; letter-spacing: -.01em; }
-.home-impact-scores dt { font-size: .79rem; }
-.home-impact-note, .home-impact-case {
-  color: var(--muted);
-  font-size: .84rem;
-  line-height: 1.43;
-}
-.home-impact-note { padding-top: 13px; border-top: 1px solid var(--line); }
-.home-impact-case { margin-top: 10px; }
-.home-impact-case strong { color: var(--card-ink); font-weight: 690; }
+.home-impact-primary dd span { font-size: .53em; font-weight: 620; letter-spacing: -.01em; }
+.home-impact-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 
 .home-actions { display: flex; flex-wrap: wrap; gap: 6px 13px; margin-top: auto; padding-top: 22px; }
 .home-action {

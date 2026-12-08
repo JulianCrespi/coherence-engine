@@ -5,6 +5,8 @@ repository is the working home for the prototype and Aster Harbor research.
 
 ## 2026-12-08
 
+- Featured evidence retrieval, the verified North notice, and receiver replay on Home. Moved the paired outcome comparison into the study details.
+
 - Put the paired deadline results on Home and added retrieval and receiver replay counts to the study details.
 
 - Added a project Home with archive-backed Business and Relate counts, observed impact, and the paired study results.
