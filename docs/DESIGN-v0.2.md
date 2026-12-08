@@ -4,7 +4,7 @@
 
 **Build one workflow for a service-delivery lead.** When a customer commitment changes, identify which operating instructions depend on it, ask the right owner to repair them, and check the next delivery. A service provider can test the value against its existing contract register and ticket queue.
 
-Design v0.2, November 23, 2026. This is a proposed hackathon application. A local Relate storage test ran. The application, agent decisions, customer outcomes, and comparative evaluation remain prospective. [Storage test result](../relate_probe_result.txt) · [Independent review and sources](goldfish_review_report.md) · [Entry and demo brief](APPLICATION.md)
+Design v0.2, November 23, 2026. This is a proposed hackathon application. A local Relate storage test ran. The application, agent decisions, customer outcomes, and comparative evaluation remain prospective. [Storage test result](history/relate_probe_result.txt) · [Independent review and sources](goldfish_review_report.md) · [Entry and demo brief](APPLICATION.md)
 
 ### The decision a buyer cares about
 

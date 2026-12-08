@@ -5,6 +5,8 @@ repository is the working home for the prototype and Aster Harbor research.
 
 ## 2026-12-08
 
+- Moved walkthrough implementation modules and tests into dedicated directories. Filed the Relate probe receipt and archive readback manifest with their evidence.
+
 - Published the Flint Pier case, workday archive, and North scenario replay on GitHub Pages. Added the Collective Intelligence header and demo link to the README.
 
 - Added a searchable timeline and source inspector for every logged OrgForge workday, opening on November 24.

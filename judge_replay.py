@@ -18,13 +18,13 @@ from zipfile import BadZipFile, ZipFile
 
 import relate
 
-from archive_activity import UnknownWorkdayRecord, WorkdayArchive
-from archive_roster import ArchiveRoster, UnknownArchiveDay
+from coherence_engine.archive_activity import UnknownWorkdayRecord, WorkdayArchive
+from coherence_engine.archive_roster import ArchiveRoster, UnknownArchiveDay
 from demo import FIXTURE, Trace, run_demo, run_discovery
 from demo_store import Denied, approval_token
-from judge_view import NORTH_ROLES, build_north_view
-from north_judge_controls import APPROVED, DISCONNECTED, PENDING, run_north_scenario
-from story_case import StoryCase, UnknownStoryChapter
+from coherence_engine.judge_view import NORTH_ROLES, build_north_view
+from coherence_engine.north_judge_controls import APPROVED, DISCONNECTED, PENDING, run_north_scenario
+from coherence_engine.story_case import StoryCase, UnknownStoryChapter
 
 
 ROOT = Path(__file__).resolve().parent
@@ -445,7 +445,7 @@ def main():
                 json.dump(result, stream, indent=2)
                 stream.write("\n")
         if args.serve:
-            from judge_view import build_views
+            from coherence_engine.judge_view import build_views
 
             signal.signal(signal.SIGTERM, stop_server)
             with create_server(build_views(result), args.port) as server:

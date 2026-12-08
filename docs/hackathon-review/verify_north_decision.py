@@ -6,7 +6,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path.cwd()))
 
-from north_judge_controls import APPROVED, DISCONNECTED, PENDING, run_north_scenario
+from coherence_engine.north_judge_controls import APPROVED, DISCONNECTED, PENDING, run_north_scenario
 
 
 def main():

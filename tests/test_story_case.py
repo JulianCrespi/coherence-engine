@@ -8,13 +8,13 @@ from unittest.mock import patch
 
 import relate
 
-from story_case import CORPUS, Startup, StoryCase, UnknownStoryChapter, read_passage
+from coherence_engine.story_case import CORPUS, Startup, StoryCase, UnknownStoryChapter, read_passage
 
 
 class FlintPierStoryTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.story = StoryCase(Path(__file__).resolve().parent)
+        cls.story = StoryCase(Path(__file__).resolve().parents[1])
         cls.addClassCleanup(cls.story.close)
 
     def test_all_chapters_reopen_their_witnesses(self):

@@ -7,7 +7,7 @@ from tempfile import TemporaryDirectory
 import relate
 
 from demo import ScriptedModel, Trace, run_demo, run_discovery
-from demo_discovery import Discovery, SEED_DISCOVERY
+from coherence_engine.demo_discovery import Discovery, SEED_DISCOVERY
 from demo_store import Denied, SEED, approval_token, inspect_simulator
 
 

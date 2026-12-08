@@ -9,12 +9,12 @@ from tempfile import TemporaryDirectory
 from types import SimpleNamespace
 from unittest.mock import patch
 
-from archive_activity import EVENTS, WorkdayArchive
-from archive_roster import ArchiveRoster
+from coherence_engine.archive_activity import EVENTS, WorkdayArchive
+from coherence_engine.archive_roster import ArchiveRoster
 from judge_replay import RECORDING, ReplayMismatch, create_server, replay
-from judge_view import build_views
-from north_judge_controls import run_north_scenario
-from story_case import StoryCase
+from coherence_engine.judge_view import build_views
+from coherence_engine.north_judge_controls import run_north_scenario
+from coherence_engine.story_case import StoryCase
 
 
 class JudgeReplayTest(unittest.TestCase):
@@ -84,10 +84,10 @@ class JudgeReplayTest(unittest.TestCase):
 class NorthControlHTTPTest(unittest.TestCase):
     def setUp(self):
         # Feed HTTP requests through the real handler without binding a test port.
-        self.roster = ArchiveRoster(Path(__file__).resolve().parent)
+        self.roster = ArchiveRoster(Path(__file__).resolve().parents[1])
         self.addCleanup(self.roster.close)
-        self.story = StoryCase(Path(__file__).resolve().parent)
-        self.activity = WorkdayArchive(Path(__file__).resolve().parent)
+        self.story = StoryCase(Path(__file__).resolve().parents[1])
+        self.activity = WorkdayArchive(Path(__file__).resolve().parents[1])
         self.addCleanup(self.story.close)
         with patch("judge_replay.JudgeServer", side_effect=lambda address, handler: handler):
             self.handler = create_server(build_views(replay(say=lambda _: None)), 0)

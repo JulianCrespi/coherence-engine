@@ -5,12 +5,12 @@ import json
 from pathlib import Path
 from shutil import copyfile
 
-from archive_activity import WorkdayArchive
-from archive_roster import ArchiveRoster
+from coherence_engine.archive_activity import WorkdayArchive
+from coherence_engine.archive_roster import ArchiveRoster
 from judge_replay import ROOT, VIEWER_ASSETS, replay
-from judge_view import NORTH_ROLES, build_north_view, build_views
-from north_judge_controls import APPROVED, DISCONNECTED, PENDING, run_north_scenario
-from story_case import StoryCase
+from coherence_engine.judge_view import NORTH_ROLES, build_north_view, build_views
+from coherence_engine.north_judge_controls import APPROVED, DISCONNECTED, PENDING, run_north_scenario
+from coherence_engine.story_case import StoryCase
 
 
 def write_snapshot(output, path, data):

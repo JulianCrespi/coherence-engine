@@ -137,6 +137,8 @@ The tests check permissions, temporal cutoffs, watch retries, replay, and simula
 
 ## Maintain the prototype
 
+The root contains the demo commands. The implementation modules live in [coherence_engine](coherence_engine/), the browser assets in [viewer](viewer/), and the demo tests in [tests](tests/). The [documentation index](docs/README.md#repository-layout) maps the archive, research evidence, and historical records.
+
 See [AGENTS.md](AGENTS.md) for source boundaries, verification commands, and how to record changes to the demo.
 
 ## Core capabilities

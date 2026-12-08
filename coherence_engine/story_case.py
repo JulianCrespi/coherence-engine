@@ -14,7 +14,7 @@ from threading import Lock
 
 import relate
 
-from archive_roster import STORE_MEMBER, Startup
+from coherence_engine.archive_roster import STORE_MEMBER, Startup
 
 
 CORPUS = "aster-harbor-four-weeks/corpus/"

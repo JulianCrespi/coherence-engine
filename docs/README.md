@@ -18,3 +18,20 @@ studies use independent synthetic scenarios at the same company.
 The [historical checkpoint](history/HANDOFF.md) and
 [historical roadmap](history/VALIDATION_ROADMAP.md) preserve earlier
 decisions and context.
+
+
+## Repository layout
+
+| Location | Contents |
+| --- | --- |
+| [Root](../) | Demo, replay, Ask Both, Pages export, and Relate probe commands, plus project setup and contributor instructions |
+| [coherence_engine](../coherence_engine/) | Archive readers, the Flint Pier projection, North controls, and graph views |
+| [viewer](../viewer/) | Judge and Ask Both interfaces, fonts, illustrations, and the design contract |
+| [tests](../tests/) | Demo regression tests, discovered by `python -m unittest` from the root |
+| [data](../data/) and [fixtures](../fixtures/) | Packaged North store, recorded tool calls, and Flint Pier story selections |
+| [docs](./) and [docs/history](history/) | Project guides, decisions, reviews, and historical records |
+| [research/pilots](../research/pilots/) | Study-specific runners, protocols, tests, and locked inputs |
+| [research/evidence](../research/evidence/) | Study outputs, readbacks, and receipts |
+| [research/archive](../research/archive/) | Published archive package, reader, and research viewer |
+
+The archive and study receipts account for most repository storage. Some pinned inputs and receipts have identical bytes. Their paths identify distinct roles in the archive and study manifests. Keep those paths stable for reproduction. Keep future demo test outputs outside the source tree.

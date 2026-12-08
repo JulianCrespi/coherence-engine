@@ -9,7 +9,7 @@ from pathlib import Path, PurePosixPath
 import re
 import tarfile
 
-from archive_roster import UnknownArchiveDay
+from coherence_engine.archive_roster import UnknownArchiveDay
 
 RUN = "aster-harbor-four-weeks/"
 CORPUS = RUN + "corpus/"

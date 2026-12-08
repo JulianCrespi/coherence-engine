@@ -71,7 +71,7 @@ Run from this directory with the Relate virtual environment. The walkthrough use
 
 Run `.venv/bin/python -B judge_replay.py` to verify the recorded walkthrough without starting a model. To exercise the controls interactively, run `.venv/bin/python -B demo.py --scripted --discover` and review the separate Operations approval prompt. Add `--withhold handoff-note` or `--withhold scheduler-change` to exercise the handoff controls.
 
-Run the test suites with `.venv/bin/python -B -m unittest -v test_demo.py test_discovery.py test_judge_replay.py test_relate_compatibility.py`. The tests cover the simulator, exact approval, evidence boundaries, replay, and reopening before acknowledgment. [Handoff tests](../test_demo.py) · [Discovery tests](../test_discovery.py) · [Replay tests](../test_judge_replay.py)
+Run the test suites with `.venv/bin/python -B -m unittest -v tests.test_demo tests.test_discovery tests.test_judge_replay tests.test_relate_compatibility`. The tests cover the simulator, exact approval, evidence boundaries, replay, and reopening before acknowledgment. [Handoff tests](../tests/test_demo.py) · [Discovery tests](../tests/test_discovery.py) · [Replay tests](../tests/test_judge_replay.py)
 
 The recorded live tool probe passed with the original local model. The run delivered one simulated North notice after 24 hours and left South and the routine schedules intact. Two fresh live controls each withheld one source. Both stopped before proposal and left the simulator unchanged.
 
@@ -95,7 +95,7 @@ In the original development copy, the server built a disposable Relate store and
 
 `north_memory.py` stores attributed observations with typed dates, day links, and versioned source locators. The watch records its routine, Commercial Ops agent, scheduled time, surfaced observation, and recipient. It keeps the 48-hour record and links the North replacement to it.
 
-The browser verified 48 hours on Day 13 and 24 on Day 14. The signed amendment applies from Day 10. The scheduled observation and notification become visible on Day 14. For a Day 12 effective date, the tests return 48 or 24 hours depending on whether the knowledge cutoff is Day 13 or 14. [Observation and watch code](../north_memory.py) · [North tests](../test_north_ask.py)
+The browser verified 48 hours on Day 13 and 24 on Day 14. The signed amendment applies from Day 10. The scheduled observation and notification become visible on Day 14. For a Day 12 effective date, the tests return 48 or 24 hours depending on whether the knowledge cutoff is Day 13 or 14. [Observation and watch code](../north_memory.py) · [North tests](../tests/test_north_ask.py)
 
 `north_ask.py` binds Maya outside the model. Both fresh Sol Low calls receive the same question, role, cutoff, and source packet. The connected call also receives the scoped rule, dependency path, observations, and watch activity. The interface displays the model's answer, citations, and token counts.
 
@@ -157,7 +157,7 @@ The [existing review](goldfish_review_report.md), current Relate documentation, 
 
 ## Evidence in hand
 
-The [original probe receipt](../relate_probe_result.txt) reproduced on November 24 with `relate-db` 1.2.0, Python 3.14.4, and macOS arm64. The existing local wheel matched the [published PyPI checksum](https://pypi.org/project/relate-db/1.2.0/). The run used that reviewed release in a disposable store.
+The [original probe receipt](history/relate_probe_result.txt) reproduced on November 24 with `relate-db` 1.2.0, Python 3.14.4, and macOS arm64. The existing local wheel matched the [published PyPI checksum](https://pypi.org/project/relate-db/1.2.0/). The run used that reviewed release in a disposable store.
 
 The seed contained two paths and returned only the permitted one. After a child exited before commit, reopen returned the 48-hour rule and no pending marker. After a committed exit, reopen returned the 24-hour rule, the historical 48-hour rule, and one pending marker. This checks one scoped query and two process-exit boundaries. Principal authentication, revocation, delivery, receiver deduplication, agent decisions, and power-loss behavior remain untested. [Probe source](../relate_probe.py)
 
@@ -174,7 +174,7 @@ python3 -m venv .venv
 .venv/bin/python -B relate_probe.py
 ```
 
-All seven [compatibility tests](../test_relate_compatibility.py) passed on macOS arm64 with Python 3.14.4. The installed binding also reproduced the historical recovery receipt byte for byte. The fresh download failed due to DNS in the sandbox. Installation used the previously downloaded PyPI wheel after checksum verification.
+All seven [compatibility tests](../tests/test_relate_compatibility.py) passed on macOS arm64 with Python 3.14.4. The installed binding also reproduced the historical recovery receipt byte for byte. The fresh download failed due to DNS in the sandbox. Installation used the previously downloaded PyPI wheel after checksum verification.
 
 The tests exercise persisted agent context, scoped dependency paths, separate effective and recorded dates, and repeated publication of one pulse. A second writable open failed, and the connection rejected calls from another thread. The prototype gateway must keep its connection on the owning thread. These fixtures leave actual principal authentication, live model calls, simulator effects, and receiver deduplication open.
 

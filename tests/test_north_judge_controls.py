@@ -3,8 +3,8 @@
 import unittest
 
 from demo_store import Denied, SEED
-from judge_view import build_north_view
-from north_judge_controls import (
+from coherence_engine.judge_view import build_north_view
+from coherence_engine.north_judge_controls import (
     APPROVED, DISCONNECTED, PENDING, RENAME_EDGE, run_north_scenario, scenario_seed,
 )
 

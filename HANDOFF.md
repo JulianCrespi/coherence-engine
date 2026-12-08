@@ -7,6 +7,8 @@ the next study.
 
 ## What works
 
+The [repository layout](docs/README.md#repository-layout) maps the demo commands, application modules, tests, and research artifacts. Historical study runners and their pinned evidence remain at their recorded paths.
+
 The [GitHub Pages demo](https://juliancrespi.github.io/coherence-engine/) presents the Flint Pier case and 20 workdays from the synthetic archive. North controls open verified scenario snapshots. The local walkthrough reruns the controls and can serve the full graph to Neo4j Browser. [Build the Pages export](README.md#build-the-github-pages-export)
 
 The public demo follows Aster Harbor Instruments, a fictional company
