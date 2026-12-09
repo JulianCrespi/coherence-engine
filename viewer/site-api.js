@@ -57,8 +57,8 @@ window.judgeSite = (() => {
     if (!hosted) return fetch(input, options);
     const url = new URL(input, window.location.href);
     if (url.pathname === "/api/north-control") return north(url, options);
-    if (url.pathname === "/api/project-summary") {
-      return fetch("snapshots/project-summary.json", options);
+    if (url.pathname === "/api/project-summary" || url.pathname === "/api/north-preview") {
+      return fetch(`snapshots/${url.pathname.slice(5)}.json`, options);
     }
     const route = routes[url.pathname];
     if (!route) return Promise.resolve(json({error: "Unknown archived view."}, 404));

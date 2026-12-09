@@ -7,15 +7,15 @@
   <title>Coherence Engine | Relate judge walkthrough</title>
   <link rel="icon" href="mark.svg" type="image/svg+xml">
   <link rel="preload" href="instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="viewer.css?v=visual-context">
+  <link rel="stylesheet" href="viewer.css?v=judge-polish">
   <link rel="stylesheet" href="graph.css?v=visual-context">
   <link rel="stylesheet" href="decision.css?v=visual-context">
-  <link rel="stylesheet" href="archive.css?v=visual-context">
+  <link rel="stylesheet" href="archive.css?v=judge-polish">
   <link rel="stylesheet" href="north-brief.css">
-  <link rel="stylesheet" href="case.css?v=visual-context">
+  <link rel="stylesheet" href="case.css?v=judge-polish">
   <link rel="stylesheet" href="arrival.css?v=visual-context">
-  <link rel="stylesheet" href="home.css?v=north-preview">
-  <script src="site-api.js" defer></script>
+  <link rel="stylesheet" href="home.css?v=judge-polish">
+  <script src="site-api.js?v=judge-polish" defer></script>
   <script src="graph.js" defer></script>
   <script src="decision.js?v=visual-context" defer></script>
   <script src="workday-activity.js" defer></script>
@@ -24,7 +24,7 @@
   <script src="arrival.js?v=visual-context" defer></script>
   <script src="case.js?v=visual-context" defer></script>
   <script src="official-browser.js" defer></script>
-  <script src="home.js?v=north-preview" defer></script>
+  <script src="home.js?v=judge-polish" defer></script>
   <script src="viewer.js?v=visual-context" defer></script>
 </head>
 <body>
@@ -56,18 +56,20 @@
             <a class="home-hero-story" href="#story"><svg aria-hidden="true"><use href="story-icons.svg#flint"/></svg>Flint Pier’s customer story</a>
           </div>
         </div>
-        <figure class="home-proof graph-stage">
+        <figure class="home-proof graph-stage" data-connected="true">
           <figcaption><svg aria-hidden="true"><use href="story-icons.svg#graph"/></svg>How Relate finds North’s job</figcaption>
-          <div class="home-proof-path">
+          <div class="home-proof-path" id="home-proof-path">
             <div class="home-proof-node" data-home-node="component"><strong>north-critical</strong><span>Notice component</span></div>
-            <div class="home-proof-edge"><code>REVISED_BY</code></div>
+            <div class="home-proof-edge"><code>REVISED_BY</code><span class="home-proof-line" aria-hidden="true"></span></div>
             <div class="home-proof-node" data-home-node="source"><strong>Scheduler rename</strong><span>Change log entry</span></div>
           </div>
-          <p class="home-proof-result">The rename points to job <strong>notify-8</strong>.</p>
+          <div class="home-proof-footer">
+            <p id="home-proof-result" class="home-proof-result" role="status">Resolved job <strong>notify-8</strong></p>
+            <button type="button" class="home-proof-toggle" aria-controls="home-proof-path home-proof-result" disabled>Disconnect link</button>
+          </div>
         </figure>
       </header>
 
-      <div class="home-stats-status" id="project-metric-status" role="status"><span>Loading verified archive counts…</span><button type="button" hidden>Try again</button></div>
       <div class="home-cards">
         <article class="home-card home-business" aria-labelledby="home-business">
           <div class="home-card-head">
@@ -113,6 +115,7 @@
           </div>
         </article>
       </div>
+      <div class="home-stats-status" id="project-metric-status" role="status"><span>Loading verified archive counts…</span><button type="button" hidden>Try again</button></div>
 
       <dialog class="home-impact-dialog" id="impact-examples" aria-labelledby="impact-examples-title">
         <header class="home-impact-dialog-head">
@@ -287,7 +290,7 @@
             <article>
               <h4>Overnight retrieval</h4>
               <p>Later searches returned 35 of 37 suggestions. Two had no later employee session. Product’s reply about the sensor console was rejected. A separate customer handoff stayed open.</p>
-              <button class="home-impact-example-trigger" id="open-impact-examples" type="button" aria-haspopup="dialog" aria-controls="impact-examples">Compare two cases <svg aria-hidden="true"><use href="story-icons.svg#arrow-right"/></svg></button>
+              <button class="home-impact-example-trigger" id="open-impact-examples" type="button" command="show-modal" commandfor="impact-examples" aria-haspopup="dialog" aria-controls="impact-examples">Compare two cases <svg aria-hidden="true"><use href="story-icons.svg#arrow-right"/></svg></button>
             </article>
           </div>
           <details class="home-disclosure" open>
@@ -321,7 +324,7 @@
           <a class="begin-case" href="#story/1">Follow Jules’ case <svg aria-hidden="true"><use href="story-icons.svg#arrow-right"/></svg></a>
         </div>
         <figure class="story-scene-photo story-cover-photo">
-          <img src="scenes/jules.webp" width="1200" height="800" alt="Jules studies sensor readings at his workstation.">
+          <img src="scenes/jules.webp" width="1200" height="800" alt="Jules studies sensor readings at his workstation." loading="lazy" decoding="async">
           <figcaption><div class="story-photo-credit"><strong>Jules</strong><span>Reliability engineer · Aster Harbor</span></div></figcaption>
         </figure>
       </div>
@@ -330,7 +333,7 @@
         <div class="story-disclosure-body">
         <figure class="company-plate" aria-label="Scenes from Aster Harbor">
           <div class="scene-frame">
-            <img class="scene-photo" id="arrival-photo" src="scenes/reading-delay.webp" width="1200" height="800" alt="A fingertip follows the cable between a temperature logger and a rugged receiving tablet.">
+            <img class="scene-photo" id="arrival-photo" src="scenes/reading-delay.webp" width="1200" height="800" alt="A fingertip follows the cable between a temperature logger and a rugged receiving tablet." loading="lazy" decoding="async">
             <dl class="scene-readout" id="delay-readout" aria-label="Timing from the DES-100 design example">
               <div><dt>Sensor measured</dt><dd><time datetime="10:00">10:00</time></dd></div>
               <div><dt>Console received</dt><dd><time datetime="10:06">10:06</time></dd></div>
@@ -349,10 +352,10 @@
             </div>
           </figcaption>
           <div class="scene-choices" role="group" aria-label="Choose a scene">
-            <button type="button" data-photo="depot" aria-pressed="false"><img alt="" src="harbor-depot.jpg"><span>Depot</span></button>
-            <button type="button" data-photo="signal" aria-pressed="false"><img alt="" src="scenes/signal-loss.webp"><span>Signal loss</span></button>
-            <button type="button" data-photo="delay" aria-pressed="true"><img alt="" src="scenes/reading-delay.webp"><span>Reading delay</span></button>
-            <button type="button" data-photo="jules" aria-pressed="false"><img alt="" src="scenes/jules.webp"><span>Jules</span></button>
+            <button type="button" data-photo="depot" aria-pressed="false"><img alt="" src="harbor-depot.jpg" width="1200" height="800" loading="lazy"><span>Depot</span></button>
+            <button type="button" data-photo="signal" aria-pressed="false"><img alt="" src="scenes/signal-loss.webp" width="1200" height="800" loading="lazy"><span>Signal loss</span></button>
+            <button type="button" data-photo="delay" aria-pressed="true"><img alt="" src="scenes/reading-delay.webp" width="1200" height="800" loading="lazy"><span>Reading delay</span></button>
+            <button type="button" data-photo="jules" aria-pressed="false"><img alt="" src="scenes/jules.webp" width="1200" height="800" loading="lazy"><span>Jules</span></button>
           </div>
         </figure>
       <section class="orientation" aria-labelledby="orientation-title">
@@ -417,10 +420,10 @@
               <option value="topics">Archive topic groups</option>
             </select>
             <p id="relate-query-summary" class="relate-connect-note"></p>
-            <pre><code id="relate-query-preview"></code></pre>
             <p class="relate-connect-note" id="relate-connect-local">Select <strong>Run</strong> in Neo4j Browser to draw the result. If prompted to connect, use the prefilled Bolt address and choose <strong>No authentication</strong>.</p>
             <p class="relate-connect-note" id="relate-connect-embedded" hidden>The archive loads in a new tab. Select <strong>Run</strong> to draw the starter graph, or enter your own Cypher.</p>
             <a id="relate-browser-open" class="begin-case" href="/neo4j-browser/" target="_blank" rel="noopener noreferrer">Open Neo4j Browser <span aria-hidden="true">↗</span></a>
+            <pre><code id="relate-query-preview"></code></pre>
           </div>
           <div id="relate-browser-setup" hidden>
             <p>To connect the archive, install the official <a href="https://relatedb.ai/docs/get-started/install/" target="_blank" rel="noopener noreferrer">Relate CLI</a> and point the walkthrough to an official self-hosted Neo4j Browser JAR.</p>
@@ -606,7 +609,7 @@
       </header>
       <div class="org-workdays">
         <section class="org-calendar" aria-labelledby="org-month">
-          <h3 id="org-month">November 2026</h3>
+          <h2 id="org-month">November 2026</h2>
           <div class="org-weekdays" aria-hidden="true"><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span></div>
           <div class="org-days" role="group" aria-label="Business days in November 2026"></div>
         </section>

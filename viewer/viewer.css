@@ -60,6 +60,9 @@ body { margin: 0; min-width: 300px; }
 h1, h2, h3, h4, p, dl, dd { margin: 0; }
 button { color: inherit; font: inherit; cursor: pointer; }
 button:disabled { cursor: default; }
+:where(.global-nav a, .begin-case, .decision-button, .role, .case-record-choice, .org-activity-row, .home-stack-layer) {
+  transition: background-color 140ms ease-out, border-color 140ms ease-out, color 140ms ease-out;
+}
 [hidden] { display: none !important; }
 :focus-visible { outline: 3px solid var(--action); outline-offset: 3px; }
 ::selection { color: var(--ink); background: var(--selected); }

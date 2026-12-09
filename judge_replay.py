@@ -2,6 +2,7 @@
 
 import argparse
 from contextlib import contextmanager, nullcontext
+from functools import cache
 import hashlib
 import json
 from http.server import BaseHTTPRequestHandler, HTTPServer
@@ -23,7 +24,9 @@ from coherence_engine.archive_roster import ArchiveRoster, UnknownArchiveDay
 from demo import FIXTURE, Trace, run_demo, run_discovery
 from demo_store import Denied, approval_token
 from coherence_engine.judge_view import NORTH_ROLES, build_north_view
-from coherence_engine.north_judge_controls import APPROVED, DISCONNECTED, PENDING, run_north_scenario
+from coherence_engine.north_judge_controls import (
+    APPROVED, DISCONNECTED, PENDING, project_north_preview, run_north_scenario,
+)
 from coherence_engine.project_summary import read_project_summary
 from coherence_engine.story_case import StoryCase, UnknownStoryChapter
 
@@ -254,6 +257,10 @@ def stop_server(_signum, _frame):
 def create_server(views, port):
     north = NorthControls()
 
+    @cache
+    def north_preview():
+        return project_north_preview(run_north_scenario(PENDING), run_north_scenario(DISCONNECTED))
+
     class Handler(BaseHTTPRequestHandler):
         def do_GET(self):
             url = urlsplit(self.path)
@@ -268,6 +275,15 @@ def create_server(views, port):
                     self.send_json(503, {"error": "Archive counts are unavailable."})
                 else:
                     self.send_json(200, self.server.project_summary)
+                return
+            if url.path == "/api/north-preview":
+                try:
+                    result = north_preview()
+                except Exception as error:
+                    self.log_error("North preview lookup failed: %s", error)
+                    self.send_json(503, {"error": "The rename preview is unavailable."})
+                else:
+                    self.send_json(200, result)
                 return
             if url.path == "/api/relate-browser":
                 bolt = self.server.browser_bolt if getattr(self.server, "browser_bundle", None) else None

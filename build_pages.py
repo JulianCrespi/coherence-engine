@@ -10,7 +10,9 @@ from coherence_engine.archive_roster import ArchiveRoster
 from coherence_engine.browser_export import bundle_browser
 from judge_replay import ROOT, VIEWER_ASSETS, replay
 from coherence_engine.judge_view import NORTH_ROLES, build_north_view, build_views
-from coherence_engine.north_judge_controls import APPROVED, DISCONNECTED, PENDING, run_north_scenario
+from coherence_engine.north_judge_controls import (
+    APPROVED, DISCONNECTED, PENDING, project_north_preview, run_north_scenario,
+)
 from coherence_engine.project_summary import read_project_summary
 from coherence_engine.story_case import StoryCase
 
@@ -67,8 +69,10 @@ def build(output, *, browser_assets=None, relate_cli=None):
     for (scene, role), view in build_views(replay()).items():
         write_snapshot(output, f"view/{scene}/{role}", view)
     pending = run_north_scenario(PENDING)
+    disconnected = run_north_scenario(DISCONNECTED)
+    write_snapshot(output, "north-preview", project_north_preview(pending, disconnected))
     scenarios = [
-        pending, run_north_scenario(DISCONNECTED),
+        pending, disconnected,
         run_north_scenario(APPROVED, expected_proposal=pending["proposals"][0]),
     ]
     for result in scenarios:

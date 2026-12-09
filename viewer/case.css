@@ -405,7 +405,7 @@
 .case-source-details + .case-source-details { margin-top: 5px; }
 .case-record-column > .story-disclosure { margin-top: 13px; }
 .story-disclosure-body > .org-workdays { max-width: 930px; padding: 8px 0 5px; }
-.case-story .org-calendar h3 { margin-bottom: 12px; }
+.case-story .org-calendar h2 { margin-bottom: 12px; }
 .case-story .org-day-title { margin-block: 7px 9px; }
 .case-story .org-quote { margin-block: 8px 14px; }
 

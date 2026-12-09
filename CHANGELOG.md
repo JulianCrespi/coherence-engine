@@ -5,6 +5,9 @@ repository is the working home for the prototype and Aster Harbor research.
 
 ## 2026-12-09
 
+- Let judges remove and restore North’s rename link on Home using two verified scenario results. The preview leaves the full experiment’s run independent.
+- Moved the Neo4j Browser launch action in front of the starter query. Deferred off-route Flint Pier photos and kept the summary cards in place during loading.
+
 - Show North’s rename relationship and the scheduler job it resolves in the Home hero. Keep all three summary cards visible on laptop screens.
 
 - Put North’s live Relate graph beside the decision controls and opened Flint Pier’s graph history by default.

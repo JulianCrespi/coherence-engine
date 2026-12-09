@@ -10,8 +10,56 @@ window.projectHome = (() => {
   for (const node of home.querySelectorAll("[data-home-node]")) {
     node.prepend(graphGlyph(node.dataset.homeNode));
   }
+  const proof = home.querySelector(".home-proof");
+  const proofToggle = proof.querySelector(".home-proof-toggle");
+  const proofEdge = proof.querySelector(".home-proof-edge code");
+  const proofResult = proof.querySelector(".home-proof-result");
+  let preview;
+  let readingPreview = false;
   let loading = false;
   let loaded = false;
+
+  function showRename(connected) {
+    const target = connected ? preview.connected_target : preview.disconnected_target;
+    proof.dataset.connected = String(connected);
+    proofEdge.textContent = connected ? "REVISED_BY" : "Link removed";
+    proofToggle.textContent = connected ? "Disconnect link" : "Restore link";
+    if (target === null) {
+      proofResult.textContent = "No job resolved";
+    } else {
+      const job = document.createElement("strong");
+      job.textContent = target;
+      proofResult.replaceChildren("Resolved job ", job);
+    }
+  }
+
+  async function loadPreview() {
+    if (preview || readingPreview) return;
+    readingPreview = true;
+    proofToggle.setAttribute("aria-disabled", "true");
+    try {
+      const response = await judgeSite.request("/api/north-preview");
+      if (!response.ok) throw new Error("Rename preview unavailable");
+      const data = await response.json();
+      if (typeof data.component !== "string" || typeof data.connected_target !== "string" ||
+          data.disconnected_target !== null) throw new Error("Incomplete rename preview");
+      preview = data;
+      proof.querySelector('[data-home-node="component"] strong').textContent = preview.component;
+      showRename(true);
+    } catch {
+      proofResult.textContent = "Preview unavailable";
+      proofToggle.textContent = "Retry preview";
+    } finally {
+      readingPreview = false;
+      proofToggle.disabled = false;
+      proofToggle.removeAttribute("aria-disabled");
+    }
+  }
+
+  proofToggle.addEventListener("click", () => {
+    if (preview) showRename(proof.dataset.connected !== "true");
+    else void loadPreview();
+  });
 
   function show(research = false) {
     for (const section of home.querySelectorAll(":scope > .home-hero, :scope > .home-cards")) {
@@ -19,6 +67,7 @@ window.projectHome = (() => {
     }
     home.querySelector("#research").hidden = !research;
     home.setAttribute("aria-labelledby", research ? "experiment-overview-title" : "project-title");
+    if (!research) void loadPreview();
     void loadMetrics();
   }
 
@@ -46,8 +95,10 @@ window.projectHome = (() => {
   }
 
   retry.addEventListener("click", loadMetrics);
-  const examples = home.querySelector("#impact-examples");
-  home.querySelector("#open-impact-examples").addEventListener("click", () => examples.showModal());
+  if (!("commandForElement" in HTMLButtonElement.prototype)) {
+    const examples = home.querySelector("#impact-examples");
+    home.querySelector("#open-impact-examples").addEventListener("click", () => examples.showModal());
+  }
 
   const layers = home.querySelector(".home-stack-layers");
   const tabs = Array.from(layers.querySelectorAll('[role="tab"]'));

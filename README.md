@@ -47,7 +47,7 @@ The [viewer design contract](viewer/DESIGN.md) documents the reference artwork, 
 
 ## Run the judge walkthrough
 
-[Open the GitHub Pages demo](https://juliancrespi.github.io/coherence-engine/). Select **Try the North experiment** to compare a missing rename link, a proposal awaiting approval, and an approved repair. Choose **Inspect North receipt** after approval. The independent simulated inbox confirms North’s 24-hour notice, and the scheduler readback shows South and both monthly jobs at their original windows. GitHub Pages replays verified scenarios. To run the controls in fresh stores, use the local walkthrough.
+[Open the GitHub Pages demo](https://juliancrespi.github.io/coherence-engine/). On Home, disconnect the rename link to see the scheduler job disappear. Restore the link to bring it back. Select **Try the North experiment** to compare the full scenarios and follow the approval. Choose **Inspect North receipt** after approval. The independent simulated inbox confirms North’s 24-hour notice, and the scheduler readback shows South and both monthly jobs at their original windows. GitHub Pages replays verified scenarios. To run the controls in fresh stores, use the local walkthrough.
 
 The header links directly to Home, North experiment, Flint Pier story, Workday archive, Neo4j Browser, and Research evidence. Open **Research evidence** for the paired study, Tideglass and Whitecap follow-ups, and the four-stage Tideglass walkthrough.
 

@@ -19,6 +19,26 @@ REPAIR_FIELDS = ("id", "job", "site", "revision", "hours")
 NORTH_REPAIR = ("repair:notice:north-v2", "notify-8", "north", "north-v2", 24)
 
 
+def project_north_preview(connected, disconnected):
+    """Expose the observed Home control without opening or changing a judge run."""
+    if (
+        connected["status"] != STATUSES[PENDING]
+        or disconnected["status"] != STATUSES[DISCONNECTED]
+        or not connected["rename_connected"]
+        or disconnected["rename_connected"]
+        or connected["sources"] != disconnected["sources"]
+        or connected["component"] != disconnected["component"]
+        or not connected["target"]
+        or disconnected["target"] is not None
+    ):
+        raise Denied("The North preview does not isolate the rename link")
+    return {
+        "component": connected["component"],
+        "connected_target": connected["target"],
+        "disconnected_target": disconnected["target"],
+    }
+
+
 def scenario_seed(scenario):
     if scenario not in STATUSES:
         raise ValueError("Unknown North scenario")

@@ -18,12 +18,12 @@ with two customer sites, North and South. In the judge viewer, change the North
 rename link, withhold or grant simulated Operations approval, and inspect the
 independent scheduler and inbox readback. The recorded replay remains available.
 The optional North Ask Both view runs a live, read-only comparison at Maya's cutoff.
-The viewer passed 45 tests, the three North scenarios and strict replay of all 12 recorded calls. The Flint Pier walkthrough passed desktop and portrait browser checks.
+The viewer passed 49 tests, the three North scenarios and strict replay of all 12 recorded calls. The Flint Pier walkthrough passed desktop and portrait browser checks.
 An attended browser walkthrough also reached the Verifier receipt and
 Product’s recorded Discover view. [Demo setup](README.md) ·
 [Build evidence](docs/BUILD.md#north-judge-controls-mvp)
 
-Home previews the North rename relationship and the scheduler job it resolves. It leads to the controlled North experiment and has a separate Flint Pier story link. The viewer pairs fictional organizations with marks and role labels. Chapter and research introductions explain the named systems and people. North shows Ari’s handoff and the scheduler rename beside the relationship control. The three cases share the same source passages. The Relate graph and role views sit beside the North evidence. The Flint Pier evidence and growing graph start open. After exact approval, **Inspect North receipt** opens the independent inbox and scheduler readback.
+Home lets judges disconnect and restore the North rename link using two verified scenario results. The preview keeps the full experiment independent. Open the full experiment or Flint Pier directly from Home. The viewer pairs fictional organizations with marks and role labels. Chapter and research introductions explain the named systems and people. North shows Ari’s handoff and the scheduler rename beside the relationship control. The three cases share the same source passages. The Relate graph and role views sit beside the North evidence. The Flint Pier evidence and growing graph start open. After exact approval, **Inspect North receipt** opens the independent inbox and scheduler readback.
 
 The header links directly to all six sections and highlights the active section. The Impact card shows the verified North result. **Research evidence** holds the paired results, the Tideglass walkthrough, and the overnight notes and follow-up records for Tideglass and Whitecap. **Flint Pier story** reconstructs the escalation from dated app records. Each opened record adds verified links to the graph under that chapter’s cutoff. **Neo4j Browser** opens the full read-only archive and starts with the records that refer to Flint Pier’s Jira ticket.
 

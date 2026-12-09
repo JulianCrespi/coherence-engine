@@ -13,7 +13,7 @@ from coherence_engine.archive_activity import EVENTS, WorkdayArchive
 from coherence_engine.archive_roster import ArchiveRoster
 from judge_replay import RECORDING, ReplayMismatch, create_server, replay
 from coherence_engine.judge_view import build_views
-from coherence_engine.north_judge_controls import run_north_scenario
+from coherence_engine.north_judge_controls import DISCONNECTED, PENDING, run_north_scenario
 from coherence_engine.story_case import StoryCase
 
 
@@ -116,6 +116,26 @@ class NorthControlHTTPTest(unittest.TestCase):
 
     def test_relate_browser_reports_when_bolt_is_disabled(self):
         self.assertEqual(self.request("/api/relate-browser"), (200, {"bolt": None}))
+
+    def test_home_preview_replays_both_poles_without_changing_the_full_run(self):
+        _, initial = self.request("/api/north-control?role=delivery")
+        _, disconnected = self.action("disconnect", initial)
+        with patch("judge_replay.run_north_scenario", wraps=run_north_scenario) as run:
+            expected = {"component": "north-critical", "connected_target": "notify-8",
+                        "disconnected_target": None}
+            self.assertEqual(self.request("/api/north-preview"), (200, expected))
+            self.assertEqual(self.request("/api/north-preview"), (200, expected))
+            self.assertEqual([call.args[0] for call in run.call_args_list], [PENDING, DISCONNECTED])
+        _, full = self.request("/api/north-control?role=delivery")
+        self.assertEqual(full, disconnected)
+
+    def test_home_preview_refuses_a_disconnected_fixture_with_a_target(self):
+        connected = run_north_scenario(PENDING)
+        disconnected = run_north_scenario(DISCONNECTED)
+        disconnected["target"] = connected["target"]
+        with patch("judge_replay.run_north_scenario", side_effect=[connected, disconnected]):
+            self.assertEqual(self.request("/api/north-preview"),
+                             (503, {"error": "The rename preview is unavailable."}))
 
     def test_workdays_return_all_assigned_events_and_only_admitted_sources(self):
         bundle = self.activity.root / "aster-harbor-archive.tar.gz"
