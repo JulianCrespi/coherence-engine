@@ -55,16 +55,20 @@
 .home-proof-node strong { font-size: .875rem; line-height: 1.2; overflow-wrap: anywhere; }
 .home-proof-node > span:last-child { font-size: .8125rem; line-height: 1.3; }
 .home-proof-edge {
-  position: relative;
   align-self: start;
   margin-top: 5px;
-  padding-bottom: 5px;
-  border-bottom: 1px solid currentColor;
   color: var(--signal);
   text-align: center;
   line-height: 1;
 }
-.home-proof-edge::after {
+.home-proof-line {
+  position: relative;
+  display: block;
+  margin-top: 5px;
+  border-bottom: 1px solid currentColor;
+  transform-origin: left;
+}
+.home-proof-line::after {
   position: absolute;
   right: 0;
   bottom: -4px;
@@ -76,13 +80,38 @@
   content: "";
 }
 .home-proof-edge code { font-size: .8125rem; }
-.home-proof-result {
-  padding-top: 11px;
+.home-proof[data-connected="false"] .home-proof-edge { color: var(--stage-text); }
+.home-proof[data-connected="false"] .home-proof-line { transform: scaleX(0); opacity: 0; }
+@media (prefers-reduced-motion: no-preference) {
+  .home-proof-line { transition: transform 220ms ease-out, opacity 160ms ease-out; }
+}
+.home-proof-footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4px 9px;
+  padding-top: 8px;
   border-top: 1px solid var(--control);
+}
+.home-proof-result {
   font-size: .875rem;
   line-height: 1.4;
 }
 .home-proof-result strong { white-space: nowrap; }
+.home-proof-toggle {
+  min-height: 44px;
+  padding: 4px 10px;
+  border: 1px solid var(--control);
+  border-radius: 7px;
+  background: var(--navy);
+  color: var(--stage-text);
+  font-size: .875rem;
+  font-weight: 640;
+}
+.home-proof-toggle:is(:hover, :focus-visible):not(:disabled) { border-color: var(--signal); color: var(--paper); }
+.home-proof-toggle:focus-visible { outline-color: var(--signal); }
+.home-proof-toggle:is(:disabled, [aria-disabled="true"]) { cursor: wait; }
 .home-company {
   display: flex;
   align-items: center;
@@ -732,6 +761,7 @@
 }
 @media (max-width: 360px) {
   .home-actions { gap: 6px; }
+  .home-proof-footer { display: grid; justify-content: start; }
 }
 @media (prefers-reduced-transparency: reduce) {
   .home-card { background: var(--paper); }
