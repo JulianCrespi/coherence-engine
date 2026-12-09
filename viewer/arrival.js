@@ -96,7 +96,7 @@
     if (portrait) {
       const img = document.createElement("img");
       img.src = "scenes/" + portrait + ".webp";
-      img.alt = "Illustrated portrait of " + record.name;
+      img.alt = "";
       img.className = "employee-portrait";
       img.width = 64;
       img.height = 64;

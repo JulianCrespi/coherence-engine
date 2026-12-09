@@ -219,7 +219,7 @@ For release verification, launch the public graph from a new browser profile. Ru
 
 ## Judge-first Home
 
-Home opens the North controls directly and keeps Flint Pier as a separate story path. Respond shows the two Delivery source passages, the rename relationship, and the resolved job beside the control. Use **Explore the full graph and role views** for the detailed workbench. **Inspect North receipt** opens the independent inbox and scheduler readback. The route runs scripted controls in fresh local stores. GitHub Pages reads the verified scenario snapshots. A clean macOS checkout with a new Python 3.14 environment passed the recorded replay and reached the simulated inbox in Chrome. The first-time human rehearsal and second-machine check remain open.
+Home opens the North controls directly and keeps Flint Pier as a separate story path. Respond shows the two Delivery source passages, the rename relationship, and the resolved job beside the control. Use the visible graph to inspect the relationship and switch between Delivery, Operations, and Verifier. **Inspect North receipt** opens the independent inbox and scheduler readback. The route runs scripted controls in fresh local stores. GitHub Pages reads the verified scenario snapshots. A clean macOS checkout with a new Python 3.14 environment passed the recorded replay and reached the simulated inbox in Chrome. The first-time human rehearsal and second-machine check remain open.
 
 ## Project Home metrics
 

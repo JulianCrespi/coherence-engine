@@ -3,6 +3,11 @@
 Dates mark completed work and verified research milestones. This
 repository is the working home for the prototype and Aster Harbor research.
 
+## 2026-12-09
+
+- Put North’s live Relate graph beside the decision controls and opened Flint Pier’s graph history by default.
+- Added Maya’s illustrated portrait and reused the depot, sensor, and Imani images to explain the archive, research, and Browser starter query.
+
 ## 2026-12-08
 
 - Added direct header buttons for all six walkthrough sections and highlighted the active section. The buttons wrap into two rows on phones.

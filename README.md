@@ -69,7 +69,7 @@ If the port changes, open the newly printed URL.
 
 Choose **Flint Pier story** in the header, then **Follow Jules’ case**. In five chapters, see who takes the next action and the Relate connection that gives them context. The last chapter shows Flint Pier’s temporary contact, the Relate connections across apps, and the checks and publication still open.
 
-Open **See the evidence** to read the original app records and see their connections accumulate. Each record updates the next action. The first-person reading notes interpret the archive. **Explore the 20 workdays** opens the calendar inside the chapter.
+In **See the evidence**, read the original app records and see their connections accumulate in the adjacent Decision graph. Each record updates the next action. The first-person reading notes interpret the archive. **Explore the 20 workdays** opens the calendar inside the chapter.
 
 ### Open the full graph in Neo4j Browser
 
@@ -85,7 +85,7 @@ Choose **Neo4j Browser** in the header, select a starter query, and open the off
 
 ### Run the North notice test
 
-Choose **North experiment** in the header. The source passages and rename control appear together. Use **Explore the full graph and role views** for the surrounding graph.
+Choose **North experiment** in the header. The source passages and rename control appear together. The live graph and role views are beside the sources on desktop and directly after them on phones.
 
 1. Read Ari’s handoff and the scheduler rename. Select **Disconnect rename**. Both records stay visible and the target becomes unresolved. **Inspect the Cypher** opens the traversal.
 2. Select **Restore rename**. Relate resolves `notify-8` and creates one pending proposal.

@@ -1,6 +1,7 @@
 function renderNorth() {
   const readout = document.querySelector("#decision-readout");
   panel.hidden = scene !== 1;
+  proof.hidden = panel.hidden;
   comparison.hidden = panel.hidden;
   for (const row of scenarios) row.removeAttribute("aria-current");
   scenarioRename.hidden = true;

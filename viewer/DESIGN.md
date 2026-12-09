@@ -111,6 +111,14 @@ Open on Home with the existing glass hero and three equal-width cards for Busine
 
 In the Impact comparison, read each case from the overnight note to the next-day record. Put the two sources side by side on desktop and stack them in that order on phones. State the recorded outcome next to the follow-up.
 
+Use the depot, sensor, and character images as cues where the judge meets the work. Captions identify the subject and role. The North portrait shows Maya, the Delivery lead.
+
+<!-- Maya portrait generated with the built-in image tool using this prompt.
+Use case: photorealistic-natural. Create a landscape 3:2 environmental portrait of Maya, the fictional new Delivery lead at an industrial refrigeration sensor company, for the Coherence Engine casebook. Show one original person, a woman in her late thirties with dark brown hair tied back, in an understated slate-blue work shirt, thoughtfully reviewing a paper handoff beside her workstation. Her face is central, unobstructed and large enough to read in a square thumbnail; her eyes are directed down toward the handoff. Show shoulders and a little of the muted industrial office. Quiet editorial realism, cool natural window light, candid expression, restrained blue-gray palette and a small warm practical light. Match the existing casebook's photographic mood while giving Maya her own face and setting. Subtle background blur. No legible text, logos, watermarks, artificial overlays, digital graph, or posing for the camera.
+-->
+
+Use the same dark graph surface, labeled nodes, and visible edges for live graphs and for the source diagrams on Research and the Browser launcher. Pair every diagram with the evidence it describes.
+
 ## Elevation & Depth
 
 Light the desktop from the upper left. Fade white into cool blue across the page and keep the shadows cool and soft. Put a clean white highlight on the upper edge of glass. Use cyan `#79badd` and violet `#a79aeb` for the rims where layers separate.
@@ -127,7 +135,7 @@ Use two interlocking loops for the project mark. Use a cyan beacon for Aster Har
 
 ## Components
 
-The header gives every section a direct link. Home and North experiment lead, followed by Flint Pier story, Workday archive, Neo4j Browser, and Research evidence. Highlight the active section. Keep the links in one row on wide desktops and use two rows on phones. On Pages, the launcher opens the read-only archive in a separate tab with a prefilled query. In the case, record buttons reveal new connections while keeping earlier ones available. Use violet to identify a newly revealed link. Keep the existing 320 ms reveal and honor reduced motion. In the closeout, put temporary operator coverage and the agreed Support owner first. Show the Relate topic and pending work in adjacent sections. In North, place the two original passages and the rename relationship beside their controls. Keep the three scenario outcomes in view and highlight the active one. Open the full graph and role views on demand. Move focus to the independent inbox record when the judge selects the receipt.
+The header gives every section a direct link. Home and North experiment lead, followed by Flint Pier story, Workday archive, Neo4j Browser, and Research evidence. Highlight the active section. Keep the links in one row on wide desktops and use two rows on phones. On Pages, the launcher opens the read-only archive in a separate tab with a prefilled query. In the case, record buttons reveal new connections while keeping earlier ones available. Use violet to identify a newly revealed link. Keep the existing 320 ms reveal and honor reduced motion. In the closeout, put temporary operator coverage and the agreed Support owner first. Show the Relate topic and pending work in adjacent sections. In North, place the original passages and rename controls beside the live Relate graph on wide screens. Stack the graph directly after the controls on phones. Keep the three scenario outcomes in view and highlight the active one. Keep the graph and role views visible. Put the graph beside the records in each Flint Pier chapter and open the connection history by default. Move focus to the independent inbox record when the judge selects the receipt.
 
 In the workday archive, start on November 24. Show the total event count, source file count, and number of team plans. Label the recorded date when an event crosses the simulator’s assigned day. Keep the full event data and its archived source files discoverable from the inspector. Use names and types to filter the chronology. Open the full day on the standalone route and make it expandable inside a story chapter.
 

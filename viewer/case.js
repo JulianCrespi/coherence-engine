@@ -207,8 +207,7 @@
     const caption = el("figcaption");
     const credit = el("div", "story-photo-credit");
     credit.append(el("strong", null, beat.subject), el("span", null, beat.role));
-    const badge = el("span", "story-photo-tag", "Illustration");
-    caption.append(credit, badge);
+    caption.append(credit);
     photo.append(image, caption);
     chapter.append(copy, photo, follow);
 
@@ -453,7 +452,6 @@
     const toggle = el("button", "case-graph-toggle");
     toggle.type = "button";
     toggle.setAttribute("aria-controls", "case-graph-history");
-    toggle.setAttribute("aria-expanded", "false");
     top.append(heading, toggle);
     const count = el("p", "case-build-count");
     count.setAttribute("role", "status");
@@ -483,7 +481,7 @@
     actions.append(details, extra, restart);
     history.append(viewport, caption, actions);
     section.append(top, count, stateLabel, line, note, history);
-    let expanded = false;
+    let expanded = true;
     let countText = "";
     let frame;
     function updateToggle() {
@@ -738,6 +736,7 @@
       const scene = data.chapter === data.chapter_count ? null : chapterScene(data);
       const evidence = disclosure("See the evidence", "document",
         data.evidence.length + (data.evidence.length === 1 ? " source record" : " source records"));
+      evidence.details.open = true;
       const documents = documentPanel(data, (record, animate) => {
         const isNew = saveProgress(data.chapter, record);
         scene?.show(record, isNew && animate);
@@ -747,12 +746,16 @@
       const sourceColumn = el("div", "case-record-column");
       sourceColumn.append(documents.section);
       const people = disclosure("People and agents", "people", "");
+      people.details.open = true;
       people.body.append(disposition(data));
       sourceColumn.append(people.details);
       evidenceBody.append(sourceColumn, graph.section);
       evidence.body.append(evidenceBody);
+      let evidenceOpen = true;
       evidence.details.addEventListener("toggle", () => {
-        if (!evidence.details.open || !evidence.details.isConnected || panel.closest("[hidden]")) return;
+        const opened = !evidenceOpen && evidence.details.open;
+        evidenceOpen = evidence.details.open;
+        if (!opened || !evidence.details.isConnected || panel.closest("[hidden]")) return;
         if (evidence.details.getBoundingClientRect().top > innerHeight * .35) {
           evidence.details.scrollIntoView({block: "start", behavior: "instant"});
         }
