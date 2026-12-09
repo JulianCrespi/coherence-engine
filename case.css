@@ -289,9 +289,9 @@
   }
   .case-build .case-relate-title .case-icon { width: 16px; height: 16px; }
   .case-build .case-build-count, .case-graph-history { display: none; }
-  .case-build[data-expanded] .case-graph-history { display: block; max-height: 43dvh; overflow: auto; overscroll-behavior: contain; }
+  .case-build[data-expanded] .case-graph-history { display: block; max-height: 26dvh; overflow: auto; overscroll-behavior: contain; }
   .case-build-head, .case-build-rails { display: none; }
-  .case-build-viewport { max-height: 29dvh; }
+  .case-build-viewport { max-height: 18dvh; }
   .case-build-row { display: flex; flex-wrap: wrap; align-items: center; gap: 4px; padding: 8px 9px; }
   .case-build-record { flex-basis: 100%; margin: 0; padding: 0; border: 0; background: transparent; }
   .case-build-topic:empty { display: none; }

@@ -44,7 +44,8 @@ const renameButton = document.querySelector("#rename-control");
 const approveButton = document.querySelector("#approve");
 const northNext = document.querySelector("#north-next");
 const resetButton = document.querySelector("#reset");
-const comparison = document.querySelector("#north-scenarios");
+const proof = document.querySelector("#north-scenarios");
+const comparison = document.querySelector("#north-comparison");
 const scenarios = comparison.querySelectorAll("[data-scenario]");
 const scenarioRename = document.querySelector("#scenario-rename");
 const scenarioNext = document.querySelector("#scenario-next");
@@ -140,7 +141,6 @@ async function loadView(action = null, focus = "") {
   experiment = null;
   if (!mutating || role !== "delivery") {
     queryDetail.hidden = true;
-    queryDetail.open = false;
     document.querySelector("#dependency-query").textContent = "";
   }
   updateNavigation();
