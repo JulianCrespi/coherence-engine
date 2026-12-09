@@ -16,7 +16,7 @@
   <link rel="stylesheet" href="north-brief.css">
   <link rel="stylesheet" href="case.css?v=visual-context">
   <link rel="stylesheet" href="arrival.css?v=visual-context">
-  <link rel="stylesheet" href="home.css?v=visual-context">
+  <link rel="stylesheet" href="home.css?v=north-preview">
   <script src="site-api.js" defer></script>
   <script src="graph.js" defer></script>
   <script src="decision.js?v=visual-context" defer></script>
@@ -26,7 +26,7 @@
   <script src="arrival.js?v=visual-context" defer></script>
   <script src="case.js?v=visual-context" defer></script>
   <script src="official-browser.js" defer></script>
-  <script src="home.js" defer></script>
+  <script src="home.js?v=north-preview" defer></script>
   <script src="viewer.js?v=visual-context" defer></script>
 </head>
 <body>
@@ -52,15 +52,20 @@
         <div class="home-hero-copy">
           <p class="home-company"><svg aria-hidden="true"><use href="story-icons.svg#aster"/></svg>Aster Harbor Instruments <span class="home-company-role">· Sensor maker</span></p>
           <h1 id="project-title">When a customer promise changes</h1>
-          <p class="home-hero-summary">North is Aster Harbor’s fictional customer site. Its critical notice deadline drops from <strong>48 to 24 hours</strong>. Use Relate to find what sends the notice.</p>
+          <p class="home-hero-summary">North is Aster Harbor’s fictional customer site. Its critical notice deadline drops from <strong>48 to 24 hours</strong>.</p>
           <div class="home-hero-actions">
             <a class="begin-case" href="#respond"><svg aria-hidden="true"><use href="story-icons.svg#north"/></svg>Try the North experiment</a>
             <a class="home-hero-story" href="#story"><svg aria-hidden="true"><use href="story-icons.svg#flint"/></svg>Flint Pier’s customer story</a>
           </div>
         </div>
-        <figure class="context-photo home-portrait">
-          <img src="scenes/maya.webp" width="840" height="560" alt="Maya reads a paper handoff at her desk." decoding="async">
-          <figcaption><strong>Maya</strong><span>Delivery lead</span></figcaption>
+        <figure class="home-proof graph-stage">
+          <figcaption><svg aria-hidden="true"><use href="story-icons.svg#graph"/></svg>How Relate finds North’s job</figcaption>
+          <div class="home-proof-path">
+            <div class="home-proof-node" data-home-node="component"><strong>north-critical</strong><span>Notice component</span></div>
+            <div class="home-proof-edge"><code>REVISED_BY</code></div>
+            <div class="home-proof-node" data-home-node="source"><strong>Scheduler rename</strong><span>Change log entry</span></div>
+          </div>
+          <p class="home-proof-result">The rename points to job <strong>notify-8</strong>.</p>
         </figure>
       </header>
 
