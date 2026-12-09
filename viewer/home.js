@@ -7,6 +7,9 @@ window.projectHome = (() => {
   const statusText = status.querySelector("span");
   const retry = status.querySelector("button");
   const number = new Intl.NumberFormat("en");
+  for (const node of home.querySelectorAll("[data-home-node]")) {
+    node.prepend(graphGlyph(node.dataset.homeNode));
+  }
   let loading = false;
   let loaded = false;
 

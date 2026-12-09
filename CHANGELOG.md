@@ -5,6 +5,8 @@ repository is the working home for the prototype and Aster Harbor research.
 
 ## 2026-12-09
 
+- Show North’s rename relationship and the scheduler job it resolves in the Home hero. Keep all three summary cards visible on laptop screens.
+
 - Put North’s live Relate graph beside the decision controls and opened Flint Pier’s graph history by default.
 - Added Maya’s illustrated portrait and reused the depot, sensor, and Imani images to explain the archive, research, and Browser starter query.
 
