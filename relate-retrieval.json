@@ -1,0 +1,132 @@
+{
+  "query": "ENG-124",
+  "generation": "20261129T011504494908Z-bf225526",
+  "local": {
+    "day6": {
+      "date": "2026-11-09",
+      "results": 0
+    },
+    "day20": {
+      "date": "2026-11-27",
+      "lexical_matches": 21,
+      "results": 10,
+      "exact": {
+        "source": "jira/ENG-124.json",
+        "selector": "/description",
+        "witness": "source:corpus/jira/ENG-124.json#/description",
+        "id": "observation:record:jira/ENG-124.json:1a1323e92df3da34",
+        "day": 17,
+        "recorded_at": "2026-11-24T10:49:00",
+        "author": null,
+        "text": "**P1 · ENG-124 · Recurrence of ENG-110 (11 days ago)**\n\n1. **Fault:** During replay, HarborQueue ingestion substitutes device time for delivery time on buffered Tideglass readings. This understates data age, so the operator console marks readings beyond Flint Pier’s contractual freshness limit as current.\n2. **Impact:** Flint Pier operators can act on stale temperatures, and the console misrepresents freshness under the account’s SLA.\n3. **Acceptance criterion:** In an outage-replay test, a buffered Tideglass reading older than Flint Pier’s limit retains distinct device and delivery timestamps and appears stale when connectivity returns."
+      },
+      "latest_comment": {
+        "source": "jira/ENG-124.json",
+        "selector": "/comments/2",
+        "witness": "source:corpus/jira/ENG-124.json#/comments/2",
+        "id": "observation:record:jira/ENG-124.json:d36a47ee2a37be12",
+        "day": 20,
+        "recorded_at": "2026-11-27T14:39:41.555252",
+        "author": "Jules",
+        "text": "\"1. Added regression coverage for buffered Tideglass readings that arrive after live traffic. 2. The local replay passed: data age used the original device timestamp, delivery time stayed separate, and duplicate suppression left the stored reading untouched.\""
+      },
+      "ungrouped": [
+        {
+          "source": "datadog/alerts.jsonl",
+          "selector": "L3",
+          "witness": "source:corpus/datadog/alerts.jsonl#L3"
+        }
+      ]
+    }
+  },
+  "global": {
+    "day6": {
+      "status": "unavailable",
+      "reason": "Communities were fit on the full run. Use local search for earlier days."
+    },
+    "day20": {
+      "status": "derived_discovery",
+      "groups_searched": 8,
+      "matches": 20,
+      "communities": [
+        {
+          "id": "community:e20e8feba967",
+          "name": "HarborQueue",
+          "matches": 18,
+          "example": {
+            "source": "slack/channels/incidents/2026-11-25.json",
+            "selector": "2",
+            "witness": "source:corpus/slack/channels/incidents/2026-11-25.json#2",
+            "id": "observation:slack:slack/channels/incidents/2026-11-25.json:2:7215f7f17bd9f641",
+            "day": 18,
+            "recorded_at": "2026-11-25T14:01:00",
+            "author": "Teo",
+            "text": "Flint Pier Terminal | Next conversation with Marta Ellison: renewal. Marta raised ENG-124 because the console showed buffered Tideglass readings as current after they exceeded Flint Pier’s freshness limit. HarborQueue used delivery time in place of device time, making the readings appear newer than they were.\n\nJules, please confirm before the renewal call that the console uses device time to calculate data age for buffered readings."
+          }
+        },
+        {
+          "id": "community:c1b42cc04394",
+          "name": "Project Tideglass",
+          "matches": 2,
+          "example": {
+            "source": "slack/channels/standup/2026-11-27.json",
+            "selector": "0",
+            "witness": "source:corpus/slack/channels/standup/2026-11-27.json#0",
+            "id": "observation:slack:slack/channels/standup/2026-11-27.json:0:47d6d721d10ff95d",
+            "day": 20,
+            "recorded_at": "2026-11-27T09:30:00",
+            "author": "Jules",
+            "text": "1) ENG-124 is still blocked pending test results, and I’m keen to check whether replay is still substituting delivery time for device time. 2) I’ll use ENG-102 to compare device time, delivery time, and displayed data age after replay, then check Orchard’s account-specific limit before calling a reading current."
+          }
+        }
+      ]
+    }
+  },
+  "vector": {
+    "seed": {
+      "source": "slack/channels/incidents/2026-11-09.json",
+      "selector": "1",
+      "witness": "source:corpus/slack/channels/incidents/2026-11-09.json#1",
+      "id": "observation:slack:slack/channels/incidents/2026-11-09.json:1:6a3db251b422eee7",
+      "day": 6,
+      "recorded_at": "2026-11-09T12:26:00",
+      "author": "Imani",
+      "text": "Buffered Tideglass readings appeared current after reconnection even though they exceeded Flint Pier’s contractual freshness limit. Maren Holt confirmed that the console calculated data age from HarborQueue’s replay delivery time instead of the device timestamp (ENG-110). I’ll verify that the console flags a replayed Tideglass reading as stale when its device timestamp puts it beyond Flint Pier’s limit."
+    },
+    "neighbors": [
+      {
+        "source": "slack/channels/incidents/2026-11-25.json",
+        "selector": "0",
+        "witness": "source:corpus/slack/channels/incidents/2026-11-25.json#0",
+        "id": "observation:slack:slack/channels/incidents/2026-11-25.json:0:afb6fc9b5a6ad5a8",
+        "day": 18,
+        "recorded_at": "2026-11-25T10:58:00",
+        "author": "Imani",
+        "text": "Buffered Tideglass readings appeared current after they had already exceeded Flint Pier’s freshness limit (ENG-124). Maren Holt confirmed that HarborQueue ingestion used delivery times as device timestamps during replay, understating the readings’ age. Jules, please verify that replay preserves the original device timestamp and that the console marks readings beyond Flint Pier’s limit as stale.",
+        "score": 0.9867
+      },
+      {
+        "source": "slack/channels/incidents/2026-11-09.json",
+        "selector": "2",
+        "witness": "source:corpus/slack/channels/incidents/2026-11-09.json#2",
+        "id": "observation:slack:slack/channels/incidents/2026-11-09.json:2:37f0387d430e4902",
+        "day": 6,
+        "recorded_at": "2026-11-09T13:27:00",
+        "author": "Imani",
+        "text": "Buffered Tideglass readings appeared current after reconnection even though they exceeded Flint Pier’s contractual freshness limit. In our discussion of ENG-110, Elias Voss from HarborQueue confirmed that the console calculated data age from replay delivery time instead of device time. I’ll replay a buffered Tideglass batch and verify that the console calculates age from device time and marks readings beyond Flint Pier’s limit as stale.",
+        "score": 0.9861
+      },
+      {
+        "source": "slack/channels/incidents/2026-11-10.json",
+        "selector": "0",
+        "witness": "source:corpus/slack/channels/incidents/2026-11-10.json#0",
+        "id": "observation:slack:slack/channels/incidents/2026-11-10.json:0:4eda54cf41ca1cba",
+        "day": 7,
+        "recorded_at": "2026-11-10T15:48:00",
+        "author": "Imani",
+        "text": "Buffered Tideglass readings appeared current after reconnection even though they exceeded Flint Pier’s contractual freshness limit (ENG-110). Maren Holt at HarborQueue confirmed that the operator console calculated data age from the replay delivery time instead of the device timestamp.\n\nI’ll compare the buffered readings’ device timestamps against Flint Pier’s freshness clause and record the results in ENG-110.",
+        "score": 0.9838
+      }
+    ]
+  }
+}

@@ -15,6 +15,30 @@ MATCH trail = (seed)-[:REFERS_TO_RECORD]->(first:JiraIssue)
 RETURN first.native_id AS original, second.native_id AS recurrence,
        round(score, 4) AS similarity, trail`,
   },
+  local: {
+    title: "Did the ENG-124 replay pass?",
+    summary: "Follow ENG-124 to the latest comment, its author and the original Jira entry. This checks the local test report.",
+    statement: `MATCH (issue:JiraIssue {native_id: 'ENG-124'})
+      -[:HAS_OBSERVATION]->(comment:Comment)
+      -[:EVIDENCED_BY]->(source:Evidence)
+MATCH (author:Person)-[:AUTHORED]->(comment)
+RETURN comment.recorded_at AS recorded, author.name AS author,
+       comment.text AS result, source.id AS citation
+ORDER BY recorded DESC LIMIT 1`,
+  },
+  global: {
+    title: "Where does ENG-124 appear?",
+    summary: "Count day-20 passages mentioning ENG-124 in each Leiden group. Include Slack threads and return up to four source references per group.",
+    statement: `MATCH (g:CommunitySummary {day: 20})<-[:IN_COMMUNITY]-(member)
+      <-[:PART_OF*0..1]-(work)-[:HAS_OBSERVATION]->(p)
+      -[:EVIDENCED_BY]->(source:Evidence)
+WHERE p.visibility = 'corpus' AND p.status = 'source_statement'
+  AND p.text =~ '(?is).*(^|[^a-z0-9_-])ENG-124([^a-z0-9_-]|$).*'
+WITH g, p, source ORDER BY p.id DESC
+RETURN g.id AS id, g.name AS topic, count(DISTINCT p) AS matches,
+       collect(source.id)[..4] AS citations
+ORDER BY matches DESC, id`,
+  },
   incident: {
     title: "Which ticket follows Imani’s report?",
     summary: "Follow a typed link from Imani’s Slack report to the Jira ticket.",

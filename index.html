@@ -17,7 +17,7 @@
   <link rel="stylesheet" href="case.css?v=judge-journey-1">
   <link rel="stylesheet" href="arrival.css?v=judge-journey-1">
   <link rel="stylesheet" href="home.css?v=judge-journey-1">
-  <link rel="stylesheet" href="research-browser.css?v=relate-story-2">
+  <link rel="stylesheet" href="research-browser.css?v=relate-rag-3">
   <script src="site-api.js?v=judge-journey-1" defer></script>
   <script src="graph.js?v=judge-journey-1" defer></script>
   <script src="decision.js?v=judge-journey-1" defer></script>
@@ -26,10 +26,10 @@
   <script src="north-brief.js?v=judge-journey-1" defer></script>
   <script src="arrival.js?v=judge-journey-1" defer></script>
   <script src="case.js?v=judge-journey-1" defer></script>
-  <script src="archive-questions.js?v=relate-story-2" defer></script>
-  <script src="official-browser.js?v=relate-story-2" defer></script>
+  <script src="archive-questions.js?v=relate-rag-3" defer></script>
+  <script src="official-browser.js?v=relate-rag-3" defer></script>
   <script src="home.js?v=judge-journey-1" defer></script>
-  <script src="viewer.js?v=relate-story-2" defer></script>
+  <script src="viewer.js?v=relate-rag-3" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to the walkthrough</a>
@@ -478,6 +478,66 @@
         </figure>
       </section>
 
+      <section class="rag-showcase" id="relate-retrieval" aria-labelledby="rag-heading" tabindex="-1">
+        <div class="relate-intro">
+          <div>
+            <p class="relate-kicker"><svg aria-hidden="true"><use href="story-icons.svg#graph"/></svg>GraphRAG · Retrieval-augmented generation</p>
+            <h2 id="rag-heading">Did the replay fix work?</h2>
+          </div>
+          <p>At the <a href="https://github.com/JulianCrespi/coherence-engine/blob/main/fixtures/relate-retrieval.json#L71-L80">09:30 standup</a>, Jules was waiting for results. His 14:39 Jira comment changed the answer.</p>
+        </div>
+        <div class="rag-case">
+          <div class="rag-routes">
+            <article class="rag-route rag-vector">
+              <h3><svg aria-hidden="true"><use href="story-icons.svg#slack"/></svg>Vector search</h3>
+              <p>Relate uses Jina v3 embeddings to find passages similar to Imani’s Nov 9 report.</p>
+              <div class="rag-result">
+                <p>Slack matches <span>Index score</span></p>
+                <ol id="rag-neighbors"></ol>
+              </div>
+              <a href="#relate/neighbors">Compare reports <span aria-hidden="true">→</span></a>
+            </article>
+            <article class="rag-route rag-local">
+              <h3><svg aria-hidden="true"><use href="story-icons.svg#jira"/></svg>Local search</h3>
+              <p>The exact ID puts <strong>ENG-124</strong> first. Reciprocal rank fusion combines text and vector results.</p>
+              <div class="rag-result">
+                <p>Text matches for ENG-124</p>
+                <div class="rag-cutoffs">
+                  <div><span>Day 6</span><strong id="rag-early">0</strong></div>
+                  <svg aria-hidden="true"><use href="story-icons.svg#arrow-right"/></svg>
+                  <div><span>Day 20</span><strong id="rag-late">21</strong></div>
+                </div>
+              </div>
+              <a href="#relate/local">Read the Jira update <span aria-hidden="true">→</span></a>
+            </article>
+            <article class="rag-route rag-global">
+              <h3><svg aria-hidden="true"><use href="story-icons.svg#people"/></svg>Global search</h3>
+              <p>Search all eight Leiden communities for <strong>ENG-124</strong>. Two contain matching passages.</p>
+              <div class="rag-result">
+                <p>Grouped passages <span id="rag-total">20 total</span></p>
+                <div id="rag-groups"></div>
+              </div>
+              <a href="#relate/global">Check the groups <span aria-hidden="true">→</span></a>
+            </article>
+          </div>
+          <div class="rag-join" aria-hidden="true"><span></span></div>
+          <div class="rag-answer">
+            <img src="scenes/jules.webp" width="320" height="213" alt="Jules, Aster Harbor’s reliability engineer">
+            <div>
+              <p>Worked answer · Day 20</p>
+              <h3>The replay passed locally. Deployment is unverified.</h3>
+              <blockquote id="rag-quote">“The local replay passed: data age used the original device timestamp, delivery time stayed separate, and duplicate suppression left the stored reading untouched.”</blockquote>
+              <a href="https://github.com/JulianCrespi/coherence-engine/blob/main/research/evidence/receiver-and-ceo-replay/ceo-broad-rerun-receipts.json#L2032-L2049">Jules · ENG-124 · Nov 27 at 14:39 <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+          <p class="rag-scope"><strong>Why 21 versus 20?</strong> One Datadog alert sits outside the community index. Global search starts on day 20 because the communities use the full simulation.</p>
+        </div>
+        <div class="rag-provenance">
+          <p>The retrieved passages provide context for a model. This example uses a prewritten answer.</p>
+          <a href="https://github.com/JulianCrespi/coherence-engine/blob/main/research/archive/reader/memory.py#L204-L251">Read the retrieval code <span aria-hidden="true">↗</span></a>
+        </div>
+      </section>
+
       <section id="graph-example" class="relate-lab" aria-labelledby="lab-heading">
         <div class="lab-controls">
           <p class="relate-kicker"><svg aria-hidden="true"><use href="story-icons.svg#code"/></svg>Neo4j Browser</p>
@@ -488,7 +548,7 @@
           <p id="relate-query-summary" aria-live="polite"></p>
           <div id="relate-browser-ready" hidden>
             <a id="relate-browser-open" class="begin-case" target="_blank" rel="noopener noreferrer">Open Neo4j Browser <span aria-hidden="true">↗</span></a>
-            <p class="relate-hint" id="relate-connect-embedded" hidden>Select <strong>Run</strong>. Find all ten queries in <strong>Favorites → Aster Harbor questions</strong>.</p>
+            <p class="relate-hint" id="relate-connect-embedded" hidden>Select <strong>Run</strong>. Find all twelve queries in <strong>Favorites → Aster Harbor questions</strong>.</p>
             <p class="relate-hint" id="relate-connect-local">Select <strong>Run</strong>. If prompted, choose <strong>No authentication</strong> with the prefilled Bolt address.</p>
           </div>
         </div>

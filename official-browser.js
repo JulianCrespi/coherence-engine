@@ -11,10 +11,10 @@
   const starters = window.archiveQuestions;
   const groups = [
     {name: "Vector search and graph traversal", keys: ["recurrence"]},
+    {name: "GraphRAG evidence", keys: ["neighbors", "local", "global"]},
     {name: "Relationships and evidence", keys: ["incident", "source", "handoff", "whole"]},
     {name: "Nodes and properties", keys: ["properties", "jules", "indexes"]},
     {name: "Community detection", keys: ["topics"]},
-    {name: "Vector search", keys: ["neighbors"]},
   ];
   const menuLabels = {
     incident: "Imani’s report → Jira ticket",
@@ -124,7 +124,7 @@
   }
 
   function highlight(statement) {
-    const tokens = statement.split(/('[^']*'|:[A-Z][A-Za-z_]*|\b(?:MATCH|CALL|WITH|WHERE|LIMIT|ORDER BY|RETURN|YIELD|DESC|AS|IN|UNWIND|OPTIONAL|SHOW|INDEXES)\b)/g);
+    const tokens = statement.split(/('[^']*'|:[A-Z][A-Za-z_]*|\b(?:MATCH|CALL|WITH|WHERE|AND|DISTINCT|LIMIT|ORDER BY|RETURN|YIELD|DESC|AS|IN|UNWIND|OPTIONAL|SHOW|INDEXES)\b)/g);
     preview.replaceChildren();
     tokens.forEach((token, i) => {
       if (i % 2 === 0) {
@@ -136,6 +136,50 @@
         preview.append(span);
       }
     });
+  }
+
+  async function showRetrieval() {
+    const section = document.querySelector("#relate-retrieval");
+    try {
+      const response = await fetch("relate-retrieval.json");
+      if (!response.ok) throw new Error("Missing search results");
+      const result = await response.json();
+      const local = result.local.day20;
+      const global = result.global.day20;
+      const comment = local.latest_comment;
+      const quote = document.querySelector("#rag-quote").textContent.slice(1, -1);
+      if (!comment.text.includes(quote) || result.query !== "ENG-124" || result.global.day6.status !== "unavailable") {
+        throw new Error("Unexpected search evidence");
+      }
+      const date = new Intl.DateTimeFormat("en-US", {month: "short", day: "numeric", timeZone: "UTC"});
+      const neighbors = result.vector.neighbors.map(hit => {
+        const row = document.createElement("li");
+        const value = document.createElement("code");
+        value.textContent = hit.score.toFixed(4);
+        row.append(date.format(new Date(hit.recorded_at.slice(0, 10))), value);
+        return row;
+      });
+      document.querySelector("#rag-neighbors").replaceChildren(...neighbors);
+      document.querySelector("#rag-early").textContent = result.local.day6.results;
+      document.querySelector("#rag-late").textContent = local.lexical_matches;
+      document.querySelector("#rag-total").textContent = global.matches + " total";
+      const groups = global.communities.map(group => {
+        const row = document.createElement("div");
+        const count = document.createElement("strong");
+        count.textContent = group.matches;
+        const bar = document.createElement("span");
+        bar.className = "rag-track";
+        bar.style.setProperty("--share", group.matches / global.matches * 100 + "%");
+        row.append(group.name, count, bar);
+        return row;
+      });
+      document.querySelector("#rag-groups").replaceChildren(...groups);
+      section.dataset.loaded = "true";
+    } catch {
+      section.querySelector(".rag-case").hidden = true;
+      section.querySelector(".relate-intro > p").textContent =
+        "The recorded searches could not load. Open the ENG-124 queries below to inspect the evidence in Neo4j Browser.";
+    }
   }
 
   async function showMetrics() {
@@ -187,18 +231,20 @@
 
   async function show(key) {
     const current = ++request;
-    query.value = Object.hasOwn(starters, key) ? key : "recurrence";
+    const retrieval = key === "graphrag";
+    query.value = retrieval ? "local" : Object.hasOwn(starters, key) ? key : "recurrence";
     bolt = undefined;
     updateQuery();
-    metricsReady ??= showMetrics();
-    if (Object.hasOwn(starters, key)) {
+    metricsReady ??= Promise.all([showMetrics(), showRetrieval()]);
+    if (retrieval || Object.hasOwn(starters, key)) {
       // The chart changes the document height. Native reload scroll restoration
       // also runs after the first paint. Land on the query once both have settled.
       Promise.all([loaded, metricsReady, document.fonts.ready]).then(() => {
         requestAnimationFrame(() => {
           if (current !== request || location.hash !== "#relate/" + key) return;
-          document.querySelector("#graph-example").scrollIntoView({block: "start"});
-          query.focus({preventScroll: true});
+          const target = document.querySelector(retrieval ? "#relate-retrieval" : "#graph-example");
+          target.scrollIntoView({block: "start"});
+          (retrieval ? target : query).focus({preventScroll: true});
         });
       });
     }
