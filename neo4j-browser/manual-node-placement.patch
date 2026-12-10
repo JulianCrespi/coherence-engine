@@ -1,0 +1,168 @@
+--- a/src/neo4j-arc/graph-visualization/GraphVisualizer/Graph/visualization/Visualization.ts
++++ b/src/neo4j-arc/graph-visualization/GraphVisualizer/Graph/visualization/Visualization.ts
+@@ -198,7 +198,7 @@
+       .join('g')
+       .attr('class', 'node')
+       .attr('aria-label', d => `graph-node${d.id}`)
+-      .call(nodeEventHandlers, this.trigger, this.forceSimulation.simulation)
++      .call(nodeEventHandlers, this.trigger, this.forceSimulation.simulation, this.render.bind(this))
+       .classed('selected', node => node.selected)
+
+     nodeRenderer.forEach(renderer =>
+--- a/src/neo4j-arc/graph-visualization/GraphVisualizer/Graph/visualization/mouseEventHandlers.ts
++++ b/src/neo4j-arc/graph-visualization/GraphVisualizer/Graph/visualization/mouseEventHandlers.ts
+@@ -17,27 +17,20 @@
+  * You should have received a copy of the GNU General Public License
+  * along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  */
+-import { D3DragEvent, drag as d3Drag } from 'd3-drag'
++import { drag as d3Drag } from 'd3-drag'
+ import { Simulation } from 'd3-force'
+ import { BaseType, Selection } from 'd3-selection'
+
+-import {
+-  DEFAULT_ALPHA_TARGET,
+-  DRAGGING_ALPHA,
+-  DRAGGING_ALPHA_TARGET
+-} from '../../../constants'
++import { manualNodePlacement } from "./manual-node-placement"
+ import { NodeModel } from '../../../models/Node'
+ import { RelationshipModel } from '../../../models/Relationship'
+
+ export const nodeEventHandlers = (
+   selection: Selection<SVGGElement, NodeModel, BaseType, unknown>,
+   trigger: (event: string, node: NodeModel) => void,
+-  simulation: Simulation<NodeModel, RelationshipModel>
++  simulation: Simulation<NodeModel, RelationshipModel>,
++  render: () => void
+ ) => {
+-  let initialDragPosition: [number, number]
+-  let restartedSimulation = false
+-  const tolerance = 25
+-
+   const onNodeClick = (_event: Event, node: NodeModel) => {
+     trigger('nodeClicked', node)
+   }
+@@ -66,50 +59,10 @@
+     trigger('nodeMouseOut', node)
+   }
+
+-  const dragstarted = (event: D3DragEvent<SVGGElement, NodeModel, any>) => {
+-    initialDragPosition = [event.x, event.y]
+-    restartedSimulation = false
+-  }
+-
+-  const dragged = (
+-    event: D3DragEvent<SVGGElement, NodeModel, any>,
+-    node: NodeModel
+-  ) => {
+-    // Math.sqrt was removed to avoid unnecessary computation, since this
+-    // function is called very often when dragging.
+-    const dist =
+-      Math.pow(initialDragPosition[0] - event.x, 2) +
+-      Math.pow(initialDragPosition[1] - event.y, 2)
+-
+-    // This is to prevent clicks/double clicks from restarting the simulation
+-    if (dist > tolerance && !restartedSimulation) {
+-      // Set alphaTarget to a value higher than alphaMin so the simulation
+-      // isn't stopped while nodes are being dragged.
+-      simulation
+-        .alphaTarget(DRAGGING_ALPHA_TARGET)
+-        .alpha(DRAGGING_ALPHA)
+-        .restart()
+-      restartedSimulation = true
+-    }
+-
+-    node.hoverFixed = false
+-    node.fx = event.x
+-    node.fy = event.y
+-  }
+-
+-  const dragended = (_event: D3DragEvent<SVGGElement, NodeModel, any>) => {
+-    if (restartedSimulation) {
+-      // Reset alphaTarget so the simulation cools down and stops.
+-      simulation.alphaTarget(DEFAULT_ALPHA_TARGET)
+-    }
+-  }
+-
+   return selection
+     .call(
+       d3Drag<SVGGElement, NodeModel>()
+-        .on('start', dragstarted)
+-        .on('drag', dragged)
+-        .on('end', dragended)
++        .on('start', manualNodePlacement(simulation, render))
+     )
+     .on('mouseover', onNodeMouseOver)
+     .on('mouseout', onNodeMouseOut)
+--- /dev/null
++++ b/src/neo4j-arc/graph-visualization/GraphVisualizer/Graph/visualization/manual-node-placement.js
+@@ -0,0 +1,27 @@
++// Coherence Engine, 2026-12-10. Modified Neo4j Browser drag behavior.
++// SPDX-License-Identifier: GPL-3.0-or-later
++export function manualNodePlacement(simulation, render) {
++  return function startDrag(start) {
++    let dragging = false;
++    const group = start.sourceEvent.currentTarget;
++    // D3 keeps this listener on this pointer's gesture. Clicks and double-clicks
++    // retain the Browser's selection, pin and expand behavior.
++    start.on("drag", (event, node) => {
++      if (!dragging) {
++        if (Math.hypot(event.x - start.x, event.y - start.y) <= 5) return;
++        dragging = true;
++        simulation.stop();
++        // Keep the grabbed node reachable when the drop overlaps another node.
++        group.parentNode.appendChild(group);
++        // A manual arrangement supersedes a pending automatic zoom-to-fit.
++        simulation.on("end", null);
++      }
++      node.hoverFixed = false;
++      node.fx = node.x = event.x;
++      node.fy = node.y = event.y;
++      node.vx = node.vy = 0;
++      // Recalculate the Browser's edge geometry without advancing a force tick.
++      render();
++    });
++  };
++}
+--- a/src/shared/services/bolt/boltMappings.ts
++++ b/src/shared/services/bolt/boltMappings.ts
+@@ -119,26 +119,13 @@
+   if (result.summary && (result.summary.plan || result.summary.profile)) {
+     const rawPlan = result.summary.profile || result.summary.plan
+     const boltPlanToRESTPlanShared = (plan: any) => {
+-      // `dbHits` and `Rows` are available both on the plan object and on plan.arguments
+-      // there is a bug numbers that are larger than signed 32 bit integers overflow and become negative
+-      // if we find that the value on arguments is available and above the max signed 32 bit integer
+-      // we do a workaround and use that instead. Otherwise we prefer the original value
+-
+-      // sidenote: It is called "dbHits" in the plan object and "DbHits" in plan.arguments,
+-      // it's not a typo, just a little confusing
+-      const SIGNED_INT32_MAX = 2147483647
++      // Relate supplies full-width counters in the plan arguments.
++      const dbHits = plan.arguments?.DbHits ?? plan.dbHits
++      const rows = plan.arguments?.Rows ?? plan.rows
+       return {
+         operatorType: plan.operatorType,
+-        DbHits:
+-          plan?.arguments?.DbHits?.toNumber() > SIGNED_INT32_MAX
+-            ? plan?.arguments?.DbHits?.toNumber()
+-            : plan.dbHits,
+-
+-        Rows:
+-          plan?.arguments?.Rows?.toNumber() > SIGNED_INT32_MAX
+-            ? plan?.arguments?.Rows?.toNumber()
+-            : plan.rows,
+-
++        DbHits: dbHits == null ? dbHits : Number(dbHits),
++        Rows: rows == null ? rows : Number(rows),
+         identifiers: plan.identifiers,
+         children: plan.children.map((_: any) => ({
+           ...transformPlanArguments(_.arguments),
+@@ -163,5 +150,6 @@
+ const transformPlanArguments = (args: any) => {
+   const res = { ...args }
++  if (res.EstimatedRows != null) res.EstimatedRows = Number(res.EstimatedRows)
+   if (res.PageCacheHits) {
+     res.PageCacheHits = res.PageCacheHits.toNumber()
+   }

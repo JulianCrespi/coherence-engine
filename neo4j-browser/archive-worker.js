@@ -11,11 +11,15 @@ async function archiveFile(name) {
 }
 
 async function loadArchive() {
-  const files = await Promise.all([
-    archiveFile("catalog.gz"), archiveFile("slot-00.gz"), archiveFile("slot-01.gz"),
-    archiveFile("slot-02.gz"), archiveFile("slot-03.gz"), init(),
-  ]);
-  loadSlots(files.slice(0, 5));
+  const names = ["catalog.gz", "slot-00.gz", "slot-01.gz", "slot-02.gz", "slot-03.gz"];
+  let loaded = 0;
+  const parts = names.map(async name => {
+    const bytes = await archiveFile(name);
+    postMessage({loaded: ++loaded, total: names.length});
+    return bytes;
+  });
+  const [files] = await Promise.all([Promise.all(parts), init()]);
+  loadSlots(files);
   const archive = await RelateDb.open("opfs://aster-harbor", true);
   postMessage({ready: true});
   return archive;
@@ -34,7 +38,9 @@ self.onmessage = async ({data: {id, statement, parameters, database}}) => {
     if (database && database !== "neo4j" && database !== "system") {
       throw new Error("Select the neo4j archive database.");
     }
-    const result = JSON.parse(graph.execute(statement, JSON.stringify(parameters)));
+    // WASM executes on one connection. Carry the Bolt session's catalog selection into Cypher.
+    const query = database === "system" ? "USE system\n" + statement : statement;
+    const result = JSON.parse(graph.execute(query, JSON.stringify(parameters)));
     if (result.rows?.length > MAX_ROWS) {
       throw new Error("This browser result exceeds 1,000 rows. Add LIMIT or aggregate the results.");
     }

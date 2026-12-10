@@ -1,0 +1,24 @@
+#browser-startup {
+  position: fixed;
+  inset: 1rem 1rem auto;
+  z-index: 100;
+  width: fit-content;
+  max-width: calc(100% - 2rem);
+  margin: 0 auto;
+  border-radius: .5rem;
+  background: #191f32;
+  color: white;
+  font: 500 1rem/1.5 system-ui, sans-serif;
+  box-shadow: 0 3px 16px #191f3233;
+}
+#archive-progress { margin: 0; padding: .75rem 1rem; }
+#browser-startup a, #show-connection { color: inherit; text-decoration: underline; }
+#show-connection {
+  margin: 0 1rem .75rem;
+  padding: 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  cursor: pointer;
+}
+#mount[inert] { opacity: .6; }

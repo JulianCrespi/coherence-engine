@@ -1,8 +1,5 @@
 <!doctype html><html lang="en"><head>
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self'; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: blob:; worker-src 'self' blob:; object-src 'none'">
-<style>#archive-progress { position: fixed; bottom: 1rem; left: 1rem; right: 1rem; width: fit-content; z-index: 20;
-  margin: 0; padding: .75rem 1rem; background: #12223d; color: white; border-radius: .5rem; }
-#archive-progress a { color: inherit; }</style>
 <meta charset="UTF-8"/><title>Neo4j Browser</title><style>* {
         padding: 0;
         margin: 0;
@@ -25,5 +22,11 @@
           padding: 30px;
           display: inline-block;
           background-color: white;
-        }</style><div class="noscript-error"><div class="noscript-message">Neo4j Browser <strong>requires</strong> JavaScript to work properly. Please enable it and reload.</div></div></noscript></head><body><div id="mount" inert></div><p id="archive-progress" role="status">Opening Aster Harbor’s read-only Relate archive…</p>
-<script type="module" src="load-browser.js?v=archive-ready"></script></body></html>
+        }</style><div class="noscript-error"><div class="noscript-message">Neo4j Browser <strong>requires</strong> JavaScript to work properly. Please enable it and reload.</div></div></noscript><link rel="stylesheet" href="../browser-startup.css"><style>
+[data-testid="savedScriptsFolder-Aster Harbor questions"] [data-testid^="scriptTitle-"] {
+  white-space: normal; overflow-wrap: anywhere; line-height: 1.35;
+}
+</style>
+<script src="../archive-questions.js"></script>
+<script src="../install-browser-questions.js"></script>
+</head><body><aside id="browser-startup"><p id="archive-progress" role="status">Loading the Aster Harbor archive…</p></aside><div id="mount" inert></div><script type="module" src="load-browser.js?v=manual-placement-plan-1"></script></body></html>

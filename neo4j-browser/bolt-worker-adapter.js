@@ -9,7 +9,10 @@ function queue(event) {
   queued.push(event.data);
 }
 self.addEventListener("message", queue);
-import("./connect-archive.js").then(() => {
+const transport = new URL("connect-archive.js", location.href);
+const buildVersion = new URL(location.href).searchParams.get("v");
+if (buildVersion) transport.searchParams.set("v", buildVersion);
+import(transport.href).then(() => {
   importScripts(asset);
   self.removeEventListener("message", queue);
   for (const data of queued) self.dispatchEvent(new MessageEvent("message", {data}));
