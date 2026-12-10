@@ -69,7 +69,7 @@ def verify(project_root, viewer):
 
         # Compare the judge lookup with the source store and the historical day roster.
         sys.path.insert(0, str(project_root.resolve()))
-        from archive_roster import ArchiveRoster
+        from coherence_engine.archive_roster import ArchiveRoster
         sys.path.insert(0, str(project_root / "research/pilots/aster-harbor-pbc"))
         from agent_bootstrap import Startup
 

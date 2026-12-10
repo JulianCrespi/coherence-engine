@@ -109,29 +109,20 @@ Use Instrument Sans across the site. Give the wordmark and headings more weight 
 
 ## Layout
 
-Open on Home with the existing glass hero and three equal-width cards for Business, Relate, and Impact. Put the primary North experiment action and secondary Flint Pier story link in the hero. On wide screens, align each card’s lead metric with its title. Tighten the hero spacing on short desktop viewports so the cards and their actions fit together. Give research evidence its own view. Begin with Why, How, and So what. Follow it with a four-layer stack beside one evidence panel. Put the layers above the panel on phones. Open Connect first and give Neo4j Relate the largest layer. Use disclosures for additional cases and the paired study. Keep the cover, five-step timeline, evidence panels, and inline calendar. In the standalone workday archive, place the calendar beside a chronological list and an inspector. Give app records their own view so a source file does not count as a second event. Leave clear gaps between the calendar, timeline, and inspector. Use a soft shadow and a pale highlight to lift the selected record panel. Align the cover text and picture to the same page guides as the chapters. Keep the Day 20 closeout in three columns on wide screens and stack the sections on phones. Keep the current link above the open record on phones and alongside it on wider screens. Give the cover clear space around the title and use a single accent rule beneath it. On desktop, leave at least 40px after a chapter scene before its evidence row.
+Give each route one job. Start with the decision a visitor can make, then show the evidence that supports it.
 
-In the Impact comparison, read each case from the overnight note to the next-day record. Put the two sources side by side on desktop and stack them in that order on phones. State the recorded outcome next to the follow-up.
+- **Home** introduces Maya, Aster Harbor’s new Delivery lead, and the change from 48 to 24 hours. Pair her story with her handoff photograph. Place the independent rename preview, simulation, and verified outcome beneath the introduction. Keep those three panels visible on a short desktop.
+- **North** keeps the current role, step and next action together. Let the visitor remove the rename or withhold approval before inspecting the independent receipt. Keep the two source passages reachable across the relationship test. Separate the detailed graph and monthly schedules from the decision.
+- **Flint Pier** follows Jules from a misleading temperature reading to an escalation owner. Use the two clocks to explain the timing problem. Each chapter leads with a dated record, its author, and who acts next. Visitors can open the remaining evidence and see how the graph grows under that chapter’s cutoff.
+- **Workday** opens on an attributed source. Keep adjacent dates within reach. Let visitors expand the calendar, full activity and agent assignment. Distinguish the simulated workday from the source timestamp.
+- **Neo4j Browser** previews the selected query and gives the launch control a stable position. State where Cypher runs. Connect the incident starter to the original Slack report and Jira ticket.
+- **Research** reports the paired outcomes and unassessed cases first. Keep the graph model, employee workflow, four-stage Tideglass trace, and overnight examples available for deeper reading.
 
-Use the depot, sensor, and character images as cues where the judge meets the work. Captions identify the subject and role. The North portrait shows Maya, the Delivery lead.
+## Photography and depth
 
-<!-- Maya portrait generated with the built-in image tool using this prompt.
-Use case: photorealistic-natural. Create a landscape 3:2 environmental portrait of Maya, the fictional new Delivery lead at an industrial refrigeration sensor company, for the Coherence Engine casebook. Show one original person, a woman in her late thirties with dark brown hair tied back, in an understated slate-blue work shirt, thoughtfully reviewing a paper handoff beside her workstation. Her face is central, unobstructed and large enough to read in a square thumbnail; her eyes are directed down toward the handoff. Show shoulders and a little of the muted industrial office. Quiet editorial realism, cool natural window light, candid expression, restrained blue-gray palette and a small warm practical light. Match the existing casebook's photographic mood while giving Maya her own face and setting. Subtle background blur. No legible text, logos, watermarks, artificial overlays, digital graph, or posing for the camera.
--->
+Photographs identify the person, workplace or instrument involved in a decision. Maya’s Home image is an AI-generated illustration based on her existing fictional portrait. Source passages, graph edges and inbox records supply the evidence.
 
-Use the same dark graph surface, labeled nodes, and visible edges for live graphs and the previews on Home, Research, and the Browser launcher. In the Home hero, let judges remove and restore North’s rename link. Keep both nodes in place as the verified target disappears and returns. Use a short edge transition when the viewer allows motion. Keep the preview beside the introduction on desktop and below it on phones. Pair each diagram with the evidence it describes.
-
-## Elevation & Depth
-
-Light the desktop from the upper left. Fade white into cool blue across the page and keep the shadows cool and soft. Put a clean white highlight on the upper edge of glass. Use cyan `#79badd` and violet `#a79aeb` for the rims where layers separate.
-
-Set the photograph over two offset panes. Blend additive cyan and violet across the lower pane and keep the strongest reflections beneath the photograph. Carry those colors through the source and target of the current Relate connection. Keep the graph glow close to the selected node and use amber for selected proposals.
-
-Use 91% frost and backdrop blur on the pinned desktop masthead and pinned mobile graph. Use opaque frost for reduced transparency. Keep the records on solid white and keep a gap between the desktop masthead and pinned evidence graph.
-
-Use the Research evidence view as the visual reference across the casebook. Use a restrained cyan `#cdeafb` and lilac `#e1daf8` wash to group related work and near-white paper to foreground individual records. Give controls and adjacent cards a shallow shadow. Use a broader, softer shadow for the surrounding panel. The dark graph remains the strongest element inside an evidence group.
-
-The labeled Collective Intelligence reference arranges Capture, Connect, Reason, and Discover as a stack. Give the four Home layers white rim lights and staggered depth. Use the brightest cyan-to-violet wash on Connect and keep the evidence on a near-white surface. In the comparison, use the reference’s violet and cyan glass rims to distinguish the overnight analysis from the follow-up. Join them with a narrow lit edge for the Relate retrieval. Keep the layers flat and the text on near-white so judges can read the records at a glance.
+Use dark surfaces for graph relationships and white for the work being reviewed. Reserve shadows for grouping and keep text over solid backgrounds or a high-contrast caption. Use type and spacing to distinguish supporting material from the current decision.
 
 ## Shapes
 
@@ -139,9 +130,9 @@ Use two interlocking loops for the project mark. Use a cyan beacon for Aster Har
 
 ## Components
 
-The header gives every section a direct link. Home and North experiment lead, followed by Flint Pier story, Workday archive, Neo4j Browser, and Research evidence. Highlight the active section. Keep the links in one row on wide desktops and use two rows on phones. On Pages, the launcher opens the read-only archive in a separate tab with a prefilled query. In the case, record buttons reveal new connections while keeping earlier ones available. Use violet to identify a newly revealed link. Keep the existing 320 ms reveal and honor reduced motion. In the closeout, put temporary operator coverage and the agreed Support owner first. Show the Relate topic and pending work in adjacent sections. In North, place the original passages and rename controls beside the live Relate graph on wide screens. Stack the graph directly after the controls on phones. Keep the three scenario outcomes in view and highlight the active one. Keep the graph and role views visible. Put the graph beside the records in each Flint Pier chapter and open the connection history by default. Show one rename control beside the resolved job. Place Verifier’s inbox and schedule before its graph. Move focus and scroll to the receipt when the judge selects it.
+The header links all six sections and identifies the active one. On narrow screens, the Sections button reveals those links. Escape closes the list and returns focus to the button.
 
-In the workday archive, start on November 24. Show the total event count, source file count, and number of team plans. Label the recorded date when an event crosses the simulator’s assigned day. Keep the full event data and its archived source files discoverable from the inspector. Use names and types to filter the chronology. Open the full day on the standalone route and make it expandable inside a story chapter.
+Keep graph nodes stationary when a relationship changes. Put the state in text beside the changed edge. Indicate the active North step in text and visually. After receipt inspection, place keyboard focus on the receipt heading. Where a visitor can continue, describe the action with its object.
 
 ## Do's and Don'ts
 

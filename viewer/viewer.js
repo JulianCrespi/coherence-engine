@@ -1,5 +1,34 @@
 "use strict";
 
+// Keep the full navigation available when scripts are disabled.
+const sectionToggle = document.querySelector(".section-toggle");
+const siteSections = document.getElementById("site-sections");
+const compactNav = window.matchMedia("(max-width: 760px)");
+
+function setSectionMenu(open) {
+  sectionToggle.hidden = !compactNav.matches;
+  sectionToggle.setAttribute("aria-expanded", String(open));
+  siteSections.hidden = compactNav.matches && !open;
+}
+
+sectionToggle.addEventListener("click", () => setSectionMenu(siteSections.hidden));
+compactNav.addEventListener("change", () => setSectionMenu(false));
+siteSections.addEventListener("click", event => {
+  if (compactNav.matches && event.target.closest("a")) {
+    setSectionMenu(false);
+    document.getElementById("main").focus({preventScroll: true});
+  }
+});
+document.addEventListener("keydown", event => {
+  if (event.key === "Escape" && compactNav.matches && !siteSections.hidden) {
+    setSectionMenu(false);
+    sectionToggle.focus();
+  }
+});
+window.addEventListener("hashchange", () => setSectionMenu(false));
+setSectionMenu(false);
+
+
 const scenes = [
   { id: "remember", label: "Remember", roles: [["delivery", "Delivery"]] },
   { id: "respond", label: "Respond", roles: [
@@ -11,7 +40,6 @@ const scenes = [
 const map = document.querySelector("#map");
 const canvas = document.querySelector("#links");
 const nodes = document.querySelector("#nodes");
-const roleList = document.querySelector("#roles");
 const evidence = document.querySelector("#evidence");
 const sceneTitle = document.querySelector("#scene-title");
 const sceneSummary = document.querySelector("#scene-summary");
@@ -22,7 +50,12 @@ const previous = document.querySelector("#previous");
 const next = document.querySelector("#next");
 const queryDetail = document.querySelector("#query-detail");
 const discoverAction = document.querySelector("#open-discover");
-const actButtons = [...document.querySelectorAll(".act")];
+const stageTitle = document.getElementById("north-scenarios-title");
+const sourceDetail = document.getElementById("north-sources");
+const graphDetail = document.getElementById("north-graph-detail");
+const approval = document.getElementById("north-approval");
+const monthlyDetail = document.getElementById("north-monthly");
+const replayRecord = document.getElementById("north-replay-record");
 let scene = 0;
 let role = "delivery";
 let selected = "";
@@ -31,19 +64,14 @@ let requestId = 0;
 let runId = null;
 let inspectedRunId = null;
 let experiment = null;
-let loading = true;
 let mutating = false;
 let runError = false;
 const panel = document.querySelector("#north-experiment");
 const outcomeItems = document.querySelector("#outcomes");
-const experimentState = document.querySelector("#experiment-state");
-const experimentNote = document.querySelector("#experiment-note");
 const pinned = document.querySelector("#pinned-sources");
 const verification = document.querySelector("#north-verification");
 const resetButton = document.querySelector("#reset");
 const proof = document.querySelector("#north-scenarios");
-const comparison = document.querySelector("#north-comparison");
-const scenarios = comparison.querySelectorAll("[data-scenario]");
 const scenarioRename = document.querySelector("#scenario-rename");
 const scenarioNext = document.querySelector("#scenario-next");
 const scenarioWithhold = document.querySelector("#scenario-withhold");
@@ -99,66 +127,32 @@ function canDiscover() {
   return !mutating && runId !== null && runId === inspectedRunId;
 }
 
-function updateNavigation() {
-  for (const button of actButtons) {
-    const id = button.dataset.scene;
-    button.disabled = mutating || (id === "discover" && !canDiscover());
-    if (id === scenes[scene].id) button.setAttribute("aria-current", "step");
-    else button.removeAttribute("aria-current");
-  }
-  discoverAction.hidden = scene !== 1 || !canDiscover();
-  previous.textContent = scene === 1 ? "Remember the handoff" : "Back to the North decision";
-  previous.hidden = scene === 0;
-  previous.disabled = scene === 0 || mutating;
-  next.hidden = scene !== 0;
-  next.disabled = loading;
-  for (const button of roleList.querySelectorAll("button")) button.disabled = mutating;
-}
-
-function updateRoles() {
-  document.querySelector("#viewpoint").hidden = scenes[scene].roles.length < 2;
-  roleList.replaceChildren(...scenes[scene].roles.map(([id, label]) => {
-    const button = textElement("button", label, "role");
-    button.setAttribute("aria-pressed", String(id === role));
-    button.addEventListener("click", () => selectView(scene, id, "role"));
-    return button;
-  }));
+function northHash(index = scene, viewpoint = role) {
+  return "#" + scenes[index].id + (index === 1 && viewpoint !== "delivery" ? "/" + viewpoint : "");
 }
 
 async function loadView(action = null, focus = "") {
   const request = ++requestId;
   const previousRun = runId;
   const isNorth = scene === 1;
-  loading = true;
   mutating = action !== null;
+  if (mutating) inspectedRunId = null;
+  const controls = [scenarioRename, scenarioNext, scenarioWithhold, previous, next, discoverAction, reloadButton, resetButton];
+  for (const button of controls) button.disabled = true;
+  proof.setAttribute("aria-busy", "true");
+  status.textContent = mutating && !judgeSite.hosted ? "Running the experiment…" : "Opening evidence…";
   runError = false;
-  if (mutating) {
-    runId = null;
-    inspectedRunId = null;
-  }
-  experiment = null;
-  if (!mutating || role !== "delivery") {
-    queryDetail.hidden = true;
-    document.querySelector("#dependency-query").textContent = "";
-  }
-  updateNavigation();
-  renderNorth();
-  view = null;
-  selected = "";
-  nodes.replaceChildren();
-  nodeButtons.clear();
-  relationships.replaceChildren();
-  sceneTitle.textContent = scenes[scene].label;
-  sceneSummary.textContent = "";
-  evidence.replaceChildren(textElement("p", "Select a graph node.", "placeholder"));
-  mapStatus.textContent = mutating && !judgeSite.hosted ? "Running experiment" : "Loading graph";
-  mapStatus.hidden = false;
-  map.setAttribute("aria-busy", "true");
-  status.removeAttribute("data-error");
-  status.textContent = isNorth ? "Loading scripted experiment" : "Loading recorded replay";
-  draw();
-
   try {
+    if (scene === 2) {
+      const response = await judgeSite.request("/api/north-control?role=delivery");
+      const data = await response.json();
+      if (request !== requestId) return;
+      if (!response.ok || data.run_id !== inspectedRunId || data.status !== "verified") {
+        inspectedRunId = null;
+        selectView(1, "delivery", "stage", true);
+        return;
+      }
+    }
     const url = new URL(isNorth ? "/api/north-control" : "/api/view", window.location.origin);
     let options;
     if (action) {
@@ -168,86 +162,75 @@ async function loadView(action = null, focus = "") {
       url.searchParams.set("role", role);
       if (!isNorth) url.searchParams.set("scene", scenes[scene].id);
     }
-    if (scene === 2) {
-      const current = await judgeSite.request("/api/north-control?role=delivery");
-      const decision = await current.json();
-      if (request !== requestId) return;
-      if (!current.ok || decision.run_id !== inspectedRunId || decision.status !== "verified") {
-        inspectedRunId = null;
-        selectView(1);
-        return;
-      }
-    }
     const response = await judgeSite.request(url, options);
-    const data = await response.json().catch(() => ({}));
+    const data = await response.json();
     if (request !== requestId) return;
     if (!response.ok) {
       if (isNorth) runId = data.run_id ?? null;
       throw new Error(data.error || "View unavailable");
     }
+    experiment = isNorth ? data : null;
     if (isNorth) {
       runId = data.run_id;
-      experiment = data;
-      render(data.view);
-      if (role === "delivery") {
-        document.querySelector("#dependency-query").textContent = data.dependency_query;
-        queryDetail.hidden = !data.dependency_query;
-      }
       if (role === "verifier" && data.status === "verified") inspectedRunId = runId;
-      status.textContent = judgeSite.hosted ? "Scenario replay" : "Scripted experiment";
-    } else {
-      render(data);
-      status.textContent = "Recorded replay";
     }
+    render(isNorth ? data.view : data);
     mapStatus.hidden = true;
   } catch (error) {
     if (request !== requestId) return;
     if (isNorth) inspectedRunId = null;
     experiment = null;
+    view = null;
     runError = true;
-    status.dataset.error = "";
-    status.textContent = isNorth ? "Experiment unavailable" : "Replay unavailable";
-    mapStatus.textContent = isNorth ? error.message : "Reload this page to retry the replay.";
+    mapStatus.textContent = error.message;
+    mapStatus.hidden = false;
+    nodes.replaceChildren();
+    nodeButtons.clear();
+    relationships.replaceChildren();
+    evidence.replaceChildren();
+    draw();
   } finally {
     if (request === requestId) {
-      loading = false;
       mutating = false;
-      map.removeAttribute("aria-busy");
-      updateNavigation();
+      proof.removeAttribute("aria-busy");
+      for (const button of controls) button.disabled = false;
       renderNorth();
-      if (surfaces.north.hidden) return;
-      if (action && window.location.hash !== "#" + scenes[scene].id) {
-        selectHash();
-        return;
-      }
-      if (focus === "verification" || focus === "scenario-rename" || focus === "scenario-next") {
-        const focusTarget = focus === "verification" ? document.querySelector("#verification-title") :
-          focus === "scenario-rename" ? scenarioRename : scenarioNext;
-        if (runError) (runId === null ? reloadButton : resetButton).focus();
-        else if (focus === "verification" && focusTarget) {
-          focusTarget.focus({preventScroll: true});
-          verification.scrollIntoView({block: "start", inline: "nearest"});
-        } else focusTarget?.focus();
+      status.textContent = runError ? "Evidence unavailable" : "";
+      if (!surfaces.north.hidden) {
+        if (action && window.location.hash !== northHash()) {
+          selectHash();
+        } else if (focus) {
+          const destination = runError ? reloadButton : focus === "verification" ? document.getElementById("verification-title") :
+            focus === "scenario-rename" ? scenarioRename : focus === "scenario-next" ? scenarioNext : stageTitle;
+          destination?.focus({preventScroll: true});
+        }
       }
     }
   }
 }
 
-function selectView(index, selectedRole, focus = "") {
+function selectView(index, selectedRole, focus = "", replace = false) {
   if (mutating) return;
-  scene = index === 2 && !canDiscover() ? 1 : index;
-  role = selectedRole || scenes[scene].roles[0][0];
-  const hash = "#" + scenes[scene].id;
-  if (window.location.hash !== hash) history.replaceState(null, "", hash);
-  renderNorthBrief(scenes[scene].id);
-  document.title = scenes[scene].label + " · North notice test | Coherence Engine";
-  updateRoles();
-  if (focus === "role") roleList.querySelector('[aria-pressed="true"]').focus();
+  const blocked = index === 2 && !canDiscover();
+  const destinationScene = blocked ? 1 : index;
+  const destinationRole = selectedRole || scenes[destinationScene].roles[0][0];
+  const differentView = scene !== destinationScene || role !== destinationRole;
+  scene = destinationScene;
+  role = destinationRole;
+  const hash = northHash();
+  if (window.location.hash !== hash) {
+    if (blocked || replace) history.replaceState(null, "", hash);
+    else history.pushState(null, "", hash);
+  }
+  if (differentView || !view) {
+    graphDetail.open = false;
+    monthlyDetail.open = false;
+    queryDetail.open = false;
+    panel.open = false;
+  }
+  document.title = (scene === 1 ? "North experiment" : scenes[scene].label + " · North") + " | Coherence Engine";
   loadView(null, focus || (role === "verifier" ? "verification" : ""));
 }
-
-document.querySelector("#north-hosted-note").hidden = !judgeSite.hosted;
-document.querySelector("#north-local-note").hidden = judgeSite.hosted;
 
 const surfaces = {
   home: document.querySelector("#project-home"),
@@ -260,7 +243,10 @@ const surfaces = {
 
 function selectHash(event) {
   const path = window.location.hash.slice(1);
-  const index = scenes.findIndex(item => item.id === path);
+  const northRoute = /^(remember|respond|discover)(?:\/(operations|verifier))?$/.exec(path);
+  const index = northRoute && (!northRoute[2] || northRoute[1] === "respond")
+    ? scenes.findIndex(item => item.id === northRoute[1]) : -1;
+  const wasNorth = !surfaces.north.hidden;
   const chapter = /^story\/([1-5])$/.exec(path);
   const archive = /^daybook(?:\/([1-9]|1[0-9]|20)(?:\/from\/([1-5]))?)?$/.exec(path);
   const surface = index >= 0 ? "north" : chapter || archive?.[2] ? "reader" : archive ? "daybook" :
@@ -275,7 +261,7 @@ function selectHash(event) {
   if (surface !== "reader") window.caseStory.leave();
   if (surface === "north") {
     if (mutating) document.title = scenes[index].label + " · North notice test | Coherence Engine";
-    else selectView(index);
+    else selectView(index, northRoute[2]);
   } else {
     if (!mutating) ++requestId;
     if (surface === "reader") {
@@ -298,27 +284,36 @@ function selectHash(event) {
       document.title = "The Flint Pier escalation | Coherence Engine";
     }
   }
-  if (event) {
+  if (event && !(wasNorth && surface === "north")) {
     document.querySelector("#main").focus({preventScroll: true});
     window.scrollTo(0, 0);
   }
 }
-for (const button of actButtons) {
-  button.addEventListener("click", () => selectView(scenes.findIndex(item => item.id === button.dataset.scene)));
-}
-discoverAction.addEventListener("click", () => selectView(2));
-previous.addEventListener("click", () => selectView(scene - 1));
-next.addEventListener("click", () => selectView(1));
-scenarioRename.addEventListener("click", () => {
-  loadView(experiment.rename_connected ? "disconnect" : "restore", "scenario-rename");
+discoverAction.addEventListener("click", () => selectView(2, "product", "stage"));
+previous.addEventListener("click", () => {
+  if (scene === 2) selectView(1, "verifier", "verification");
+  else if (role === "delivery") selectView(0, "delivery", "stage");
+  else if (role === "verifier" && experiment?.rename_connected) selectView(1, "operations", "stage");
+  else selectView(1, "delivery", "stage");
 });
-resetButton.addEventListener("click", () => loadView("reset"));
-reloadButton.addEventListener("click", () => loadView());
-scenarioWithhold.addEventListener("click", () => selectView(1, "verifier"));
+next.addEventListener("click", () => selectView(1, "delivery", "stage"));
+scenarioRename.addEventListener("click", () => {
+  if (experiment) loadView(experiment.rename_connected ? "disconnect" : "restore", "scenario-rename");
+});
+resetButton.addEventListener("click", () => {
+  role = "delivery";
+  if (window.location.hash !== northHash()) history.pushState(null, "", northHash());
+  graphDetail.open = false;
+  sourceDetail.open = true;
+  loadView("reset", "stage");
+});
+reloadButton.addEventListener("click", () => loadView(null, "stage"));
+scenarioWithhold.addEventListener("click", () => selectView(1, "verifier", "verification"));
 scenarioNext.addEventListener("click", () => {
-  if (role === "verifier") selectView(1, "delivery", "scenario-next");
-  else if (experiment.status !== "approval_pending") selectView(1, "verifier");
-  else if (role === "delivery") selectView(1, "operations", "scenario-next");
+  if (!experiment) return;
+  if (role === "verifier") selectView(1, experiment.rename_connected ? "operations" : "delivery", "stage");
+  else if (experiment.status !== "approval_pending") selectView(1, "verifier", "verification");
+  else if (role === "delivery") selectView(1, "operations", "stage");
   else loadView("approve", "scenario-next");
 });
 // Jumping to the main landmark must preserve the active scene.

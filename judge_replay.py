@@ -54,6 +54,7 @@ VIEWER_ASSETS = {
     "/instrument-sans.woff2": ("fonts/InstrumentSans-Latin.woff2", "font/woff2"),
     "/instrument-sans-latin-ext.woff2": ("fonts/InstrumentSans-LatinExt.woff2", "font/woff2"),
     "/mark.svg": ("mark.svg", "image/svg+xml"),
+    "/research-browser.css": ("research-browser.css", "text/css; charset=utf-8"),
     "/official-browser.js": ("official-browser.js", "text/javascript; charset=utf-8"),
     "/case.js": ("case.js", "text/javascript; charset=utf-8"),
     "/case.css": ("case.css", "text/css; charset=utf-8"),
@@ -62,7 +63,7 @@ VIEWER_ASSETS = {
     "/story-icons.svg": ("story-icons.svg", "image/svg+xml"),
     "/harbor-depot.jpg": ("harbor-depot.jpg", "image/jpeg"),
     **{f"/scenes/{name}.webp": (f"scenes/{name}.webp", "image/webp")
-       for name in ("signal-loss", "reading-delay", "jules", "imani", "inez", "maya")},
+       for name in ("signal-loss", "reading-delay", "jules", "imani", "inez", "maya", "maya-handoff")},
     "/company.json": ("company.json", "application/json; charset=utf-8"),
     "/arrival.css": ("arrival.css", "text/css; charset=utf-8"),
     "/arrival.js": ("arrival.js", "text/javascript; charset=utf-8"),

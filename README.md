@@ -38,12 +38,12 @@ Open the [local judge viewer](http://127.0.0.1:8765/#respond). If port 8765 is b
 
 ### Run the North notice test
 
-1. Select **Disconnect rename**. Both source records stay visible. The job becomes unresolved and the proposal disappears. **Inspect the Cypher** shows the traversal.
+1. Select **Disconnect rename**. Both source records stay visible. The job becomes unresolved and the proposal disappears. **View the Cypher lookup** shows the traversal.
 2. Select **Restore rename**, then **Review as Operations**. Select **Withhold approval** to check the empty simulated inbox and North's unchanged 48-hour schedule.
-3. Select **Back to decision**, then **Review as Operations** and **Approve notify-8 at 24h**.
+3. Select **Return to decision**, then **Approve notify-8 at 24h**.
 4. Select **Inspect North receipt**. The independent simulated inbox confirms `notify-8` arrived at `north-customer-inbox` after 24 hours. South stays at 48 hours.
 
-**Reset experiment** restores the pending proposal and original schedule. The local approval run includes independent scheduler and inbox readback. The **Verifier** displays those results.
+**Restart experiment** restores the pending proposal and original schedule. The local approval run includes independent scheduler and inbox readback. The **Verifier** displays those results.
 
 **Remember** and **Discover** rerun the effects of the recorded model requests. **Respond** uses scripted tool calls for the North experiment. All people, records, and business systems in the demo are fictional.
 
@@ -53,9 +53,9 @@ The [saved North graph](data/north.rl) contains the temporal observations, versi
 
 ## Explore the casebook
 
-Choose **Flint Pier story** in the header, then **Follow Jules’ case**. In five chapters, see who takes the next action and the Relate connection that gives them context. The last chapter shows Flint Pier’s temporary contact, the Relate connections across apps, and the checks and publication still open.
+Open the [Flint Pier story](https://juliancrespi.github.io/coherence-engine/#story). Follow Jules through five dated chapters, from a delayed temperature reading to the team responsible for the next escalation.
 
-In **See the evidence**, read the original app records and see their connections accumulate in the adjacent Decision graph. Each record updates the next action. The first-person reading notes interpret the archive. **Explore the 20 workdays** opens the calendar inside the chapter.
+Each chapter opens on the source and the person taking the next action. Expand **Inspect the records and graph** to read additional app records and trace their links. The last chapter distinguishes temporary coverage, agreed ownership, and work awaiting publication.
 
 ### Open the full graph in Neo4j Browser
 
@@ -71,7 +71,7 @@ Choose **Neo4j Browser** in the header, select a starter query, and open the off
 
 ### Browse the workday archive
 
-Choose **Workday archive** in the header to browse logged events across 20 simulated workdays. It opens on **November 24, Day 17**. Inspect an event or switch to **App records**.
+Choose **Workday archive** in the header to browse logged events across 20 simulated workdays. It opens on **November 24, Day 17**, with an attributed source. Expand **Explore this day’s activity** for the timeline and original app records.
 
 The timeline groups records by their original timestamp, including events recorded after the assigned date. App files can be dated on the selected day or referenced by its events. Historical Jira, Git, and Salesforce records carry a final-export label. The featured record shows an employee-agent assignment from the packaged Relate startup graph.
 

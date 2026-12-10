@@ -18,18 +18,14 @@ with two customer sites, North and South. In the judge viewer, change the North
 rename link, withhold or grant simulated Operations approval, and inspect the
 independent scheduler and inbox readback. The recorded replay remains available.
 The optional North Ask Both view runs a live, read-only comparison at Maya's cutoff.
-The viewer passed 49 tests, the three North scenarios and strict replay of all 12 recorded calls. The Flint Pier walkthrough passed desktop and portrait browser checks.
+The viewer passed 50 tests, the three North scenarios and strict replay of all 12 recorded calls. The Flint Pier walkthrough passed desktop and portrait browser checks.
 An attended browser walkthrough also reached the Verifier receipt and
 Product’s recorded Discover view. [Demo setup](README.md) ·
 [Build evidence](docs/BUILD.md#north-judge-controls-mvp)
 
-Home lets judges disconnect and restore the North rename link using two verified scenario results. The preview keeps the full experiment independent. Open the full experiment or Flint Pier directly from Home. The viewer pairs fictional organizations with marks and role labels. Chapter and research introductions explain the named systems and people. North shows Ari’s handoff and the scheduler rename beside the relationship control. The three cases share the same source passages. **Trace the North decision** offers one primary action per step. **Withhold approval** is secondary and manual viewpoint switching is optional. **Inspect North receipt** opens Verifier and focuses the receipt heading. The Flint Pier evidence and growing graph start open.
+Home introduces Maya and the changed deadline. Its rename preview uses two verified scenario results and keeps the full experiment independent. North opens directly from the Devpost link and shows the current step. Delivery traces the renamed job. Operations reviews the exact change. Verifier checks the scheduler and inbox. The two source passages remain accessible across the rename test. Inspecting a verified receipt unlocks Product’s recorded follow-up.
 
-The walkthrough uses the Research evidence surface, spacing, and elevation across its sections. North places its receipt before the graph. The hosted Neo4j Browser exposes the editor after Relate and Neo4j Browser connect.
-
-The header links directly to all six sections and highlights the active section. The Impact card shows the verified North result. **Research evidence** holds the paired results, the Tideglass walkthrough, and the overnight notes and follow-up records for Tideglass and Whitecap. **Flint Pier story** reconstructs the escalation from dated app records. Each opened record adds verified links to the graph under that chapter’s cutoff. **Neo4j Browser** opens the full read-only archive and starts with the records that refer to Flint Pier’s Jira ticket.
-
-The viewer uses the interlocking mark and cool palette from the Collective Intelligence reference. Desktop scenes use frosted panes and edge lighting to frame the images and active Relate connection. The North walkthrough introduces Maya. The archive shows the cold-storage setting, and the Browser and Research show the people, equipment, or records behind their graph examples. The [design contract](viewer/DESIGN.md) covers the casebook, North test, and live comparison.
+The six sections share a compact header. Each Flint Pier chapter opens on an attributed record and the responsible person. Judges can inspect the source and add its relationships to the chapter graph. Workday opens on one dated record, with the full activity log available beneath it. The Browser starter shows the expected result for the selected query. Research leads with the paired outcomes and links the OrgForge simulation, ontology, and agent workflow to their evidence.
 
 The Workday archive shows the complete evaluator event log by assigned day. November 24 is Day 17 and contains 54 logged events and 29 dated or linked source files. The browser labels final app exports and separates the 19 events recorded on November 25 from events recorded on November 24.
 

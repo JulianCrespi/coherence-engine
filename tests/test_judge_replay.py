@@ -2,6 +2,8 @@
 
 import io
 import json
+import subprocess
+import sys
 import tarfile
 import unittest
 from pathlib import Path
@@ -164,6 +166,15 @@ class NorthControlHTTPTest(unittest.TestCase):
         self.assertEqual(self.request(f"/api/workday-record?day=1&record={jira}")[0], 404)
         self.assertEqual(self.request("/api/workday?day=24")[0], 400)
         self.assertEqual(self.request("/api/workday-record?day=17&record=../outside")[0], 400)
+
+    def test_published_workday_verifier_runs_from_the_project(self):
+        root = Path(__file__).resolve().parents[1]
+        result = subprocess.run(
+            [sys.executable, "-B", "docs/hackathon-review/verify_organization_archive.py"],
+            cwd=root, capture_output=True, text=True,
+        )
+        self.assertEqual(result.returncode, 0, result.stderr)
+        self.assertIn("Verified all 20 dates", result.stdout)
 
     def test_project_summary_reads_the_published_archive_and_roster(self):
         with patch("judge_replay.run_north_scenario", side_effect=AssertionError("North must stay independent")):

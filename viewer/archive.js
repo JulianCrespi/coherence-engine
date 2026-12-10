@@ -48,7 +48,14 @@
   const retry = archive.querySelector(".org-retry");
   let selectedDay = 16;
   const activity = window.createWorkdayActivity(workdays);
-  const featured = workdays.querySelector(".org-featured");
+  const picker = workdays.querySelector(".org-calendar");
+  const compact = matchMedia("(max-width: 780px)");
+  picker.open = !compact.matches;
+  compact.addEventListener("change", () => { picker.open = !compact.matches; });
+  const daySteps = [...workdays.querySelectorAll("[data-day-step]")];
+  daySteps.forEach(button => button.addEventListener("click", () => {
+    showDay(selectedDay + Number(button.dataset.dayStep));
+  }));
   const log = workdays.querySelector(".org-log");
   let lookup;
 
@@ -106,7 +113,11 @@
     const dateLabel = calendarFormat.format(calendarDate(record));
     workdays.querySelector(".org-day-date").textContent = "Day " + (index + 1) + " of 20";
     workdays.querySelector(".org-calendar-date").textContent = dateLabel;
-    activity.show(index + 1);
+    for (const button of daySteps) {
+      const nextDay = index + Number(button.dataset.dayStep);
+      button.disabled = nextDay < 0 || nextDay >= records.length;
+    }
+    activity.show(index + 1, record.path);
     workdays.querySelector(".org-day-title").textContent = record.title;
     workdays.querySelector(".org-byline").textContent =
       record.author + " (" + (departments[record.department] || record.department) + ") · " + record.record;
@@ -125,7 +136,13 @@
     button.type = "button";
     button.textContent = String(calendarDate(record).getUTCDate());
     button.setAttribute("aria-label", "Day " + (index + 1) + ", " + calendarFormat.format(calendarDate(record)));
-    button.addEventListener("click", () => showDay(index));
+    button.addEventListener("click", () => {
+      showDay(index);
+      if (compact.matches && picker.open) {
+        picker.open = false;
+        picker.querySelector("summary").focus({preventScroll: true});
+      }
+    });
     days.append(button);
   });
   days.addEventListener("keydown", event => {
@@ -153,15 +170,13 @@
   window.workdayArchive = {
     show(day) {
       leave();
-      log.open = true;
-      featured.open = false;
+      log.open = false;
       showDay(day === undefined ? selectedDay : day - 1);
     },
     embed(host, day) {
       embedded = true;
       workdays.setAttribute("data-embedded", "");
       log.open = false;
-      featured.open = true;
       host.append(workdays);
       showDay(day - 1);
     },

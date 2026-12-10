@@ -3,6 +3,12 @@
 Dates mark completed work and verified research milestones. This
 repository is the working home for the prototype and Aster Harbor research.
 
+## 2026-12-10
+
+- Rebuilt the judge walkthrough around Maya’s handoff, Operations authorization, and the independent North receipt. The experiment records step navigation in browser history and keeps both passages available during the rename test.
+- Introduced Maya at work on Home. Flint Pier now leads with attributed records. Workday opens on one dated source and offers the full activity log on demand.
+- Moved paired outcomes ahead of research methods and gave all four Cypher starters a matching result preview. Restored the packaged import in the workday archive verifier.
+
 ## 2026-12-09
 
 - Aligned the README with the hackathon template and put the three North checks, local setup, and graph location together.
