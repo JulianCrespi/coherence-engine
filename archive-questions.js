@@ -1,6 +1,20 @@
 "use strict";
 
 window.archiveQuestions = {
+  recurrence: {
+    title: "Did ENG-110 recur?",
+    summary: "Find the closest match to Imani’s report, then check whether Jira links the two tickets as a recurrence.",
+    statement: `MATCH (seed:EmbeddedPassage {id: 'observation:slack:slack/channels/incidents/2026-11-09.json:1:6a3db251b422eee7'})
+CALL db.index.vector.queryNodes('aster_jina_v3', 6, seed.jina_vec_v3)
+YIELD node, score
+WHERE node.id <> seed.id
+WITH seed, node, score ORDER BY score DESC LIMIT 1
+MATCH trail = (seed)-[:REFERS_TO_RECORD]->(first:JiraIssue)
+    <-[:DECLARED_RECURRENCE_OF]-(second:JiraIssue)
+    <-[:REFERS_TO_RECORD]-(node)
+RETURN first.native_id AS original, second.native_id AS recurrence,
+       round(score, 4) AS similarity, trail`,
+  },
   incident: {
     title: "Which ticket follows Imani’s report?",
     summary: "Follow a typed link from Imani’s Slack report to the Jira ticket.",

@@ -17,7 +17,7 @@
   <link rel="stylesheet" href="case.css?v=judge-journey-1">
   <link rel="stylesheet" href="arrival.css?v=judge-journey-1">
   <link rel="stylesheet" href="home.css?v=judge-journey-1">
-  <link rel="stylesheet" href="research-browser.css?v=graph-showcase-1">
+  <link rel="stylesheet" href="research-browser.css?v=relate-story-2">
   <script src="site-api.js?v=judge-journey-1" defer></script>
   <script src="graph.js?v=judge-journey-1" defer></script>
   <script src="decision.js?v=judge-journey-1" defer></script>
@@ -26,10 +26,10 @@
   <script src="north-brief.js?v=judge-journey-1" defer></script>
   <script src="arrival.js?v=judge-journey-1" defer></script>
   <script src="case.js?v=judge-journey-1" defer></script>
-  <script src="archive-questions.js?v=graph-showcase-1" defer></script>
-  <script src="official-browser.js?v=graph-showcase-1" defer></script>
+  <script src="archive-questions.js?v=relate-story-2" defer></script>
+  <script src="official-browser.js?v=relate-story-2" defer></script>
   <script src="home.js?v=judge-journey-1" defer></script>
-  <script src="viewer.js?v=graph-showcase-1" defer></script>
+  <script src="viewer.js?v=relate-story-2" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to the walkthrough</a>
@@ -42,7 +42,7 @@
         <a href="#respond" data-surface="north">North experiment</a>
         <a href="#story" data-surface="story">Flint Pier story</a>
         <a href="#daybook" data-surface="daybook">Workday archive</a>
-        <a href="#relate" data-surface="relate">Neo4j Browser</a>
+        <a href="#relate" data-surface="relate">Neo4j Relate</a>
         <a href="#research" data-surface="research">Research evidence</a>
       </nav>
       <a class="source-link" href="https://github.com/JulianCrespi/coherence-engine" aria-label="Coherence Engine source on GitHub"><svg aria-hidden="true"><use href="story-icons.svg#code"/></svg>Source</a>
@@ -363,139 +363,147 @@
       </section>
     </div>
     <section id="relate-browser" class="relate-browser" aria-labelledby="relate-browser-title" hidden>
-      <header class="study-heading">
-        <h1 id="relate-browser-title">Inside the Relate graph</h1>
-        <p>OrgForge simulated 20 workdays at Aster Harbor. All <strong data-graph-stat="observations">12,332</strong> observations link to source evidence.</p>
+      <header class="relate-hero">
+        <div class="relate-opening">
+          <p class="relate-kicker"><svg aria-hidden="true"><use href="story-icons.svg#graph"/></svg>Neo4j Relate <span id="relate-runtime"></span></p>
+          <h1 id="relate-browser-title">Two reports. <br>The same bug.</h1>
+          <p>Imani, Aster Harbor’s telemetry lead, reported the same symptom 16 days apart. Old sensor readings looked fresh.</p>
+          <p>Relate ranks the second report as the closest match among <strong>1,771 passages</strong>. Three graph relationships show where Jira confirmed the recurrence.</p>
+          <a class="begin-case" data-open-query="recurrence" target="_blank" rel="noopener noreferrer" hidden>Trace it in Neo4j Browser <span aria-hidden="true">↗</span></a>
+          <p class="relate-hint" data-launch-hint hidden>Select <strong>Run</strong> for the path and <strong>Table</strong> for the score.</p>
+        </div>
+        <figure class="match-stage graph-stage">
+          <figcaption><span>HNSW vector search</span><span>Jina v3 · 256 dimensions</span></figcaption>
+          <div class="match-vectors">
+            <div class="vector-pair">
+              <div class="vector-dates"><span>Nov 9</span><span>Nov 25</span></div>
+              <div class="vector-strips">
+                <canvas width="768" height="58" aria-label="November 9 passage vector"></canvas>
+                <canvas width="768" height="58" aria-label="November 25 passage vector"></canvas>
+                <input id="vector-probe" type="range" min="1" max="256" value="1" aria-label="Compare the two vectors by dimension">
+              </div>
+            </div>
+            <div class="match-score"><strong>0.9867</strong><span>Index score</span></div>
+          </div>
+          <div class="vector-key">
+            <span>− Negative</span><span>+ Positive</span>
+            <output for="vector-probe" id="vector-values" aria-live="off"></output>
+          </div>
+          <div class="match-graph" role="img" aria-label="The November 9 Slack observation refers to ENG-110. The November 25 observation refers to ENG-124. ENG-124 declares a recurrence of ENG-110.">
+            <div class="match-node first-slack">
+              <span class="node-symbol" data-symbol="source"><svg aria-hidden="true"><use href="story-icons.svg#slack"/></svg></span>
+              <strong>Slack · Nov 9</strong><code>:Observation</code>
+            </div>
+            <div class="match-node next-slack">
+              <span class="node-symbol" data-symbol="source"><svg aria-hidden="true"><use href="story-icons.svg#slack"/></svg></span>
+              <strong>Slack · Nov 25</strong><code>:Observation</code>
+            </div>
+            <div class="match-similarity"><span>Closest match</span></div>
+            <div class="match-ref"><span aria-hidden="true"></span><code>REFERS_TO_RECORD</code></div>
+            <div class="match-ref"><span aria-hidden="true"></span><code>REFERS_TO_RECORD</code></div>
+            <div class="match-node first-ticket">
+              <span class="node-symbol" data-symbol="source"><svg aria-hidden="true"><use href="story-icons.svg#jira"/></svg></span>
+              <strong>ENG-110</strong><code>:JiraIssue</code>
+            </div>
+            <div class="match-node next-ticket">
+              <span class="node-symbol" data-symbol="source"><svg aria-hidden="true"><use href="story-icons.svg#jira"/></svg></span>
+              <strong>ENG-124</strong><code>:JiraIssue</code>
+            </div>
+            <div class="match-recurrence"><code>DECLARED_<wbr>RECURRENCE_<wbr>OF</code></div>
+          </div>
+        </figure>
       </header>
 
-      <div class="graph-facets" role="group" aria-label="Choose a graph example">
-        <button type="button" data-graph-key="properties" aria-controls="graph-example">
-          <span>Nodes</span><strong data-graph-stat="nodes">40,369</strong>
-          <small><span data-graph-stat="node_kinds">50</span> node kinds</small>
-        </button>
-        <button type="button" data-graph-key="incident" aria-controls="graph-example">
-          <span>Relationships</span><strong data-graph-stat="relationships">73,189</strong>
-          <small><span data-graph-stat="relationship_types">47</span> relationship types</small>
-        </button>
-        <button type="button" data-graph-key="topics" aria-controls="graph-example">
-          <span>Communities</span><strong data-graph-stat="communities">8</strong>
-          <small><span data-graph-stat="community_members">443</span> members · Leiden</small>
-        </button>
-        <button type="button" data-graph-key="neighbors" aria-controls="graph-example">
-          <span>Vector search</span><strong data-graph-stat="embedded_passages">1,771</strong>
-          <small>passages · <span data-graph-stat="dimensions">256</span> dimensions</small>
-        </button>
-      </div>
+      <section class="relate-scale" aria-label="Aster Harbor graph size">
+        <div><strong data-graph-stat="nodes">40,369</strong><span>nodes · <b data-graph-stat="node_kinds">50</b> kinds</span></div>
+        <div><strong data-graph-stat="relationships">73,189</strong><span>relationships · <b data-graph-stat="relationship_types">47</b> types</span></div>
+        <div><strong data-graph-stat="embedded_passages">1,771</strong><span>embedded passages</span></div>
+        <div><strong data-graph-stat="communities">8</strong><span>Leiden communities</span></div>
+      </section>
 
-      <div class="browser-workbench" id="graph-example">
-        <div class="browser-task">
-          <div class="browser-task-controls">
-            <label for="relate-query">Query the archive</label>
-            <select id="relate-query" aria-describedby="relate-query-summary"></select>
-            <p id="relate-query-summary" aria-live="polite"></p>
-            <div id="relate-browser-ready" hidden>
-              <a id="relate-browser-open" class="begin-case" href="/neo4j-browser/" target="_blank" rel="noopener noreferrer">Open Neo4j Browser <span aria-hidden="true">↗</span></a>
-              <p class="browser-instruction" id="relate-connect-embedded" hidden>Select <strong>Run</strong> in the new tab. All nine queries are in <strong>Favorites → Aster Harbor questions</strong>.</p>
-              <p class="browser-instruction" id="relate-connect-local">Select <strong>Run</strong>. If prompted, choose <strong>No authentication</strong> with the prefilled Bolt address.</p>
-            </div>
+      <section class="relate-model" aria-labelledby="relate-ontology">
+        <div class="relate-intro">
+          <div>
+            <p class="relate-kicker"><svg aria-hidden="true"><use href="story-icons.svg#document"/></svg>Evidence ontology</p>
+            <h2 id="relate-ontology">Who said it, and where?</h2>
           </div>
-          <figure class="browser-result" aria-labelledby="relate-preview-title">
-            <figcaption id="relate-preview-title">Archive preview</figcaption>
-            <div data-query-example="incident">
-              <div class="browser-edge">
-                <div><svg aria-hidden="true"><use href="story-icons.svg#slack"/></svg><strong>Imani’s report</strong><code>:Observation</code></div>
-                <div class="browser-edge-link"><code>REFERS_TO_RECORD</code><span aria-hidden="true"></span></div>
-                <div><svg aria-hidden="true"><use href="story-icons.svg#jira"/></svg><strong>ENG-110</strong><code>:JiraIssue</code></div>
-              </div>
-              <a href="#story/2">Read the incident in context <span aria-hidden="true">→</span></a>
-            </div>
-            <div data-query-example="properties" hidden>
-              <table>
-                <caption>ENG-110 · :KGNode :JiraIssue</caption>
-                <thead><tr><th scope="col">Property</th><th scope="col">Type</th><th scope="col">Value</th></tr></thead>
-                <tbody>
-                  <tr><th scope="row"><code>native_id</code></th><td>String</td><td>ENG-110</td></tr>
-                  <tr><th scope="row"><code>day</code></th><td>Integer</td><td>6</td></tr>
-                  <tr><th scope="row"><code>visibility</code></th><td>String</td><td>corpus</td></tr>
-                </tbody>
-              </table>
-            </div>
-            <div data-query-example="source" hidden>
-              <ol class="browser-trail">
-                <li><code>Person</code><strong>Jules</strong></li>
-                <li><code>AUTHORED</code><strong>Working hypotheses</strong></li>
-                <li><code>HAS_OBSERVATION</code><strong>Check both timestamps</strong></li>
-                <li><code>EVIDENCED_BY</code><strong>Confluence · line 14</strong></li>
-              </ol>
-              <a href="#story/1">Read Jules’s guidance <span aria-hidden="true">→</span></a>
-            </div>
-            <div data-query-example="jules" hidden>
-              <div class="browser-edge">
-                <div><svg aria-hidden="true"><use href="story-icons.svg#person"/></svg><strong>Jules</strong><code>:Person</code></div>
-                <div class="browser-edge-link"><code>AUTHORED</code><span aria-hidden="true"></span></div>
-                <div><svg aria-hidden="true"><use href="story-icons.svg#slack"/></svg><strong>Slack posts</strong><code>:SlackMessage</code></div>
-              </div>
-              <a href="#story">Follow Jules’s investigation <span aria-hidden="true">→</span></a>
-            </div>
-            <div data-query-example="topics" hidden>
-              <p class="browser-chart-title">Largest communities by membership</p>
-              <ol class="browser-bars">
-                <li><span>Buffered replay &amp; timestamps</span><strong>143</strong><meter min="0" max="143" value="143" aria-label="Buffered replay and timestamps">143</meter></li>
-                <li><span>Freshness &amp; escalation</span><strong>89</strong><meter min="0" max="143" value="89" aria-label="Freshness and escalation">89</meter></li>
-                <li><span>Project Tideglass</span><strong>73</strong><meter min="0" max="143" value="73" aria-label="Project Tideglass">73</meter></li>
-                <li><span>HarborQueue</span><strong>61</strong><meter min="0" max="143" value="61" aria-label="HarborQueue">61</meter></li>
-              </ol>
-            </div>
-            <div data-query-example="neighbors" hidden>
-              <table>
-                <caption>Nearest Slack passages to Imani’s report</caption>
-                <thead><tr><th scope="col">Source</th><th scope="col">Subject</th><th scope="col">Similarity</th></tr></thead>
-                <tbody>
-                  <tr><th scope="row">Nov 25</th><td>Replayed readings · ENG-124</td><td>0.9867</td></tr>
-                  <tr><th scope="row">Nov 9</th><td>Flint Pier’s freshness limit</td><td>0.9861</td></tr>
-                </tbody>
-              </table>
-            </div>
-            <div data-query-example="indexes" hidden>
-              <table>
-                <caption>Property indexes · online</caption>
-                <thead><tr><th scope="col">Type</th><th scope="col">Label and property</th></tr></thead>
-                <tbody><tr><th scope="row">Vector</th><td><code>EmbeddedPassage.jina_vec_v3</code></td></tr><tr><th scope="row">Range</th><td><code>KGNode.id</code></td></tr></tbody>
-              </table>
-            </div>
-            <div data-query-example="handoff" hidden>
-              <table>
-                <caption>Flint Pier handoff meeting</caption>
-                <thead><tr><th scope="col">Speaker</th><th scope="col">Recorded decision</th></tr></thead>
-                <tbody><tr><th scope="row">Jules</th><td>Accepts the Support case</td></tr><tr><th scope="row">Imani</th><td>Checks timestamps and renewal terms</td></tr><tr><th scope="row">Lian</th><td>Confirms the division of work</td></tr></tbody>
-              </table>
-            </div>
-            <div data-query-example="whole" hidden>
-              <table>
-                <caption>Most common relationships</caption>
-                <thead><tr><th scope="col">Type</th><th scope="col">Count</th></tr></thead>
-                <tbody><tr><th scope="row"><code>EVIDENCED_BY</code></th><td>14,226</td></tr><tr><th scope="row"><code>RECORDED_ON</code></th><td>13,152</td></tr><tr><th scope="row"><code>HAS_OBSERVATION</code></th><td>12,738</td></tr></tbody>
-              </table>
-            </div>
-          </figure>
+          <p>OrgForge simulated 20 workdays across 10 apps at Aster Harbor. All <strong data-graph-stat="observations">12,332</strong> observations link back to their sources.</p>
         </div>
-        <p id="relate-browser-status" role="status"></p>
+        <div class="model-paper">
+          <div class="model-example">
+            <article class="model-note">
+              <img src="scenes/imani.webp" width="480" height="320" alt="Imani comparing sensor readings">
+              <div>
+                <h3><svg aria-hidden="true"><use href="story-icons.svg#slack"/></svg>Imani <span>in #incidents</span></h3>
+                <time datetime="2026-11-09T12:26">Nov 9, 2026 · 12:26</time>
+                <blockquote>“Buffered Tideglass readings appeared current after reconnection even though they exceeded Flint Pier’s contractual freshness limit.”</blockquote>
+              </div>
+            </article>
+            <article class="model-record">
+              <h3><svg aria-hidden="true"><use href="story-icons.svg#jira"/></svg>Linked ticket <code>:JiraIssue</code></h3>
+              <dl>
+                <div><dt>native_id</dt><dd>"ENG-110"</dd><dd>String</dd></div>
+                <div><dt>day</dt><dd>6</dd><dd>Integer</dd></div>
+                <div><dt>visibility</dt><dd>"corpus"</dd><dd>String</dd></div>
+              </dl>
+              <a href="#relate/properties">Inspect all 8 properties <span aria-hidden="true">→</span></a>
+            </article>
+          </div>
+          <ol class="model-trail" aria-label="Imani’s source path">
+            <li><span><svg aria-hidden="true"><use href="story-icons.svg#person"/></svg></span><strong>Imani</strong><code>:Person</code></li>
+            <li class="model-link"><code>AUTHORED</code></li>
+            <li><span><svg aria-hidden="true"><use href="story-icons.svg#slack"/></svg></span><strong>#incidents</strong><code>:SlackMessage</code></li>
+            <li class="model-link"><code>HAS_OBSERVATION</code></li>
+            <li><span><svg aria-hidden="true"><use href="story-icons.svg#document"/></svg></span><strong>Stale readings</strong><code>:Observation</code></li>
+            <li class="model-link"><code>EVIDENCED_BY</code></li>
+            <li><span><svg aria-hidden="true"><use href="story-icons.svg#evidence"/></svg></span><strong>Nov 9 · #1</strong><code>:Evidence</code></li>
+          </ol>
+          <div class="model-source"><code>slack/channels/incidents/2026-11-09.json#1</code><a href="https://github.com/JulianCrespi/coherence-engine/blob/main/research/RELATE-MEMORY.md#ontology-and-knowledge-factory">Read the ontology <span aria-hidden="true">↗</span></a></div>
+        </div>
+      </section>
+
+      <section class="relate-clusters" aria-labelledby="relate-clusters-title">
+        <div class="cluster-copy">
+          <p class="relate-kicker"><svg aria-hidden="true"><use href="story-icons.svg#people"/></svg>Community detection</p>
+          <h2 id="relate-clusters-title">Where did the bug resurface?</h2>
+          <p>Both tickets sit in the <strong>HarborQueue</strong> community with Jules’s postmortem. A third ticket, ENG-117, points back to the same incident from another group.</p>
+          <p>After day 20, Leiden grouped records by shared entities and concepts. Relate stores each membership as an <code>IN_COMMUNITY</code> relationship.</p>
+          <a href="#relate/topics">Query the eight groups <span aria-hidden="true">→</span></a>
+        </div>
+        <figure class="cluster-figure graph-stage">
+          <figcaption><span>435 records</span><span>8 concepts</span></figcaption>
+          <div id="cluster-map"></div>
+          <div class="cluster-bridge"><strong>ENG-117</strong><span><code>DECLARED_<wbr>RECURRENCE_OF</code></span><strong>ENG-110</strong></div>
+          <p>Three groups named “Linked records” use examples as labels.</p>
+        </figure>
+      </section>
+
+      <section id="graph-example" class="relate-lab" aria-labelledby="lab-heading">
+        <div class="lab-controls">
+          <p class="relate-kicker"><svg aria-hidden="true"><use href="story-icons.svg#code"/></svg>Neo4j Browser</p>
+          <h2 id="lab-heading">Run the Cypher</h2>
+          <p id="relate-browser-status" role="status"></p>
+          <label for="relate-query">Choose a saved question</label>
+          <select id="relate-query" aria-describedby="relate-query-summary"></select>
+          <p id="relate-query-summary" aria-live="polite"></p>
+          <div id="relate-browser-ready" hidden>
+            <a id="relate-browser-open" class="begin-case" target="_blank" rel="noopener noreferrer">Open Neo4j Browser <span aria-hidden="true">↗</span></a>
+            <p class="relate-hint" id="relate-connect-embedded" hidden>Select <strong>Run</strong>. Find all ten queries in <strong>Favorites → Aster Harbor questions</strong>.</p>
+            <p class="relate-hint" id="relate-connect-local">Select <strong>Run</strong>. If prompted, choose <strong>No authentication</strong> with the prefilled Bolt address.</p>
+          </div>
+        </div>
+        <div class="lab-editor">
+          <div><span>Cypher</span><span>Read-only · Aster Harbor</span></div>
+          <pre><code id="relate-query-preview"></code></pre>
+        </div>
         <div id="relate-browser-setup" hidden>
           <p>To run the queries locally, install the <a href="https://relatedb.ai/docs/get-started/install/">Relate CLI</a> and start the viewer with an official Neo4j Browser JAR.</p>
           <pre><code>.venv/bin/python -B judge_replay.py --serve --relate-cli relate --browser-jar /path/to/neo4j-browser.jar</code></pre>
           <p id="relate-hosted-setup" hidden><a href="https://github.com/JulianCrespi/coherence-engine#run-the-judge-walkthrough">Local setup and demo source</a></p>
         </div>
-        <details class="home-disclosure browser-code"><summary>Inspect the Cypher <svg aria-hidden="true"><use href="story-icons.svg#chevron"/></svg></summary><pre><code id="relate-query-preview"></code></pre></details>
-        <details class="home-disclosure browser-code"><summary>Ontology and graph construction <svg aria-hidden="true"><use href="story-icons.svg#chevron"/></svg></summary>
-          <dl class="graph-pipeline">
-            <div><dt>Model the work</dt><dd>Records from 10 apps connect people to what they wrote. Each observation points to its source through <code>EVIDENCED_BY</code>. <a href="#relate/source">Trace Jules’s note</a></dd></div>
-            <div><dt>Group related work</dt><dd>After day 20, Leiden clustered 435 records and 8 concepts using entity and concept links. Relate stores the memberships as <code>IN_COMMUNITY</code> edges. <a href="#relate/topics">Compare groups</a></dd></div>
-            <div><dt>Search by meaning</dt><dd>Relate uses a range index for exact record IDs. Its vector index ranks similar passages using stored Jina v3 embeddings. <a href="#relate/indexes">Inspect indexes</a></dd></div>
-          </dl>
-          <a class="graph-model-link" href="https://github.com/JulianCrespi/coherence-engine/blob/main/research/RELATE-MEMORY.md#ontology-and-knowledge-factory">Read the ontology and workflow <span aria-hidden="true">↗</span></a>
-        </details>
-      </div>
+      </section>
     </section>
+
     <section id="north-walkthrough" aria-labelledby="north-title" hidden>
       <header class="north-opening">
         <p class="north-setting"><svg aria-hidden="true"><use href="story-icons.svg#north"/></svg>North experiment</p>
