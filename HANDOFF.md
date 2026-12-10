@@ -23,6 +23,8 @@ An attended browser walkthrough also reached the Verifier receipt and
 Product’s recorded Discover view. [Demo setup](README.md) ·
 [Build evidence](docs/BUILD.md#north-judge-controls-mvp)
 
+In the graph workbench, **Favorites → Aster Harbor questions** opens six editable queries. Use Jules’s records to try dragging and expanding a crowded graph. The public Pages and local Bolt workbenches passed the saved-query, drag and query-plan checks. [Graph verification](docs/BUILD.md#github-pages-graph-exploration)
+
 Home introduces Maya and the changed deadline. Its rename preview uses two verified scenario results and keeps the full experiment independent. North opens directly from the Devpost link and shows the current step. Delivery traces the renamed job. Operations reviews the exact change. Verifier checks the scheduler and inbox. The two source passages remain accessible across the rename test. Inspecting a verified receipt unlocks Product’s recorded follow-up.
 
 The six sections share a compact header. Each Flint Pier chapter opens on an attributed record and the responsible person. Judges can inspect the source and add its relationships to the chapter graph. Workday opens on one dated record, with the full activity log available beneath it. The Browser starter shows the expected result for the selected query. Research leads with the paired outcomes and links the OrgForge simulation, ontology, and agent workflow to their evidence.
