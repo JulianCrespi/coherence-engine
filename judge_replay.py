@@ -21,6 +21,8 @@ import relate
 
 from coherence_engine.archive_activity import UnknownWorkdayRecord, WorkdayArchive
 from coherence_engine.archive_roster import ArchiveRoster, UnknownArchiveDay
+from coherence_engine.browser_export import add_browser_questions, add_startup_status
+from coherence_engine.browser_layout import BROWSER_APP, LAYOUT_VERSION, apply_manual_placement
 from demo import FIXTURE, Trace, run_demo, run_discovery
 from demo_store import Denied, approval_token
 from coherence_engine.judge_view import NORTH_ROLES, build_north_view
@@ -55,6 +57,10 @@ VIEWER_ASSETS = {
     "/instrument-sans-latin-ext.woff2": ("fonts/InstrumentSans-LatinExt.woff2", "font/woff2"),
     "/mark.svg": ("mark.svg", "image/svg+xml"),
     "/research-browser.css": ("research-browser.css", "text/css; charset=utf-8"),
+    "/archive-questions.js": ("archive-questions.js", "text/javascript; charset=utf-8"),
+    "/install-browser-questions.js": ("install-browser-questions.js", "text/javascript; charset=utf-8"),
+    "/browser-startup.css": ("browser-startup.css", "text/css; charset=utf-8"),
+    "/local-browser-startup.js": ("local-browser-startup.js", "text/javascript; charset=utf-8"),
     "/official-browser.js": ("official-browser.js", "text/javascript; charset=utf-8"),
     "/case.js": ("case.js", "text/javascript; charset=utf-8"),
     "/case.css": ("case.css", "text/css; charset=utf-8"),
@@ -298,9 +304,18 @@ def create_server(views, port):
                 name = url.path.removeprefix("/neo4j-browser/") or "index.html"
                 try:
                     payload = bundle.read("browser/" + name)
+                    if name == BROWSER_APP:
+                        payload = apply_manual_placement(payload)
+                except ValueError as error:
+                    self.send_error(503, str(error))
+                    return
                 except KeyError:
                     self.send_error(404)
                     return
+                if name == "index.html":
+                    html = add_browser_questions(payload.decode("utf-8"))
+                    html = add_startup_status(html, local=True)
+                    payload = html.replace(BROWSER_APP, BROWSER_APP + "?layout=" + LAYOUT_VERSION).encode("utf-8")
                 websocket = self.server.browser_bolt.replace("bolt://", "ws://", 1)
                 self.send_payload(200, payload, guess_type(name)[0] or "application/octet-stream",
                                   csp="default-src 'self'; script-src 'self' 'unsafe-inline'; "

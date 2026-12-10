@@ -134,7 +134,7 @@ async function graph(page, context) {
   await page.goto(new URL("#relate", base).href);
   let resumeArchive;
   const release = new Promise(resolve => { resumeArchive = resolve; });
-  await context.route("**/archive-worker.js", async route => {
+  await context.route("**/slot-03.gz", async route => {
     await release;
     await route.continue();
   }, {times: 1});
@@ -145,6 +145,7 @@ async function graph(page, context) {
   try {
     await browserPage.locator("#mount[inert]").waitFor({state: "attached"});
     await browserPage.locator("#archive-progress").waitFor();
+    await text(browserPage, "#archive-progress", "4 of 5 files ready");
     const run = browserPage.getByTestId("editor-Run");
     await run.waitFor();
     assert.ok(await run.evaluate(button => Boolean(button.closest("[inert]"))));

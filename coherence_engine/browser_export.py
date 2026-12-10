@@ -13,6 +13,10 @@ from tempfile import TemporaryDirectory
 from zipfile import ZipFile
 from zlib import crc32
 
+from coherence_engine.browser_layout import (
+    BROWSER_APP, LAYOUT_VERSION, apply_manual_placement, corresponding_source_patch,
+)
+
 
 UPSTREAM = {
     "neo4j-browser-ce-2025.8.0.jar":
@@ -27,6 +31,37 @@ UPSTREAM = {
 # Paths from a verified JSON clone, without the CLI's host lock files.
 SNAPSHOT_FILES = ("graph.json", "manifest.json", "wal/00000001.log", ".relate/schema/schema.cypher")
 SCRIPTS = re.compile(r'<script src="([^"]+)"></script>')
+
+
+def add_browser_questions(html):
+    """Install native saved questions before the official Browser reads local storage."""
+    additions = """<style>
+[data-testid="savedScriptsFolder-Aster Harbor questions"] [data-testid^="scriptTitle-"] {
+  white-space: normal; overflow-wrap: anywhere; line-height: 1.35;
+}
+</style>
+<script src="../archive-questions.js"></script>
+<script src="../install-browser-questions.js"></script>
+"""
+    return html.replace("</head>", additions + "</head>", 1)
+
+
+def add_startup_status(html, *, local=False):
+    """Wait for the pinned workbench to connect before exposing its Run button."""
+    if html.count('<div id="mount">') != 1:
+        if local:
+            return html
+        raise ValueError("Neo4j Browser mount differs from the pinned distribution.")
+    message = "Connecting to local Relate…" if local else "Loading the Aster Harbor archive…"
+    controls = ('<button type="button" id="show-connection">Show connection controls</button>'
+                if local else "")
+    status = (f'<aside id="browser-startup"><p id="archive-progress" role="status">{message}</p>'
+              f'{controls}</aside><div id="mount" inert>')
+    html = html.replace('<div id="mount">', status)
+    html = html.replace("</head>", '<link rel="stylesheet" href="../browser-startup.css"></head>', 1)
+    if local:
+        html = html.replace("</body>", '<script src="../local-browser-startup.js"></script></body>', 1)
+    return html
 
 
 def verify_upstream(downloads):
@@ -66,7 +101,11 @@ def bundle_upstream(output, downloads):
             target = output / path
             target.parent.mkdir(parents=True, exist_ok=True)
             with jar.open(name) as source, target.open("wb") as destination:
-                copyfileobj(source, destination)
+                if path.as_posix() == BROWSER_APP:
+                    destination.write(apply_manual_placement(source.read()))
+                else:
+                    copyfileobj(source, destination)
+    (output / "manual-node-placement.patch").write_text(corresponding_source_patch(), encoding="utf-8")
     copyfile(downloads / "neo4j-browser-source.tar.gz", output / "neo4j-browser-source.tar.gz")
     (output / "relate").mkdir()
     with open_tar(downloads / "relate-relate-wasm-1.5.0.tgz", "r:gz") as archive:
@@ -103,8 +142,9 @@ def bundle_browser(output, store, downloads, relate_cli, viewer):
     scripts = SCRIPTS.findall(html)
     if len(scripts) != 4 or not scripts[-1].startswith("app-"):
         raise ValueError("Neo4j Browser entry points differ from the pinned distribution.")
+    scripts[-1] += "?layout=" + LAYOUT_VERSION
     # Keep the official asset execution order after installing the archive transport.
-    loader = 'import "./connect-archive.js?v=archive-ready";\nconst assets = ' + json.dumps(scripts) + ";\n"
+    loader = f'import "./connect-archive.js?v={LAYOUT_VERSION}";\nconst assets = ' + json.dumps(scripts) + ";\n"
     loader += """for (const source of assets) {
   const script = document.createElement("script");
   script.src = source;
@@ -114,15 +154,9 @@ def bundle_browser(output, store, downloads, relate_cli, viewer):
 """
     (output / "load-browser.js").write_text(loader, encoding="utf-8")
     html = SCRIPTS.sub("", html)
-    if html.count('<div id="mount">') != 1:
-        raise ValueError("Neo4j Browser mount differs from the pinned distribution.")
-    html = html.replace('<div id="mount">', '<div id="mount" inert>')
+    html = add_startup_status(html)
     html = html.replace("<head>", """<head>
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self'; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: blob:; worker-src 'self' blob:; object-src 'none'">
-<style>#archive-progress { position: fixed; bottom: 1rem; left: 1rem; right: 1rem; width: fit-content; z-index: 20;
-  margin: 0; padding: .75rem 1rem; background: #12223d; color: white; border-radius: .5rem; }
-#archive-progress a { color: inherit; }</style>
 """)
-    html = html.replace("</body>", """<p id="archive-progress" role="status">Opening Aster Harbor’s read-only Relate archive…</p>
-<script type="module" src="load-browser.js?v=archive-ready"></script></body>""")
-    index.write_text(html, encoding="utf-8")
+    html = html.replace("</body>", f'<script type="module" src="load-browser.js?v={LAYOUT_VERSION}"></script></body>')
+    index.write_text(add_browser_questions(html), encoding="utf-8")

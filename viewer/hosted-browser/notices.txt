@@ -1,7 +1,10 @@
 Neo4j Browser 2025.8.0
 Copyright Neo4j Sweden AB
 License: GNU GPL version 3 or later. See LICENSE, NOTICE.txt, and LICENSES.txt.
-Corresponding upstream source: neo4j-browser-source.tar.gz
+Corresponding source: neo4j-browser-source.tar.gz plus manual-node-placement.patch.
+After extracting the archive, run git apply manual-node-placement.patch in its root.
+Coherence Engine's changes (2026-12-10) keep other nodes stationary on drag
+and convert Relate's integer metrics for Neo4j Browser's plan chart.
 Upstream tag: https://github.com/neo4j/neo4j-browser/tree/neo4j-2025.08.0
 The Pages launcher changes the HTML entry point to install a local transport.
 See coherence_engine/browser_export.py in the Coherence Engine source.

@@ -216,6 +216,17 @@ The worker caps a returned result at 1,000 rows. An unresponsive query can requi
 
 For release verification, launch the public graph from a new browser profile. Run the incident starter and confirm the graph connects Imani’s Slack report to ENG-110. Enter a custom count query and check 40,369 nodes and 73,189 relationships. Exercise a path query and a refused write. Verify that no query opens a remote Bolt connection.
 
+Use **Favorites → Aster Harbor questions** to repeat the same six queries over Pages and local Bolt. Personal favorites and edits survive reload. Use the question about Jules for the dense graph test. A 102-pixel drag in its 61-node result moved all 60 neighbors in the upstream Browser. With the project’s drag handler, each neighbor retained its screen position. The source patch ships beside the Browser source in the Pages export.
+
+Browser supplies the editor, result views, Favorites, history, graph controls and exports. Relate supplies Cypher execution. On Pages, the archive adapter targets a read-only snapshot. Neo4j server administration and extensions depend on their own backend. Relate also offers a WebAssembly playground and documents a Bolt connection for Neo4j Browser. [Neo4j Browser manual](https://neo4j.com/docs/browser/legacy/visual-tour/) · [Relate integration](https://neo4j.com/labs/genai-ecosystem/relate/) · [Relate playground](https://neo4j.com/developer/relatedb/)
+
+To check either workbench, run these scripts against the walkthrough URL with `playwright-core` available to Node. The database check opens real `EXPLAIN` and `PROFILE` plans, inspects Relate’s estimates and counters, then runs an ordinary query.
+
+```sh
+node tests/browser/verify_archive_questions.cjs "$WALKTHROUGH_URL"
+node tests/browser/verify_graph_drag.cjs "$WALKTHROUGH_URL"
+node tests/browser/verify_archive_databases.cjs "$WALKTHROUGH_URL"
+```
 
 ## Judge-first Home
 

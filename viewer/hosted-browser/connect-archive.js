@@ -4,6 +4,7 @@ const NativeWebSocket = globalThis.WebSocket;
 // Neo4j Browser and its Bolt workers share one in-page, read-only Relate store.
 const archiveHost = "archive.coherence.invalid";
 const workerAsset = /^bolt-worker-[a-f0-9]+\.js$/;
+const buildVersion = new URL(import.meta.url).searchParams.get("v");
 const onPage = typeof window !== "undefined";
 const channelName = onPage ? crypto.randomUUID() : new URL(location.href).searchParams.get("channel");
 const channel = new BroadcastChannel(channelName);
@@ -17,7 +18,9 @@ function finish({id, result}) {
 
 let query;
 if (onPage) {
-  const port = new Worker(new URL("archive-worker.js", import.meta.url), {type: "module"});
+  const workerURL = new URL("archive-worker.js", import.meta.url);
+  if (buildVersion) workerURL.searchParams.set("v", buildVersion);
+  const port = new Worker(workerURL, {type: "module"});
   const remote = new Set();
   const active = new Map();
   const progress = document.querySelector("#archive-progress");
@@ -26,9 +29,18 @@ if (onPage) {
   let archiveReady = false;
   const connection = new MutationObserver(openBrowser);
   connection.observe(mount, {childList: true, subtree: true, characterData: true});
-  const connectionTimer = setTimeout(() => {
-    endStartup("Neo4j Browser could not connect to the archive.");
-  }, 45000);
+  let connectionTimer;
+  function reportProgress(message) {
+    progress.textContent = message;
+    clearTimeout(connectionTimer);
+    connectionTimer = setTimeout(() => {
+      const reload = document.createElement("a");
+      reload.href = location.href;
+      reload.textContent = "Retry";
+      progress.replaceChildren(message + " Still waiting. ", reload);
+    }, 45000);
+  }
+  reportProgress("Loading the Aster Harbor archive…");
 
   function endStartup(error) {
     connection.disconnect();
@@ -65,21 +77,28 @@ if (onPage) {
     endStartup(message);
     for (const id of active.keys()) deliver({id, result: {error: message}});
   }
+  function queryTimer() {
+    return setTimeout(() => {
+      failEngine("The archive stopped responding. Reload this tab and try a query with LIMIT.");
+    }, 45000);
+  }
   function submit(data) {
     if (engineError) {
       deliver({id: data.id, result: {error: engineError}});
       return;
     }
-    active.set(data.id, setTimeout(() => {
-      failEngine("The archive stopped responding. Reload this tab and try a query with LIMIT.");
-    }, 45000));
+    active.set(data.id, archiveReady ? queryTimer() : null);
     port.postMessage(data);
   }
   port.onmessage = ({data}) => {
     if (data.ready) {
       archiveReady = true;
-      progress.textContent = "Connecting Neo4j Browser to the read-only archive…";
+      for (const id of active.keys()) active.set(id, queryTimer());
+      reportProgress("Connecting Neo4j Browser to the read-only archive…");
       openBrowser();
+    } else if (data.loaded) {
+      reportProgress(data.loaded === data.total ? "Opening the graph in Relate…"
+        : `Loading the Aster Harbor archive… ${data.loaded} of ${data.total} files ready.`);
     } else if (data.loadError) failEngine(data.loadError);
     else deliver(data);
   };
@@ -109,6 +128,7 @@ if (onPage) {
       const asset = uri.pathname.split("/").pop();
       if (uri.origin === location.origin && workerAsset.test(asset)) {
         const wrapper = new URL("bolt-worker-adapter.js", import.meta.url);
+        if (buildVersion) wrapper.searchParams.set("v", buildVersion);
         wrapper.searchParams.set("channel", channelName);
         wrapper.searchParams.set("asset", asset);
         return new target(wrapper, args[1]);
@@ -154,6 +174,21 @@ function pathForBolt(path) {
   }
   return new Structure(0x50, nodes.map(valueForBolt), relationships.map(relationship =>
     new Structure(0x72, relationship.id, relationship.type, valueForBolt(relationship.properties))), sequence);
+}
+
+function planForBolt(node) {
+  const args = {Details: node.details};
+  if (node.estimated_rows != null) args.EstimatedRows = node.estimated_rows;
+  if (node.estimate_provenance) args.EstimateProvenance = node.estimate_provenance;
+  const operator = {
+    operatorType: node.operator, args, identifiers: node.identifiers, children: node.children.map(planForBolt),
+  };
+  if (node.actual) {
+    args.Rows = operator.rows = node.actual.rows;
+    args.DbHits = operator.dbHits = node.actual.db_hits;
+    if (node.actual.memory_bytes != null) args.Memory = node.actual.memory_bytes;
+  }
+  return operator;
 }
 
 class ArchiveSocket extends EventTarget {
@@ -256,6 +291,8 @@ class ArchiveSocket extends EventTarget {
     if (tag === 0x02) { this.close(); return; } // GOODBYE
     if (tag === 0x0f) { // RESET
       this.results = [];
+      this.database = undefined;
+      this.resultSummary = undefined;
       this.failed = false;
       this.message(0x70, {});
       return;
@@ -265,18 +302,32 @@ class ArchiveSocket extends EventTarget {
       this.message(0x70, {server: "Neo4j/5.26.0", connection_id: "relate-archive"});
     } else if (tag === 0x10) { // RUN
       const [statement, parameters, metadata] = fields;
-      const result = await query(statement, parameters, metadata.db || this.database || "neo4j");
+      const db = metadata.db || this.database || "neo4j";
+      const result = await query(statement, parameters, db);
       if (result.error) { this.fail(result.error); return; }
       this.results = result.rows.map(row => result.columns.map((column, index) => {
         const value = row[column];
         return value && result.columnTypes[index] === "PATH" ? pathForBolt(value) : valueForBolt(value);
       }));
+      this.resultSummary = {type: "r", t_last: 0, db};
+      if (result.notifications?.length) {
+        this.resultSummary.notifications = result.notifications.map(({code, title, description, remedy, severity, category}) => ({
+          code, title, severity, category, description: remedy ? description + " " + remedy : description,
+        }));
+      }
+      if (result.plan?.schema === "relate.plan/v1" && result.plan.root) {
+        const plan = planForBolt(result.plan.root);
+        plan.args.version = "unreported by WASM";
+        plan.args.planner = "Relate";
+        plan.args.runtime = "Relate WASM";
+        this.resultSummary[result.plan.profiled ? "profile" : "plan"] = plan;
+      }
       this.message(0x70, {fields: result.columns, t_first: Math.round(result.elapsed_ms || 0)});
     } else if (tag === 0x3f || tag === 0x2f) { // PULL / DISCARD
       const {n = -1} = fields[0] || {};
       const rows = this.results.splice(0, n === -1 ? this.results.length : n);
       if (tag === 0x3f) for (const row of rows) this.message(0x71, row);
-      this.message(0x70, this.results.length ? {has_more: true} : {type: "r", t_last: 0, db: "neo4j"});
+      this.message(0x70, this.results.length ? {has_more: true} : this.resultSummary);
     } else if (tag === 0x11) { // BEGIN
       this.database = fields[0].db;
       this.message(0x70, {});

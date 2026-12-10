@@ -115,10 +115,10 @@ Give each route one job. Start with the decision a visitor can make, then show t
 - **North** keeps the current role, step and next action together. Let the visitor remove the rename or withhold approval before inspecting the independent receipt. Keep the two source passages reachable across the relationship test. Separate the detailed graph and monthly schedules from the decision.
 - **Flint Pier** follows Jules from a misleading temperature reading to an escalation owner. Use the two clocks to explain the timing problem. Each chapter leads with a dated record, its author, and who acts next. Visitors can open the remaining evidence and see how the graph grows under that chapter’s cutoff.
 - **Workday** opens on an attributed source. Keep adjacent dates within reach. Let visitors expand the calendar, full activity and agent assignment. Distinguish the simulated workday from the source timestamp.
-- **Neo4j Browser** previews the selected query and gives the launch control a stable position. State where Cypher runs. Connect the incident starter to the original Slack report and Jira ticket.
+- **Neo4j Browser** starts with Imani’s report of a delayed sensor reading. Show the Slack report and linked Jira ticket beside the starter. Keep the launch control in place when a judge changes questions. Identify where the query runs. Within the workbench, keep the questions available in **Favorites → Aster Harbor questions**.
 - **Research** reports the paired outcomes and unassessed cases first. Keep the graph model, employee workflow, four-stage Tideglass trace, and overnight examples available for deeper reading.
 
-## Photography and depth
+## Elevation & Depth
 
 Photographs identify the person, workplace or instrument involved in a decision. Maya’s Home image is an AI-generated illustration based on her existing fictional portrait. Source passages, graph edges and inbox records supply the evidence.
 
@@ -134,10 +134,16 @@ The header links all six sections and identifies the active one. On narrow scree
 
 Keep graph nodes stationary when a relationship changes. Put the state in text beside the changed edge. Indicate the active North step in text and visually. After receipt inspection, place keyboard focus on the receipt heading. Where a visitor can continue, describe the action with its object.
 
+In Neo4j Browser, show archive loading progress before enabling Run. Let a judge inspect, edit and rerun the starter in the native editor. Preserve their saved queries and folder changes across visits.
+
+Give the graph room to arrange a new result. Once a judge drags a node, keep its neighbors where they were and redraw the attached edges. Keep native zoom, pan, expansion, properties and result views available. Use the Browser’s own theme and control names inside the workbench.
+
 ## Do's and Don'ts
 
 Use the gradient on the mark and cover accent. Use solid indigo under button text. Keep native app marks and the fictional companies’ identities distinct. Identify people by their role on first mention. Introduce products, services, and internal terms in plain language. Preserve the original wording of archived records. Preserve generous gutters and visible keyboard focus. Show pending publications and unverified outcomes in the archived terms. Use 4.5:1 contrast for normal text and 3:1 for large text and essential graphics.
 
 ## Open Questions
 
-Can a first-time judge trace the Flint Pier handoff and explain the North receipt without help?
+- Can a first-time judge trace the Flint Pier handoff to its owner?
+- Can the judge explain who approved the North repair and who verified the receipt?
+- Can the judge find and run a second graph question without help?

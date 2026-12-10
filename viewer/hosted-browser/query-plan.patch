@@ -1,0 +1,41 @@
+--- a/src/shared/services/bolt/boltMappings.ts
++++ b/src/shared/services/bolt/boltMappings.ts
+@@ -119,26 +119,13 @@
+   if (result.summary && (result.summary.plan || result.summary.profile)) {
+     const rawPlan = result.summary.profile || result.summary.plan
+     const boltPlanToRESTPlanShared = (plan: any) => {
+-      // `dbHits` and `Rows` are available both on the plan object and on plan.arguments
+-      // there is a bug numbers that are larger than signed 32 bit integers overflow and become negative
+-      // if we find that the value on arguments is available and above the max signed 32 bit integer
+-      // we do a workaround and use that instead. Otherwise we prefer the original value
+-
+-      // sidenote: It is called "dbHits" in the plan object and "DbHits" in plan.arguments,
+-      // it's not a typo, just a little confusing
+-      const SIGNED_INT32_MAX = 2147483647
++      // Relate supplies full-width counters in the plan arguments.
++      const dbHits = plan.arguments?.DbHits ?? plan.dbHits
++      const rows = plan.arguments?.Rows ?? plan.rows
+       return {
+         operatorType: plan.operatorType,
+-        DbHits:
+-          plan?.arguments?.DbHits?.toNumber() > SIGNED_INT32_MAX
+-            ? plan?.arguments?.DbHits?.toNumber()
+-            : plan.dbHits,
+-
+-        Rows:
+-          plan?.arguments?.Rows?.toNumber() > SIGNED_INT32_MAX
+-            ? plan?.arguments?.Rows?.toNumber()
+-            : plan.rows,
+-
++        DbHits: dbHits == null ? dbHits : Number(dbHits),
++        Rows: rows == null ? rows : Number(rows),
+         identifiers: plan.identifiers,
+         children: plan.children.map((_: any) => ({
+           ...transformPlanArguments(_.arguments),
+@@ -163,5 +150,6 @@
+ const transformPlanArguments = (args: any) => {
+   const res = { ...args }
++  if (res.EstimatedRows != null) res.EstimatedRows = Number(res.EstimatedRows)
+   if (res.PageCacheHits) {
+     res.PageCacheHits = res.PageCacheHits.toNumber()
+   }

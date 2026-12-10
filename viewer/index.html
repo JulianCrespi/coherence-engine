@@ -24,7 +24,8 @@
   <script src="north-brief.js?v=judge-journey-1" defer></script>
   <script src="arrival.js?v=judge-journey-1" defer></script>
   <script src="case.js?v=judge-journey-1" defer></script>
-  <script src="official-browser.js?v=judge-journey-1" defer></script>
+  <script src="archive-questions.js" defer></script>
+  <script src="official-browser.js?v=archive-questions-1" defer></script>
   <script src="home.js?v=judge-journey-1" defer></script>
   <script src="viewer.js?v=judge-journey-1" defer></script>
 </head>
@@ -370,15 +371,11 @@
             <div class="browser-task-controls">
               <label for="relate-query">Choose a query</label>
               <select id="relate-query" aria-describedby="relate-query-summary">
-                <option value="incident">Flint Pier’s incident report</option>
-                <option value="jules">Jules’s connections</option>
-                <option value="whole">Count each relationship type</option>
-                <option value="topics">Find archive topic groups</option>
               </select>
               <p id="relate-query-summary"></p>
               <a id="relate-browser-open" class="begin-case" href="/neo4j-browser/" target="_blank" rel="noopener noreferrer">Open Neo4j Browser <span aria-hidden="true">↗</span></a>
-              <p class="browser-instruction" id="relate-connect-embedded" hidden>Select <strong>Run</strong> in the new tab to see the result.</p>
-              <p class="browser-instruction" id="relate-connect-local">Select <strong>Run</strong> in the new tab. If prompted, use the prefilled Bolt address and choose <strong>No authentication</strong>.</p>
+              <p class="browser-instruction" id="relate-connect-embedded" hidden>Select <strong>Run</strong> in the new tab. Find all six saved questions under <strong>Favorites → Aster Harbor questions</strong>.</p>
+              <p class="browser-instruction" id="relate-connect-local">Open <strong>Favorites → Aster Harbor questions</strong> for more queries. Select <strong>Run</strong> to see a result. If prompted, use the prefilled Bolt address and choose <strong>No authentication</strong>.</p>
             </div>
             <figure class="browser-result" aria-labelledby="relate-preview-title">
               <figcaption id="relate-preview-title">Archive preview</figcaption>
@@ -398,6 +395,19 @@
                 </div>
                 <a href="#story">Follow Jules’s investigation <span aria-hidden="true">→</span></a>
               </div>
+              <div data-query-example="source" hidden>
+                <div class="browser-edge">
+                  <div><svg aria-hidden="true"><use href="story-icons.svg#confluence"/></svg><strong>Freshness claim</strong><span>From Jules’s recovery note</span></div>
+                  <div class="browser-edge-link"><code>EVIDENCED_BY</code><span aria-hidden="true"></span></div>
+                  <div><svg aria-hidden="true"><use href="story-icons.svg#document"/></svg><strong>Source passage</strong><span>Confluence · line 14</span></div>
+                </div>
+                <a href="#story/1">Read Jules’s guidance <span aria-hidden="true">→</span></a>
+              </div>
+              <table data-query-example="handoff" hidden>
+                <caption>Flint Pier handoff meeting</caption>
+                <thead><tr><th scope="col">Speaker</th><th scope="col">Recorded decision</th></tr></thead>
+                <tbody><tr><th scope="row">Jules</th><td>Accepts the Support case</td></tr><tr><th scope="row">Imani</th><td>Checks timestamps and renewal terms</td></tr><tr><th scope="row">Lian</th><td>Confirms the division of work</td></tr></tbody>
+              </table>
               <table data-query-example="whole" hidden>
                 <caption>Most common relationships</caption>
                 <thead><tr><th scope="col">Relationship</th><th scope="col">Count</th></tr></thead>

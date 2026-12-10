@@ -8,27 +8,10 @@
   const preview = document.querySelector("#relate-query-preview");
   const summary = document.querySelector("#relate-query-summary");
   const launch = document.querySelector("#relate-browser-open");
-  const starters = {
-    incident: {
-      summary: "Follow Imani’s report of a delayed sensor reading to the Jira issue it references.",
-      statement: "MATCH (report:KGNode {id: 'observation:slack:slack/channels/incidents/2026-11-09.json:1:6a3db251b422eee7'})\n" +
-        "      -[r:REFERS_TO_RECORD]->(ticket:KGNode {id: 'record:jira/ENG-110.json'})\n" +
-        "RETURN report, r, ticket",
-    },
-    jules: {
-      summary: "See up to 60 links around the reliability engineer investigating replayed temperature readings.",
-      statement: "MATCH (j:KGNode {id: 'person:Jules'})-[r]-(record)\nRETURN j, r, record LIMIT 60",
-    },
-    whole: {
-      summary: "Count every relationship in the archive and rank the types by frequency.",
-      statement: "MATCH ()-[r]->()\nRETURN type(r) AS relationship, count(*) AS records\nORDER BY records DESC",
-    },
-    topics: {
-      summary: "Find clusters of related work and count the records assigned to each topic.",
-      statement: "MATCH (group:CommunitySummary)\nOPTIONAL MATCH (record)-[:IN_COMMUNITY]->(group)\n" +
-        "RETURN group.id AS id, group.name AS topic, count(record) AS records\nORDER BY records DESC, topic",
-    },
-  };
+  const starters = window.archiveQuestions;
+  for (const [key, question] of Object.entries(starters)) {
+    query.add(new Option(question.title, key));
+  }
   const embedded = document.querySelector('meta[name="coherence-browser"]')?.content === "embedded";
   let bolt;
   let request = 0;
@@ -37,7 +20,7 @@
     const starter = starters[query.value];
     const url = new URL(embedded ? "neo4j-browser/" : "/neo4j-browser/", document.baseURI);
     url.search = new URLSearchParams({
-      dbms: bolt, db: "neo4j", preselectAuthMethod: "NO_AUTH", cmd: "edit", arg: starter.statement,
+      dbms: bolt, db: "neo4j", preselectAuthMethod: "NO_AUTH", cmd: "edit", arg: "// " + starter.title + "\n// More questions: Favorites → Aster Harbor questions.\n" + starter.statement,
     });
     if (embedded) url.searchParams.set("discoveryURL", new URL("discovery.json", url).href);
     preview.textContent = starter.statement;
