@@ -2,6 +2,7 @@
 
 import io
 import json
+import math
 import subprocess
 import sys
 import tarfile
@@ -180,6 +181,8 @@ class NorthControlHTTPTest(unittest.TestCase):
         with patch("judge_replay.run_north_scenario", side_effect=AssertionError("North must stay independent")):
             code, summary = self.request("/api/project-summary")
         self.assertEqual(code, 200)
+        groups = summary.pop("community_groups")
+        vectors = summary.pop("recurrence_vectors")
         self.assertEqual(summary, {
             "workdays": 20, "events": 1178, "records": 396, "apps": 10,
             "people": 14, "agents": 14, "nodes": 40369, "relationships": 73189,
@@ -187,6 +190,26 @@ class NorthControlHTTPTest(unittest.TestCase):
             "node_kinds": 50, "relationship_types": 47, "community_members": 443,
             "dimensions": 256, "sourced_observations": 12332, "evidence_sources": 12332,
         })
+        self.assertEqual([
+            (group["id"], group["name"], group["records"], group["concepts"]) for group in groups
+        ], [
+            ("community:00df9b6151cf", "Buffered replay, Device timestamp, Delivery timestamp", 140, 3),
+            ("community:5bbfdb9414e4", "Operator freshness, Escalation ownership", 87, 2),
+            ("community:c1b42cc04394", "Project Tideglass", 72, 1),
+            ("community:e20e8feba967", "HarborQueue", 60, 1),
+            ("community:0af84d696fa1", "Linked records", 36, 0),
+            ("community:722a98714f8c", "Account freshness clause", 23, 1),
+            ("community:3ba2434a4020", "Linked records", 13, 0),
+            ("community:526e3b5c0b0a", "Linked records", 4, 0),
+        ])
+        self.assertEqual(len(groups), summary["communities"])
+        self.assertEqual(sum(group["records"] for group in groups), 435)
+        self.assertEqual(sum(group["concepts"] for group in groups), 8)
+        self.assertEqual(sum(group["records"] + group["concepts"] for group in groups), summary["community_members"])
+        self.assertEqual([len(vector) for vector in vectors], [256, 256])
+        self.assertTrue(all(math.isfinite(value) for vector in vectors for value in vector))
+        self.assertAlmostEqual(vectors[0][0], 0.1432489753)
+        self.assertAlmostEqual(vectors[1][0], 0.1217744127)
         with patch.object(self.story, "native_store", side_effect=OSError("private path")):
             self.assertEqual(self.request("/api/project-summary"),
                              (503, {"error": "Archive counts are unavailable."}))

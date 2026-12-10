@@ -17,7 +17,7 @@ async function verify() {
     page.setDefaultTimeout(30000);
     await page.getByRole("heading", {name: "Connected to Neo4j", exact: true}).waitFor();
     await page.getByTestId("editor-Run").click();
-    await page.getByText(/Displaying 2 nodes, 1 relationships/).waitFor();
+    await page.getByText(/Displaying 4 nodes, 3 relationships/).waitFor();
 
     const editor = page.locator('[data-testid="activeEditor"] textarea').first();
     const selectAll = process.platform === "darwin" ? "Meta+a" : "Control+a";

@@ -23,7 +23,7 @@ An attended browser walkthrough also reached the Verifier receipt and
 Product’s recorded Discover view. [Demo setup](README.md) ·
 [Build evidence](docs/BUILD.md#north-judge-controls-mvp)
 
-The [Relate showcase](https://juliancrespi.github.io/coherence-engine/#relate) opens on the Slack-to-Jira link. Select a count to inspect typed properties, relationships, stored communities or vector retrieval. **Favorites → Aster Harbor questions** opens nine editable queries. Use Jules’s records to try dragging and expanding a crowded graph. [Graph verification](docs/BUILD.md#github-pages-graph-exploration)
+The [Relate showcase](https://juliancrespi.github.io/coherence-engine/#relate) opens on two Slack reports and a Jira recurrence. Compare their passage vectors, trace an attributed source and inspect the eight stored communities. **Favorites → Aster Harbor questions** opens ten editable queries. Use Jules’s records to try dragging and expanding a crowded graph. [Graph verification](docs/BUILD.md#github-pages-graph-exploration)
 
 Home introduces Maya and the changed deadline. Its rename preview uses two verified scenario results and keeps the full experiment independent. North opens directly from the Devpost link and shows the current step. Delivery traces the renamed job. Operations reviews the exact change. Verifier checks the scheduler and inbox. The two source passages remain accessible across the rename test. Inspecting a verified receipt unlocks Product’s recorded follow-up.
 

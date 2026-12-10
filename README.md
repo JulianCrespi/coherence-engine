@@ -59,11 +59,11 @@ Each chapter opens on the source and the person taking the next action. Expand *
 
 ### Open the full graph in Neo4j Browser
 
-Open the [graph walkthrough](https://juliancrespi.github.io/coherence-engine/#relate), select **Open Neo4j Browser**, then **Run**. The first query connects Imani’s Slack report to the Flint Pier incident ticket, ENG-110. Select either node to inspect its properties.
+Open the [Relate showcase](https://juliancrespi.github.io/coherence-engine/#relate), select **Trace it in Neo4j Browser**, then **Run**. Relate finds the closest passage to Imani’s November 9 report before checking whether Jira records a recurrence. Graph shows four nodes and three relationships. Table shows ENG-110, ENG-124 and the vector index score of 0.9867.
 
-Select a graph count to preview [node properties](https://juliancrespi.github.io/coherence-engine/#relate/properties), [relationships](https://juliancrespi.github.io/coherence-engine/#relate/incident), [Leiden communities](https://juliancrespi.github.io/coherence-engine/#relate/topics) or [vector search](https://juliancrespi.github.io/coherence-engine/#relate/neighbors). Inspect the Cypher or open the selected query in Neo4j Browser.
+Compare the two 256-dimensional vectors and follow Imani’s Slack message to its source. Inspect [node properties](https://juliancrespi.github.io/coherence-engine/#relate/properties), [relationships](https://juliancrespi.github.io/coherence-engine/#relate/incident), [Leiden communities](https://juliancrespi.github.io/coherence-engine/#relate/topics) or [vector search](https://juliancrespi.github.io/coherence-engine/#relate/neighbors) in Cypher.
 
-Open the star in the left sidebar and choose **Favorites → Aster Harbor questions** for all nine queries. Select a question to load its Cypher in the editor. Drag a node to place it, double-click to expand its neighbors, or switch to Table to read individual records.
+Open the star in the left sidebar and choose **Favorites → Aster Harbor questions** for all ten queries. Select a question to load its Cypher in the editor. Drag a node to place it, double-click to expand its neighbors, or switch to Table to read individual records.
 
 On GitHub Pages, Relate runs read-only on your device. Add `LIMIT` or aggregate a result that exceeds 1,000 rows.
 

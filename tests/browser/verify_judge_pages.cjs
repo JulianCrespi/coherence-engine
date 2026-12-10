@@ -154,7 +154,7 @@ async function graph(page, context) {
   }
   await browserPage.locator("#mount:not([inert])").waitFor({state: "attached"});
   await browserPage.getByTestId("editor-Run").click();
-  await browserPage.getByText(/Displaying 2 nodes, 1 relationships/).waitFor();
+  await browserPage.getByText(/Displaying 4 nodes, 3 relationships/).waitFor();
 }
 
 (async () => {
