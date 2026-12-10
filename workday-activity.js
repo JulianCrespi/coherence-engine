@@ -6,6 +6,8 @@ window.createWorkdayActivity = workdays => {
   const ready = root.querySelector(".org-activity-ready");
   const theme = root.querySelector(".org-theme");
   const facts = root.querySelector(".org-day-facts");
+  const openSource = workdays.querySelector(".org-open-source");
+  const logCount = workdays.querySelector(".org-log-count");
   const list = root.querySelector(".org-activity-list");
   const inspector = root.querySelector(".org-inspector");
   const count = root.querySelector(".org-result-count");
@@ -16,6 +18,7 @@ window.createWorkdayActivity = workdays => {
   const dayCache = new Map();
   let day = null;
   let view;
+  let featuredPath;
   let recordsById;
   let mode = "events";
   let selected;
@@ -247,8 +250,10 @@ window.createWorkdayActivity = workdays => {
 
   function render(data) {
     view = data;
+    openSource.disabled = !data.records.some(record => record.path === featuredPath);
     recordsById = new Map(data.records.map(record => [record.id, record]));
     theme.textContent = data.theme || "";
+    logCount.textContent = data.events.length + " events · " + data.records.length + " files";
     const planCount = data.events.filter(event => event.type === "dept_plan_created").length;
     const keys = [[data.events.length, "logged events"], [data.records.length, "source files"], [planCount, "team plans"]];
     facts.replaceChildren(...keys.map(([value, title]) => {
@@ -272,7 +277,19 @@ window.createWorkdayActivity = workdays => {
     setMode("events");
   }
 
-  async function show(number) {
+  openSource.addEventListener("click", () => {
+    const record = view?.records.find(item => item.path === featuredPath);
+    if (!record) return;
+    workdays.querySelector(".org-log").open = true;
+    setMode("records");
+    select(record, record.id);
+    inspector.focus({preventScroll: true});
+    inspector.scrollIntoView({block: "start"});
+  });
+
+  async function show(number, path) {
+    if (path !== undefined) featuredPath = path;
+    openSource.disabled = true;
     dayLookup?.abort();
     sourceLookup?.abort();
     const controller = new AbortController();
@@ -281,6 +298,7 @@ window.createWorkdayActivity = workdays => {
     view = null;
     ready.hidden = true;
     facts.replaceChildren();
+    logCount.textContent = "";
     theme.textContent = "";
     status.textContent = "Opening workday activity…";
     try {

@@ -66,15 +66,13 @@
   color: var(--ink); font: 700 clamp(1.55rem, 3.1vw, 2.6rem)/1.1 var(--sans);
   letter-spacing: -.034em;
 }
-.org-featured, .org-workdays[data-embedded] .org-log {
+.org-workdays[data-embedded] .org-log {
   margin-top: 14px; border-block-start: 1px solid var(--line);
 }
-.org-featured > summary, .org-log > summary {
+.org-log > summary {
   display: list-item; min-height: 38px; padding: 9px 2px;
   color: var(--action); font-size: .86rem; font-weight: 650; cursor: pointer;
 }
-.org-workdays:not([data-embedded]) .org-log > summary { display: none; }
-.org-featured .org-day { margin-top: 4px; min-height: 0; }
 .org-theme { max-width: 77ch; color: var(--muted); font-size: .97rem; line-height: 1.48; }
 .org-day-facts { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 25px; margin-block: 15px 21px; }
 .org-stat { display: inline-flex; align-items: baseline; gap: 5px; color: var(--muted); font-size: .81rem; }
@@ -180,3 +178,6 @@
   .org-scroll { max-height: 42dvh; }
   .org-spotlight { margin-left: 0; }
 }
+
+.org-inspector { scroll-margin-top: calc(var(--header-height, 0px) + 14px); }
+.org-open-source { display: block; margin-top: 6px; }

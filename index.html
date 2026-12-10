@@ -9,32 +9,34 @@
   <title>Coherence Engine | Relate judge walkthrough</title>
   <link rel="icon" href="mark.svg" type="image/svg+xml">
   <link rel="preload" href="instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="viewer.css?v=evidence-polish">
-  <link rel="stylesheet" href="graph.css?v=visual-context">
-  <link rel="stylesheet" href="decision.css?v=evidence-polish">
-  <link rel="stylesheet" href="archive.css?v=evidence-polish">
-  <link rel="stylesheet" href="north-brief.css">
-  <link rel="stylesheet" href="case.css?v=evidence-polish">
-  <link rel="stylesheet" href="arrival.css?v=evidence-polish">
-  <link rel="stylesheet" href="home.css?v=evidence-polish">
-  <script src="site-api.js?v=judge-polish" defer></script>
-  <script src="graph.js" defer></script>
-  <script src="decision.js?v=evidence-polish" defer></script>
-  <script src="workday-activity.js" defer></script>
-  <script src="archive.js" defer></script>
-  <script src="north-brief.js?v=visual-context" defer></script>
-  <script src="arrival.js?v=visual-context" defer></script>
-  <script src="case.js?v=visual-context" defer></script>
-  <script src="official-browser.js" defer></script>
-  <script src="home.js?v=evidence-polish" defer></script>
-  <script src="viewer.js?v=evidence-polish" defer></script>
+  <link rel="stylesheet" href="viewer.css?v=judge-journey-1">
+  <link rel="stylesheet" href="graph.css?v=judge-journey-1">
+  <link rel="stylesheet" href="decision.css?v=judge-journey-1">
+  <link rel="stylesheet" href="archive.css?v=judge-journey-1">
+  <link rel="stylesheet" href="north-brief.css?v=judge-journey-1">
+  <link rel="stylesheet" href="case.css?v=judge-journey-1">
+  <link rel="stylesheet" href="arrival.css?v=judge-journey-1">
+  <link rel="stylesheet" href="home.css?v=judge-journey-1">
+  <link rel="stylesheet" href="research-browser.css?v=judge-journey-1">
+  <script src="site-api.js?v=judge-journey-1" defer></script>
+  <script src="graph.js?v=judge-journey-1" defer></script>
+  <script src="decision.js?v=judge-journey-1" defer></script>
+  <script src="workday-activity.js?v=judge-journey-1" defer></script>
+  <script src="archive.js?v=judge-journey-1" defer></script>
+  <script src="north-brief.js?v=judge-journey-1" defer></script>
+  <script src="arrival.js?v=judge-journey-1" defer></script>
+  <script src="case.js?v=judge-journey-1" defer></script>
+  <script src="official-browser.js?v=judge-journey-1" defer></script>
+  <script src="home.js?v=judge-journey-1" defer></script>
+  <script src="viewer.js?v=judge-journey-1" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to the walkthrough</a>
   <header class="global-head">
     <div class="global-head-inner">
       <a class="brand" href="#home" aria-label="Coherence Engine home"><img src="mark.svg" alt="" width="34" height="34"><strong>Coherence Engine</strong></a>
-      <nav class="global-nav" aria-label="Main navigation">
+      <button type="button" class="section-toggle" aria-expanded="false" aria-controls="site-sections" hidden>Sections <svg aria-hidden="true"><use href="story-icons.svg#chevron"/></svg></button>
+      <nav class="global-nav" id="site-sections" aria-label="Main navigation">
         <a href="#home" data-surface="home">Home</a>
         <a href="#respond" data-surface="north">North experiment</a>
         <a href="#story" data-surface="story">Flint Pier story</a>
@@ -42,27 +44,36 @@
         <a href="#relate" data-surface="relate">Neo4j Browser</a>
         <a href="#research" data-surface="research">Research evidence</a>
       </nav>
-      <span class="relate-credit"><svg aria-hidden="true"><use href="story-icons.svg#graph"/></svg>Neo4j Relate</span>
+      <a class="source-link" href="https://github.com/JulianCrespi/coherence-engine" aria-label="Coherence Engine source on GitHub"><svg aria-hidden="true"><use href="story-icons.svg#code"/></svg>Source</a>
     </div>
   </header>
   <main id="main" tabindex="-1">
     <section id="project-home" aria-labelledby="project-title" hidden>
       <header class="home-hero">
-        <div class="home-hero-art" aria-hidden="true"></div>
         <div class="home-hero-copy">
-          <p class="home-company"><svg aria-hidden="true"><use href="story-icons.svg#aster"/></svg>Aster Harbor Instruments <span class="home-company-role">· Sensor maker</span></p>
-          <h1 id="project-title">When a customer promise changes</h1>
-          <p class="home-hero-summary">North is Aster Harbor’s fictional customer site. Its critical notice deadline drops from <strong>48 to 24 hours</strong>.</p>
+          <p class="home-company"><svg aria-hidden="true"><use href="story-icons.svg#aster"/></svg>Aster Harbor Instruments <span class="home-company-role">Fictional sensor maker</span></p>
+          <h1 id="project-title">Can Maya meet North’s new deadline?</h1>
+          <p class="home-hero-summary">North’s critical notice deadline drops from <strong>48 to 24 hours</strong>. Maya’s agent must trace a renamed job in Relate, get Operations approval, and verify delivery.</p>
           <div class="home-hero-actions">
-            <a class="begin-case" href="#respond"><svg aria-hidden="true"><use href="story-icons.svg#north"/></svg>Try the North experiment</a>
-            <a class="home-hero-story" href="#story"><svg aria-hidden="true"><use href="story-icons.svg#flint"/></svg>Flint Pier’s customer story</a>
+            <a class="begin-case" href="#respond">Try the North experiment <svg aria-hidden="true"><use href="story-icons.svg#arrow-right"/></svg></a>
+            <a class="home-hero-story" href="https://github.com/JulianCrespi/coherence-engine#run-the-judge-walkthrough">Run it locally</a>
           </div>
         </div>
+        <figure class="home-hero-photo">
+          <img src="scenes/maya-handoff.webp" alt="Maya reads a handoff note at her desk beside a temperature probe." width="1000" height="667" fetchpriority="high">
+          <figcaption><strong>Maya</strong><span>Incoming Delivery lead</span></figcaption>
+        </figure>
+      </header>
+
+      <div class="home-cards">
         <figure class="home-proof graph-stage" data-connected="true">
-          <figcaption><svg aria-hidden="true"><use href="story-icons.svg#graph"/></svg>How Relate finds North’s job</figcaption>
+          <figcaption><svg aria-hidden="true"><use href="story-icons.svg#graph"/></svg>Test the rename link</figcaption>
           <div class="home-proof-path" id="home-proof-path">
             <div class="home-proof-node" data-home-node="component"><strong>north-critical</strong><span>Notice component</span></div>
-            <div class="home-proof-edge"><code>REVISED_BY</code><span class="home-proof-line" aria-hidden="true"></span></div>
+            <div class="home-proof-edge"><code>REVISED_BY</code><svg class="home-proof-wire" aria-hidden="true" viewBox="0 0 100 14" preserveAspectRatio="none">
+                <path class="wire-whole" d="M1 7h96m-6-5 6 5-6 5"/>
+                <path class="wire-split" d="M1 7h35l3-4m22 8 3-4h33m-6-5 6 5-6 5"/>
+              </svg></div>
             <div class="home-proof-node" data-home-node="source"><strong>Scheduler rename</strong><span>Change log entry</span></div>
           </div>
           <div class="home-proof-footer">
@@ -70,51 +81,17 @@
             <button type="button" class="home-proof-toggle" aria-controls="home-proof-path home-proof-result" disabled>Disconnect link</button>
           </div>
         </figure>
-      </header>
-
-      <div class="home-cards">
-        <article class="home-card home-business" aria-labelledby="home-business">
-          <div class="home-card-head">
-            <h2 id="home-business"><svg aria-hidden="true"><use href="story-icons.svg#organization"/></svg>Business</h2>
-            <dl class="home-stat-primary"><div><dt>Simulated workdays</dt><dd data-metric="workdays">—</dd></div></dl>
-          </div>
-          <dl class="home-stats">
-            <div><dt>People</dt><dd data-metric="people">—</dd></div>
-            <div><dt>Employee agents</dt><dd data-metric="agents">—</dd></div>
-            <div><dt>Logged events</dt><dd data-metric="events">—</dd></div>
-          </dl>
-          <p class="home-card-note"><strong data-metric="records">—</strong> source files across <strong data-metric="apps">—</strong> work apps and data sources.</p>
-          <div class="home-actions">
-            <a class="home-action" href="#daybook">Explore the workdays <svg aria-hidden="true"><use href="story-icons.svg#arrow-right"/></svg></a>
-          </div>
+        <article class="home-story-card" aria-labelledby="home-business">
+          <h2 id="home-business"><svg aria-hidden="true"><use href="story-icons.svg#people"/></svg>Inside the simulation</h2>
+          <p class="home-card-number"><strong data-metric="workdays">—</strong> workdays</p>
+          <p>OrgForge simulates <span data-metric="people">—</span> employees and their agents. Follow a cold-storage incident from a support call to an engineering handoff.</p>
+          <a href="#story">Follow the Flint Pier case <svg aria-hidden="true"><use href="story-icons.svg#arrow-right"/></svg></a>
         </article>
-
-        <article class="home-card home-relate" aria-labelledby="home-relate">
-          <div class="home-card-head">
-            <h2 id="home-relate"><svg aria-hidden="true"><use href="story-icons.svg#graph"/></svg>Relate</h2>
-            <dl class="home-stat-primary"><div><dt>Nodes in the archive</dt><dd data-metric="nodes">—</dd></div></dl>
-          </div>
-          <dl class="home-stats">
-            <div><dt>Relationships</dt><dd data-metric="relationships">—</dd></div>
-            <div><dt>Observations</dt><dd data-metric="observations">—</dd></div>
-            <div><dt>Shared topics</dt><dd data-metric="communities">—</dd></div>
-          </dl>
-          <p class="home-card-note"><strong data-metric="embedded_passages">—</strong> source passages prepared for search by meaning.</p>
-          <div class="home-actions">
-            <a class="home-action" href="#relate">Open Neo4j Browser <svg aria-hidden="true"><use href="story-icons.svg#arrow-right"/></svg></a>
-          </div>
-        </article>
-
-        <article class="home-card home-impact" aria-labelledby="home-impact">
-          <div class="home-card-head">
-            <h2 id="home-impact"><svg aria-hidden="true"><use href="story-icons.svg#evidence"/></svg>Impact</h2>
-            <dl class="home-stat-primary"><div><dt>North’s verified notice</dt><dd>24 h</dd></div></dl>
-          </div>
-          <p class="home-card-note home-outcome-note">The simulated inbox verified North’s 24-hour notice. The other customer site kept 48 hours.</p>
-          <div class="home-actions">
-            <a class="home-action" href="#respond">See the North proof <svg aria-hidden="true"><use href="story-icons.svg#arrow-right"/></svg></a>
-            <a class="home-action" href="#research">Study results</a>
-          </div>
+        <article class="home-story-card" aria-labelledby="home-impact">
+          <h2 id="home-impact"><svg aria-hidden="true"><use href="story-icons.svg#inbox"/></svg>What the inbox verified</h2>
+          <p class="home-card-number"><strong>24</strong> hours</p>
+          <p>After Operations approved the change, North received one simulated notice. South’s deadline stayed at 48 hours.</p>
+          <a href="#research">Read the research evidence <svg aria-hidden="true"><use href="story-icons.svg#arrow-right"/></svg></a>
         </article>
       </div>
       <div class="home-stats-status" id="project-metric-status" role="status"><span>Loading verified archive counts…</span><button type="button" hidden>Try again</button></div>
@@ -122,8 +99,8 @@
       <dialog class="home-impact-dialog" id="impact-examples" aria-labelledby="impact-examples-title">
         <header class="home-impact-dialog-head">
           <div>
-            <h2 id="impact-examples-title">From suggestion to follow-up</h2>
-            <p>Neo4j Relate returned each overnight suggestion in the next workday’s search.</p>
+            <h2 id="impact-examples-title">Two overnight follow-ups</h2>
+            <p>Relate returned both suggestions in the next workday’s search. The follow-up records show what each employee could do.</p>
           </div>
           <form method="dialog"><button class="home-impact-dialog-close" autofocus>Close</button></form>
         </header>
@@ -131,8 +108,9 @@
           <article class="home-impact-case" aria-labelledby="impact-tideglass-title">
             <header class="home-impact-case-head">
               <h3 id="impact-tideglass-title">Tideglass</h3>
-              <p>Sensor console · Dispatch timing stayed unresolved</p>
+              <p>Product proposed using device time for reading age. The reply was rejected.</p>
             </header>
+            <details class="study-case-records"><summary>Read the suggestion and follow-up</summary>
             <div class="home-impact-pair">
               <section class="home-impact-record home-impact-suggestion">
                 <h4>Overnight suggestion</h4>
@@ -151,12 +129,14 @@
                 <a href="https://github.com/JulianCrespi/coherence-engine/blob/main/research/evidence/paired-development/aster-harbor-full-loop/LIVE08-FOLLOW-UP-EXCERPTS.md#tideglass" target="_blank" rel="noopener">Day 13 source</a>
               </section>
             </div>
+            </details>
           </article>
           <article class="home-impact-case" aria-labelledby="impact-whitecap-title">
             <header class="home-impact-case-head">
               <h3 class="named-organization" id="impact-whitecap-title"><span class="story-company-mark" data-company="whitecap"><svg aria-hidden="true"><use href="story-icons.svg#whitecap"/></svg></span>Whitecap Depot</h3>
-              <p>Customer · Renewal wording stayed open</p>
+              <p>Commercial recorded the question. A staffing change blocked the handoff, and the renewal terms stayed open.</p>
             </header>
+            <details class="study-case-records"><summary>Read the suggestion and follow-up</summary>
             <div class="home-impact-pair">
               <section class="home-impact-record home-impact-suggestion">
                 <h4>Overnight suggestion</h4>
@@ -175,35 +155,45 @@
                 <a href="https://github.com/JulianCrespi/coherence-engine/blob/main/research/evidence/paired-development/aster-harbor-full-loop/LIVE08-FOLLOW-UP-EXCERPTS.md#whitecap" target="_blank" rel="noopener">Day 18 source</a>
               </section>
             </div>
+            </details>
           </article>
         </div>
       </dialog>
 
       <section class="home-experiment" id="research-evidence" aria-labelledby="experiment-overview-title" hidden>
-        <header>
-          <h2 id="experiment-overview-title" tabindex="-1">Research and evidence</h2>
-          <figure class="context-photo research-context">
-            <img src="scenes/reading-delay.webp" width="1200" height="800" alt="A temperature sensor connected to a receiving tablet." loading="lazy" decoding="async">
-            <figcaption><strong>One reading, two clocks</strong><span>Sensor and console</span></figcaption>
-          </figure>
+        <header class="study-heading">
+          <h1 id="experiment-overview-title" tabindex="-1">Research and evidence</h1>
+          <p>A 20-day simulation left the benefit of connected evidence unresolved. Both runs followed the same six commitments at Aster Harbor.</p>
         </header>
-        <div class="home-experiment-body">
-          <article>
-            <h3>Why</h3>
-            <p>Aster Harbor’s sensors alert customers when storage conditions change. When a delayed reading looks current, Support needs to know who can act and which evidence to trust.</p>
-          </article>
-          <article>
-            <h3>How</h3>
-            <p>OrgForge, the work simulator, ran <strong data-metric="workdays">—</strong> workdays with <strong data-metric="people">—</strong> people. Archive readers captured daily work across Jira, Slack, Confluence, and other apps.</p>
-          </article>
-          <article>
-            <h3>So what</h3>
-            <p>The controlled North test showed why one relationship mattered. Jules’s case shows how a meeting, a Slack message, and a Jira task clarify who handles an escalation. The broader paired trial left comparative benefit open.</p>
-          </article>
-        </div>
 
-        <details class="home-disclosure home-stack-disclosure" open>
-          <summary>Follow the Tideglass sensor console through the four experiment stages <svg aria-hidden="true"><use href="story-icons.svg#chevron"/></svg></summary>
+        <section class="study-verdict" aria-labelledby="research-results-title">
+          <div>
+            <h2 id="research-results-title">Which commitments did the agents meet?</h2>
+            <p>The verifier checked a recipient or system record for each expected outcome. Three outcomes lack independent confirmation.</p>
+            <a class="study-source" href="https://github.com/JulianCrespi/coherence-engine/blob/main/research/pilots/orgforge-paired/LIVE-SIX-EFFECTS-02.md">See the six cases and their receipts <span aria-hidden="true">↗</span></a>
+          </div>
+          <table class="study-tally">
+            <caption>Verified on-time effects in each run</caption>
+            <thead><tr><th scope="col">Agent context</th><th scope="col">On time</th><th scope="col">Unassessed</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Record search</th><td><strong>5</strong> / 6</td><td>1</td></tr>
+              <tr><th scope="row">Relate + overnight review</th><td><strong>4</strong> / 6</td><td>2</td></tr>
+            </tbody>
+          </table>
+        </section>
+
+        <details class="home-disclosure study-method">
+          <summary>How OrgForge, the ontology and the employee agents work <svg aria-hidden="true"><use href="story-icons.svg#chevron"/></svg></summary>
+          <dl class="study-methods">
+            <div><dt>OrgForge simulates the workplace</dt><dd>The simulator assigns people to teams and generates dated work in apps such as Slack and Jira. The archive preserves staffing changes and original records. <a href="#daybook">Inspect a workday</a></dd></div>
+            <div><dt>The ontology connects a claim to its source</dt><dd>A meeting, its transcript and a participant’s statement have distinct identities. Each statement links to its author, source version and passage. Separate dates track when it happened and when an agent could know it. The archive contains <strong data-metric="nodes">—</strong> nodes and <strong data-metric="relationships">—</strong> relationships. <a href="https://github.com/JulianCrespi/coherence-engine/blob/main/research/RELATE-MEMORY.md#ontology-and-knowledge-factory">Read the graph model</a></dd></div>
+            <div><dt>Agents hand work to an authorized owner</dt><dd>In the paired trial, both groups could take actions in the simulated apps. The Relate group could also follow graph links and retrieve suggestions from an overnight Coherence Pass. <a href="https://github.com/JulianCrespi/coherence-engine/blob/main/research/pilots/orgforge-paired/LIVE-SIX-EFFECTS-02.md">Inspect the paired run</a></dd></div>
+            <div><dt>Replay the controlled North decision</dt><dd>The hosted North experiment opens verified scenarios. The <a href="https://github.com/JulianCrespi/coherence-engine/blob/main/data/north.rl">single-file North graph</a> is included. The local replay reruns the controls against fresh Relate and SQLite stores. <a href="https://github.com/JulianCrespi/coherence-engine#run-the-judge-walkthrough">Run it from the repository</a></dd></div>
+          </dl>
+        </details>
+
+        <details class="home-disclosure home-stack-disclosure">
+          <summary>Trace one overnight suggestion through four stages <svg aria-hidden="true"><use href="story-icons.svg#chevron"/></svg></summary>
           <section class="home-stack" aria-labelledby="home-stack-title">
             <header class="home-stack-head">
               <h3 id="home-stack-title">Which clock can Tideglass trust?</h3>
@@ -281,36 +271,21 @@
           </section>
         </details>
 
-        <section class="home-comparison" aria-labelledby="research-results-title">
-          <h3 id="research-results-title">What the studies measured</h3>
+        <details class="home-disclosure study-followup">
+          <summary>What employees did with retrieved evidence <svg aria-hidden="true"><use href="story-icons.svg#chevron"/></svg></summary>
           <div class="home-findings">
             <article>
-              <h4>Paired deadlines</h4>
-              <p>Record search verified 5 of 6 effects on time. Relate plus an overnight review called Coherence Pass verified 4 of 6. Three outcomes remained unassessed. Comparative benefit remains open.</p>
-              <a href="https://github.com/JulianCrespi/coherence-engine/blob/main/research/RESULTS.md#six-effect-study">Read the paired study</a>
+              <h3>35 of 37 suggestions resurfaced</h3>
+              <p>In an earlier run, employee searches returned 35 overnight suggestions. Two had no later session. A Product reply was rejected and a customer handoff stayed open.</p>
+              <button class="home-impact-example-trigger" id="open-impact-examples" type="button" command="show-modal" commandfor="impact-examples" aria-haspopup="dialog" aria-controls="impact-examples">Read the two follow-ups <svg aria-hidden="true"><use href="story-icons.svg#arrow-right"/></svg></button>
             </article>
             <article>
-              <h4>Overnight retrieval</h4>
-              <p>Later searches returned 35 of 37 suggestions. Two had no later employee session. Product’s reply about the sensor console was rejected. A separate customer handoff stayed open.</p>
-              <button class="home-impact-example-trigger" id="open-impact-examples" type="button" command="show-modal" commandfor="impact-examples" aria-haspopup="dialog" aria-controls="impact-examples">Compare two cases <svg aria-hidden="true"><use href="story-icons.svg#arrow-right"/></svg></button>
+              <h3>Two receivers accepted on replay</h3>
+              <p>Researchers replayed three cases after earlier declines. Two receivers accepted the evidence. The original study grades remain fixed.</p>
+              <a href="https://github.com/JulianCrespi/coherence-engine/blob/main/research/pilots/orgforge-paired/RECEIVER-READBACK.md">Read the receiver decisions</a>
             </article>
           </div>
-          <details class="home-disclosure" open>
-            <summary>Receiver replay and additional cases <svg aria-hidden="true"><use href="story-icons.svg#chevron"/></svg></summary>
-            <div class="home-findings">
-              <article>
-                <h4>Receiver replay</h4>
-                <p>Two of three cases selected for earlier declines were accepted in a separate replay. The original study grades stayed fixed.</p>
-                <a href="https://github.com/JulianCrespi/coherence-engine/blob/main/research/pilots/orgforge-paired/RECEIVER-READBACK.md">Read the three-case replay</a>
-              </article>
-              <article>
-                <h4 class="named-organization"><span class="story-company-mark" data-company="orchard"><svg aria-hidden="true"><use href="story-icons.svg#orchard"/></svg></span>Orchard Span Produce</h4>
-                <p>After account lead Ava left, Teo from Sales took over the handoff and emailed the customer.</p>
-                <a href="#daybook/17">Open the workday</a>
-              </article>
-            </div>
-          </details>
-        </section>
+        </details>
       </section>
     </section>
     <section id="company-arrival" aria-labelledby="arrival-title" hidden>
@@ -320,46 +295,25 @@
             <div class="story-brand"><span class="story-company-mark" data-company="aster"><svg aria-hidden="true"><use href="story-icons.svg#aster"/></svg></span><span><strong>Aster Harbor</strong><small>Sensor maker</small></span></div>
             <div class="story-brand"><span class="story-company-mark" data-company="flint"><svg aria-hidden="true"><use href="story-icons.svg#flint"/></svg></span><span><strong>Flint Pier Logistics</strong><small>Cold-storage customer</small></span></div>
           </div>
-          <h1 id="arrival-title" tabindex="-1">Who takes the next call?</h1>
-          <p>An outage at Flint Pier makes an old cold-storage reading look current. Aster Harbor’s Support team needs to know what happened and who will handle the next report.</p>
-          <p>Follow Jules, Aster Harbor’s reliability engineer, through a case reconstructed in Relate from 20 workdays of app records. See what Support could verify and where the handoff stayed open.</p>
-          <a class="begin-case" href="#story/1">Follow Jules’ case <svg aria-hidden="true"><use href="story-icons.svg#arrow-right"/></svg></a>
+          <h1 id="arrival-title" tabindex="-1">The stale reading at Flint Pier</h1>
+          <p>After a network outage, Flint Pier’s console marked old temperature readings as current. Jules, Aster Harbor’s reliability engineer, must trace the error and find an owner for the next report.</p>
+          <a class="begin-case" href="#story/1">Follow Jules through the records <svg aria-hidden="true"><use href="story-icons.svg#arrow-right"/></svg></a>
         </div>
-        <figure class="story-scene-photo story-cover-photo">
-          <img src="scenes/jules.webp" width="1200" height="800" alt="Jules studies sensor readings at his workstation." loading="lazy" decoding="async">
-          <figcaption><div class="story-photo-credit"><strong>Jules</strong><span>Reliability engineer · Aster Harbor</span></div></figcaption>
+        <figure class="flint-clock-figure">
+          <img src="scenes/reading-delay.webp" width="1200" height="800" alt="A technician checks the temperature logger beside the receiving tablet in a cold-storage aisle." decoding="async">
+          <figcaption>
+            <div class="flint-clock-times">
+              <div><span>Sensor measured</span><strong>10:00</strong></div>
+              <svg aria-hidden="true"><use href="story-icons.svg#arrow-right"/></svg>
+              <div><span>Console received</span><strong>10:06</strong></div>
+            </div>
+            <p>In Miro’s design example, this reading was already one minute past Flint Pier’s five-minute limit. <a href="#daybook/8">Jira record</a></p>
+          </figcaption>
         </figure>
       </div>
-      <details class="story-disclosure story-orientation" open>
-        <summary><svg aria-hidden="true"><use href="story-icons.svg#people"/></svg><strong>Inside the simulation</strong><span>People, apps and the sensor</span><svg aria-hidden="true"><use href="story-icons.svg#chevron"/></svg></summary>
+      <details class="story-disclosure story-orientation">
+        <summary><svg aria-hidden="true"><use href="story-icons.svg#people"/></svg><strong>Inside the simulation</strong><span>People, apps and clocks</span><svg aria-hidden="true"><use href="story-icons.svg#chevron"/></svg></summary>
         <div class="story-disclosure-body">
-        <figure class="company-plate" aria-label="Scenes from Aster Harbor">
-          <div class="scene-frame">
-            <img class="scene-photo" id="arrival-photo" src="scenes/reading-delay.webp" width="1200" height="800" alt="A fingertip follows the cable between a temperature logger and a rugged receiving tablet." loading="lazy" decoding="async">
-            <dl class="scene-readout" id="delay-readout" aria-label="Timing from the DES-100 design example">
-              <div><dt>Sensor measured</dt><dd><time datetime="10:00">10:00</time></dd></div>
-              <div><dt>Console received</dt><dd><time datetime="10:06">10:06</time></dd></div>
-              <div><dt>Data age</dt><dd>6 min</dd></div>
-            </dl>
-            <dl class="scene-readout" id="outage-readout" aria-label="Equipment during signal loss" hidden>
-              <div><dt>Temperature logger</dt><dd>Recording</dd></div>
-              <div><dt>Network link</dt><dd>Offline</dd></div>
-            </dl>
-          </div>
-          <figcaption aria-live="polite" aria-atomic="true">
-            <svg class="company-seal" aria-hidden="true"><use href="story-icons.svg#aster"/></svg>
-            <div><strong id="arrival-photo-title">An old reading arrives</strong>
-              <p id="arrival-photo-caption">Miro, Aster Harbor’s designer, uses a five-minute limit in this example. The reading arrives one minute too late.</p>
-              <a id="arrival-photo-source" href="#daybook/8">See the two-clock example in Jira</a>
-            </div>
-          </figcaption>
-          <div class="scene-choices" role="group" aria-label="Choose a scene">
-            <button type="button" data-photo="depot" aria-pressed="false"><img alt="" src="harbor-depot.jpg" width="1200" height="800" loading="lazy"><span>Depot</span></button>
-            <button type="button" data-photo="signal" aria-pressed="false"><img alt="" src="scenes/signal-loss.webp" width="1200" height="800" loading="lazy"><span>Signal loss</span></button>
-            <button type="button" data-photo="delay" aria-pressed="true"><img alt="" src="scenes/reading-delay.webp" width="1200" height="800" loading="lazy"><span>Reading delay</span></button>
-            <button type="button" data-photo="jules" aria-pressed="false"><img alt="" src="scenes/jules.webp" width="1200" height="800" loading="lazy"><span>Jules</span></button>
-          </div>
-        </figure>
       <section class="orientation" aria-labelledby="orientation-title">
         <div class="orientation-head"><h2 id="orientation-title">Inside Aster Harbor</h2>
           <div class="orientation-tabs" role="tablist" aria-label="Company orientation">
@@ -388,7 +342,7 @@
           </div>
         </div>
         <div class="orientation-panel directory-panel" id="panel-people" role="tabpanel" aria-labelledby="tab-people" hidden>
-          <div class="directory-picker"><h3>Who works here?</h3><p>Fourteen people appear across the month. Choose a person to see their department, responsibilities, assigned agent and time at the company.</p>
+          <div class="directory-picker"><h3>Who works here?</h3><p>Choose one of the 14 simulated employees to inspect their work and agent assignment.</p>
             <label for="employee-select">Employee directory</label><select id="employee-select"></select></div>
           <article id="employee-record" class="sample-record" aria-live="polite"></article>
         </div>
@@ -408,104 +362,122 @@
       </section>
     </div>
     <section id="relate-browser" class="relate-browser" aria-labelledby="relate-browser-title" hidden>
-      <h1 id="relate-browser-title">Explore the full Relate graph</h1>
-      <p>Query 20 simulated workdays at Aster Harbor, the fictional sensor maker. Use Neo4j Browser to inspect the graph or run read-only queries in Cypher.</p>
-      <div class="relate-launch-layout">
-        <div class="relate-launch-controls">
-          <p id="relate-browser-status" role="status"></p>
-          <div id="relate-browser-ready" hidden>
-            <label for="relate-query">Start with</label>
-            <select id="relate-query">
-              <option value="incident">Incident report and Jira ticket</option>
-              <option value="jules">Jules and his connections</option>
-              <option value="whole">Whole archive relationship counts</option>
-              <option value="topics">Archive topic groups</option>
-            </select>
-            <p id="relate-query-summary" class="relate-connect-note"></p>
-            <p class="relate-connect-note" id="relate-connect-local">Select <strong>Run</strong> in Neo4j Browser to draw the result. If prompted to connect, use the prefilled Bolt address and choose <strong>No authentication</strong>.</p>
-            <p class="relate-connect-note" id="relate-connect-embedded" hidden>The archive opens in a new tab. When Neo4j Browser connects, select <strong>Run</strong> or enter your own Cypher.</p>
-            <a id="relate-browser-open" class="begin-case" href="/neo4j-browser/" target="_blank" rel="noopener noreferrer">Open Neo4j Browser <span aria-hidden="true">↗</span></a>
-            <details class="relate-starter"><summary>Inspect the starter Cypher</summary><pre><code id="relate-query-preview"></code></pre></details>
+      <header class="study-heading">
+        <h1 id="relate-browser-title">Explore the workday graph</h1>
+        <p>Explore the people and records behind 20 simulated workdays at Aster Harbor. Each starter opens a Cypher query in Neo4j Browser.</p>
+      </header>
+      <div class="browser-workbench">
+        <div id="relate-browser-ready" hidden>
+          <div class="browser-task">
+            <div class="browser-task-controls">
+              <label for="relate-query">Choose a query</label>
+              <select id="relate-query" aria-describedby="relate-query-summary">
+                <option value="incident">Flint Pier’s incident report</option>
+                <option value="jules">Jules’s connections</option>
+                <option value="whole">Count each relationship type</option>
+                <option value="topics">Find archive topic groups</option>
+              </select>
+              <p id="relate-query-summary"></p>
+              <a id="relate-browser-open" class="begin-case" href="/neo4j-browser/" target="_blank" rel="noopener noreferrer">Open Neo4j Browser <span aria-hidden="true">↗</span></a>
+              <p class="browser-instruction" id="relate-connect-embedded" hidden>Select <strong>Run</strong> in the new tab to see the result.</p>
+              <p class="browser-instruction" id="relate-connect-local">Select <strong>Run</strong> in the new tab. If prompted, use the prefilled Bolt address and choose <strong>No authentication</strong>.</p>
+            </div>
+            <figure class="browser-result" aria-labelledby="relate-preview-title">
+              <figcaption id="relate-preview-title">Archive preview</figcaption>
+              <div data-query-example="incident">
+                <div class="browser-edge">
+                  <div><svg aria-hidden="true"><use href="story-icons.svg#slack"/></svg><strong>Incident report</strong><span>Imani · Slack</span></div>
+                  <div class="browser-edge-link"><code>REFERS_TO_RECORD</code><span aria-hidden="true"></span></div>
+                  <div><svg aria-hidden="true"><use href="story-icons.svg#jira"/></svg><strong>ENG-110</strong><span>Engineering · Jira</span></div>
+                </div>
+                <a href="#story/2">Read the incident in context <span aria-hidden="true">→</span></a>
+              </div>
+              <div data-query-example="jules" hidden>
+                <div class="browser-edge">
+                  <div><svg aria-hidden="true"><use href="story-icons.svg#person"/></svg><strong>Jules</strong><span>Reliability engineer</span></div>
+                  <div class="browser-edge-link"><code>AUTHORED</code><span aria-hidden="true"></span></div>
+                  <div><svg aria-hidden="true"><use href="story-icons.svg#document"/></svg><strong>Work notes</strong><span>Recorded statements</span></div>
+                </div>
+                <a href="#story">Follow Jules’s investigation <span aria-hidden="true">→</span></a>
+              </div>
+              <table data-query-example="whole" hidden>
+                <caption>Most common relationships</caption>
+                <thead><tr><th scope="col">Relationship</th><th scope="col">Count</th></tr></thead>
+                <tbody><tr><th scope="row">EVIDENCED_BY</th><td>14,226</td></tr><tr><th scope="row">RECORDED_ON</th><td>13,152</td></tr></tbody>
+              </table>
+              <table data-query-example="topics" hidden>
+                <caption>Largest topic groups</caption>
+                <thead><tr><th scope="col">Topic</th><th scope="col">Records</th></tr></thead>
+                <tbody><tr><th scope="row">Buffered replay, Device timestamp, Delivery timestamp</th><td>143</td></tr><tr><th scope="row">Operator freshness, Escalation ownership</th><td>89</td></tr></tbody>
+              </table>
+            </figure>
           </div>
-          <div id="relate-browser-setup" hidden>
-            <p>To connect the archive, install the official <a href="https://relatedb.ai/docs/get-started/install/" target="_blank" rel="noopener noreferrer">Relate CLI</a> and point the walkthrough to an official self-hosted Neo4j Browser JAR.</p>
-            <pre><code>.venv/bin/python -B judge_replay.py --serve --relate-cli relate --browser-jar /path/to/neo4j-browser.jar</code></pre>
-            <p id="relate-hosted-setup" hidden><a href="https://github.com/JulianCrespi/coherence-engine#run-the-judge-walkthrough">Local setup and demo source</a></p>
-            <a href="https://relatedb.ai/playground/" target="_blank" rel="noopener noreferrer">Open the official Relate Playground with sample data ↗</a>
-          </div>
+          <details class="home-disclosure browser-code"><summary>Inspect the starter Cypher <svg aria-hidden="true"><use href="story-icons.svg#chevron"/></svg></summary><pre><code id="relate-query-preview"></code></pre></details>
         </div>
-        <figure class="relate-example graph-stage">
-          <figcaption class="relate-example-person">
-            <img src="scenes/imani.webp" width="1200" height="800" alt="Imani compares sensor traces." loading="lazy" decoding="async">
-            <span><strong>Imani · Telemetry lead</strong>Flint Pier incident</span>
-          </figcaption>
-          <div class="relate-example-path" role="group" aria-label="Imani’s Slack report refers to Jira ticket ENG-110">
-            <div><span class="node-symbol" data-symbol="source"><svg aria-hidden="true"><use href="story-icons.svg#slack"/></svg></span><strong>Incident report</strong><span>Slack</span></div>
-            <div class="relate-example-edge"><code>REFERS_TO_RECORD</code><svg aria-hidden="true"><use href="story-icons.svg#arrow-right"/></svg></div>
-            <div><span class="node-symbol" data-symbol="job"><svg aria-hidden="true"><use href="story-icons.svg#jira"/></svg></span><strong>ENG-110</strong><span>Jira</span></div>
-          </div>
-          <a href="#story/2" class="relate-back">Read the Flint Pier incident <svg aria-hidden="true"><use href="story-icons.svg#arrow-right"/></svg></a>
-        </figure>
+        <p id="relate-browser-status" role="status"></p>
+        <div id="relate-browser-setup" hidden>
+          <p>For the full archive, install the <a href="https://relatedb.ai/docs/get-started/install/">Relate CLI</a> and start the viewer with an official Neo4j Browser JAR.</p>
+          <pre><code>.venv/bin/python -B judge_replay.py --serve --relate-cli relate --browser-jar /path/to/neo4j-browser.jar</code></pre>
+          <p id="relate-hosted-setup" hidden><a href="https://github.com/JulianCrespi/coherence-engine#run-the-judge-walkthrough">Local setup and demo source</a></p>
+        </div>
       </div>
     </section>
-    <section id="north-walkthrough" aria-label="North notice experiment" hidden>
-      <div class="north-nav">
-        <nav class="story" aria-label="North experiment scenes">
-          <button type="button" class="act" data-scene="remember"><span class="scene-index" aria-hidden="true">1</span>Remember</button>
-          <button type="button" class="act" data-scene="respond"><span class="scene-index" aria-hidden="true">2</span>Respond</button>
-          <button type="button" class="act" data-scene="discover" disabled><span class="scene-index" aria-hidden="true">3</span>Discover</button>
-        </nav>
-        <div class="run-status" id="run-status" role="status">Loading walkthrough</div>
-      </div>
-      <div class="hero">
-        <div class="scene-header">
-          <div class="named-organization north-scene-heading">
-            <span class="story-company-mark" data-company="north"><svg aria-hidden="true"><use href="story-icons.svg#north"/></svg></span>
-            <h1 id="scene-title" tabindex="-1">The North amendment</h1>
+    <section id="north-walkthrough" aria-labelledby="north-title" hidden>
+      <header class="north-opening">
+        <p class="north-setting"><svg aria-hidden="true"><use href="story-icons.svg#north"/></svg>North experiment</p>
+        <h1 id="north-title">Can North get its notice in 24 hours?</h1>
+        <p>North cuts its deadline from 48 to 24 hours. At fictional sensor maker Aster Harbor, Maya inherits the handoff after the scheduler job changes names.</p>
+      </header>
+      <div class="north-desk">
+        <aside class="north-itinerary" aria-label="North experiment progress">
+          <ol id="north-progress">
+            <li data-role="delivery"><span>1</span><div>Trace<span class="north-long-step"> the job</span><small>Maya · Delivery</small></div></li>
+            <li data-role="operations"><span>2</span><div>Authorize<span class="north-long-step"> the change</span><small>Stan · Operations</small></div></li>
+            <li data-role="verifier"><span>3</span><div>Verify<span class="north-long-step"> the receipt</span><small>Independent reader</small></div></li>
+          </ol>
+          <figure class="north-person" id="north-person"><img src="scenes/maya.webp" width="840" height="560" alt="Maya reads the handoff at her desk."><figcaption><strong>Maya</strong> took over Delivery from Ari. His note names the component that sends critical notices.</figcaption></figure>
+          <div id="north-responsibility" class="north-responsibility" hidden>
+            <svg aria-hidden="true"><use/></svg><strong></strong><p></p>
           </div>
-          <p id="scene-summary"></p>
-          <figure class="context-photo north-portrait">
-            <img src="scenes/maya.webp" width="840" height="560" alt="Maya reviews the Delivery handoff." loading="lazy" decoding="async">
-            <figcaption><strong>Maya</strong><span>Delivery lead</span></figcaption>
-          </figure>
-        </div>
-      </div>
-      <section class="receipt-record" id="north-verification" aria-label="Verifier readback" hidden></section>
-      <div class="north-proof-layout">
-        <section class="north-scenarios" id="north-scenarios" aria-labelledby="north-scenarios-title" hidden>
-          <header class="north-proof-head">
-            <h2 id="north-scenarios-title">Trace the North decision</h2>
-            <p id="north-hosted-note" hidden>Verified replay · <a href="https://github.com/JulianCrespi/coherence-engine#run-the-judge-walkthrough">Run the checks locally</a></p>
-            <p id="north-local-note" hidden>Scripted run · Controls run in fresh Relate and simulator stores.</p>
-          </header>
-          <section class="source-records" id="pinned-sources" aria-label="Delivery source passages" hidden></section>
-          <div class="north-proof-route" id="north-proof-route" hidden>
-            <div class="north-proof-edge" role="group" aria-label="Scheduler rename relationship">
-              <strong id="proof-component"></strong>
-              <span class="north-edge-type"><code>REVISED_BY</code><small id="proof-edge-state"></small></span>
-              <strong id="proof-change"></strong>
+        </aside>
+        <div class="north-working">
+          <section id="north-scenarios" class="north-sheet" aria-labelledby="north-scenarios-title">
+            <div class="north-stage">
+              <p id="north-stage-label" class="north-stage-label">Step 1 of 3 · Delivery</p>
+              <h2 id="north-scenarios-title" tabindex="-1">Find the renamed job</h2>
+              <p id="north-judge-state" class="north-instruction" role="status"></p>
+              <div id="north-proof-route" class="north-route-test" hidden>
+                <div class="north-wire" role="group" aria-label="Scheduler rename relationship">
+                  <div><svg aria-hidden="true"><use href="story-icons.svg#scheduler"/></svg><strong id="proof-component"></strong></div>
+                  <span class="north-connection"><code>REVISED_BY</code><i aria-hidden="true"></i><small id="proof-edge-state"></small></span>
+                  <div><svg aria-hidden="true"><use href="story-icons.svg#document"/></svg><strong id="proof-change"></strong></div>
+                </div>
+                <div class="north-wire-result"><p id="proof-target" role="status"></p><button type="button" id="scenario-rename" class="north-control" aria-controls="proof-target" hidden>Disconnect rename</button></div>
+              </div>
+              <div id="north-approval" class="north-order" hidden>
+                <div class="north-order-head"><strong class="north-order-title"></strong><button type="button" class="north-control" id="scenario-withhold" hidden>Withhold approval</button></div>
+                <div id="north-order-facts"></div>
+              </div>
+              <div id="north-replay-record" class="north-replay-record" hidden></div>
+              <section class="receipt-record" id="north-verification" aria-label="Verifier readback" hidden></section>
             </div>
-            <div class="north-proof-result">
-              <p id="proof-target" class="north-proof-target" role="status"></p>
-              <button type="button" class="decision-button decision-alternate" id="scenario-rename" aria-controls="proof-target" hidden>Disconnect rename</button>
+            <div class="north-actions">
+              <button type="button" class="north-back" id="previous" hidden>Back</button>
+              <div>
+                <button type="button" class="north-main" id="scenario-next" hidden>Review as Operations</button>
+                <button type="button" class="north-main" id="next" hidden>Trace the renamed job</button>
+                <button type="button" class="north-main" id="open-discover" hidden>Explore Product’s follow-up</button>
+                <button type="button" class="north-main" id="reload" hidden>Retry</button>
+              </div>
             </div>
-          </div>
-          <p id="north-judge-state" class="north-judge-state" role="status"></p>
-          <div class="north-scenario-actions">
-            <button type="button" class="decision-button" id="scenario-next" hidden>Review as Operations</button>
-            <button type="button" class="decision-button decision-alternate" id="scenario-withhold" hidden>Withhold approval</button>
-            <button type="button" class="decision-button" id="reload" hidden>Reload experiment</button>
-            <button type="button" class="decision-reset" id="reset" hidden>Reset experiment</button>
-          </div>
-        </section>
-        <div class="north-graph">
-          <div class="viewbar">
-            <details class="viewpoint" id="viewpoint">
-              <summary>Switch viewpoint (optional)</summary>
-              <div id="roles" class="roles" role="group" aria-label="Viewpoint"></div>
+          </section>
+          <div class="north-evidence">
+            <details id="north-sources" open hidden><summary>Read the two source passages</summary>
+              <section class="source-records" id="pinned-sources" aria-label="Delivery source passages"></section>
             </details>
-            <span class="site-name"><svg aria-hidden="true"><use href="story-icons.svg#aster"/></svg>Aster Harbor Instruments</span>
-          </div>
+            <details id="north-graph-detail"><summary>Inspect the role’s graph</summary>
+              <div class="north-graph">
+                <h3 id="scene-title" tabindex="-1"></h3><p id="scene-summary"></p>
           <section class="map-panel" aria-labelledby="map-title">
             <div class="map-head">
               <h2 id="map-title"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6.5 7.5 10 2.8-7.7 7.4z"/><circle cx="5.5" cy="6.8" r="2.8"/><circle cx="18" cy="10.2" r="2.8"/><circle cx="8" cy="18" r="2.8"/></svg>Neo4j Relate graph</h2>
@@ -521,107 +493,64 @@
               <div id="evidence" aria-live="polite"><p>Select a graph node.</p></div>
             </aside>
             <div class="graph-tools">
-              <details class="relationship-list" open><summary>Graph relationships</summary><ul id="relationship-items"></ul></details>
+              <details class="relationship-list"><summary>Graph relationships</summary><ul id="relationship-items"></ul></details>
             </div>
           </section>
-        </div>
-        <section id="north-comparison" aria-labelledby="north-comparison-title" hidden>
-          <h2 class="north-scenario-heading" id="north-comparison-title">Compare the three scenarios</h2>
-          <ol class="north-scenario-list">
-            <li data-scenario="unresolved">
-              <h3>Rename link missing</h3>
-              <p>Both records remain visible. The job stays unresolved.</p>
-              <strong>0 proposals · 0 receipts</strong>
-            </li>
-            <li data-scenario="approval_pending">
-              <h3>Approval withheld</h3>
-              <p>Relate finds the job. The proposal stays pending.</p>
-              <strong>1 proposal · 0 receipts</strong>
-            </li>
-            <li data-scenario="verified">
-              <h3>Operations approves</h3>
-              <p>North’s simulated inbox confirms delivery at 24 hours.</p>
-              <strong>1 proposal · 1 receipt</strong>
-            </li>
-          </ol>
-        </section>
-      </div>
-      <section class="decision-panel" id="north-experiment" aria-labelledby="decision-heading" hidden>
-        <div class="decision-head">
-          <h2 id="decision-heading">Decision impact</h2>
-        </div>
-        <div id="decision-readout" class="decision-readout"></div>
-        <p id="experiment-state" class="decision-state" role="status"></p>
-        <p id="experiment-note" class="decision-note"></p>
-        <div id="outcomes" class="decision-counts" aria-label="Run outcomes"></div>
-      </section>
-      <details id="query-detail" class="north-proof-query" open hidden>
-        <summary>Inspect the Cypher</summary>
-        <p>Delivery needs one permitted path at its cutoff. A missing or ambiguous path leaves the target unresolved.</p>
-        <pre><code id="dependency-query"></code></pre>
-      </details>
-      <section class="north-brief" id="north-brief" aria-labelledby="north-identity">
-        <div class="north-intro">
-          <div class="north-identity">
-            <span class="north-monogram" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="story-icons.svg#north"/></svg></span>
-            <div>
-              <h2 id="north-identity">North customer site</h2>
-              <p>A fictional customer of Aster Harbor Instruments</p>
-              <a class="north-company-story" href="#story">Visit the 20-day company story <span aria-hidden="true">→</span></a>
-            </div>
+
+              </div>
+            </details>
+            <details id="query-detail" hidden><summary>View the Cypher lookup</summary>
+              <p>Delivery can propose a repair when exactly one permitted path resolves the job at its knowledge cutoff.</p>
+              <pre><code id="dependency-query"></code></pre>
+            </details>
+            <details id="north-monthly" hidden><summary>Check the monthly schedules</summary><div class="receipt-record"></div></details>
+            <details id="north-experiment" hidden><summary>Inspect the run counts</summary><div id="outcomes" class="decision-counts" aria-label="Run outcomes"></div></details>
           </div>
-          <p class="north-terms">When Aster Harbor reports a critical finding, it must notify North within <strong>24 hours</strong>. South, the other fictional customer site, keeps its <strong>48-hour</strong> window.</p>
+          <footer class="north-provenance">
+            <p id="north-hosted-note" hidden>Verified scenario snapshots · <a href="https://github.com/JulianCrespi/coherence-engine#run-the-judge-walkthrough">Run the experiment locally</a></p>
+            <p id="north-local-note" hidden>Local run · Each change uses a fresh Relate store and simulator.</p>
+            <p id="north-replay-note" hidden>Recorded agent replay</p>
+            <button type="button" class="north-back" id="reset" hidden>Restart experiment</button>
+          </footer>
+          <p class="north-announcement" id="run-status" role="status"></p>
         </div>
-        <div class="north-route-row">
-          <ol class="north-route" aria-label="How a North notice reaches the customer">
-            <li><svg aria-hidden="true"><use href="story-icons.svg#document"/></svg><span><strong>Kai</strong><small>Legal record</small></span></li>
-            <li><svg aria-hidden="true"><use href="story-icons.svg#agent"/></svg><span><strong>Maya’s agent</strong><small>Job lookup</small></span></li>
-            <li><svg aria-hidden="true"><use href="story-icons.svg#signature"/></svg><span><strong>Stan</strong><small>Approval</small></span></li>
-            <li><svg aria-hidden="true"><use href="story-icons.svg#inbox"/></svg><span><strong>North</strong><small>Customer inbox</small></span></li>
-          </ol>
-          <p class="north-judge-task" id="north-judge-task">Follow the handoff from Ari to Maya’s agent.</p>
-        </div>
-        <details class="north-cast" id="north-cast" open>
-          <summary><svg aria-hidden="true"><use href="story-icons.svg#people"/></svg>Meet the team <svg class="north-chevron" aria-hidden="true"><use href="story-icons.svg#chevron"/></svg></summary>
-          <dl>
-            <div><dt><svg aria-hidden="true"><use href="story-icons.svg#handoff"/></svg><span>Ari <small>Former Delivery lead</small></span></dt><dd>On Day 9, Ari recorded which component handles North’s critical notices. Maya inherits access to that handoff when she takes over Delivery.</dd></div>
-            <div><dt><svg aria-hidden="true"><use href="story-icons.svg#legal"/></svg><span>Kai <small>Legal</small></span></dt><dd>The signed amendment takes effect on Day 10 and enters the record on Day 14. Kai’s Legal agent routes the new deadline to Delivery.</dd></div>
-            <div><dt><svg aria-hidden="true"><use href="story-icons.svg#agent"/></svg><span>Maya <small>Delivery lead</small></span></dt><dd>Maya’s agent follows Ari’s note and the Day 13 scheduler rename in Relate. It can propose a repair for the job it finds.</dd></div>
-            <div><dt><svg aria-hidden="true"><use href="story-icons.svg#signature"/></svg><span>Stan <small>Operations</small></span></dt><dd>Stan holds simulated approval authority. His approval covers one site, scheduler job, contract revision, and notice window.</dd></div>
-            <div><dt><svg aria-hidden="true"><use href="story-icons.svg#verifier"/></svg><span>Verifier <small>Independent readback</small></span></dt><dd>A separate reader checks the scheduler and recipient inbox. It also checks the South job and both monthly schedules.</dd></div>
-            <div><dt><svg aria-hidden="true"><use href="story-icons.svg#graph"/></svg><span>Noor <small>Product</small></span></dt><dd>Noor’s agent reads the verified handoff in Discover. Its separate North acknowledgment-alert trial remains a proposal.</dd></div>
-          </dl>
-        </details>
-      </section>
-      <footer class="scene-controls">
-        <div><button id="previous" class="secondary" disabled>Remember the handoff</button><button id="next" class="primary">Next scene · Respond</button><button type="button" id="open-discover" class="secondary" hidden>Optional Product replay</button></div>
-      </footer>
+      </div>
     </section>
     <section id="organization-archive" class="org-archive" aria-labelledby="org-title" hidden>
       <nav class="case-breadcrumb" aria-label="Return from the archive"><a id="daybook-return" href="#home">← Back to Home</a></nav>
       <header class="org-intro">
-        <div>
-          <h1 id="org-title" class="named-organization"><span class="story-company-mark" data-company="aster"><svg aria-hidden="true"><use href="story-icons.svg#aster"/></svg></span>Aster Harbor workday archive</h1>
-          <p>Browse 20 workdays at Aster Harbor, the fictional sensor maker. Open any event from the OrgForge simulator to inspect its app records.</p>
-        </div>
-        <figure class="context-photo archive-setting">
-          <img src="harbor-depot.jpg" width="1200" height="800" alt="Temperature sensor mounted in a refrigerated warehouse aisle." loading="lazy" decoding="async">
-          <figcaption><strong>Where the sensors work</strong><span>Cold-storage depot</span></figcaption>
-        </figure>
+        <h1 id="org-title">Inside an OrgForge workday</h1>
+        <p>OrgForge simulated four weeks at Aster Harbor, a fictional sensor maker. Each date pairs a source record with the author’s agent assignment in Relate. Open the activity log for the rest of that day.</p>
       </header>
       <div class="org-workdays">
-        <section class="org-calendar" aria-labelledby="org-month">
-          <h2 id="org-month">November 2026</h2>
+        <details class="org-calendar" open>
+          <summary>Choose a workday <span>November 2026</span></summary>
           <div class="org-weekdays" aria-hidden="true"><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span></div>
           <div class="org-days" role="group" aria-label="Business days in November 2026"></div>
-        </section>
+        </details>
         <div class="org-workday-main">
           <header class="org-date-head">
-            <p class="org-day-date"></p>
-            <h2 class="org-calendar-date"></h2>
+            <div><p class="org-day-date"></p><h2 class="org-calendar-date" aria-live="polite" aria-atomic="true"></h2></div>
+            <nav class="org-day-step" aria-label="Adjacent workdays">
+              <button type="button" data-day-step="-1" aria-label="Previous workday">←</button>
+              <button type="button" data-day-step="1" aria-label="Next workday">→</button>
+            </nav>
           </header>
-          <details class="org-log" open>
-            <summary>All activity for this day</summary>
+          <article class="org-day" aria-labelledby="featured-day-title">
+            <p class="org-byline"></p>
+            <h3 class="org-day-title" id="featured-day-title"></h3>
+            <blockquote class="org-quote"></blockquote>
+            <details class="org-source">
+              <summary>Source and agent assignment</summary>
+              <button type="button" class="org-open-source org-return" disabled>Open full source</button>
+              <p class="org-roster-status" role="status"></p>
+              <dl class="org-roster" aria-label="Native Relate startup assignment" hidden></dl>
+              <button class="org-retry" type="button" hidden>Retry assignment</button>
+              <code></code>
+            </details>
+          </article>
+          <details class="org-log">
+            <summary>Explore this day’s activity <span class="org-log-count"></span></summary>
             <div class="org-activity">
               <p class="org-theme"></p>
               <div class="org-day-facts"></div>
@@ -645,27 +574,10 @@
               </div>
             </div>
           </details>
-          <details class="org-featured">
-            <summary>Featured record and Relate assignment</summary>
-            <article class="org-day" aria-live="polite" aria-atomic="true">
-              <h3 class="org-day-title"></h3>
-              <p class="org-byline"></p>
-              <blockquote class="org-quote"></blockquote>
-              <p class="org-roster-status" role="status"></p>
-              <dl class="org-roster" aria-label="Native Relate startup assignment" hidden></dl>
-              <button class="org-retry" type="button" hidden>Retry roster lookup</button>
-              <details class="org-source">
-                <summary>Source record</summary>
-                <code></code>
-              </details>
-            </article>
-          </details>
         </div>
       </div>
       <footer class="org-context">
-        <h3>Where Relate fits</h3>
-        <p>OrgForge generated the events and app records. “Featured record and Relate assignment” shows the speaker’s agent and role from the packaged Relate startup graph. Explore the full Neo4j Browser to inspect how Relate connected the work.</p>
-        <p>The separate <a href="#respond">North notice test</a> follows a deadline change for Aster Harbor’s fictional customer site.</p>
+        <a href="#relate">Query the full archive in Neo4j Browser →</a>
       </footer>
     </section>
   </main>

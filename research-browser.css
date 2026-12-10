@@ -1,0 +1,180 @@
+/* The verdict and the query each get one reading surface. */
+#research-evidence,
+#relate-browser {
+  max-width: 1100px;
+  margin: clamp(24px, 4vw, 54px) auto;
+}
+#research-evidence > .study-heading,
+#relate-browser > .study-heading {
+  display: block;
+  padding-bottom: clamp(22px, 3.4vw, 44px);
+  border-bottom: 1px solid var(--line);
+}
+.study-heading h1 {
+  max-width: 25ch;
+  font-size: clamp(2.15rem, 4vw, 3.45rem);
+  line-height: 1.05;
+  letter-spacing: -.045em;
+  text-wrap: balance;
+}
+.study-heading > p,
+.home-experiment .study-heading > p {
+  max-width: 67ch;
+  margin: 15px 0 0;
+  color: var(--muted);
+  font-size: clamp(1rem, 1.3vw, 1.12rem);
+  line-height: 1.55;
+}
+.study-verdict {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: clamp(28px, 6vw, 90px);
+  margin: clamp(25px, 4vw, 52px) 0;
+}
+.home-experiment .study-verdict h2 {
+  margin-bottom: 12px;
+  font-size: clamp(1.45rem, 2.35vw, 2.15rem);
+}
+.study-source,
+.study-methods a {
+  color: var(--action);
+  font-weight: 650;
+  text-underline-offset: 3px;
+}
+.study-source { display: inline-block; margin-top: 16px; font-size: .92rem; }
+.study-tally, .browser-result table { width: 100%; border-collapse: collapse; }
+.study-tally :is(th, td) { padding: 12px 8px; border-bottom: 1px solid var(--line); text-align: right; }
+.study-tally th:first-child { padding-left: 0; text-align: left; }
+.study-tally :is(th, td):last-child { padding-right: 0; }
+.study-tally thead th { color: var(--muted); font-size: .82rem; font-weight: 600; }
+.study-tally tbody th { max-width: 16ch; font-size: .97rem; font-weight: 600; }
+.study-tally td { color: var(--muted); white-space: nowrap; font-variant-numeric: tabular-nums; }
+.study-tally td strong { color: var(--ink); font-size: 1.5rem; }
+.study-tally caption, .browser-result caption {
+  margin-bottom: 7px;
+  color: var(--ink);
+  font-size: .89rem;
+  font-weight: 650;
+  text-align: left;
+}
+#research-evidence > .home-disclosure > summary,
+.browser-code > summary {
+  padding: 16px 0;
+  min-height: 60px;
+  color: var(--ink);
+  font-size: 1.05rem;
+}
+#research-evidence > .home-disclosure > summary svg,
+.browser-code > summary svg { color: var(--action); }
+.study-methods {
+  display: grid;
+  grid-template-columns: minmax(0,1fr) minmax(0,1fr);
+  gap: 26px 42px;
+  margin: 10px 0 28px;
+}
+.study-methods dt { margin-bottom: 6px; font-weight: 670; }
+.study-methods dd { margin: 0; color: var(--muted); font-size: .94rem; line-height: 1.55; }
+.study-methods a { display: table; margin-top: 6px; }
+#research-evidence .home-stack {
+  margin: 6px 0 26px;
+  border: 1px solid var(--line);
+  background: var(--paper);
+  box-shadow: none;
+}
+#research-evidence .home-stack-layer {
+  margin-inline-start: 0;
+  min-height: 60px;
+  border-radius: 7px;
+  background: var(--paper);
+  box-shadow: none;
+}
+#research-evidence .home-stack-layer[aria-selected="true"] {
+  border-color: var(--action);
+  background: var(--selected);
+}
+.browser-workbench { margin-top: clamp(22px, 3.3vw, 42px); }
+#relate-browser #relate-browser-ready {
+  width: auto; margin: 0; padding: 0; border: 0;
+}
+.browser-task {
+  display: grid;
+  grid-template-columns: minmax(0, .88fr) minmax(0, 1.12fr);
+  align-items: start;
+  gap: clamp(30px, 6vw, 88px);
+}
+.browser-task-controls { min-width: 0; }
+.browser-task-controls label { display: block; margin-bottom: 9px; }
+.browser-task-controls select { width: 100%; min-height: 44px; }
+#relate-query-summary {
+  min-height: 3.1em; margin: 12px 0 16px;
+  color: var(--muted); line-height: 1.55;
+}
+.browser-task-controls .begin-case { margin: 0; }
+.browser-instruction { margin: 11px 0 0; color: var(--muted); font-size: .9rem; }
+.browser-result {
+  margin: 0;
+  min-width: 0;
+  padding: clamp(16px, 2.5vw, 30px);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--paper);
+}
+.browser-result figcaption { color: var(--muted); font-weight: 640; font-size: .84rem; }
+.browser-edge {
+  display: grid; grid-template-columns: 1fr minmax(80px, 1.1fr) 1fr;
+  align-items: start; gap: 4px; margin: 25px 0 18px; text-align: center;
+}
+.browser-edge > div { min-width: 0; }
+.browser-edge svg { display: block; width: 28px; height: 28px; margin: 0 auto 9px; color: var(--action); }
+.browser-edge strong, .browser-edge span { display: block; }
+.browser-edge strong { line-height: 1.2; font-size: 1rem; }
+.browser-edge span { margin-top: 4px; color: var(--muted); font-size: .83rem; line-height: 1.3; }
+.browser-edge-link { padding-top: 4px; }
+.browser-edge-link code { font-size: clamp(.58rem, .79vw, .72rem); color: var(--action); }
+.browser-edge-link span { position: relative; border-top: 1px solid var(--control); }
+.browser-edge-link span::after {
+  content: ""; position: absolute; right: 0; top: -4px; width: 6px; height: 6px;
+  border-right: 1px solid var(--control); border-top: 1px solid var(--control);
+  transform: rotate(45deg);
+}
+.browser-result a { color: var(--action); font-size: .87rem; font-weight: 620; text-underline-offset: 3px; }
+.browser-result table { margin-top: 16px; font-size: .9rem; }
+.browser-result :is(th, td) { padding: 8px 0; text-align: left; border-bottom: 1px solid var(--line); }
+.browser-result th { font-weight: 550; }
+.browser-result thead { color: var(--muted); font-size: .85rem; }
+.browser-result table :is(th, td):last-child { padding-left: 12px; text-align: right; }
+.browser-code { margin-top: 28px; }
+.browser-code pre { margin: 0 0 16px; }
+#relate-browser-status { margin-top: 12px; color: var(--muted); font-size: .84rem; font-weight: 550; }
+@media (max-width: 760px) {
+  .study-verdict, .study-methods, .browser-task { grid-template-columns: minmax(0, 1fr); gap: 23px; }
+  .study-verdict { margin-block: 24px 30px; }
+  #relate-query-summary { min-height: 3.1em; }
+  .browser-code { margin-top: 18px; }
+  #research-evidence > .home-disclosure > summary { font-size: .98rem; }
+}
+@media (max-width: 360px) {
+  #relate-query-summary { min-height: 4.65em; }
+}
+.home-impact-dialog {
+  width: min(820px, calc(100% - 28px));
+  background: var(--paper);
+}
+.home-impact-case-head { display: block; }
+.home-impact-case-head p { margin-top: 7px; max-width: 65ch; font-size: .95rem; line-height: 1.5; }
+.study-case-records > summary {
+  width: fit-content;
+  min-height: 44px;
+  padding-block: 10px;
+  color: var(--action);
+  font-size: .9rem;
+  font-weight: 650;
+  cursor: pointer;
+}
+.study-case-records .home-impact-record {
+  background: var(--frost);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  box-shadow: none;
+}

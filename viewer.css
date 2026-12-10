@@ -160,3 +160,6 @@ h1 { max-width: 30ch; font: 700 clamp(36px,4.05vw,59px)/1.04 var(--sans); letter
   .run-status { max-width: 95px; white-space: normal; line-height: 1.25; }
 }
 .source-records:not([hidden]) { margin-top: 24px; }
+
+/* The skip link and route changes focus the landmark. Controls keep their own rings. */
+#main:focus { outline: none; }

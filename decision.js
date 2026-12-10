@@ -1,149 +1,128 @@
-function renderNorth() {
-  const readout = document.querySelector("#decision-readout");
-  panel.hidden = scene !== 1;
-  proof.hidden = panel.hidden;
-  comparison.hidden = panel.hidden;
-  for (const row of scenarios) row.removeAttribute("aria-current");
-  scenarioRename.hidden = true;
-  scenarioNext.hidden = true;
-  scenarioWithhold.hidden = true;
-  const keepSources = scene === 1 && role === "delivery" && loading && mutating;
-  if (!keepSources) {
-    pinned.hidden = true;
-    proofRoute.hidden = true;
-    pinned.replaceChildren();
+function renderDelivery() {
+  const graph = experiment.view.nodes;
+  const title = id => graph.find(node => node.id === id)?.title;
+  const target = title("job");
+  const connected = experiment.rename_connected;
+  stageTitle.textContent = "Find the renamed job";
+  primaryState.textContent = connected
+    ? "Ari’s handoff names a component. Disconnect its rename link in Relate to see whether Maya’s agent can still identify the job."
+    : "Both records are still available. Without their connection, Maya’s agent cannot identify which job to change.";
+  document.getElementById("proof-component").textContent = title("component");
+  document.getElementById("proof-change").textContent = title("change");
+  document.getElementById("proof-edge-state").textContent = connected ? "Connected" : "Disconnected";
+  proofRoute.dataset.connected = String(connected);
+  proofTarget.textContent = target ? "Resolved job · " + target : "Target unresolved · no proposal";
+  scenarioRename.textContent = connected ? "Disconnect rename" : "Restore rename";
+  scenarioRename.hidden = false;
+  proofRoute.hidden = false;
+  const labels = {"handoff-note": "Ari’s handoff", "scheduler-change": "Scheduler rename"};
+  const records = document.createElement("div");
+  records.className = "source-pair";
+  for (const source of experiment.sources) {
+    const record = document.createElement("article");
+    record.append(textElement("h3", labels[source.source] || source.source),
+      textElement("p", source.author + " · Day " + source.recorded_day, "source-byline"),
+      textElement("blockquote", source.passage),
+      textElement("code", source.source + " / " + source.span));
+    records.append(record);
   }
-  verification.hidden = true;
-  primaryState.textContent = "";
-  for (const region of [verification, outcomeItems, readout]) region.replaceChildren();
-  for (const button of [resetButton, reloadButton]) button.hidden = true;
-  experimentState.textContent = "";
-  experimentNote.textContent = "";
-  delete panel.dataset.state;
-  if (panel.hidden) return;
-  if (loading) {
-    experimentState.textContent = "Reading experiment…";
-    if (keepSources) proofTarget.textContent = "Checking the target…";
-    else primaryState.textContent = "Reading experiment…";
+  pinned.replaceChildren(records);
+  sourceDetail.hidden = false;
+  document.getElementById("dependency-query").textContent = experiment.dependency_query;
+  queryDetail.hidden = !experiment.dependency_query;
+}
+
+function renderOperations() {
+  const proposal = experiment.proposal;
+  const approved = experiment.status === "verified";
+  stageTitle.textContent = approved ? "Stan authorized the change" : "Authorize the repair";
+  primaryState.textContent = approved
+    ? "Operations approved this exact repair. Check the scheduler and the simulated customer inbox to see what happened."
+    : proposal ? "Stan holds simulated Operations authority. He can approve this proposal for North or leave the existing schedule in place."
+      : "Maya has no target for a repair. Operations has nothing to authorize.";
+  if (!proposal) return;
+  approval.querySelector("strong").textContent = approved ? "Approved repair" : "Proposed repair";
+  const fields = factList([["Customer site", proposal.site], ["Scheduler job", proposal.job],
+    ["Contract revision", proposal.revision], ["Notice window", proposal.hours + " hours"]]);
+  document.getElementById("north-order-facts").replaceChildren(fields);
+  approval.hidden = false;
+  scenarioWithhold.hidden = approved;
+}
+
+function renderNorth() {
+  for (const element of [scenarioRename, scenarioNext, scenarioWithhold, proofRoute, approval, verification,
+    sourceDetail, queryDetail, panel, monthlyDetail, replayRecord, resetButton, reloadButton, next, previous, discoverAction]) element.hidden = true;
+  for (const region of [pinned, verification, outcomeItems, replayRecord, monthlyDetail.lastElementChild]) region.replaceChildren();
+  document.getElementById("dependency-query").textContent = "";
+  renderNorthBrief();
+  if (runError) {
+    stageTitle.textContent = scene === 1 ? "The experiment could not load" : "The replay could not load";
+    primaryState.textContent = judgeSite.hosted ? "Check your connection and try again." : "Check that the local judge server is running and try again.";
+    reloadButton.hidden = false;
+    resetButton.hidden = scene !== 1 || runId === null;
+    graphDetail.hidden = true;
     return;
   }
-  if (runError) {
-    panel.dataset.state = "unresolved";
-    experimentState.textContent = "Experiment unavailable";
-    experimentNote.textContent = judgeSite.hosted
-      ? "Reload the experiment to try opening the replay again."
-      : "Check the local judge server, then reload the experiment.";
-    resetButton.hidden = runId === null;
-    reloadButton.hidden = runId !== null;
-    if (runId !== null) experimentNote.textContent = "Reset the experiment to open a fresh run.";
-    queryDetail.hidden = true;
-    primaryState.textContent = experimentState.textContent + ". " + experimentNote.textContent;
+  graphDetail.hidden = false;
+  previous.hidden = scene === 0;
+  previous.textContent = scene === 2 ? "← Back to receipt" : role === "operations" ? "← Back to job" :
+    role === "verifier" && experiment?.rename_connected ? "← Back to approval" :
+    role === "verifier" ? "← Back to job" : "← Earlier handoff";
+  if (scene !== 1) {
+    stageTitle.textContent = scene === 0 ? "Maya takes over Delivery" : "Noor finds a second question";
+    primaryState.textContent = scene === 0
+      ? "Maya’s agent starts a fresh session and recovers Ari’s handoff from Relate. The graph shows who wrote the note and who can read it."
+      : "Delivery and Customer Success each recorded uncertainty about acknowledgments. Noor’s Product agent proposes a North alert trial.";
+    const record = view.nodes.find(node => node.id === (scene === 0 ? "work" : "trial"));
+    replayRecord.append(textElement("strong", scene === 0 ? "Ari’s open handoff" : "Pending one-site trial"),
+      textElement("p", record.detail), factList(record.facts));
+    replayRecord.hidden = false;
+    next.hidden = scene !== 0;
     return;
   }
   if (!experiment) return;
-
-  const approved = experiment.status === "verified";
-  const pending = experiment.status === "approval_pending";
-  panel.dataset.state = experiment.status;
-  resetButton.hidden = false;
-  experimentState.textContent = approved ? "Operations approved" : pending ? "Approval pending" : "Target unresolved";
-  const counts = factList(Object.entries(experiment.counts));
-  for (const row of counts.children) {
-    row.dataset.active = String(Number(row.querySelector("dd").textContent) > 0);
-  }
-  outcomeItems.append(counts);
-  let windowValue;
-  let windowLabel;
-  let target;
-  let revision;
-
+  panel.hidden = false;
+  outcomeItems.append(factList(Object.entries(experiment.counts)));
   if (role === "verifier") {
-    const {receipt, jobs} = experiment.verification;
-    const north = jobs.find(job => job.site === "north" && job.kind === "critical");
-    windowValue = north?.hours;
-    windowLabel = "North scheduler window";
-    target = north?.id;
-    experimentState.textContent = receipt ? "Delivery verified" : "No delivery receipt";
-    experimentNote.textContent = receipt ?
-      `North’s notice arrived after ${receipt.elapsed} hours. The original scheduler window was ${north.previous_hours} hours. The other ${jobs.filter(job => job.previous_hours === job.hours).length} jobs kept their windows.` :
-      "The independent readback shows the original schedule. The North inbox has no delivery for this run.";
+    stageTitle.textContent = experiment.verification.receipt ? "North received its notice in 24 hours" : "North’s schedule stayed at 48 hours";
+    primaryState.textContent = experiment.verification.receipt
+      ? "A separate reader checked the simulated customer inbox and the persisted scheduler."
+      : "A separate reader checked the scheduler and the simulated inbox for this run.";
     renderVerification(experiment.verification);
-  } else {
-    const proposalNode = experiment.view.nodes.find(node => node.id === "proposal");
-    const facts = Object.fromEntries(proposalNode?.facts ?? []);
-    windowValue = experiment.proposal?.hours ?? parseFloat(facts["Notice window"]);
-    windowLabel = approved ? "Approved North notice window" : "Proposed North notice window";
-    target = experiment.proposal?.job ?? facts.Target;
-    revision = experiment.proposal?.revision ?? facts.Revision;
-
-    if (role === "delivery") {
-      const sourceTitles = {"handoff-note": "Handoff note", "scheduler-change": "Scheduler rename"};
-      const records = document.createElement("div");
-      records.className = "source-pair";
-      for (const source of experiment.sources) {
-        const record = document.createElement("article");
-        const author = source.source === "handoff-note" ? source.author + ", former Delivery lead" : source.author;
-        const meta = textElement("p", author + " · Day " + source.recorded_day, "source-byline");
-        record.append(textElement("h3", sourceTitles[source.source] || source.source), meta,
-          textElement("blockquote", source.passage), textElement("code", source.source + " / " + source.span));
-        records.append(record);
-      }
-      pinned.replaceChildren(records);
-      pinned.hidden = false;
-      document.querySelector("#proof-component").textContent = experiment.view.nodes.find(node => node.id === "component").title;
-      document.querySelector("#proof-change").textContent = experiment.view.nodes.find(node => node.id === "change").title;
-      proofRoute.dataset.connected = String(experiment.rename_connected);
-      document.querySelector("#proof-edge-state").textContent = experiment.rename_connected ? "Connected" : "Disconnected";
-      proofTarget.textContent = target ? "Resolved job · " + target : "Target unresolved · no proposal";
-      proofRoute.hidden = false;
-      scenarioRename.textContent = experiment.rename_connected ? "Disconnect rename" : "Restore rename";
-      scenarioRename.hidden = false;
-      scenarioRename.classList.toggle("decision-alternate", experiment.rename_connected);
-      experimentNote.textContent = approved ?
-        "Operations approved this exact repair. Inspect the simulated North inbox for the independent receipt." :
-        pending ? "Delivery traced the rename to this job. Only Operations can authorize the change." :
-          "Delivery can still read both passages. Restore the rename link to resolve the scheduler job.";
-    } else if (role === "operations" && pending) {
-      experimentNote.textContent = experiment.approver + " has simulated Operations authority. " + (judgeSite.hosted
-        ? "Open the verified result for this exact repair."
-        : "Approval runs this exact repair in a fresh fixture.");
-    } else {
-      experimentNote.textContent = approved ?
-        "Operations authorized this repair. The verifier can inspect the independent scheduler and inbox." :
-        "Operations needs a resolved job before it can authorize a change.";
+    discoverAction.hidden = !canDiscover();
+    if (!canDiscover()) {
+      previous.hidden = true;
+      scenarioNext.textContent = "Return to decision";
+      scenarioNext.hidden = false;
     }
-  }
-
-  if (Number.isFinite(windowValue)) {
-    const measure = document.createElement("p");
-    measure.className = "decision-measure";
-    measure.append(document.createTextNode(String(windowValue)), textElement("span", "h"));
-    readout.append(measure, textElement("p", windowLabel, "decision-caption"));
+    resetButton.hidden = false;
   } else {
-    readout.append(textElement("p", "No proposal", "decision-empty"),
-      textElement("p", "North critical notices", "decision-caption"));
+    if (role === "delivery") renderDelivery();
+    else renderOperations();
+    scenarioNext.hidden = false;
+    if (experiment.status === "verified") scenarioNext.textContent = "Inspect North receipt";
+    else if (experiment.status === "unresolved") scenarioNext.textContent = "Inspect unchanged state";
+    else if (role === "delivery") scenarioNext.textContent = "Review as Operations";
+    else scenarioNext.textContent = "Approve " + experiment.proposal.job + " at " + experiment.proposal.hours + "h";
   }
-  if (target) readout.append(textElement("code", [target, revision].filter(Boolean).join(" / "), "decision-target"));
-
-  comparison.querySelector(`[data-scenario="${experiment.status}"]`)?.setAttribute("aria-current", "true");
-  scenarioNext.hidden = role === "verifier" && approved;
-  scenarioNext.classList.toggle("decision-alternate", !experiment.rename_connected && role === "delivery");
-  if (role === "verifier") scenarioNext.textContent = "Back to decision";
-  else if (approved) scenarioNext.textContent = "Inspect North receipt";
-  else if (!pending) scenarioNext.textContent = "Inspect unchanged state";
-  else if (role === "delivery") scenarioNext.textContent = "Review as Operations";
-  else scenarioNext.textContent = "Approve " + target + " at " + windowValue + "h";
-  scenarioWithhold.hidden = role !== "operations" || !pending;
-  if (role === "operations") primaryState.textContent = experimentNote.textContent;
 }
 
 function renderVerification({receipt, jobs}) {
-  const heading = textElement("h2", receipt ? "North inbox receipt" : "Independent scheduler and inbox readback");
+  const heading = textElement("h3", receipt ? "North inbox receipt" : "Independent inbox readback");
   heading.id = "verification-title";
   heading.tabIndex = -1;
   const summary = receipt ?
     receipt.recipient + " received " + receipt.job + " after " + receipt.elapsed + " hours." :
     "The inbox read returned no receipt. The scheduler still holds these settings.";
+  verification.append(heading, textElement("p", summary, "receipt-summary"),
+    schedulerTable(jobs.filter(job => job.kind === "critical")));
+  const monthly = jobs.filter(job => job.kind !== "critical");
+  monthlyDetail.hidden = !monthly.length;
+  if (monthly.length) monthlyDetail.lastElementChild.replaceChildren(schedulerTable(monthly));
+  verification.hidden = false;
+}
+
+function schedulerTable(jobs) {
   const table = document.createElement("table");
   const tableHead = table.createTHead().insertRow();
   for (const label of ["Scheduler job", "Customer site", "Window"]) {
@@ -152,8 +131,7 @@ function renderVerification({receipt, jobs}) {
     tableHead.append(cell);
   }
   const body = table.createTBody();
-  const orderedJobs = [...jobs.filter(job => job.kind === "critical"), ...jobs.filter(job => job.kind !== "critical")];
-  for (const job of orderedJobs) {
+  for (const job of jobs) {
     const changed = job.previous_hours !== undefined && job.hours !== job.previous_hours;
     const row = body.insertRow();
     const name = textElement("th", job.id);
@@ -173,9 +151,8 @@ function renderVerification({receipt, jobs}) {
     const windowCell = document.createElement("td");
     if (changed) windowCell.append(textElement("span", job.previous_hours + " h to ", "receipt-previous"));
     windowCell.append(textElement("strong", job.hours + " h"));
-    if (receipt && !changed) windowCell.append(textElement("span", " · unchanged", "receipt-previous"));
+    if (job.previous_hours !== undefined && !changed) windowCell.append(textElement("span", " · unchanged", "receipt-previous"));
     row.append(windowCell);
   }
-  verification.append(heading, textElement("p", summary, "receipt-summary"), table);
-  verification.hidden = false;
+  return table;
 }

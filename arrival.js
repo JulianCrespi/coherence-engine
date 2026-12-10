@@ -7,34 +7,6 @@
   const appChoices = document.getElementById("app-choices");
   const employeeRecord = document.getElementById("employee-record");
   const appRecord = document.getElementById("app-record");
-  const photo = document.getElementById("arrival-photo");
-  const photoTitle = document.getElementById("arrival-photo-title");
-  const photoCaption = document.getElementById("arrival-photo-caption");
-  const photoSource = document.getElementById("arrival-photo-source");
-  const photoButtons = [...section.querySelectorAll("[data-photo]")];
-  const photoScenes = {
-    depot: {
-      title: "Inside the cold-storage depot",
-      caption: "Aster Harbor’s sensors record the temperature around stored goods.",
-      alt: "Temperature sensor mounted beside a refrigerated depot aisle.",
-    },
-    signal: {
-      title: "The network link drops",
-      caption: "The sensor keeps logging temperatures while it waits for the connection to return.",
-      alt: "A lit sensor and a network gateway with dark indicator windows beside the depot aisle.",
-      source: ["Read Bram’s field account", "#daybook/4"],
-    },
-    delay: {
-      title: photoTitle.textContent, caption: photoCaption.textContent, alt: photo.alt,
-      source: ["See the two-clock example in Jira", "#daybook/8"],
-    },
-    jules: {
-      title: "Meet Jules",
-      caption: "Aster Harbor’s backend reliability engineer traces how the queue replays buffered sensor readings.",
-      alt: "Jules leans toward a screen of sensor traces with his headset on.",
-      source: ["Read Jules’ first case note", "#story/1"],
-    },
-  };
   let data;
   let request;
 
@@ -65,26 +37,6 @@
     details.className = "arrival-source";
     details.append(text("summary", label), text("code", value));
     return details;
-  }
-
-  for (const button of photoButtons) {
-    button.addEventListener("click", () => {
-      const scene = photoScenes[button.dataset.photo];
-      for (const item of photoButtons) item.setAttribute("aria-pressed", String(item === button));
-      photo.src = button.querySelector("img").src;
-      photo.alt = scene.alt;
-      document.getElementById("delay-readout").hidden = button.dataset.photo !== "delay";
-      document.getElementById("outage-readout").hidden = button.dataset.photo !== "signal";
-      photoTitle.textContent = scene.title;
-      photoCaption.textContent = scene.caption;
-      photoSource.hidden = !scene.source;
-      if (scene.source) {
-        [photoSource.textContent, photoSource.href] = scene.source;
-      } else {
-        photoSource.removeAttribute("href");
-        photoSource.textContent = "";
-      }
-    });
   }
 
   const employeePortraits = {Jules: "jules", Imani: "imani", Inez: "inez"};

@@ -5,25 +5,21 @@
   const content = panel.querySelector(".case-content");
   const svgNS = "http://www.w3.org/2000/svg";
   const beats = [
-    {step: "Spot the risk", title: "Check before calling the reading current",
-      context: "A reading can arrive as soon as the network reconnects and still be too old for Flint Pier to use.",
-      image: "jules", alt: "Jules looks at the sensor readings on his workstation.",
-      subject: "Jules", role: "Reliability engineer · Aster Harbor", action: "Check how old the reading can be under the customer’s contract before Sales calls it current.",
+    {step: "Spot the risk", title: "Can Sales call the reading current?",
+      context: "Sales wants to reassure Flint Pier after a network outage. Jules needs the sensor timestamp and the customer’s contract before he can confirm freshness.",
+      action: "Check how old the reading can be under the customer’s contract before Sales calls it current.",
       next: "See what failed"},
-    {step: "Find the error", title: "Trace the stale reading to its cause",
+    {step: "Find the error", title: "The console used the wrong clock",
       context: "Imani, Aster Harbor’s telemetry lead, found that the Tideglass sensor console used arrival time to estimate the reading’s age.",
-      image: "signal-loss", alt: "A cold-storage temperature sensor and network enclosure at Flint Pier.",
-      subject: "Flint Pier depot", role: "Incident reported by Imani · Telemetry lead", action: "Replay an old sample and compare its device time with its delivery time.",
+      action: "Replay an old sample and compare its device time with its delivery time.",
       next: "Find who can respond"},
-    {step: "Check coverage", title: "Work out who takes the call",
-      context: "Imani checks who covers reports from operators. HarborQueue forwards stored readings when the network reconnects.",
-      image: "imani", alt: "Imani points to two traces on her monitor.",
-      subject: "Imani", role: "Telemetry platform lead · Aster Harbor", action: "Confirm HarborQueue’s contact coverage while Aster Harbor assigns an owner.",
+    {step: "Check coverage", title: "Imani checks the vendor’s coverage",
+      context: "HarborQueue forwards the buffered readings. Imani asks its contact, Elias, how the vendor and Aster Harbor will share coverage.",
+      action: "Confirm HarborQueue’s contact coverage while Aster Harbor assigns an owner.",
       next: "See who takes ownership"},
-    {step: "Name the owner", title: "Give Support one owner",
+    {step: "Name the owner", title: "Jules takes the next escalation",
       context: "Jules takes ownership of reports from Flint Pier. Imani checks the timestamps and the customer’s contract.",
-      image: "jules", alt: "Jules wears a headset while reviewing data.",
-      subject: "Jules", role: "Reliability engineer · Aster Harbor", action: "Send suspected misses to Jules. Include both deliveries if the same reading arrives twice.",
+      action: "Send suspected misses to Jules. Include both deliveries if the same reading arrives twice.",
       next: "See the Flint Pier outcome"},
     {step: "Case outcome"},
   ];
@@ -135,18 +131,15 @@
       else link.addEventListener("click", event => { animateNextChapter = event.detail > 0; });
       nav.append(link);
     }
+    const picker = document.createElement("select");
+    picker.className = "story-chapter-picker";
+    picker.setAttribute("aria-label", "Go to a Flint Pier chapter");
+    data.chapters.forEach(item => picker.add(new Option(
+      "Chapter " + item.chapter + " of " + data.chapter_count + " · " + beats[item.chapter - 1].step,
+      item.chapter, false, item.chapter === data.chapter)));
+    picker.addEventListener("change", () => { window.location.hash = chapterHref(picker.value); });
+    nav.append(picker);
     return nav;
-  }
-
-  function organizationMark(name, role, mark) {
-    const label = el("div", "story-brand");
-    const badge = el("span", "story-company-mark");
-    badge.dataset.company = mark;
-    badge.append(icon(mark));
-    const nameplate = el("span", null);
-    nameplate.append(el("strong", null, name), el("small", null, role));
-    label.append(badge, nameplate);
-    return label;
   }
 
   function actorMark(name) {
@@ -183,40 +176,37 @@
 
     const action = el("div", "story-action");
     action.setAttribute("aria-live", "polite");
+    const artifact = el("figure", "story-witness");
+    const caption = el("figcaption", "story-witness-caption");
+    const passage = el("blockquote", "story-witness-passage");
     const connection = el("div", "story-connection");
-    const brand = el("div", "story-connection-title");
-    const app = el("span", "story-source-app");
-    brand.append(icon("graph"), el("strong", null, "Neo4j Relate"), app);
     const bridge = el("div", "story-bridge");
-    bridge.setAttribute("aria-live", "polite");
-    connection.append(brand, bridge);
+    connection.append(el("p", "story-connection-title", "Connected in Relate"), bridge);
+    artifact.append(caption, passage, connection);
 
     const forward = el("a", "case-next story-forward");
     forward.href = chapterHref(data.chapter + 1);
     forward.addEventListener("click", event => { animateNextChapter = event.detail > 0; });
     forward.append(el("span", null, beat.next), icon("arrow-right"));
     const follow = el("div", "story-follow");
-    follow.append(action, connection, forward);
-
-    const photo = el("figure", "story-scene-photo");
-    const image = el("img");
-    image.src = "scenes/" + beat.image + ".webp";
-    image.alt = beat.alt;
-    image.width = 1200;
-    image.height = 800;
-    const caption = el("figcaption");
-    const credit = el("div", "story-photo-credit");
-    credit.append(el("strong", null, beat.subject), el("span", null, beat.role));
-    caption.append(credit);
-    photo.append(image, caption);
-    chapter.append(copy, photo, follow);
+    const previous = el("a", "story-previous", data.chapter === 1 ? "← Case overview" : "← Previous chapter");
+    previous.href = data.chapter === 1 ? "#story" : chapterHref(data.chapter - 1);
+    const controls = el("div", "story-sequence");
+    controls.append(forward, previous);
+    follow.append(action, controls);
+    chapter.append(copy, artifact, follow);
 
     return {
       chapter,
       show(record, animate) {
         fillAction(action, record, record === data.evidence[0] ? beat.action : record.handoff.action);
 
-        app.replaceChildren(icon(appIcon(record.app)), el("span", null, record.app));
+        const author = record.author || record.app;
+        const byline = el("div");
+        byline.append(el("strong", null, author), el("span", null,
+          (record.attribution === "Assignee" ? "Assigned in " : "") + record.app + " · Day " + data.day));
+        caption.replaceChildren(actorMark(author), byline);
+        passage.textContent = "“" + record.excerpt + "”";
         const edge = data.graph.edges.find(edge => edge.id === record.connection_id);
         const source = data.graph.nodes.find(node => node.id === edge.start);
         const target = data.graph.nodes.find(node => node.id === edge.end);
@@ -239,11 +229,11 @@
     const heading = el("h1", null, "Flint Pier has someone to call");
     heading.tabIndex = -1;
     chapter.append(heading, el("p", "outcome-context",
-      "The outage made old temperature readings look current."));
+      "Inez covers incoming calls and Jules owns escalations. Publishing the support route remains open."));
 
     const summary = el("div", "outcome-summary");
     const change = el("section", "outcome-part outcome-changed");
-    change.append(el("h2", null, "What changed for Flint Pier"));
+    change.append(el("h2", null, "Who takes the call"));
     const contacts = el("ul", "outcome-contacts");
     for (const [name, responsibility] of [
       ["Inez", "People Operations lead · Temporary operator contact"],
@@ -264,7 +254,7 @@
       item.append(icon(appIcon(app)), el("span", null, app));
       sources.append(item);
     }
-    relate.append(el("h2", null, "What Relate made possible"),
+    relate.append(el("h2", null, "Evidence of the handoff"),
       el("p", null, "Relate links the Zoom decision, Slack coverage, and Jira task."),
       sources, el("p", "outcome-topic", "Escalation ownership"));
 
@@ -272,7 +262,7 @@
     const task = el("button", "outcome-task", "View PROD-116 in Jira evidence");
     task.type = "button";
     task.addEventListener("click", event => openPublicationTask(event.detail > 0));
-    open.append(el("h2", null, "Still open"),
+    open.append(el("h2", null, "What remains open"),
       el("p", null, "Product lead Lian still needs to publish the support route."),
       el("p", null, "Imani’s timestamp and contract checks and the handoff date are pending. Customer resolution remains unverified."),
       task);
@@ -282,7 +272,11 @@
       judgeSite.hosted ? "Replay the North handoff" : "Test a live handoff at North");
     forward.href = "#respond";
     forward.append(icon("arrow-right"));
-    chapter.append(summary, forward);
+    const previous = el("a", "story-previous", "← Previous chapter");
+    previous.href = chapterHref(4);
+    const controls = el("div", "story-sequence");
+    controls.append(forward, previous);
+    chapter.append(summary, controls);
     return chapter;
   }
 
@@ -734,9 +728,8 @@
       });
       releaseGraph = graph.close;
       const scene = data.chapter === data.chapter_count ? null : chapterScene(data);
-      const evidence = disclosure("See the evidence", "document",
+      const evidence = disclosure("Inspect the records and graph", "document",
         data.evidence.length + (data.evidence.length === 1 ? " source record" : " source records"));
-      evidence.details.open = true;
       const documents = documentPanel(data, (record, animate) => {
         const isNew = saveProgress(data.chapter, record);
         scene?.show(record, isNew && animate);
@@ -746,34 +739,25 @@
       const sourceColumn = el("div", "case-record-column");
       sourceColumn.append(documents.section);
       const people = disclosure("People and agents", "people", "");
-      people.details.open = true;
       people.body.append(disposition(data));
       sourceColumn.append(people.details);
       evidenceBody.append(sourceColumn, graph.section);
       evidence.body.append(evidenceBody);
-      let evidenceOpen = true;
       evidence.details.addEventListener("toggle", () => {
-        const opened = !evidenceOpen && evidence.details.open;
-        evidenceOpen = evidence.details.open;
-        if (!opened || !evidence.details.isConnected || panel.closest("[hidden]")) return;
-        if (evidence.details.getBoundingClientRect().top > innerHeight * .35) {
-          evidence.details.scrollIntoView({block: "start", behavior: "instant"});
-        }
-        graph.reveal();
+        if (evidence.details.open) graph.reveal();
       });
       const days = disclosure("Explore the 20 workdays", "calendar", "November 2–27");
-      const companies = el("div", "story-companies");
-      companies.append(organizationMark("Aster Harbor", "Sensor maker", "aster"),
-        organizationMark("Flint Pier Logistics", "Cold-storage customer", "flint"));
-      if (data.chapter === 3) companies.append(organizationMark("HarborQueue", "Sensor data delivery vendor", "harborqueue"));
-      companies.append(el("p", "story-simulated", "Simulation · Day " + data.day + " of 20"));
+      const trail = el("div", "story-trail");
+      const overview = el("a", null, "Flint Pier case");
+      overview.href = "#story";
+      trail.append(overview, el("span", null, "Day " + data.day + " of 20"));
       const story = scene?.chapter ?? chapterOutcome(animate => {
         const jira = data.evidence.findIndex(record => record.source === "corpus/jira/PROD-116.json");
         evidence.details.open = true;
         documents.openRecord(jira, true, animate);
         evidence.details.scrollIntoView({block: "start", behavior: "instant"});
       });
-      content.replaceChildren(companies, caseSteps(data), story, evidence.details, days.details);
+      content.replaceChildren(trail, caseSteps(data), story, evidence.details, days.details);
       let selectedDay = workday ?? data.day;
       days.details.addEventListener("toggle", () => {
         if (!days.details.isConnected || panel.closest("[hidden]")) return;

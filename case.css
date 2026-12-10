@@ -284,11 +284,11 @@
 @media (max-width: 860px) {
   .case-body { grid-template-columns: minmax(0, 1fr); gap: 14px; }
   .case-build {
-    grid-row: 1; top: 0; padding: 8px 10px; z-index: 2;
+    position: static; top: 0; padding: 8px 10px; z-index: 2;
     background: var(--glass-fill); backdrop-filter: var(--glass-filter);
   }
   .case-build .case-relate-title .case-icon { width: 16px; height: 16px; }
-  .case-build .case-build-count, .case-graph-history { display: none; }
+  .case-graph-history { display: none; }
   .case-build[data-expanded] .case-graph-history { display: block; max-height: 26dvh; overflow: auto; overscroll-behavior: contain; }
   .case-build-head, .case-build-rails { display: none; }
   .case-build-viewport { max-height: 18dvh; }
@@ -570,4 +570,34 @@
   .outcome-relate { background-image: linear-gradient(150deg, #fff, #edf2ff 75%); }
   .outcome-apps li { box-shadow: inset 0 1px 0 #fff, 0 3px 9px -7px #4664a899; }
   .outcome-open { background-image: linear-gradient(150deg, #fffaf1, var(--pending-surface) 78%); }
+}
+
+/* The chapter pairs one dated witness with one decision. Deeper records are opt-in. */
+.story-trail { display:flex; align-items:center; gap:12px; padding-block:22px 13px; color:var(--muted); font-size:.88rem; }
+.story-trail span { border-inline-start:1px solid var(--line); padding-inline-start:12px; }
+.story-chapter-picker { display:none; }
+.story-scene { grid-template-columns:minmax(0,1fr) minmax(0,.9fr); grid-template-areas:"intro witness" "follow witness"; align-content:start; gap:22px clamp(28px,5vw,74px); }
+.story-witness { grid-area:witness; align-self:center; min-width:0; margin:0; padding:clamp(20px,2.6vw,38px); background:var(--paper); border:1px solid var(--line); border-radius:12px; }
+.story-witness-caption { display:flex; align-items:center; gap:11px; }
+.story-witness-caption strong,.story-witness-caption span:not(.story-avatar) { display:block; }
+.story-witness-caption span:not(.story-avatar) { margin-top:3px; color:var(--muted); font-size:.85rem; }
+.story-witness .story-witness-passage { margin:20px 0; font-size:clamp(1.05rem,1.45vw,1.35rem); line-height:1.48; color:var(--ink); text-wrap:pretty; }
+.story-witness .story-connection { width:auto; padding:16px 0 0; background:none; box-shadow:none; border:0; border-top:1px solid var(--line); border-radius:0; }
+.story-witness .story-bridge { margin-top:10px; }
+.story-sequence { display:flex; align-items:center; flex-wrap:wrap; gap:12px 17px; }
+.story-previous { display:inline-flex; align-items:center; min-height:44px; font-size:.89rem; font-weight:620; }
+.story-outcome { padding-block:clamp(30px,4.5vw,65px); }
+.story-outcome .outcome-summary { margin-block:24px; box-shadow:none; }
+.case-record-column > .story-disclosure { margin-top:20px; }
+.case-story .story-disclosure > summary { min-height:56px; }
+@media(max-width:690px) {
+ .story-trail { padding-block:17px 12px; }
+ .story-beats { display:block; border:0; }
+ .story-beat { display:none; }
+ .story-chapter-picker { display:block; width:100%; padding:11px 12px; border:1px solid var(--line); border-radius:7px; background:var(--paper); color:var(--ink); font:600 .93rem var(--sans); }
+ .story-scene { grid-template-columns:minmax(0,1fr); grid-template-areas:"intro" "follow" "witness"; gap:18px; padding-block:26px; }
+ .story-witness { padding:18px; }
+ .story-witness .story-witness-passage { margin-block:15px; }
+ .story-witness-caption .story-avatar { width:36px; height:36px; }
+ .story-scene .story-decision { margin-top:12px; line-height:1.55; }
 }
