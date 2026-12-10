@@ -41,8 +41,6 @@ const experimentNote = document.querySelector("#experiment-note");
 const pinned = document.querySelector("#pinned-sources");
 const verification = document.querySelector("#north-verification");
 const renameButton = document.querySelector("#rename-control");
-const approveButton = document.querySelector("#approve");
-const northNext = document.querySelector("#north-next");
 const resetButton = document.querySelector("#reset");
 const proof = document.querySelector("#north-scenarios");
 const comparison = document.querySelector("#north-comparison");
@@ -119,6 +117,7 @@ function updateNavigation() {
 }
 
 function updateRoles() {
+  document.querySelector("#viewpoint").hidden = scenes[scene].roles.length < 2;
   roleList.replaceChildren(...scenes[scene].roles.map(([id, label]) => {
     const button = textElement("button", label, "role");
     button.setAttribute("aria-pressed", String(id === role));
@@ -222,12 +221,12 @@ async function loadView(action = null, focus = "") {
         selectHash();
         return;
       }
-      if (!runError && focus === "verification") document.querySelector("#verification-title")?.focus();
-      if (!runError && focus === "next") northNext.focus();
       if (!runError && focus === "rename") renameButton.focus();
-      if (focus === "scenario-rename" || focus === "scenario-next") {
+      if (focus === "verification" || focus === "scenario-rename" || focus === "scenario-next") {
+        const focusTarget = focus === "verification" ? document.querySelector("#verification-title") :
+          focus === "scenario-rename" ? scenarioRename : scenarioNext;
         if (runError) (runId === null ? reloadButton : resetButton).focus();
-        else (focus === "scenario-rename" ? scenarioRename : scenarioNext).focus();
+        else focusTarget?.focus();
       }
     }
   }
@@ -313,22 +312,16 @@ function toggleRename(focus) {
   loadView(experiment.rename_connected ? "disconnect" : "restore", focus);
 }
 
-function nextNorth(focus = "") {
-  if (role === "verifier") selectView(1, "delivery", focus);
-  else if (role === "delivery" && experiment.status === "approval_pending") selectView(1, "operations", focus);
-  else selectView(1, "verifier");
-}
-
 renameButton.addEventListener("click", () => toggleRename("rename"));
 scenarioRename.addEventListener("click", () => toggleRename("scenario-rename"));
-approveButton.addEventListener("click", () => loadView("approve", "next"));
 resetButton.addEventListener("click", () => loadView("reset"));
 reloadButton.addEventListener("click", () => loadView());
-northNext.addEventListener("click", () => nextNorth());
-scenarioWithhold.addEventListener("click", () => nextNorth());
+scenarioWithhold.addEventListener("click", () => selectView(1, "verifier"));
 scenarioNext.addEventListener("click", () => {
-  if (role === "operations" && experiment.status === "approval_pending") loadView("approve", "scenario-next");
-  else nextNorth("scenario-next");
+  if (role === "verifier") selectView(1, "delivery", "scenario-next");
+  else if (experiment.status !== "approval_pending") selectView(1, "verifier");
+  else if (role === "delivery") selectView(1, "operations", "scenario-next");
+  else loadView("approve", "scenario-next");
 });
 // Jumping to the main landmark must preserve the active scene.
 document.querySelector(".skip").addEventListener("click", event => {

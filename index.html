@@ -488,16 +488,19 @@
           </div>
           <p id="north-judge-state" class="north-judge-state" role="status"></p>
           <div class="north-scenario-actions">
-            <button type="button" class="decision-button decision-alternate" id="scenario-rename" hidden>Disconnect rename</button>
             <button type="button" class="decision-button" id="scenario-next" hidden>Review as Operations</button>
-            <button type="button" class="decision-button decision-alternate" id="scenario-withhold" hidden>Withhold approval and inspect</button>
+            <button type="button" class="decision-button decision-alternate" id="scenario-withhold" hidden>Withhold approval</button>
+            <button type="button" class="decision-button decision-alternate" id="scenario-rename" hidden>Disconnect rename</button>
             <button type="button" class="decision-button" id="reload" hidden>Reload experiment</button>
             <button type="button" class="decision-reset" id="reset" hidden>Reset experiment</button>
           </div>
         </section>
         <div class="north-graph">
           <div class="viewbar">
-            <div class="viewpoint"><span class="view-label">View as</span><div id="roles" class="roles" role="group" aria-label="Viewpoint"></div></div>
+            <details class="viewpoint" id="viewpoint">
+              <summary>Switch viewpoint (optional)</summary>
+              <div id="roles" class="roles" role="group" aria-label="Viewpoint"></div>
+            </details>
             <span class="site-name"><svg aria-hidden="true"><use href="story-icons.svg#aster"/></svg>Aster Harbor Instruments</span>
           </div>
           <section class="map-panel" aria-labelledby="map-title">
@@ -550,10 +553,6 @@
         <p id="experiment-state" class="decision-state" role="status"></p>
         <p id="experiment-note" class="decision-note"></p>
         <div id="outcomes" class="decision-counts" aria-label="Run outcomes"></div>
-        <div class="decision-actions">
-          <button type="button" id="approve" class="decision-button" hidden>Approve repair</button>
-          <button type="button" id="north-next" class="decision-button" hidden>Review as Operations</button>
-        </div>
       </section>
       <details id="query-detail" class="north-proof-query" open hidden>
         <summary>Inspect the Cypher</summary>
