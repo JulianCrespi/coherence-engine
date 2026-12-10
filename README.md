@@ -1,3 +1,5 @@
+![Coherence Engine connects organizational records in Neo4j Relate so agents can surface risks, opportunities, and insights.](docs/assets/coherence-engine-hero.png)
+
 # Coherence Engine
 
 **Trace a changed customer deadline from a team handoff to an approved scheduler repair and a verified simulated delivery.**
@@ -142,8 +144,6 @@ The research explores five capabilities. The hackathon prototype illustrates con
 - **GPT-6.2 Sol Low** powers the optional live North comparison through the signed-in Codex CLI.
 
 ## Research background and status
-
-![Coherence Engine. Turning organizational memory into collective intelligence.](docs/assets/coherence-engine-header.webp)
 
 The North prototype was built for the hackathon. It draws on Julián Crespi's prior Daydreamer research into persistent AI memory, knowledge graphs, and human-agent collaboration. The supporting simulation adapts MIT-licensed OrgForge components. [OrgForge provenance and license](research/pilots/orgforge-native/README.md)
 
