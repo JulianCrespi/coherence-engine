@@ -140,6 +140,12 @@ Show the vector index score separately from recorded relationships. Put each vec
 
 Give vector, local and global search the same visual weight. Show their different inputs and outputs together before the cited answer. Explain the cutoff and any count discrepancy. Distinguish prewritten answers from runnable evidence queries.
 
+Use ENG-124 as the shared example. Pair the Slack seed with its nearest passage, the Jira key with its description and latest comment, and the global query with matching communities. Label day 6 explicitly. Zero local matches and an unavailable global index mean different things.
+
+On day 20, account for all 21 text matches. Show the 18 and 2 grouped passages beside the Datadog alert outside the index. Link the answer to the comment that supports it. Keep a deployment claim out of the answer unless a source confirms it.
+
+Reload `#relate/graphrag` and each runnable example on a short screen. After fonts and charts settle, the sticky header must leave the target heading visible.
+
 Keep the selected question, URL, Cypher and Browser launch in sync. Open direct question links at the editor. The opening case keeps its own launch link.
 
 Give the graph room to arrange a new result. Once a judge drags a node, keep its neighbors where they were and redraw the attached edges. Keep native zoom, pan, expansion, properties and result views available. Use the Browser’s own theme and control names inside the workbench.
