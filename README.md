@@ -6,7 +6,7 @@
 
 [**Run the North demo**](https://juliancrespi.github.io/coherence-engine/#respond) · [Run locally](#run-the-judge-walkthrough)
 
-Vibe-coded by Julián Crespi with OpenAI Codex for the Relate by Neo4j Hackathon. [Project direction and implementation](#project-direction-and-implementation)
+Julián Crespi started Coherence Engine for the Relate by Neo4j Hackathon. It grew out of Daydreamer, his earlier work on personal AI memory. He vibe-coded the project with OpenAI Codex. [Project direction and implementation](#project-direction-and-implementation)
 
 ## Use case
 
@@ -158,9 +158,9 @@ The research explores five capabilities. The hackathon prototype illustrates con
 
 ## Prior work
 
-Julián started the North prototype during the contest. The November 23 proposal and November 25 first public repository commit document its origin. The entry covers the North decision, its reproducible controls, and the Relate archive walkthrough built during the contest. [Project proposal](docs/APPLICATION.md#original-proposal-and-rehearsal-plan) · [First commit](https://github.com/JulianCrespi/coherence-engine/commit/447de5f812534931e8354150d70a45a13b54f484)
+The November 23 proposal and November 25 first public repository commit document the start of Coherence Engine during the contest. The entry covers the North decision, its reproducible controls, and the Relate archive walkthrough built during the contest. [Project proposal](docs/APPLICATION.md#original-proposal-and-rehearsal-plan) · [First commit](https://github.com/JulianCrespi/coherence-engine/commit/447de5f812534931e8354150d70a45a13b54f484)
 
-The prototype draws on earlier Daydreamer research into persistent AI memory, knowledge graphs, and human-agent collaboration. The supporting simulation adapts MIT-licensed OrgForge components. [OrgForge provenance](research/pilots/orgforge-native/README.md) · [OrgForge license](research/pilots/orgforge-native/LICENSE-ORGFORGE)
+Daydreamer informed the design of persistent memory, knowledge graphs, and human-agent collaboration. The supporting simulation adapts MIT-licensed OrgForge components. [OrgForge provenance](research/pilots/orgforge-native/README.md) · [OrgForge license](research/pilots/orgforge-native/LICENSE-ORGFORGE)
 
 ## Research background and status
 

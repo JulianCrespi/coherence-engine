@@ -12,7 +12,7 @@ Operations approval, and inspect delivery in a separate simulated inbox. [Public
 
 The entry covers the North decision and the Relate archive walkthrough. Both run without a judge account or API key. Ask Both is optional research and uses the reader’s own Codex sign-in. [Technology and AI use](../README.md#technology-and-ai-use) · [Prior work](../README.md#prior-work)
 
-Julián supplied the project intro. Use these values for the entry's additional information. Final submission remains a separate decision.
+Julián started building Coherence Engine for the hackathon. The project grew out of Daydreamer, his earlier work on personal AI memory. Final submission remains a separate decision.
 
 | Field | Value |
 | --- | --- |
