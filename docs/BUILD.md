@@ -223,6 +223,8 @@ Home opens the North controls directly and keeps Flint Pier as a separate story 
 
 For a walkthrough check, start at Home in a fresh browser session. Toggle the rename link and confirm that `notify-8` disappears and returns. Follow **Try the North experiment**, then the primary buttons under **Trace the North decision**. Confirm that only one approval control appears. After **Inspect North receipt**, check that Verifier opens, focus lands on **North inbox receipt**, and `north-customer-inbox` received `notify-8` after 24 hours. In a second fresh session, select **Withhold approval** after Operations review. Check the active scenario, the independent empty-inbox readback, and zero receipts in **Decision impact**.
 
+When a release changes the walkthrough markup or its dependent assets, update the version query on each changed script and stylesheet. Reload GitHub Pages in a browser that loaded the previous release. Confirm the walkthrough initializes and rerun the receipt path.
+
 ## Project Home metrics
 
 The Home snapshot and local API derive the same counts. The workday reader counts events assigned to the 20-day calendar and counts each source file once. The startup graph supplies employee and agent counts across the run. Native Relate queries count the full archive’s nodes, relationships, observations, embedded passages, and stored community summaries.
