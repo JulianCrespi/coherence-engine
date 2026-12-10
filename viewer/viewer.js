@@ -247,10 +247,11 @@ function selectHash(event) {
   const index = northRoute && (!northRoute[2] || northRoute[1] === "respond")
     ? scenes.findIndex(item => item.id === northRoute[1]) : -1;
   const wasNorth = !surfaces.north.hidden;
+  const graphRoute = /^relate(?:\/([a-z]+))?$/.exec(path);
   const chapter = /^story\/([1-5])$/.exec(path);
   const archive = /^daybook(?:\/([1-9]|1[0-9]|20)(?:\/from\/([1-5]))?)?$/.exec(path);
   const surface = index >= 0 ? "north" : chapter || archive?.[2] ? "reader" : archive ? "daybook" :
-    path === "relate" ? "relate" : path === "story" ? "arrival" : "home";
+    graphRoute ? "relate" : path === "story" ? "arrival" : "home";
   const navItem = path === "research" ? "research" : surface === "arrival" || surface === "reader" ? "story" : surface;
   for (const [name, section] of Object.entries(surfaces)) section.hidden = name !== surface;
   for (const link of document.querySelectorAll(".global-nav a")) {
@@ -275,7 +276,7 @@ function selectHash(event) {
       window.workdayArchive.show(archive[1] ? Number(archive[1]) : undefined);
     } else if (surface === "relate") {
       document.title = "Full Relate graph | Coherence Engine";
-      window.officialBrowser.show();
+      window.officialBrowser.show(graphRoute[1]);
     } else if (surface === "home") {
       const research = path === "research";
       document.title = research ? "Research and evidence | Coherence Engine" : "Coherence Engine | Project overview";

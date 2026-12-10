@@ -184,6 +184,8 @@ class NorthControlHTTPTest(unittest.TestCase):
             "workdays": 20, "events": 1178, "records": 396, "apps": 10,
             "people": 14, "agents": 14, "nodes": 40369, "relationships": 73189,
             "observations": 12332, "communities": 8, "embedded_passages": 1771,
+            "node_kinds": 50, "relationship_types": 47, "community_members": 443,
+            "dimensions": 256, "sourced_observations": 12332, "evidence_sources": 12332,
         })
         with patch.object(self.story, "native_store", side_effect=OSError("private path")):
             self.assertEqual(self.request("/api/project-summary"),

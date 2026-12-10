@@ -12,7 +12,37 @@ const expected = {
   handoff: /Jules owns Flint Pier freshness escalations from Support through resolution/,
   whole: /^14,?226$/,
   topics: /Buffered replay, Device timestamp, Delivery timestamp/,
+  properties: /INTEGER NOT NULL/,
+  neighbors: /^0\.9867$/,
+  indexes: /^"?aster_jina_v3"?$/,
 };
+
+async function checkShowcase(page) {
+  const select = page.locator("#relate-query");
+  const launch = page.locator("#relate-browser-open");
+  const startY = (await launch.boundingBox()).y;
+  for (const key of ["properties", "topics", "neighbors", "incident"]) {
+    const choice = page.locator(`[data-graph-key="${key}"]`);
+    await choice.click();
+    assert.equal(await choice.getAttribute("aria-pressed"), "true");
+    assert.equal(await select.inputValue(), key);
+  }
+  for (const key of Object.keys(expected)) {
+    await select.selectOption(key);
+    assert.equal(new URL(page.url()).hash, "#relate/" + key);
+    const example = page.locator("[data-query-example]:visible");
+    assert.equal(await example.getAttribute("data-query-example"), key);
+    const cypher = await page.locator("#relate-query-preview").textContent();
+    const target = new URL(await launch.getAttribute("href"));
+    assert.ok(target.searchParams.get("arg").endsWith(cypher), key + " must open the previewed Cypher");
+    assert.equal((await launch.boundingBox()).y, startY, key + " moved the launch link");
+  }
+  await page.goto(new URL("#relate/topics", base).href);
+  await page.reload();
+  await page.locator('[data-query-example="topics"]:visible').waitFor();
+  assert.equal(await select.inputValue(), "topics");
+  await page.locator('[data-graph-key="incident"]').click();
+}
 
 async function run() {
   const options = process.env.CHROME_PATH ? {executablePath: process.env.CHROME_PATH} : {};
@@ -22,6 +52,7 @@ async function run() {
     const launcher = await context.newPage();
     await launcher.goto(new URL("#relate", base).href);
     await launcher.locator("#relate-browser-open").waitFor();
+    await checkShowcase(launcher);
     const questions = await launcher.evaluate(() => Object.entries(window.archiveQuestions)
       .map(([key, entry]) => ({key, title: entry.title})));
     assert.deepEqual(questions.map(entry => entry.key).sort(), Object.keys(expected).sort());
@@ -50,6 +81,23 @@ async function run() {
       await saved.click();
       await page.getByTestId("editor-Run").click();
       await page.getByText(expected[key]).first().waitFor();
+      const result = await page.getByTestId("frameContents").first().innerText();
+      if (key === "properties") {
+        assert.match(result, /KGNode.*JiraIssue.*day.*INTEGER NOT NULL.*6/);
+        assert.match(result, /native_id.*STRING NOT NULL.*ENG-110/);
+      }
+      if (key === "neighbors") {
+        assert.match(result, /0\.9867.*ENG-124.*2026-11-25\.json/);
+        assert.match(result, /0\.9861.*2026-11-09\.json/);
+      }
+      if (key === "indexes") {
+        assert.match(result, /aster_jina_v3.*VECTOR.*ONLINE.*EmbeddedPassage.*jina_vec_v3/);
+        assert.match(result, /kg_node_id.*RANGE.*ONLINE.*KGNode.*id/);
+      }
+      if (key === "topics") {
+        assert.match(result, /topic\s+members/);
+        assert.equal((result.match(/Linked records/g) || []).length, 3);
+      }
       console.log("Verified native favorite:", title);
     }
 
@@ -121,8 +169,40 @@ async function run() {
     const returning = await browser.newContext();
     const home = await returning.newPage();
     await home.goto(new URL("#relate", base).href);
+    const installer = new URL("install-browser-questions.js", base).href;
+    await home.evaluate(() => {
+      localStorage.setItem("coherence-engine.aster-harbor-questions", "installed");
+      localStorage.setItem("neo4j.folders", "[]");
+      localStorage.setItem("neo4j.documents", "[]");
+    });
+    await home.addScriptTag({url: installer});
+    assert.equal(await home.evaluate(() => localStorage.getItem("neo4j.folders")), "[]");
+    assert.equal(await home.evaluate(() => localStorage.getItem("neo4j.documents")), "[]");
+    await home.evaluate(() => {
+      const folder = "coherence-engine-aster-harbor";
+      localStorage.setItem("neo4j.folders", JSON.stringify([{id: folder, name: "My renamed folder"}]));
+      localStorage.setItem("neo4j.documents", JSON.stringify([
+        {id: folder + "-topics", folder, content: "// My own topic counts\nRETURN 20"},
+      ]));
+    });
+    await home.addScriptTag({url: installer});
+    await home.addScriptTag({url: installer});
+    const customized = await home.evaluate(() => JSON.parse(localStorage.getItem("neo4j.documents")));
+    assert.equal(customized.length, 4, "Install three additions once and retain the edited topic query.");
+    assert.equal(customized[0].content, "// My own topic counts\nRETURN 20");
     await home.evaluate(() => {
       localStorage.setItem("neo4j.settings", JSON.stringify({initCmd: ":play start", maxHistory: 73}));
+      const folder = "coherence-engine-aster-harbor";
+      localStorage.setItem("coherence-engine.aster-harbor-questions", "installed");
+      localStorage.setItem("neo4j.folders", JSON.stringify([{id: folder, name: "My renamed folder"}]));
+      localStorage.setItem("neo4j.documents", JSON.stringify([
+        {id: folder + "-source", folder, content: "// My edited legacy script\nRETURN 7"},
+        {id: folder + "-topics", folder, content: `// Which topics connect these records?
+MATCH (group:CommunitySummary)
+OPTIONAL MATCH (record)-[:IN_COMMUNITY]->(group)
+RETURN group.id AS id, group.name AS topic, count(record) AS records
+ORDER BY records DESC, topic`},
+      ]));
     });
     const next = returning.waitForEvent("page");
     await home.locator("#relate-browser-open").click();
@@ -131,7 +211,18 @@ async function run() {
     const prefs = await existing.evaluate(() => JSON.parse(localStorage.getItem("neo4j.settings")));
     assert.equal(prefs.initCmd, ":play start");
     assert.equal(prefs.maxHistory, 73);
+    await existing.getByTestId("navigationFavorites").click();
+    await existing.getByTestId("expandFolder-My renamed folder").click();
+    await existing.getByTestId("scriptTitle-My edited legacy script").waitFor();
+    for (const {key, title} of questions) {
+      const visible = ["topics", "properties", "neighbors", "indexes"].includes(key);
+      assert.equal(await existing.getByTestId("scriptTitle-" + title).count(), visible ? 1 : 0);
+    }
+    const topics = await existing.evaluate(() => JSON.parse(localStorage.getItem("neo4j.documents"))
+      .find(item => item.id === "coherence-engine-aster-harbor-topics"));
+    assert.match(topics.content, /count\(member\) AS members/);
     await returning.close();
+    console.log("Verified upgrade into a renamed folder without restoring deleted or edited questions.");
     console.log("Verified clean archive startup, manual :play start and the saved startup preference.");
   } finally {
     await browser.close();

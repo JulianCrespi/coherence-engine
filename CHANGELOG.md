@@ -5,6 +5,7 @@ repository is the working home for the prototype and Aster Harbor research.
 
 ## 2026-12-10
 
+- Turned the Neo4j section into a queryable graph overview. Added typed property inspection, nearest passages and index metadata to the six original questions.
 - Added six editable Aster Harbor questions to native Neo4j Browser Favorites on Pages and local Bolt. Dragging a node keeps its neighbors in place. Browser displays Relate query plans, profile counters and archive loading progress.
 - Rebuilt the judge walkthrough around Maya’s handoff, Operations authorization, and the independent North receipt. The experiment records step navigation in browser history and keeps both passages available during the rename test.
 - Introduced Maya at work on Home. Flint Pier now leads with attributed records. Workday opens on one dated source and offers the full activity log on demand.

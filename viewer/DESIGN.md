@@ -115,7 +115,7 @@ Give each route one job. Start with the decision a visitor can make, then show t
 - **North** keeps the current role, step and next action together. Let the visitor remove the rename or withhold approval before inspecting the independent receipt. Keep the two source passages reachable across the relationship test. Separate the detailed graph and monthly schedules from the decision.
 - **Flint Pier** follows Jules from a misleading temperature reading to an escalation owner. Use the two clocks to explain the timing problem. Each chapter leads with a dated record, its author, and who acts next. Visitors can open the remaining evidence and see how the graph grows under that chapter’s cutoff.
 - **Workday** opens on an attributed source. Keep adjacent dates within reach. Let visitors expand the calendar, full activity and agent assignment. Distinguish the simulated workday from the source timestamp.
-- **Neo4j Browser** starts with Imani’s report of a delayed sensor reading. Show the Slack report and linked Jira ticket beside the starter. Keep the launch control in place when a judge changes questions. Identify where the query runs. Within the workbench, keep the questions available in **Favorites → Aster Harbor questions**.
+- **Neo4j Browser** opens on Imani’s Slack report and its Jira ticket. Make the four graph counts selectable. Each leads to a matching question, preview and runnable query. Use typed edges for relationships, rows for properties and similarity scores, and bars for community size. Keep the launch control in place. Identify where the query runs. Keep all nine questions available in **Favorites → Aster Harbor questions**.
 - **Research** reports the paired outcomes and unassessed cases first. Keep the graph model, employee workflow, four-stage Tideglass trace, and overnight examples available for deeper reading.
 
 ## Elevation & Depth
@@ -135,6 +135,8 @@ The header links all six sections and identifies the active one. On narrow scree
 Keep graph nodes stationary when a relationship changes. Put the state in text beside the changed edge. Indicate the active North step in text and visually. After receipt inspection, place keyboard focus on the receipt heading. Where a visitor can continue, describe the action with its object.
 
 In Neo4j Browser, show archive loading progress before enabling Run. Let a judge inspect, edit and rerun the starter in the native editor. Preserve their saved queries and folder changes across visits.
+
+Keep the graph example’s URL, selected count, question, preview and Cypher in sync. Name the offline Leiden step and show what Relate queries at presentation time. Connect ontology terms to a named record.
 
 Give the graph room to arrange a new result. Once a judge drags a node, keep its neighbors where they were and redraw the attached edges. Keep native zoom, pan, expansion, properties and result views available. Use the Browser’s own theme and control names inside the workbench.
 

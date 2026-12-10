@@ -61,7 +61,9 @@ Each chapter opens on the source and the person taking the next action. Expand *
 
 Open the [graph walkthrough](https://juliancrespi.github.io/coherence-engine/#relate), select **Open Neo4j Browser**, then **Run**. The first query connects Imani’s Slack report to the Flint Pier incident ticket, ENG-110. Select either node to inspect its properties.
 
-Open the star in the left sidebar and choose **Favorites → Aster Harbor questions**. Six saved queries cover the incident, Jules’s records, the source for his guidance, the Flint Pier handoff, relationship counts and topic groups. Select a question to load its Cypher in the editor. You can edit it before running it. Drag a node to place it, double-click to expand its neighbors, or switch to Table to read individual records.
+Select a graph count to preview [node properties](https://juliancrespi.github.io/coherence-engine/#relate/properties), [relationships](https://juliancrespi.github.io/coherence-engine/#relate/incident), [Leiden communities](https://juliancrespi.github.io/coherence-engine/#relate/topics) or [vector search](https://juliancrespi.github.io/coherence-engine/#relate/neighbors). Inspect the Cypher or open the selected query in Neo4j Browser.
+
+Open the star in the left sidebar and choose **Favorites → Aster Harbor questions** for all nine queries. Select a question to load its Cypher in the editor. Drag a node to place it, double-click to expand its neighbors, or switch to Table to read individual records.
 
 On GitHub Pages, Relate runs read-only on your device. Add `LIMIT` or aggregate a result that exceeds 1,000 rows.
 
