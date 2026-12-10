@@ -21,7 +21,37 @@ if (onPage) {
   const remote = new Set();
   const active = new Map();
   const progress = document.querySelector("#archive-progress");
+  const mount = document.querySelector("#mount");
   let engineError;
+  let archiveReady = false;
+  const connection = new MutationObserver(openBrowser);
+  connection.observe(mount, {childList: true, subtree: true, characterData: true});
+  const connectionTimer = setTimeout(() => {
+    endStartup("Neo4j Browser could not connect to the archive.");
+  }, 45000);
+
+  function endStartup(error) {
+    connection.disconnect();
+    clearTimeout(connectionTimer);
+    if (error) {
+      const reload = document.createElement("a");
+      reload.href = location.href;
+      reload.textContent = "Reload this tab";
+      progress.hidden = false;
+      progress.replaceChildren(error + " ", reload);
+      return;
+    }
+    mount.inert = false;
+    progress.hidden = true;
+  }
+
+  function openBrowser() {
+    // The pinned Browser renders this heading after its connection succeeds.
+    const connected = Array.from(mount.querySelectorAll("h3")).some(
+      heading => heading.textContent === "Connected to Neo4j"
+    );
+    if (archiveReady && connected) endStartup();
+  }
   function deliver(data) {
     clearTimeout(active.get(data.id));
     active.delete(data.id);
@@ -32,8 +62,7 @@ if (onPage) {
     if (engineError) return;
     engineError = message;
     port.terminate();
-    progress.hidden = false;
-    progress.textContent = message;
+    endStartup(message);
     for (const id of active.keys()) deliver({id, result: {error: message}});
   }
   function submit(data) {
@@ -47,8 +76,11 @@ if (onPage) {
     port.postMessage(data);
   }
   port.onmessage = ({data}) => {
-    if (data.ready) progress.hidden = true;
-    else if (data.loadError) failEngine(data.loadError);
+    if (data.ready) {
+      archiveReady = true;
+      progress.textContent = "Connecting Neo4j Browser to the read-only archive…";
+      openBrowser();
+    } else if (data.loadError) failEngine(data.loadError);
     else deliver(data);
   };
   port.onerror = () => failEngine("Relate could not start. Reload this tab to try again.");

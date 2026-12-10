@@ -9,25 +9,25 @@
   <title>Coherence Engine | Relate judge walkthrough</title>
   <link rel="icon" href="mark.svg" type="image/svg+xml">
   <link rel="preload" href="instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="viewer.css?v=north-replay">
+  <link rel="stylesheet" href="viewer.css?v=evidence-polish">
   <link rel="stylesheet" href="graph.css?v=visual-context">
-  <link rel="stylesheet" href="decision.css?v=north-replay">
-  <link rel="stylesheet" href="archive.css?v=judge-polish">
+  <link rel="stylesheet" href="decision.css?v=evidence-polish">
+  <link rel="stylesheet" href="archive.css?v=evidence-polish">
   <link rel="stylesheet" href="north-brief.css">
-  <link rel="stylesheet" href="case.css?v=judge-polish">
-  <link rel="stylesheet" href="arrival.css?v=visual-context">
-  <link rel="stylesheet" href="home.css?v=judge-polish">
+  <link rel="stylesheet" href="case.css?v=evidence-polish">
+  <link rel="stylesheet" href="arrival.css?v=evidence-polish">
+  <link rel="stylesheet" href="home.css?v=evidence-polish">
   <script src="site-api.js?v=judge-polish" defer></script>
   <script src="graph.js" defer></script>
-  <script src="decision.js?v=north-replay" defer></script>
+  <script src="decision.js?v=evidence-polish" defer></script>
   <script src="workday-activity.js" defer></script>
   <script src="archive.js" defer></script>
   <script src="north-brief.js?v=visual-context" defer></script>
   <script src="arrival.js?v=visual-context" defer></script>
   <script src="case.js?v=visual-context" defer></script>
   <script src="official-browser.js" defer></script>
-  <script src="home.js?v=judge-polish" defer></script>
-  <script src="viewer.js?v=north-replay" defer></script>
+  <script src="home.js?v=evidence-polish" defer></script>
+  <script src="viewer.js?v=evidence-polish" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to the walkthrough</a>
@@ -179,7 +179,7 @@
         </div>
       </dialog>
 
-      <section class="home-experiment" id="research" aria-labelledby="experiment-overview-title" hidden>
+      <section class="home-experiment" id="research-evidence" aria-labelledby="experiment-overview-title" hidden>
         <header>
           <h2 id="experiment-overview-title" tabindex="-1">Research and evidence</h2>
           <figure class="context-photo research-context">
@@ -416,16 +416,16 @@
           <div id="relate-browser-ready" hidden>
             <label for="relate-query">Start with</label>
             <select id="relate-query">
-              <option value="incident">A customer incident report and its Jira ticket</option>
+              <option value="incident">Incident report and Jira ticket</option>
               <option value="jules">Jules and his connections</option>
               <option value="whole">Whole archive relationship counts</option>
               <option value="topics">Archive topic groups</option>
             </select>
             <p id="relate-query-summary" class="relate-connect-note"></p>
             <p class="relate-connect-note" id="relate-connect-local">Select <strong>Run</strong> in Neo4j Browser to draw the result. If prompted to connect, use the prefilled Bolt address and choose <strong>No authentication</strong>.</p>
-            <p class="relate-connect-note" id="relate-connect-embedded" hidden>The archive loads in a new tab. Select <strong>Run</strong> to draw the starter graph, or enter your own Cypher.</p>
+            <p class="relate-connect-note" id="relate-connect-embedded" hidden>The archive opens in a new tab. When Neo4j Browser connects, select <strong>Run</strong> or enter your own Cypher.</p>
             <a id="relate-browser-open" class="begin-case" href="/neo4j-browser/" target="_blank" rel="noopener noreferrer">Open Neo4j Browser <span aria-hidden="true">↗</span></a>
-            <pre><code id="relate-query-preview"></code></pre>
+            <details class="relate-starter"><summary>Inspect the starter Cypher</summary><pre><code id="relate-query-preview"></code></pre></details>
           </div>
           <div id="relate-browser-setup" hidden>
             <p>To connect the archive, install the official <a href="https://relatedb.ai/docs/get-started/install/" target="_blank" rel="noopener noreferrer">Relate CLI</a> and point the walkthrough to an official self-hosted Neo4j Browser JAR.</p>
@@ -470,6 +470,7 @@
           </figure>
         </div>
       </div>
+      <section class="receipt-record" id="north-verification" aria-label="Verifier readback" hidden></section>
       <div class="north-proof-layout">
         <section class="north-scenarios" id="north-scenarios" aria-labelledby="north-scenarios-title" hidden>
           <header class="north-proof-head">
@@ -484,13 +485,15 @@
               <span class="north-edge-type"><code>REVISED_BY</code><small id="proof-edge-state"></small></span>
               <strong id="proof-change"></strong>
             </div>
-            <p id="proof-target" class="north-proof-target" role="status"></p>
+            <div class="north-proof-result">
+              <p id="proof-target" class="north-proof-target" role="status"></p>
+              <button type="button" class="decision-button decision-alternate" id="scenario-rename" aria-controls="proof-target" hidden>Disconnect rename</button>
+            </div>
           </div>
           <p id="north-judge-state" class="north-judge-state" role="status"></p>
           <div class="north-scenario-actions">
             <button type="button" class="decision-button" id="scenario-next" hidden>Review as Operations</button>
             <button type="button" class="decision-button decision-alternate" id="scenario-withhold" hidden>Withhold approval</button>
-            <button type="button" class="decision-button decision-alternate" id="scenario-rename" hidden>Disconnect rename</button>
             <button type="button" class="decision-button" id="reload" hidden>Reload experiment</button>
             <button type="button" class="decision-reset" id="reset" hidden>Reset experiment</button>
           </div>
@@ -507,7 +510,6 @@
             <div class="map-head">
               <h2 id="map-title"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6.5 7.5 10 2.8-7.7 7.4z"/><circle cx="5.5" cy="6.8" r="2.8"/><circle cx="18" cy="10.2" r="2.8"/><circle cx="8" cy="18" r="2.8"/></svg>Neo4j Relate graph</h2>
               <span class="relate-sign">Relationship trace</span>
-              <button type="button" id="rename-control" class="edge-control" hidden>Disconnect rename</button>
             </div>
             <div class="map graph-stage" id="map" aria-label="Select a node to read its evidence">
               <canvas id="links" aria-hidden="true"></canvas>
@@ -544,7 +546,6 @@
           </ol>
         </section>
       </div>
-      <section class="receipt-record" id="north-verification" aria-label="Verifier readback" hidden></section>
       <section class="decision-panel" id="north-experiment" aria-labelledby="decision-heading" hidden>
         <div class="decision-head">
           <h2 id="decision-heading">Decision impact</h2>
