@@ -39,6 +39,7 @@ PORT = 8765
 SESSION_KEYS = {"session", "prior_session", "author_session", "reader_session"}
 
 VIEWER_ASSETS = {
+    "/relate-retrieval.json": ("../fixtures/relate-retrieval.json", "application/json; charset=utf-8"),
     "/": ("index.html", "text/html; charset=utf-8"),
     "/viewer.css": ("viewer.css", "text/css; charset=utf-8"),
     "/home.css": ("home.css", "text/css; charset=utf-8"),

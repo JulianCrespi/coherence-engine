@@ -208,6 +208,18 @@ From the project root, verify all 20 excerpts, dates, authors, and assignments:
 
 The redesign passed 34 unit tests, all three North controls, and the strict 12-call replay. An automated Chrome walkthrough at 1440px and 390px exercised all 20 roster lookups, withheld approval, the verified receipt, and the gated Product replay. An unaided first-time judge and a second machine remain outstanding.
 
+## GraphRAG example
+
+The [worked answer](https://juliancrespi.github.io/coherence-engine/#relate/graphrag) uses recorded search results from the four-week simulation. The static page makes no model call. Its links open executable evidence queries in Neo4j Browser.
+
+1. **Vector search** ranks other passages against the stored Jina v3 vector for Imani’s November 9 report. Relate returns six candidates including the seed. The page shows the first three other matches.
+2. **Local search** puts the exact Jira description first. The [archive reader](../research/archive/reader/memory.py#L204-L224) combines lexical and semantic rankings by reciprocal rank fusion with a constant of 20. The counts compare lexical matches before limiting results. A separate traversal retrieves the latest authored comment and its source.
+3. **Global search** ranks [Leiden groups](../research/archive/reader/memory.py#L226-L251) by matching passages. The reader withholds all groups on days 1–19. On day 20, HarborQueue has 18 matches and Project Tideglass has two. One additional lexical match comes from a Datadog alert outside the community index.
+
+The global Cypher example reproduces those day-20 counts for ENG-124 using stored memberships and cited passages. The global reader searches its own passage index. The example makes no claim of equivalence for other terms or cutoffs.
+
+Run `.venv/bin/python -B -m coherence_engine.retrieval_showcase --check` to reproduce the [fixture](../fixtures/relate-retrieval.json) against the pinned archive. Omit `--check` to rebuild it. The export checks the archived generation and source hashes. It displays excerpts only from the incidents and standup channels and ENG-124. It includes the alert’s source reference to explain the count difference.
+
 ## GitHub Pages graph exploration
 
 The official Neo4j Browser 2025.8.0 queries a read-only Relate 1.5.0 WebAssembly worker on GitHub Pages. The export clones the SHA-verified synthetic archive through Relate. It packages the clone as compressed snapshot slots and opens those slots in memory. Both the Browser UI and its Bolt workers share the same Relate instance inside the tab.
@@ -216,7 +228,7 @@ The worker caps a returned result at 1,000 rows. An unresponsive query can requi
 
 For release verification, launch the public graph from a new browser profile. Run the recurrence starter. Verify that the November 9 and 25 reports point to ENG-110 and ENG-124 respectively. Confirm that ENG-124 declares a recurrence of ENG-110. Enter a custom count query and check 40,369 nodes and 73,189 relationships. Exercise a path query and a refused write. Verify that no query opens a remote Bolt connection.
 
-Use **Favorites → Aster Harbor questions** to repeat the same ten queries over Pages and local Bolt. Personal favorites and edits survive reload. Use the question about Jules for the dense graph test. A 102-pixel drag in its 61-node result moved all 60 neighbors in the upstream Browser. With the project’s drag handler, each neighbor retained its screen position. The source patch ships beside the Browser source in the Pages export.
+Use **Favorites → Aster Harbor questions** to repeat the same twelve queries over Pages and local Bolt. Personal favorites and edits survive reload. Use the question about Jules for the dense graph test. A 102-pixel drag in its 61-node result moved all 60 neighbors in the upstream Browser. With the project’s drag handler, each neighbor retained its screen position. The source patch ships beside the Browser source in the Pages export.
 
 The opening query ranks passages before it tests for a Jira recurrence. The stored Jina v3 vectors have 256 coordinates each. The strips use a shared scale, with hue for sign and brightness for magnitude. Drag the marker or use the arrow keys to compare coordinates. The index returns 0.9867 for the pair. Raw cosine similarity is 0.9733.
 

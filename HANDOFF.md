@@ -18,16 +18,16 @@ with two customer sites, North and South. In the judge viewer, change the North
 rename link, withhold or grant simulated Operations approval, and inspect the
 independent scheduler and inbox readback. The recorded replay remains available.
 The optional North Ask Both view runs a live, read-only comparison at Maya's cutoff.
-The viewer passed 50 tests, the three North scenarios and strict replay of all 12 recorded calls. The Flint Pier walkthrough passed desktop and portrait browser checks.
+The viewer passed 51 tests, the three North scenarios and strict replay of all 12 recorded calls. The Flint Pier walkthrough passed desktop and portrait browser checks.
 An attended browser walkthrough also reached the Verifier receipt and
 Product’s recorded Discover view. [Demo setup](README.md) ·
 [Build evidence](docs/BUILD.md#north-judge-controls-mvp)
 
-The [Relate showcase](https://juliancrespi.github.io/coherence-engine/#relate) opens on two Slack reports and a Jira recurrence. Compare their passage vectors, trace an attributed source and inspect the eight stored communities. **Favorites → Aster Harbor questions** opens ten editable queries. Use Jules’s records to try dragging and expanding a crowded graph. [Graph verification](docs/BUILD.md#github-pages-graph-exploration)
+The [Relate showcase](https://juliancrespi.github.io/coherence-engine/#relate) opens on two Slack reports and a Jira recurrence. Compare their passage vectors, trace an attributed source and inspect the eight stored communities. The [GraphRAG section](https://juliancrespi.github.io/coherence-engine/#relate/graphrag) compares three retrieval methods and shows why a later Jira comment changes the answer. **Favorites → Aster Harbor questions** opens twelve editable queries. Use Jules’s records to try dragging and expanding a crowded graph. [Graph verification](docs/BUILD.md#github-pages-graph-exploration)
 
 Home introduces Maya and the changed deadline. Its rename preview uses two verified scenario results and keeps the full experiment independent. North opens directly from the Devpost link and shows the current step. Delivery traces the renamed job. Operations reviews the exact change. Verifier checks the scheduler and inbox. The two source passages remain accessible across the rename test. Inspecting a verified receipt unlocks Product’s recorded follow-up.
 
-The six sections share a compact header. Each Flint Pier chapter opens on an attributed record and the responsible person. Judges can inspect the source and add its relationships to the chapter graph. Workday opens on one dated record, with the full activity log available beneath it. The Browser starter shows the expected result for the selected query. Research leads with the paired outcomes and links the OrgForge simulation, ontology, and agent workflow to their evidence.
+The six sections share a compact header. Each Flint Pier chapter opens on an attributed record and the responsible person. Judges can inspect the source and add its relationships to the chapter graph. Workday opens on one dated record, with the full activity log available beneath it. The Browser opens the selected Cypher query in its editor. Research leads with the paired outcomes and links the OrgForge simulation, ontology, and agent workflow to their evidence.
 
 The Workday archive shows the complete evaluator event log by assigned day. November 24 is Day 17 and contains 54 logged events and 29 dated or linked source files. The browser labels final app exports and separates the 19 events recorded on November 25 from events recorded on November 24.
 

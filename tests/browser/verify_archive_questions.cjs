@@ -7,6 +7,8 @@ const base = new URL(process.argv[2]);
 const folder = "Aster Harbor questions";
 const expected = {
   recurrence: /Displaying 4 nodes, 3 relationships/,
+  local: /The local replay passed/,
+  global: /Project Tideglass/,
   incident: /Displaying 2 nodes, 1 relationships/,
   jules: /Displaying 61 nodes, 60 relationships/,
   source: /Displaying 4 nodes, 3 relationships/,
@@ -36,6 +38,13 @@ async function checkShowcase(page) {
     assert.ok(await evidence.isVisible(), selector);
     assert.match(await evidence.textContent(), match);
   }
+  await page.locator('#relate-retrieval[data-loaded="true"]').waitFor();
+  assert.deepEqual(await page.locator("#rag-neighbors code").allTextContents(), ["0.9867", "0.9861", "0.9838"]);
+  assert.equal(await page.locator("#rag-early").innerText(), "0");
+  assert.equal(await page.locator("#rag-late").innerText(), "21");
+  assert.deepEqual(await page.locator("#rag-groups strong").allTextContents(), ["18", "2"]);
+  assert.match(await page.locator(".rag-scope").innerText(), /Datadog alert/);
+  assert.match(await page.locator("#rag-quote").innerText(), /original device timestamp/);
   const members = await page.locator("#cluster-map [data-community]").evaluateAll(items =>
     items.map(item => [Number(item.dataset.records), Number(item.dataset.concepts)]));
   assert.deepEqual(members, [[140,3], [87,2], [72,1], [60,1], [36,0], [23,1], [13,0], [4,0]]);
@@ -65,6 +74,19 @@ async function checkShowcase(page) {
     const cypher = await page.locator("#relate-query-preview").textContent();
     const target = new URL(await launch.getAttribute("href"));
     assert.ok(target.searchParams.get("arg").endsWith(cypher), key + " must open the previewed Cypher");
+  }
+  await page.goto(new URL("#relate/graphrag", base).href);
+  await page.reload();
+  await page.waitForFunction(() => document.activeElement.id === "relate-retrieval");
+  assert.ok(await page.locator(".rag-showcase .relate-kicker").evaluate(el => {
+    const header = document.querySelector(".global-head");
+    return el.getBoundingClientRect().top >= header.getBoundingClientRect().bottom;
+  }), "The sticky header must leave the GraphRAG label visible.");
+  for (const key of ["neighbors", "local", "global"]) {
+    await page.locator('.rag-route a[href="#relate/' + key + '"]').click();
+    await page.waitForFunction(value => document.activeElement.id === "relate-query" &&
+      document.activeElement.value === value, key);
+    assert.ok((await launch.getAttribute("href")).startsWith("http"));
   }
   await page.locator('.cluster-copy a[href="#relate/topics"]').click();
   await page.reload();
@@ -141,6 +163,13 @@ async function run() {
       await frame.getByText(expected[key]).first().waitFor();
       if (key === "recurrence") await checkRecurrence(frame);
       const result = await frame.getByTestId("frameContents").innerText();
+      if (key === "local") {
+        assert.match(result, /2026-11-27T14:39.*Jules.*The local replay passed.*ENG-124\.json#\/comments\/2/s);
+      }
+      if (key === "global") {
+        assert.match(result, /HarborQueue"?\s+18\s+.*Project Tideglass"?\s+2\s+/s);
+        assert.match(result, /standup\/2026-11-27\.json#0/);
+      }
       if (key === "properties") {
         assert.match(result, /KGNode.*JiraIssue.*day.*INTEGER NOT NULL.*6/);
         assert.match(result, /native_id.*STRING NOT NULL.*ENG-110/);
@@ -247,24 +276,25 @@ async function run() {
     await home.addScriptTag({url: installer});
     await home.addScriptTag({url: installer});
     const customized = await home.evaluate(() => JSON.parse(localStorage.getItem("neo4j.documents")));
-    assert.equal(customized.length, 5, "Install four additions once and retain the edited topic query.");
+    assert.equal(customized.length, 7, "Install six additions once and retain the edited topic query.");
     assert.equal(customized[0].content, "// My own topic counts\nRETURN 20");
-    // Upgrade the nine-question release with only one edited script left in its folder.
-    await home.evaluate(() => {
-      const previous = Object.keys(window.archiveQuestions).filter(key => key !== "recurrence");
-      localStorage.setItem("coherence-engine.aster-harbor-questions", JSON.stringify(previous));
-      const [edited] = JSON.parse(localStorage.getItem("neo4j.documents"));
-      localStorage.setItem("neo4j.documents", JSON.stringify([edited]));
-    });
-    await home.addScriptTag({url: installer});
-    await home.addScriptTag({url: installer});
-    const upgraded = await home.evaluate(() => JSON.parse(localStorage.getItem("neo4j.documents")));
-    assert.deepEqual(upgraded[0], customized[0]);
-    assert.equal(upgraded.length, 2);
-    assert.equal(upgraded[1].id, "coherence-engine-aster-harbor-recurrence");
-    await home.evaluate(edited => localStorage.setItem("neo4j.documents", JSON.stringify([edited])), upgraded[0]);
-    await home.addScriptTag({url: installer});
-    assert.deepEqual(await home.evaluate(() => JSON.parse(localStorage.getItem("neo4j.documents"))), [upgraded[0]]);
+    // Upgrade both previous releases, preserving a lone edited topic and every deletion.
+    for (const additions of [["recurrence", "local", "global"], ["local", "global"]]) {
+      await home.evaluate(({additions, edited}) => {
+        const previous = Object.keys(window.archiveQuestions).filter(key => !additions.includes(key));
+        localStorage.setItem("coherence-engine.aster-harbor-questions", JSON.stringify(previous));
+        localStorage.setItem("neo4j.documents", JSON.stringify([edited]));
+      }, {additions, edited: customized[0]});
+      await home.addScriptTag({url: installer});
+      await home.addScriptTag({url: installer});
+      const upgraded = await home.evaluate(() => JSON.parse(localStorage.getItem("neo4j.documents")));
+      assert.deepEqual(upgraded[0], customized[0]);
+      assert.deepEqual(upgraded.slice(1).map(entry => entry.id),
+        additions.map(key => "coherence-engine-aster-harbor-" + key));
+      await home.evaluate(edited => localStorage.setItem("neo4j.documents", JSON.stringify([edited])), upgraded[0]);
+      await home.addScriptTag({url: installer});
+      assert.deepEqual(await home.evaluate(() => JSON.parse(localStorage.getItem("neo4j.documents"))), [upgraded[0]]);
+    }
     await home.evaluate(() => {
       localStorage.setItem("neo4j.settings", JSON.stringify({initCmd: ":play start", maxHistory: 73}));
       const folder = "coherence-engine-aster-harbor";
@@ -290,7 +320,7 @@ ORDER BY records DESC, topic`},
     await existing.getByTestId("expandFolder-My renamed folder").click();
     await existing.getByTestId("scriptTitle-My edited legacy script").waitFor();
     for (const {key, title} of questions) {
-      const visible = ["topics", "properties", "neighbors", "indexes", "recurrence"].includes(key);
+      const visible = ["topics", "properties", "neighbors", "indexes", "recurrence", "local", "global"].includes(key);
       assert.equal(await existing.getByTestId("scriptTitle-" + title).count(), visible ? 1 : 0);
     }
     const topics = await existing.evaluate(() => JSON.parse(localStorage.getItem("neo4j.documents"))

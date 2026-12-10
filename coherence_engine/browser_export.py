@@ -40,8 +40,8 @@ def add_browser_questions(html):
   white-space: normal; overflow-wrap: anywhere; line-height: 1.35;
 }
 </style>
-<script src="../archive-questions.js?v=relate-story-2"></script>
-<script src="../install-browser-questions.js?v=relate-story-2"></script>
+<script src="../archive-questions.js?v=relate-rag-3"></script>
+<script src="../install-browser-questions.js?v=relate-rag-3"></script>
 """
     return html.replace("</head>", additions + "</head>", 1)
 

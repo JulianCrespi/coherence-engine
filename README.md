@@ -63,7 +63,9 @@ Open the [Relate showcase](https://juliancrespi.github.io/coherence-engine/#rela
 
 Compare the two 256-dimensional vectors and follow Imani’s Slack message to its source. Inspect [node properties](https://juliancrespi.github.io/coherence-engine/#relate/properties), [relationships](https://juliancrespi.github.io/coherence-engine/#relate/incident), [Leiden communities](https://juliancrespi.github.io/coherence-engine/#relate/topics) or [vector search](https://juliancrespi.github.io/coherence-engine/#relate/neighbors) in Cypher.
 
-Open the star in the left sidebar and choose **Favorites → Aster Harbor questions** for all ten queries. Select a question to load its Cypher in the editor. Drag a node to place it, double-click to expand its neighbors, or switch to Table to read individual records.
+The [GraphRAG example](https://juliancrespi.github.io/coherence-engine/#relate/graphrag) compares vector, local and global search. See why 21 local text matches for ENG-124 become 20 grouped passages. Follow the [latest Jira comment](https://juliancrespi.github.io/coherence-engine/#relate/local) and [community matches](https://juliancrespi.github.io/coherence-engine/#relate/global) in Cypher. The worked answer is prewritten.
+
+Open the star in the left sidebar and choose **Favorites → Aster Harbor questions** for all twelve queries. Select a question to load its Cypher in the editor. Drag a node to place it, double-click to expand its neighbors, or switch to Table to read individual records.
 
 On GitHub Pages, Relate runs read-only on your device. Add `LIMIT` or aggregate a result that exceeds 1,000 rows.
 
