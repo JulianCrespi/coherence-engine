@@ -5,6 +5,8 @@ repository is the working home for the prototype and Aster Harbor research.
 
 ## 2026-12-09
 
+- Aligned the README with the hackathon template and put the three North checks, local setup, and graph location together.
+
 - Applied the Research evidence design across the casebook. Added soft depth to its layer controls and brought the independent North receipt into view.
 - Kept one rename control with the source evidence. Deferred the hosted Neo4j Browser controls until the archive connects. Moved key-free setup and the expected result closer to the README opening.
 

@@ -1,20 +1,28 @@
 # Coherence Engine
 
-**Carry a changed customer commitment across a team handoff.**
+**Trace a changed customer deadline from a team handoff to an approved scheduler repair and a verified simulated delivery.**
 
-*Relate by Neo4j Hackathon 2026 · Research prototype · Proprietary software*
+[**Run the North demo**](https://juliancrespi.github.io/coherence-engine/#respond) · [Run locally](#run-the-judge-walkthrough)
 
-[Vibe-coded by Julián Crespi with OpenAI Codex.](#project-direction-and-implementation)
+Vibe-coded by Julián Crespi with OpenAI Codex for the Relate by Neo4j Hackathon. [Project direction and implementation](#project-direction-and-implementation)
 
-**[Try the North decision](https://juliancrespi.github.io/coherence-engine/#respond)** · [Follow Flint Pier](https://juliancrespi.github.io/coherence-engine/#story) · [Explore the graph](https://juliancrespi.github.io/coherence-engine/#relate)
+## Use case
 
-North is a fictional customer site of Aster Harbor Instruments. Incoming Delivery lead Maya inherits Ari’s handoff. Neo4j Relate checks whether the dated records trace North’s changed deadline to one permitted scheduler job. Operations can approve that exact repair. A separate simulated inbox verifies delivery at 24 hours.
+Delivery teams inherit commitments scattered across contracts, handoff notes, and scheduler records. In this simulation, a signed amendment changes North's critical notice deadline from 48 to 24 hours. The incoming lead needs to identify the right job, get Operations approval, and verify delivery. South's 48-hour schedule makes it possible to check whether the repair stayed within scope.
 
-GitHub Pages opens verified replay snapshots. The [key-free local walkthrough](#run-the-judge-walkthrough) reruns the checks in fresh stores. [Research evidence and limitations](https://juliancrespi.github.io/coherence-engine/#research) · [Project checkpoint](HANDOFF.md)
+## How it uses Relate
 
-## Run the judge walkthrough
+- **Mode** · Single file.
+- **Why** · Judges can reopen the packaged graph locally without a separate database server.
+- **Graph** · North's signed amendment establishes the deadline. The handoff identifies the `north-critical` component. A `REVISED_BY` edge connects the component to the scheduler record that names `notify-8`. Removing the edge keeps both source records visible and prevents the repair proposal.
 
-Use Python 3.14. The North experiment and recorded replay run without an API key, model account, or model weights.
+The hosted North demo opens verified snapshots. The local walkthrough reruns each case in fresh embedded Relate and SQLite stores. The hosted graph explorer runs read-only Cypher in a Relate WebAssembly worker against the separate workday archive.
+
+## Setup and run
+
+### Run the judge walkthrough
+
+Install Python 3.14. The walkthrough runs without an API key, model account, or model weights.
 
 ```sh
 git clone https://github.com/JulianCrespi/coherence-engine.git
@@ -24,17 +32,22 @@ python3.14 -m venv .venv
 .venv/bin/python -B judge_replay.py --serve
 ```
 
-Open the [judge viewer](http://127.0.0.1:8765/). If port 8765 is busy, run
-`.venv/bin/python -B judge_replay.py --serve --port 0` and open the URL it prints.
-Keep the terminal running while you use the viewer. If it displays **Failed to fetch**,
-restart the server. Select **Reload experiment** if the URL stays the same.
-If the port changes, open the newly printed URL.
+Open the [local judge viewer](http://127.0.0.1:8765/#respond). If port 8765 is busy, add `--port 0` and open the printed URL, then select **North experiment**. Keep the server running during the walkthrough. If the viewer displays **Failed to fetch**, restart the server and reopen its URL.
 
-Open **North experiment**. Disconnect the rename to see the job disappear while both records stay visible. Restore the link and review the pending repair as Operations. After approval, **Inspect North receipt** shows North’s simulated notice at 24 hours and South’s unchanged 48-hour schedule.
+### Run the North notice test
 
-## How it uses Relate
+1. Select **Disconnect rename**. Both source records stay visible. The job becomes unresolved and the proposal disappears. **Inspect the Cypher** shows the traversal.
+2. Select **Restore rename**, then **Review as Operations**. Select **Withhold approval** to check the empty simulated inbox and North's unchanged 48-hour schedule.
+3. Select **Back to decision**, then **Review as Operations** and **Approve notify-8 at 24h**.
+4. Select **Inspect North receipt**. The independent simulated inbox confirms `notify-8` arrived at `north-customer-inbox` after 24 hours. South stays at 48 hours.
 
-Relate traverses the handoff and scheduler rename to identify the affected job. The [saved North graph](data/north.rl) uses single-file mode. You can reopen it without a database server. The local walkthrough builds disposable Relate and SQLite stores. GitHub Pages presents verified North snapshots and runs read-only Cypher against the separate archive in a Relate WebAssembly worker.
+**Reset experiment** restores the pending proposal and original schedule. The local approval run includes independent scheduler and inbox readback. The **Verifier** displays those results.
+
+**Remember** and **Discover** rerun the effects of the recorded model requests. **Respond** uses scripted tool calls for the North experiment. All people, records, and business systems in the demo are fictional.
+
+## Where the data lives
+
+The [saved North graph](data/north.rl) contains the temporal observations, versioned evidence, and Commercial Ops notification behind the handoff. To inspect the packaged graph locally, open the [read-only North comparison](#try-ask-both-as-maya). To query the separate workday archive, open the [hosted graph explorer](https://juliancrespi.github.io/coherence-engine/#relate).
 
 ## Explore the casebook
 
@@ -54,24 +67,11 @@ To use the local Relate Bolt server, install the [Relate CLI](https://relatedb.a
 
 Choose **Neo4j Browser** in the header, select a starter query, and open the official Browser. Select **Run** to draw the result. If prompted, choose **No authentication** with the prefilled Bolt address. The loopback Bolt listener serves the full synthetic archive in read-only mode. The Browser can also run other Cypher queries against that archive. It shuts down with the walkthrough server.
 
-### Run the North notice test
+### Browse the workday archive
 
-Choose **North experiment** in the header. The source passages and rename control appear together. The Relate graph sits beside the sources on desktop and directly after them on phones. Use **Switch viewpoint (optional)** to explore roles independently.
+Choose **Workday archive** in the header to browse logged events across 20 simulated workdays. It opens on **November 24, Day 17**. Inspect an event or switch to **App records**.
 
-1. Read Ari’s handoff and the scheduler rename. Select **Disconnect rename**. Both records stay visible and the target becomes unresolved. **Inspect the Cypher** opens the traversal.
-2. Select **Restore rename**. Relate resolves `notify-8` and creates one pending proposal.
-3. Select **Review as Operations**, then **Withhold approval**. Check the unchanged scheduler and empty inbox.
-4. Select **Back to decision**, then **Review as Operations** and **Approve notify-8 at 24h**.
-5. Select **Inspect North receipt**. Check the 24-hour delivery, South’s 48-hour window, and both unchanged 720-hour monthly jobs.
-
-Choose **Workday archive** in the header to browse all logged events for each of the 20 simulated workdays. It opens on **November 24, Day 17**. Inspect an event or switch to **App records**. The timeline groups records by their original timestamp, including events recorded after the assigned date. App files can be dated on the selected day or referenced by its events. Historical Jira, Git, and Salesforce records carry a final-export label. The featured record still shows an employee-agent assignment read from the packaged Relate startup graph.
-
-**Reset experiment** restores the pending proposal and the original schedule. In the local walkthrough, each control runs the scripted fixture in a new temporary Relate store and SQLite simulator.
-Approval reruns the fixture through approval and verification in one execution. **Verifier** displays the independent readback already produced by that run.
-
-**Remember** and optional **Discover** show the original recorded model replay. The replay reruns its graph and simulator operations and compares them with the recording.
-**Respond** uses deterministic scripted tool calls for the interactive experiment. All people, records, and business systems in this demo are fictional.
-Licensing remains on hold. [Expected North outcomes](docs/hackathon-review/README.md#reproduce-the-north-experiment)
+The timeline groups records by their original timestamp, including events recorded after the assigned date. App files can be dated on the selected day or referenced by its events. Historical Jira, Git, and Salesforce records carry a final-export label. The featured record shows an employee-agent assignment from the packaged Relate startup graph.
 
 ### Build the GitHub Pages export
 
@@ -145,7 +145,9 @@ The research explores five capabilities. The hackathon prototype illustrates con
 
 ![Coherence Engine. Turning organizational memory into collective intelligence.](docs/assets/coherence-engine-header.webp)
 
-Coherence Engine builds on Julián Crespi's independent Daydreamer research into persistent AI memory, knowledge graphs, and human-agent collaboration. The hackathon implementation applies those ideas to organizational learning. See the [design contract](viewer/DESIGN.md) and the [judge review](docs/hackathon-review/README.md). The public [research workspace](research/README.md) contains the paired evaluator, synthetic studies, and evidence. The [archive viewer](research/archive/README.md) runs locally from the bundled four-week simulation.
+The North prototype was built for the hackathon. It draws on Julián Crespi's prior Daydreamer research into persistent AI memory, knowledge graphs, and human-agent collaboration. The supporting simulation adapts MIT-licensed OrgForge components. [OrgForge provenance and license](research/pilots/orgforge-native/README.md)
+
+See the [design contract](viewer/DESIGN.md), the [judge review](docs/hackathon-review/README.md), and the [project checkpoint](HANDOFF.md). The [research workspace](research/README.md) contains the paired evaluator, synthetic studies, and evidence. The [archive viewer](research/archive/README.md) runs locally from the bundled four-week simulation.
 
 Coherence Engine is an experimental research prototype for the 2026 Relate by Neo4j Hackathon. The fictional demonstration establishes the behavior of the implemented scenarios. Longitudinal organizational learning remains an open research question.
 
