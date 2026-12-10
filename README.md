@@ -15,7 +15,7 @@ Delivery teams inherit commitments scattered across contracts, handoff notes, an
 ## How it uses Relate
 
 - **Mode** · Single file.
-- **Why** · Judges can reopen the packaged graph locally without a separate database server.
+- **Why** · Judges can reopen the [packaged graph](data/north.rl) locally without a separate database server.
 - **Graph** · North's signed amendment establishes the deadline. The handoff identifies the `north-critical` component. A `REVISED_BY` edge connects the component to the scheduler record that names `notify-8`. Removing the edge keeps both source records visible and prevents the repair proposal.
 
 The hosted North demo opens verified snapshots. The local walkthrough reruns each case in fresh embedded Relate and SQLite stores. The hosted graph explorer runs read-only Cypher in a Relate WebAssembly worker against the separate workday archive.
@@ -24,7 +24,7 @@ The hosted North demo opens verified snapshots. The local walkthrough reruns eac
 
 ### Run the judge walkthrough
 
-Install Python 3.14. The walkthrough runs without an API key, model account, or model weights.
+Install Git and Python 3.14. The commands use a macOS or Linux shell and install `relate-db==1.2.0`. The walkthrough requires no API key, model account, or model weights.
 
 ```sh
 git clone https://github.com/JulianCrespi/coherence-engine.git
@@ -69,7 +69,7 @@ Open the star in the left sidebar and choose **Favorites → Aster Harbor questi
 
 On GitHub Pages, Relate runs read-only on your device. Add `LIMIT` or aggregate a result that exceeds 1,000 rows.
 
-To use the local Relate Bolt server, install the [Relate CLI](https://relatedb.ai/docs/get-started/install/) and use an [official self-hosted Neo4j Browser JAR](https://neo4j.com/docs/browser/legacy/deployment-modes/dedicated-web-server/). The walkthrough serves the Browser files from the JAR.
+To query the archive over local Bolt, install Relate CLI 1.5.0 and use the Neo4j Browser 2025.8.0 JAR pinned in the Pages build instructions. The walkthrough serves Browser from that JAR. [Relate CLI installation](https://relatedb.ai/docs/get-started/install/) · [Pinned Browser files](#build-the-github-pages-export)
 
 ```sh
 .venv/bin/python -B judge_replay.py --serve --relate-cli relate --browser-jar /path/to/neo4j-browser.jar
@@ -112,9 +112,11 @@ To rebuild the North graph in a separate file, run the following commands.
 
 ## Try Ask Both as Maya
 
+Ask Both is a separate, optional research comparison. The contest entry uses the key-free North walkthrough and the hosted archive.
+
 Run `.venv/bin/python -B north_ask.py` and open the [North viewer](http://127.0.0.1:8773/). On Day 13, Maya sees the 48-hour rule. On Day 14, the simulated Commercial Ops watch surfaces the signed 24-hour amendment. Open the observation to see its Day 10 effective date and Day 14 recording date.
 
-For live answers, install the Codex CLI and sign in to ChatGPT. Ask a fictional question as Maya. Both GPT-6.2 Sol Low calls receive the same role, question, cutoff, and permitted sources. The Relate answer also receives the applicable rule, evidence path, and watch activity. Each answer shows its citations and token use. The comparison is read-only.
+For live answers, install the Codex CLI and sign in to your own ChatGPT account with `codex login`. The comparison uses OpenAI GPT-6.2 Sol with low reasoning effort and takes no API key. Both calls receive the same role, question, cutoff, and permitted sources. The Relate answer also receives the applicable rule, evidence path, and watch activity. Each answer shows its citations and token use.
 
 ## Verify the demo
 
@@ -147,13 +149,20 @@ The research explores five capabilities. The hackathon prototype illustrates con
 ## Technology and AI use
 
 - **Relate 1.2.0** stores the graph and runs parameterized Cypher queries through its embedded Python binding.
+- **Relate 1.5.0 and Neo4j Browser 2025.8.0** run the archive explorer. GitHub Pages uses WebAssembly and the local explorer uses Bolt.
+- **Jina Embeddings v3** produced the stored 256-dimensional vectors. Relate's vector index ranks the passages, and Cypher follows their source and Jira links. The archive also includes stored Leiden community memberships.
 - **Python and SQLite** run the agent gateway, viewers, simulated scheduler, and independent inbox.
 - **Qwen3 1.7B** produced the recorded model requests used in the judge replay.
+- **OpenAI Codex** wrote code, tests, and documentation under Julián Crespi's direction. Maya’s Home illustration is AI-generated.
 - **GPT-6.2 Sol Low** powers the optional live North comparison through the signed-in Codex CLI.
 
-## Research background and status
+## Prior work
 
-The North prototype was built for the hackathon. It draws on Julián Crespi's prior Daydreamer research into persistent AI memory, knowledge graphs, and human-agent collaboration. The supporting simulation adapts MIT-licensed OrgForge components. [OrgForge provenance and license](research/pilots/orgforge-native/README.md)
+Julián started the North prototype during the contest. The November 23 proposal and November 25 first public repository commit document its origin. The entry covers the North decision, its reproducible controls, and the Relate archive walkthrough built during the contest. [Project proposal](docs/APPLICATION.md#original-proposal-and-rehearsal-plan) · [First commit](https://github.com/JulianCrespi/coherence-engine/commit/447de5f812534931e8354150d70a45a13b54f484)
+
+The prototype draws on earlier Daydreamer research into persistent AI memory, knowledge graphs, and human-agent collaboration. The supporting simulation adapts MIT-licensed OrgForge components. [OrgForge provenance](research/pilots/orgforge-native/README.md) · [OrgForge license](research/pilots/orgforge-native/LICENSE-ORGFORGE)
+
+## Research background and status
 
 See the [design contract](viewer/DESIGN.md), the [judge review](docs/hackathon-review/README.md), and the [project checkpoint](HANDOFF.md). The [research workspace](research/README.md) contains the paired evaluator, synthetic studies, and evidence. The [archive viewer](research/archive/README.md) runs locally from the bundled four-week simulation.
 

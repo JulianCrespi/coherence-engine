@@ -55,14 +55,15 @@ Tideglass. Discovery breadth remains an open question.
 
 ## Next work
 
+For submission, record the [85-second North walkthrough](docs/DEMO.md#judge-walkthrough-and-film) and verify signed-out playback from Devpost. The [application record](docs/APPLICATION.md#devpost-project-record) tracks the form and the license question. The official deadline is Friday, December 11 at 11 p.m. in Santiago. [Contest schedule](https://relate.devpost.com/details/dates)
+
 1. **Rehearse the North judge path with unfamiliar users.** Use the
    [judge walkthrough and expected outcomes](docs/hackathon-review/README.md#reproduce-the-north-experiment).
    Time an unaided first-time judge from setup to the receipt. Record any
    help and whether they can explain why the target disappears, who authorizes
    the repair, and what evidence closes the handoff.
    Run the [three-case check](docs/hackathon-review/verify_north_decision.py)
-   from the repository root. Then verify setup on a separate machine and
-   record the shorter film. Product replay remains supporting material.
+   from the repository root. Then verify setup on a separate machine.
    Licensing is on hold by the owner's direction.
 2. **Test exact evidence delivery through the existing handoff.** Only one
    of four receivers opened the exact record in the clock smoke test.

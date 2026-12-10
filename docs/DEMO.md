@@ -9,11 +9,18 @@ What if a company could learn from its own experience? Every employee has a pers
 
 ## Judge walkthrough and film
 
-Open **Try the North experiment** from Home. Read Ari’s handoff and the scheduler rename together. Disconnect `REVISED_BY` and show the target disappear while both records stay visible. Restore the edge. In Operations, select **Withhold approval and inspect** to see the unchanged scheduler and empty inbox.
+Record the [North experiment](https://juliancrespi.github.io/coherence-engine/#respond) with these four shots. Keep the **Verified scenario snapshots** label visible if you record the hosted walkthrough.
 
-Return to the decision and approve the exact North repair. Select **Inspect North receipt**. End the cut on the simulated inbox receipt and the three unchanged jobs. Keep the replay or scripted-run label visible. The original recorded Product scene remains supporting material.
+| Time | Show |
+| --- | --- |
+| 0–15 s | Explain the handoff. Maya inherits a signed amendment that cuts North’s critical notice deadline from 48 to 24 hours. |
+| 15–40 s | Show Ari’s handoff and the later scheduler rename. Select **Disconnect rename** to show the missing target and proposal. Select **Restore rename** to recover `notify-8`. |
+| 40–60 s | Select **Review as Operations**, then **Withhold approval**. Show North still at 48 hours and the empty simulated inbox. |
+| 60–85 s | Select **Return to decision**, **Approve notify-8 at 24h**, then **Inspect North receipt**. End on the independent simulated 24-hour receipt and the three unchanged schedules. |
 
-The final film and unaided rehearsal remain open.
+Use your own recording, editing, and graphics. Verify that the video opens from Devpost without sign-in or payment. [Official rules §4](https://relate.devpost.com/rules) · [Devpost video instructions](https://help.devpost.com/article/85-uploading-a-demo-video)
+
+The final film and unaided rehearsal remain open. The original rehearsal is [archived with its receipt](../research/evidence/demo-rehearsal/rehearsal-receipt.md).
 
 ## Original two-minute storyboard
 

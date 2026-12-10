@@ -5,6 +5,8 @@ repository is the working home for the prototype and Aster Harbor research.
 
 ## 2026-12-10
 
+- Matched the judge setup and disclosures to the Devpost entry. Added the current North recording steps and distinguished the key-free entry from the optional live research comparison.
+
 - Added the [GraphRAG case](https://juliancrespi.github.io/coherence-engine/#relate/graphrag), two saved Cypher questions and a reproducible ENG-124 evidence export. The case explains the ungrouped Datadog alert and distinguishes a local test report from deployment.
 
 - Made the Relate evidence visible on the page. Compare Imani’s passage vectors, follow her source path and inspect all 443 members by group and type. The tenth saved query ranks a match before it checks Jira for a declared recurrence.

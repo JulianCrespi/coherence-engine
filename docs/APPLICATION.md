@@ -10,21 +10,23 @@ Operations approval, and inspect delivery in a separate simulated inbox. [Public
 
 ## Devpost project record
 
-The [judge review](hackathon-review/README.md) records the November 29
-eligibility and access checks, the proposed entry scope, and submission
-checklist. Licensing is on hold as of November 30.
+The entry covers the North decision and the Relate archive walkthrough. Both run without a judge account or API key. Ask Both is optional research and uses the reader’s own Codex sign-in. [Technology and AI use](../README.md#technology-and-ai-use) · [Prior work](../README.md#prior-work)
 
 Julián supplied the project intro. Use these values for the entry's additional information. Final submission remains a separate decision.
 
 | Field | Value |
 | --- | --- |
+| Title | Coherence Engine |
 | Public GitHub repo | [Coherence Engine](https://github.com/JulianCrespi/coherence-engine) |
+| Working demo | [North experiment](https://juliancrespi.github.io/coherence-engine/#respond) |
 | Relate mode | Single file |
 | Persistent store | `data/north.rl` |
 | Mode rationale | Single-file mode lets judges reopen the packaged North graph without running a separate database server. It contains temporal observations, versioned evidence, and the Commercial Ops notification. |
 | Repository and runtime | The repository uses the `relate` topic. The interactive walkthrough uses disposable Relate and SQLite stores. The packaged North graph supports the separate read-only comparison. |
 
-The [proprietary evaluation license](https://github.com/JulianCrespi/coherence-engine/blob/main/LICENSE) gives organizers and judges permission to run the code for the competition. A written eligibility ruling from Neo4j remains open. [Current handoff](../HANDOFF.md) · [Official rules](https://relate.devpost.com/rules)
+On December 10, the draft saved the revised project story and links to the demo and repository. Its video field remained empty. Section 4 accepts a video up to two minutes or a working demo link. Devpost marks the video field required and repeats the one- to two-minute request on the finalization page. [Devpost draft](https://devpost.com/submit-to/32024-relate-by-neo4j-hackathon/manage/submissions/1320909-coherence-engine/project_details/edit) · [Recording plan](DEMO.md#judge-walkthrough-and-film) · [Official rules](https://relate.devpost.com/rules)
+
+The proprietary evaluation license gives organizers and judges permission to run the code for the competition. Section 3 encourages open-source licensing. Section 8 describes the code as governed by an open-source license. Organizer confirmation for this evaluation license remains open. [Project license](../LICENSE) · [Official rules §§3 and 8](https://relate.devpost.com/rules)
 
 ## Hackathon project update
 

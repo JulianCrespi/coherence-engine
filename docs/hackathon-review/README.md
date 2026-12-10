@@ -8,10 +8,10 @@
 
 ## Reproduce the North experiment
 
-[Open the GitHub Pages walkthrough](https://juliancrespi.github.io/coherence-engine/) for the recorded North scenarios and the [full Relate graph in Neo4j Browser](https://juliancrespi.github.io/coherence-engine/#relate). Use the local walkthrough to rerun the North experiment.
+[Open the North experiment](https://juliancrespi.github.io/coherence-engine/#respond) for verified scenario snapshots. Use the local walkthrough to rerun the experiment. [Full Relate graph in Neo4j Browser](https://juliancrespi.github.io/coherence-engine/#relate)
 
 Use the [judge setup](../../README.md#run-the-judge-walkthrough) to start the loopback server without an API key. If the default port is busy, add `--port 0` and open the printed URL.
-From **Remember**, open **Respond** and read both passages before changing the relationship.
+Read both source passages before selecting **Disconnect rename**.
 
 | Run | `REVISED_BY` | Targets | Proposals | Effects | Receipts | North | Handoff |
 | --- | --- | ---: | ---: | ---: | ---: | --- | --- |
@@ -23,7 +23,7 @@ In every run, Delivery can read the same two passages. South stays at 48 hours. 
 Under **Verifier**, inspect the persisted scheduler and independent inbox. The approved run delivers `notify-8` to `north-customer-inbox` after 24 hours.
 **Discover** becomes available after you inspect that receipt. It shows the historical Product replay.
 
-Each control creates a fresh Relate and SQLite store. Approval reruns the deterministic fixture and produces the verified readback in that same execution.
+In the local walkthrough, each control creates a fresh Relate and SQLite store. Approval reruns the deterministic fixture and produces the verified readback in that same execution.
 Reset starts another run with approval withheld. Browser tabs on one server share the current experiment. A stale action requires the judge to reload its current state.
 
 Run `.venv/bin/python -B docs/hackathon-review/verify_north_decision.py` to reproduce the three scripted cases outside the browser.
@@ -144,6 +144,8 @@ Keep a readable label on screen for recorded model calls and simulated business 
 3. **Test comparative benefit on fresh cases.** Give competent record search with ordinary joins and Relate the same facts, roles, access, deadlines, and evidence display. Hold the Coherence Pass fixed. Measure verified on-time actions and incorrect actions. Check whether equal outcomes took less reviewer time. Evaluate the pass separately with retrieval fixed. An increase in acceptance alone can include unsafe acceptances. After both arms deliver exact evidence, test clock labels with matched and reversed clock ordering. [Measures, denominators and acceptance evidence](../../research/VALIDATION_ROADMAP.md#measure-improvements-in-a-fresh-pair)
 
 ## Submission checklist
+
+See the [application record](../APPLICATION.md#devpost-project-record) for the December 10 draft state and [recording plan](../DEMO.md#judge-walkthrough-and-film) for the final film.
 
 - [ ] Record the owner’s eventual licensing disposition. Eligibility remains **on hold**. Confirm entrant, employer and asset-rights declarations before submission.
 - [ ] Put the title, intended user, decision, synthetic systems, earlier research, contest-period work, third-party components and significant AI use in Devpost.
