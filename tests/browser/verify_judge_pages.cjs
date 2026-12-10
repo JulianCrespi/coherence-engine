@@ -1,0 +1,132 @@
+"use strict";
+
+const assert = require("node:assert/strict");
+const {chromium} = require("playwright-core");
+
+const base = new URL(process.argv[2]);
+const main = "#scenario-next";
+const rename = "#scenario-rename";
+const receipt = "#north-verification";
+const deadline = "north-customer-inbox received notify-8 after 24 hours";
+
+async function text(page, selector, expected) {
+  const result = page.locator(selector).filter({hasText: expected});
+  await result.waitFor({state: "visible"});
+  return result.innerText();
+}
+
+async function inFirstView(page, selector) {
+  return page.locator(selector).evaluate(element => {
+    const bounds = element.getBoundingClientRect();
+    const header = document.querySelector(".global-head");
+    const top = getComputedStyle(header).position === "sticky"
+      ? header.getBoundingClientRect().bottom : 0;
+    return bounds.top >= top && bounds.bottom <= innerHeight;
+  });
+}
+
+async function newPage(browser, viewport, run) {
+  const context = await browser.newContext({viewport, reducedMotion: "reduce"});
+  try {
+    const page = await context.newPage();
+    page.setDefaultTimeout(18000);
+    const errors = [];
+    page.on("pageerror", error => errors.push(error.message));
+    await run(page, context);
+    assert.deepEqual(errors, []);
+  } finally {
+    await context.close();
+  }
+}
+
+async function north(page, approve) {
+  await page.goto(base.href);
+  await page.locator(".home-proof-toggle:enabled").waitFor();
+  await page.getByRole("button", {name: "Disconnect link", exact: true}).click();
+  await text(page, "#home-proof-result", "No job resolved");
+  await page.getByRole("button", {name: "Restore link", exact: true}).click();
+  await text(page, "#home-proof-result", "notify-8");
+
+  await page.getByRole("link", {name: "Try the North experiment", exact: true}).click();
+  await text(page, "#proof-target", "notify-8");
+  const sources = page.locator("#pinned-sources blockquote");
+  const original = await sources.allTextContents();
+  assert.equal(original.length, 2);
+  assert.equal(await page.getByRole("button", {name: "Disconnect rename", exact: true}).count(), 1);
+  assert.ok(await inFirstView(page, rename), "The North rename test must fit the first view.");
+  await page.locator(rename).click();
+  await text(page, "#proof-target", "Target unresolved");
+  assert.deepEqual(await sources.allTextContents(), original);
+  await page.locator(rename).click();
+  await text(page, "#proof-target", "notify-8");
+
+  await page.locator(main).click();
+  await text(page, main, "Approve notify-8 at 24h");
+  if (approve) {
+    await page.locator(main).click();
+    await text(page, main, "Inspect North receipt");
+    await page.locator(main).click();
+    await text(page, receipt + " .receipt-summary", deadline);
+    assert.equal(await page.evaluate(() => document.activeElement.id), "verification-title");
+    await text(page, receipt + " tbody tr:nth-child(2)", /South.*48 h/s);
+    assert.ok(await inFirstView(page, receipt + " .receipt-summary"), "The receipt must land in view.");
+    assert.ok(await inFirstView(page, receipt + " tbody tr:nth-child(2)"), "South must be visible with the receipt.");
+  } else {
+    await page.getByRole("button", {name: "Withhold approval", exact: true}).click();
+    await text(page, receipt + " .receipt-summary", "no receipt");
+    await text(page, receipt + " tbody tr:first-child", /North.*48 h/s);
+    for (const count of ["Effects", "Receipts"]) {
+      const row = page.locator("#outcomes dl > div").filter({has: page.getByText(count, {exact: true})});
+      assert.equal(await row.locator("dd").innerText(), "0");
+    }
+  }
+}
+
+async function graph(page, context) {
+  await page.goto(new URL("#relate", base).href);
+  let resumeArchive;
+  const release = new Promise(resolve => { resumeArchive = resolve; });
+  await context.route("**/archive-worker.js", async route => {
+    await release;
+    await route.continue();
+  }, {times: 1});
+  const nextTab = context.waitForEvent("page");
+  await page.getByRole("link", {name: /Open Neo4j Browser/}).click();
+  const browserPage = await nextTab;
+  browserPage.setDefaultTimeout(30000);
+  try {
+    await browserPage.locator("#mount[inert]").waitFor({state: "attached"});
+    await browserPage.locator("#archive-progress").waitFor();
+    const run = browserPage.getByTestId("editor-Run");
+    await run.waitFor();
+    assert.ok(await run.evaluate(button => Boolean(button.closest("[inert]"))));
+  } finally {
+    resumeArchive();
+  }
+  await browserPage.locator("#mount:not([inert])").waitFor({state: "attached"});
+  await browserPage.getByTestId("editor-Run").click();
+  await browserPage.getByText(/Displaying 2 nodes, 1 relationships/).waitFor();
+}
+
+(async () => {
+  const options = process.env.CHROME_PATH ? {executablePath: process.env.CHROME_PATH} : {};
+  const browser = await chromium.launch(options);
+  const desktop = {width: 1280, height: 720};
+  try {
+    await newPage(browser, desktop, async page => {
+      await page.goto(new URL("#research", base).href);
+      await page.getByRole("heading", {name: "Research and evidence", exact: true}).waitFor();
+      assert.equal(await page.evaluate(() => scrollY), 0, "Research links must open at the introduction.");
+    });
+    await newPage(browser, desktop, page => north(page, true));
+    await newPage(browser, {width: 390, height: 844}, page => north(page, true));
+    await newPage(browser, desktop, page => north(page, false));
+    await newPage(browser, desktop, graph);
+    console.log("Passed North approval, withheld approval, rename proof, and hosted Browser startup.");
+  } finally {
+    await browser.close();
+  }
+})().catch(error => {
+  console.error(error);
+  process.exitCode = 1;
+});

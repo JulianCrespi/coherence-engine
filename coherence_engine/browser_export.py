@@ -104,7 +104,7 @@ def bundle_browser(output, store, downloads, relate_cli, viewer):
     if len(scripts) != 4 or not scripts[-1].startswith("app-"):
         raise ValueError("Neo4j Browser entry points differ from the pinned distribution.")
     # Keep the official asset execution order after installing the archive transport.
-    loader = 'import "./connect-archive.js";\nconst assets = ' + json.dumps(scripts) + ";\n"
+    loader = 'import "./connect-archive.js?v=archive-ready";\nconst assets = ' + json.dumps(scripts) + ";\n"
     loader += """for (const source of assets) {
   const script = document.createElement("script");
   script.src = source;
@@ -114,11 +114,15 @@ def bundle_browser(output, store, downloads, relate_cli, viewer):
 """
     (output / "load-browser.js").write_text(loader, encoding="utf-8")
     html = SCRIPTS.sub("", html)
+    if html.count('<div id="mount">') != 1:
+        raise ValueError("Neo4j Browser mount differs from the pinned distribution.")
+    html = html.replace('<div id="mount">', '<div id="mount" inert>')
     html = html.replace("<head>", """<head>
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self'; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: blob:; worker-src 'self' blob:; object-src 'none'">
-<style>#archive-progress { position: fixed; bottom: 1rem; left: 5rem; z-index: 20;
-  margin: 0; padding: .75rem 1rem; background: #12223d; color: white; border-radius: .5rem; }</style>
+<style>#archive-progress { position: fixed; bottom: 1rem; left: 1rem; right: 1rem; width: fit-content; z-index: 20;
+  margin: 0; padding: .75rem 1rem; background: #12223d; color: white; border-radius: .5rem; }
+#archive-progress a { color: inherit; }</style>
 """)
     html = html.replace("</body>", """<p id="archive-progress" role="status">Opening Aster Harbor’s read-only Relate archive…</p>
-<script type="module" src="load-browser.js"></script></body>""")
+<script type="module" src="load-browser.js?v=archive-ready"></script></body>""")
     index.write_text(html, encoding="utf-8")

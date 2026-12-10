@@ -65,7 +65,7 @@ window.projectHome = (() => {
     for (const section of home.querySelectorAll(":scope > .home-hero, :scope > .home-cards")) {
       section.hidden = research;
     }
-    home.querySelector("#research").hidden = !research;
+    home.querySelector("#research-evidence").hidden = !research;
     home.setAttribute("aria-labelledby", research ? "experiment-overview-title" : "project-title");
     if (!research) void loadPreview();
     void loadMetrics();

@@ -5,6 +5,9 @@ repository is the working home for the prototype and Aster Harbor research.
 
 ## 2026-12-09
 
+- Applied the Research evidence design across the casebook. Added soft depth to its layer controls and brought the independent North receipt into view.
+- Kept one rename control with the source evidence. Deferred the hosted Neo4j Browser controls until the archive connects. Moved key-free setup and the expected result closer to the README opening.
+
 - Consolidated the North walkthrough actions under **Trace the North decision**. Made role switching optional and moved focus to the inbox receipt after inspection.
 - Let judges remove and restore North’s rename link on Home using two verified scenario results. The preview leaves the full experiment’s run independent.
 - Moved the Neo4j Browser launch action in front of the starter query. Deferred off-route Flint Pier photos and kept the summary cards in place during loading.

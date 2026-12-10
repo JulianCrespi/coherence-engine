@@ -28,8 +28,8 @@
   gap: clamp(18px, 2.7vw, 34px);
   margin-block: clamp(18px, 2.4vw, 30px);
 }
-.case-document { min-width: 0; border: 1px solid var(--line); border-radius: 12px; background: var(--paper); overflow: hidden; }
-.case-filebar { min-height: 52px; padding: 8px clamp(14px, 2vw, 23px); border-bottom: 1px solid var(--line); background: var(--frost); }
+.case-document { min-width: 0; border: 1px solid var(--line); border-radius: var(--record-radius); background: var(--evidence-paper); box-shadow: var(--shadow-layer); overflow: hidden; }
+.case-filebar { min-height: 52px; padding: 8px clamp(14px, 2vw, 23px); border-bottom: 1px solid var(--line); background: var(--evidence-wash); }
 .case-app { display: flex; align-items: center; gap: 10px; min-width: 0; color: var(--ink); font-size: .9rem; }
 .case-app-mark { display: grid; place-content: center; width: 28px; height: 28px; color: var(--action); border: 1px solid var(--line); border-radius: 6px; background: var(--paper); }
 .case-app-mark[data-app="jira"], .case-app-mark[data-app="confluence"], .case-app-mark[data-app="zoom"] { color: #215ba4; }

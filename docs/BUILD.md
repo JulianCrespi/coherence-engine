@@ -223,6 +223,17 @@ Home opens the North controls directly and keeps Flint Pier as a separate story 
 
 For a walkthrough check, start at Home in a fresh browser session. Toggle the rename link and confirm that `notify-8` disappears and returns. Follow **Try the North experiment**, then the primary buttons under **Trace the North decision**. Confirm that only one approval control appears. After **Inspect North receipt**, check that Verifier opens, focus lands on **North inbox receipt**, and `north-customer-inbox` received `notify-8` after 24 hours. In a second fresh session, select **Withhold approval** after Operations review. Check the active scenario, the independent empty-inbox readback, and zero receipts in **Decision impact**.
 
+Run the browser regression check against a built Pages site with the archive enabled. It checks both North outcomes, the receipt viewport, and the hosted Browser’s startup.
+
+```sh
+browser_tools=$(mktemp -d)
+npm install --prefix "$browser_tools" playwright-core
+"$browser_tools/node_modules/.bin/playwright-core" install chromium
+NODE_PATH="$browser_tools/node_modules" node tests/browser/verify_judge_pages.cjs http://127.0.0.1:8769/
+```
+
+Set `CHROME_PATH` to an installed Chrome executable to reuse it. The Browser check holds the archive worker until it sees an inert editor, then releases it and runs the starter query.
+
 When a release changes the walkthrough markup or its dependent assets, update the version query on each changed script and stylesheet. Reload GitHub Pages in a browser that loaded the previous release. Confirm the walkthrough initializes and rerun the receipt path.
 
 ## Project Home metrics

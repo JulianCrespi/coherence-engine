@@ -1,7 +1,5 @@
 # Coherence Engine
 
-![Coherence Engine. Turning organizational memory into collective intelligence.](docs/assets/coherence-engine-header.webp)
-
 **Carry a changed customer commitment across a team handoff.**
 
 *Relate by Neo4j Hackathon 2026 · Research prototype · Proprietary software*
@@ -12,44 +10,7 @@ North is a fictional customer site of Aster Harbor Instruments. Incoming Deliver
 
 GitHub Pages opens verified replay snapshots. The [key-free local walkthrough](#run-the-judge-walkthrough) reruns the checks in fresh stores. [Research evidence and limitations](https://juliancrespi.github.io/coherence-engine/#research) · [Project checkpoint](HANDOFF.md)
 
-## Project status
-
-The [judge review and implementation plan](docs/hackathon-review/README.md)
-records the November 29 clean run, the three North decision checks, and a
-comparison with [12 other entries](docs/hackathon-review/FIELD.md).
-
-In the North notice test, disconnect a Relate relationship, then restore it and review the proposal. Grant or withhold simulated Operations approval and inspect the independent inbox receipt.
-[Run the walkthrough locally](#run-the-judge-walkthrough) ·
-[Build evidence](docs/BUILD.md#north-judge-controls-mvp)
-
-The public research workspace includes the paired evaluator, its receipts,
-and a runnable four-week archive.
-
-The 20-day synthetic pair verified 5 of 6 on-time effects with record
-search and 4 of 6 with Relate plus the Coherence Pass. Three outcomes
-remain unassessed. The study leaves comparative benefit open.
-[Study results](research/RESULTS.md)
-
-The next demo checks are an unaided first-time walkthrough and setup on
-a second machine. For research, first test whether receivers reach the exact
-source record. Then test clock labels and cross-team discovery with matched inputs.
-[Priorities and next actions](HANDOFF.md#next-work)
-
-## Vision
-
-What if an organization could learn from its own experience?
-
-Every organization generates knowledge through conversations, decisions, customer interactions, and operational challenges. Much of that knowledge remains fragmented across teams, applications, and people's memories.
-
-Coherence Engine explores an organizational intelligence layer that preserves experience, connects knowledge, and helps teams act on what they collectively know. The hackathon prototype follows a contract change and cross-team discovery at Aster Harbor Instruments.
-
-The [viewer design contract](viewer/DESIGN.md) documents the reference artwork, palette, typography, and interaction states.
-
 ## Run the judge walkthrough
-
-[Open the GitHub Pages demo](https://juliancrespi.github.io/coherence-engine/). On Home, disconnect the rename link to see the scheduler job disappear. Restore the link to bring it back. Select **Try the North experiment**, then follow the actions under **Trace the North decision**. **Inspect North receipt** opens Verifier and focuses the receipt heading. The simulated inbox confirms North’s 24-hour notice. The scheduler readback shows South and both monthly jobs at their original windows. GitHub Pages replays verified scenarios. To run the controls in fresh stores, use the local walkthrough.
-
-The header links directly to Home, North experiment, Flint Pier story, Workday archive, Neo4j Browser, and Research evidence. Open **Research evidence** for the paired study, Tideglass and Whitecap follow-ups, and the four-stage Tideglass walkthrough.
 
 Use Python 3.14. The North experiment and recorded replay run without an API key, model account, or model weights.
 
@@ -67,13 +28,21 @@ Keep the terminal running while you use the viewer. If it displays **Failed to f
 restart the server. Select **Reload experiment** if the URL stays the same.
 If the port changes, open the newly printed URL.
 
+Open **North experiment**. Disconnect the rename to see the job disappear while both records stay visible. Restore the link and review the pending repair as Operations. After approval, **Inspect North receipt** shows North’s simulated notice at 24 hours and South’s unchanged 48-hour schedule.
+
+## How it uses Relate
+
+Relate traverses the handoff and scheduler rename to identify the affected job. The [saved North graph](data/north.rl) uses single-file mode. You can reopen it without a database server. The local walkthrough builds disposable Relate and SQLite stores. GitHub Pages presents verified North snapshots and runs read-only Cypher against the separate archive in a Relate WebAssembly worker.
+
+## Explore the casebook
+
 Choose **Flint Pier story** in the header, then **Follow Jules’ case**. In five chapters, see who takes the next action and the Relate connection that gives them context. The last chapter shows Flint Pier’s temporary contact, the Relate connections across apps, and the checks and publication still open.
 
 In **See the evidence**, read the original app records and see their connections accumulate in the adjacent Decision graph. Each record updates the next action. The first-person reading notes interpret the archive. **Explore the 20 workdays** opens the calendar inside the chapter.
 
 ### Open the full graph in Neo4j Browser
 
-Open the [Neo4j Browser tab](https://juliancrespi.github.io/coherence-engine/#relate), then select **Open Neo4j Browser** and **Run**. The default query traces Imani’s Slack report to the Flint Pier incident ticket, ENG-110. You can choose another starter or enter your own Cypher. The page loads the read-only archive into a Relate WebAssembly worker. Queries run on your device. Add `LIMIT` or aggregate a result that exceeds 1,000 rows.
+Open the [Neo4j Browser tab](https://juliancrespi.github.io/coherence-engine/#relate), then select **Open Neo4j Browser**. After the connection opens, select **Run**. The default query traces Imani’s Slack report to the Flint Pier incident ticket, ENG-110. You can choose another starter or enter your own Cypher. The page loads the read-only archive into a Relate WebAssembly worker. Queries run on your device. Add `LIMIT` or aggregate a result that exceeds 1,000 rows.
 
 To use the local Relate Bolt server, install the [Relate CLI](https://relatedb.ai/docs/get-started/install/) and use an [official self-hosted Neo4j Browser JAR](https://neo4j.com/docs/browser/legacy/deployment-modes/dedicated-web-server/). The walkthrough serves the Browser files from the JAR.
 
@@ -120,17 +89,9 @@ To include the full Browser, prepare a directory containing these pinned upstrea
 
 The builder checks the upstream hashes and requires Relate CLI 1.5.0 to clone the reviewed archive. The resulting Browser distribution includes the upstream notices and corresponding Neo4j Browser source. [Implementation and release checks](docs/BUILD.md#github-pages-graph-exploration)
 
-## How it uses Relate
+### Rebuild the North graph
 
-**Mode** Single file
-
-**Saved graph** [`data/north.rl`](data/north.rl)
-
-Relate runs inside the Python process. The saved North graph is a portable file that judges can reopen without running a separate database server. It contains agent assignments, temporal observations, versioned evidence, and the Commercial Ops notification.
-
-The North viewer reads the included graph in read-only mode. It queries the applicable deadline at Maya's cutoff and follows the source links to the renamed job. The judge replay creates its own single-file store while it reruns the three scenes.
-
-To rebuild the North graph in a separate file:
+To rebuild the North graph in a separate file, run the following commands.
 
 ```sh
 .venv/bin/python -B north_memory.py data/north-rebuilt.rl
@@ -180,7 +141,9 @@ The research explores five capabilities. The hackathon prototype illustrates con
 
 ## Research background and status
 
-Coherence Engine builds on Julián Crespi's independent Daydreamer research into persistent AI memory, knowledge graphs, and human-agent collaboration. The hackathon implementation applies those ideas to organizational learning. The public [research workspace](research/README.md) contains the paired evaluator, synthetic studies, and evidence. The [archive viewer](research/archive/README.md) runs locally from the bundled four-week simulation.
+![Coherence Engine. Turning organizational memory into collective intelligence.](docs/assets/coherence-engine-header.webp)
+
+Coherence Engine builds on Julián Crespi's independent Daydreamer research into persistent AI memory, knowledge graphs, and human-agent collaboration. The hackathon implementation applies those ideas to organizational learning. See the [design contract](viewer/DESIGN.md) and the [judge review](docs/hackathon-review/README.md). The public [research workspace](research/README.md) contains the paired evaluator, synthetic studies, and evidence. The [archive viewer](research/archive/README.md) runs locally from the bundled four-week simulation.
 
 Coherence Engine is an experimental research prototype for the 2026 Relate by Neo4j Hackathon. The fictional demonstration establishes the behavior of the implemented scenarios. Longitudinal organizational learning remains an open research question.
 

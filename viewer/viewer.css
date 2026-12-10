@@ -36,6 +36,15 @@
   --verified-surface: #e5f5ef;
   --unresolved: #973e2d;
   --unresolved-surface: #fff1ed;
+  --evidence-wash:
+    radial-gradient(ellipse at 32% 100%, #cdeafbbd, transparent 64%),
+    radial-gradient(ellipse at 88% 0%, #e1daf8b8, transparent 59%),
+    linear-gradient(150deg, #fff, #eef3fd);
+  --evidence-paper: linear-gradient(160deg, #fff 45%, #f8faffeb);
+  --record-radius: 15px;
+  --evidence-group-radius: 20px;
+  --shadow-layer: 0 2px 4px #263f7410, 0 10px 20px -12px #344b8260;
+  --shadow-panel: 0 2px 5px #263f740c, 0 17px 32px -20px #344b825c;
   --brand-gradient: linear-gradient(90deg, #04cade, #4059f8 52%, #862bf2);
   --sans: "Instrument Sans", system-ui, sans-serif;
   --glass-fill: var(--frost);
@@ -95,7 +104,7 @@ h1 { max-width: 30ch; font: 700 clamp(36px,4.05vw,59px)/1.04 var(--sans); letter
 .roles { display: flex; align-items: center; gap: 4px; flex-wrap: wrap; padding: 3px; background: var(--frost); border: 1px solid var(--line); border-radius: 8px; }
 .role { min-height: 32px; padding: 4px 10px; border: 1px solid transparent; border-radius: 5px; background: none; color: var(--muted); font-size: 12px; font-weight: 620; }
 .role:hover:enabled,.role[aria-pressed="true"] { color: var(--action); background: #fff; border-color: var(--control); }
-.map-panel { min-width: 0; background: var(--paper); border-radius: 13px; overflow: hidden; border: 1px solid var(--line); }
+.map-panel { min-width: 0; background: var(--evidence-paper); border-radius: var(--record-radius); overflow: hidden; border: 1px solid var(--line); box-shadow: var(--shadow-panel); }
 .map-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 15px 20px; color: var(--stage-text); background: var(--navy); border-bottom: 1px solid #364366; }
 .map-head h2 { display: flex; align-items: center; gap: 10px; font: 700 20px/1.2 var(--sans); letter-spacing: -.025em; }
 .map-head svg { width: 23px; height: 23px; fill: var(--navy); stroke: var(--signal); stroke-width: 1.7; }
@@ -150,20 +159,4 @@ h1 { max-width: 30ch; font: 700 clamp(36px,4.05vw,59px)/1.04 var(--sans); letter
   main { padding-inline: 11px; }
   .run-status { max-width: 95px; white-space: normal; line-height: 1.25; }
 }
-.edge-control {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  min-height: 36px;
-  padding: 6px 11px;
-  color: var(--stage-text);
-  font-size: 12px;
-  font-weight: 620;
-  background: #263358;
-  border: 1px solid #8294cf;
-  border-radius: 7px;
-}
-.edge-control::before { content: ""; width: 15px; height: 5px; border-inline: 2px solid var(--signal); background: linear-gradient(var(--signal),var(--signal)) center / 100% 1px no-repeat; }
-.edge-control:hover { background: #394879; }
-.map-head:has(.edge-control:not([hidden])) .relate-sign { display: none; }
-.source-records:not([hidden]),.receipt-record:not([hidden]) { margin-top: 24px; }
+.source-records:not([hidden]) { margin-top: 24px; }

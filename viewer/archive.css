@@ -48,6 +48,18 @@
   grid-template-columns: minmax(185px, 215px) minmax(0, 1fr);
 }
 .org-workday-main { min-width: 0; }
+#organization-archive .org-workdays {
+  padding: clamp(12px, 2.5vw, 28px);
+  border-radius: var(--evidence-group-radius);
+  background: var(--evidence-wash);
+  box-shadow: var(--shadow-panel);
+}
+#organization-archive .org-calendar {
+  border-color: #fff;
+  border-radius: var(--record-radius);
+  background: var(--evidence-paper);
+  box-shadow: var(--shadow-layer);
+}
 .org-date-head { margin-bottom: 13px; }
 .org-date-head .org-day-date { margin-bottom: 4px; }
 .org-calendar-date {
@@ -95,7 +107,7 @@
 .org-activity-grid { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 19px; align-items: start; }
 .org-activity-panel, .org-inspector {
   min-width: 0; border: 1px solid var(--line); border-radius: 11px; background: white;
-  box-shadow: 0 1px 1px #3040760c, 0 15px 30px -23px #3040765c;
+  box-shadow: var(--shadow-layer);
 }
 .org-result-count { padding: 10px 14px; border-bottom: 1px solid var(--line); color: var(--muted); font-size: .75rem; }
 .org-scroll { max-height: 57dvh; min-height: 250px; overflow: auto; overscroll-behavior: contain; border-radius: 0 0 11px 11px; }
@@ -152,13 +164,10 @@
 @media (min-width: 1000px) {
   #organization-archive .org-calendar {
     position: sticky; top: calc(var(--header-height) + 16px);
-    background-color: var(--paper);
-    background-image: var(--glass-highlight);
-    box-shadow: inset 0 1px 0 white, var(--glass-shadow);
   }
   .org-inspector {
     position: sticky; top: calc(var(--header-height) + 16px); padding: 21px;
-    border-color: #c7d4f0; box-shadow: inset 0 1px 0 white, var(--glass-shadow);
+    box-shadow: var(--shadow-panel);
   }
 }
 @media (max-width: 1000px) {

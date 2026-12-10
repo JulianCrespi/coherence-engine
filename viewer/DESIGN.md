@@ -46,6 +46,8 @@ typography:
     lineHeight: 1.2
 rounded:
   panel: 12px
+  evidenceRecord: 15px
+  evidenceGroup: 20px
   control: 7px
 spacing:
   control: 12px
@@ -127,6 +129,8 @@ Set the photograph over two offset panes. Blend additive cyan and violet across 
 
 Use 91% frost and backdrop blur on the pinned desktop masthead and pinned mobile graph. Use opaque frost for reduced transparency. Keep the records on solid white and keep a gap between the desktop masthead and pinned evidence graph.
 
+Use the Research evidence view as the visual reference across the casebook. Use a restrained cyan `#cdeafb` and lilac `#e1daf8` wash to group related work and near-white paper to foreground individual records. Give controls and adjacent cards a shallow shadow. Use a broader, softer shadow for the surrounding panel. The dark graph remains the strongest element inside an evidence group.
+
 The labeled Collective Intelligence reference arranges Capture, Connect, Reason, and Discover as a stack. Give the four Home layers white rim lights and staggered depth. Use the brightest cyan-to-violet wash on Connect and keep the evidence on a near-white surface. In the comparison, use the reference’s violet and cyan glass rims to distinguish the overnight analysis from the follow-up. Join them with a narrow lit edge for the Relate retrieval. Keep the layers flat and the text on near-white so judges can read the records at a glance.
 
 ## Shapes
@@ -135,7 +139,7 @@ Use two interlocking loops for the project mark. Use a cyan beacon for Aster Har
 
 ## Components
 
-The header gives every section a direct link. Home and North experiment lead, followed by Flint Pier story, Workday archive, Neo4j Browser, and Research evidence. Highlight the active section. Keep the links in one row on wide desktops and use two rows on phones. On Pages, the launcher opens the read-only archive in a separate tab with a prefilled query. In the case, record buttons reveal new connections while keeping earlier ones available. Use violet to identify a newly revealed link. Keep the existing 320 ms reveal and honor reduced motion. In the closeout, put temporary operator coverage and the agreed Support owner first. Show the Relate topic and pending work in adjacent sections. In North, place the original passages and rename controls beside the live Relate graph on wide screens. Stack the graph directly after the controls on phones. Keep the three scenario outcomes in view and highlight the active one. Keep the graph and role views visible. Put the graph beside the records in each Flint Pier chapter and open the connection history by default. Move focus to the independent inbox record when the judge selects the receipt.
+The header gives every section a direct link. Home and North experiment lead, followed by Flint Pier story, Workday archive, Neo4j Browser, and Research evidence. Highlight the active section. Keep the links in one row on wide desktops and use two rows on phones. On Pages, the launcher opens the read-only archive in a separate tab with a prefilled query. In the case, record buttons reveal new connections while keeping earlier ones available. Use violet to identify a newly revealed link. Keep the existing 320 ms reveal and honor reduced motion. In the closeout, put temporary operator coverage and the agreed Support owner first. Show the Relate topic and pending work in adjacent sections. In North, place the original passages and rename controls beside the live Relate graph on wide screens. Stack the graph directly after the controls on phones. Keep the three scenario outcomes in view and highlight the active one. Keep the graph and role views visible. Put the graph beside the records in each Flint Pier chapter and open the connection history by default. Show one rename control beside the resolved job. Place Verifier’s inbox and schedule before its graph. Move focus and scroll to the receipt when the judge selects it.
 
 In the workday archive, start on November 24. Show the total event count, source file count, and number of team plans. Label the recorded date when an event crosses the simulator’s assigned day. Keep the full event data and its archived source files discoverable from the inspector. Use names and types to filter the chronology. Open the full day on the standalone route and make it expandable inside a story chapter.
 

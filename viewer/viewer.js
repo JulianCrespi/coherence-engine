@@ -40,7 +40,6 @@ const experimentState = document.querySelector("#experiment-state");
 const experimentNote = document.querySelector("#experiment-note");
 const pinned = document.querySelector("#pinned-sources");
 const verification = document.querySelector("#north-verification");
-const renameButton = document.querySelector("#rename-control");
 const resetButton = document.querySelector("#reset");
 const proof = document.querySelector("#north-scenarios");
 const comparison = document.querySelector("#north-comparison");
@@ -221,12 +220,14 @@ async function loadView(action = null, focus = "") {
         selectHash();
         return;
       }
-      if (!runError && focus === "rename") renameButton.focus();
       if (focus === "verification" || focus === "scenario-rename" || focus === "scenario-next") {
         const focusTarget = focus === "verification" ? document.querySelector("#verification-title") :
           focus === "scenario-rename" ? scenarioRename : scenarioNext;
         if (runError) (runId === null ? reloadButton : resetButton).focus();
-        else focusTarget?.focus();
+        else if (focus === "verification" && focusTarget) {
+          focusTarget.focus({preventScroll: true});
+          verification.scrollIntoView({block: "start", inline: "nearest"});
+        } else focusTarget?.focus();
       }
     }
   }
@@ -308,12 +309,9 @@ for (const button of actButtons) {
 discoverAction.addEventListener("click", () => selectView(2));
 previous.addEventListener("click", () => selectView(scene - 1));
 next.addEventListener("click", () => selectView(1));
-function toggleRename(focus) {
-  loadView(experiment.rename_connected ? "disconnect" : "restore", focus);
-}
-
-renameButton.addEventListener("click", () => toggleRename("rename"));
-scenarioRename.addEventListener("click", () => toggleRename("scenario-rename"));
+scenarioRename.addEventListener("click", () => {
+  loadView(experiment.rename_connected ? "disconnect" : "restore", "scenario-rename");
+});
 resetButton.addEventListener("click", () => loadView("reset"));
 reloadButton.addEventListener("click", () => loadView());
 scenarioWithhold.addEventListener("click", () => selectView(1, "verifier"));

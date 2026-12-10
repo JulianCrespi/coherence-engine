@@ -16,7 +16,7 @@ function renderNorth() {
   verification.hidden = true;
   primaryState.textContent = "";
   for (const region of [verification, outcomeItems, readout]) region.replaceChildren();
-  for (const button of [renameButton, resetButton, reloadButton]) button.hidden = true;
+  for (const button of [resetButton, reloadButton]) button.hidden = true;
   experimentState.textContent = "";
   experimentNote.textContent = "";
   delete panel.dataset.state;
@@ -96,8 +96,9 @@ function renderNorth() {
       document.querySelector("#proof-edge-state").textContent = experiment.rename_connected ? "Connected" : "Disconnected";
       proofTarget.textContent = target ? "Resolved job · " + target : "Target unresolved · no proposal";
       proofRoute.hidden = false;
-      renameButton.textContent = experiment.rename_connected ? "Disconnect rename" : "Restore rename";
-      renameButton.hidden = false;
+      scenarioRename.textContent = experiment.rename_connected ? "Disconnect rename" : "Restore rename";
+      scenarioRename.hidden = false;
+      scenarioRename.classList.toggle("decision-alternate", experiment.rename_connected);
       experimentNote.textContent = approved ?
         "Operations approved this exact repair. Inspect the simulated North inbox for the independent receipt." :
         pending ? "Delivery traced the rename to this job. Only Operations can authorize the change." :
@@ -125,9 +126,6 @@ function renderNorth() {
   if (target) readout.append(textElement("code", [target, revision].filter(Boolean).join(" / "), "decision-target"));
 
   comparison.querySelector(`[data-scenario="${experiment.status}"]`)?.setAttribute("aria-current", "true");
-  scenarioRename.hidden = renameButton.hidden;
-  scenarioRename.textContent = renameButton.textContent;
-  scenarioRename.classList.toggle("decision-alternate", experiment.rename_connected);
   scenarioNext.hidden = role === "verifier" && approved;
   scenarioNext.classList.toggle("decision-alternate", !experiment.rename_connected && role === "delivery");
   if (role === "verifier") scenarioNext.textContent = "Back to decision";
