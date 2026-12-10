@@ -4,6 +4,8 @@
 
 *Relate by Neo4j Hackathon 2026 · Research prototype · Proprietary software*
 
+[Vibe-coded by Julián Crespi with OpenAI Codex.](#project-direction-and-implementation)
+
 **[Try the North decision](https://juliancrespi.github.io/coherence-engine/#respond)** · [Follow Flint Pier](https://juliancrespi.github.io/coherence-engine/#story) · [Explore the graph](https://juliancrespi.github.io/coherence-engine/#relate)
 
 North is a fictional customer site of Aster Harbor Instruments. Incoming Delivery lead Maya inherits Ari’s handoff. Neo4j Relate checks whether the dated records trace North’s changed deadline to one permitted scheduler job. Operations can approve that exact repair. A separate simulated inbox verifies delivery at 24 hours.
@@ -137,7 +139,7 @@ The research explores five capabilities. The hackathon prototype illustrates con
 - **Relate 1.2.0** stores the graph and runs parameterized Cypher queries through its embedded Python binding.
 - **Python and SQLite** run the agent gateway, viewers, simulated scheduler, and independent inbox.
 - **Qwen3 1.7B** produced the recorded model requests used in the judge replay.
-- **OpenAI Codex** assisted design, implementation, verification, and documentation. The optional live North comparison uses account-based GPT-6.2 Sol Low.
+- **GPT-6.2 Sol Low** powers the optional live North comparison through the signed-in Codex CLI.
 
 ## Research background and status
 
@@ -152,13 +154,11 @@ scenarios. The paired evaluator shows where a decision lost its evidence
 and preserves the original grades. See the
 [study results](research/README.md#observed-results).
 
-## Author
+## Project direction and implementation
 
-**Julián Crespi**
+**Julián Crespi** conceived and directed Coherence Engine. He set the research questions, made the product and design decisions, and reviewed the results.
 
-Creator, project architect, and developer.
-
-Coherence Engine is an independent research and development project created with the assistance of AI development tools.
+**OpenAI Codex** wrote code, tests, and documentation under Julián’s direction.
 
 ## License and intellectual property
 
