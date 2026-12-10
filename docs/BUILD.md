@@ -219,7 +219,9 @@ For release verification, launch the public graph from a new browser profile. Ru
 
 ## Judge-first Home
 
-Home opens the North controls directly and keeps Flint Pier as a separate story path. Respond shows the two Delivery source passages, the rename relationship, and the resolved job beside the control. Use the visible graph to inspect the relationship and switch between Delivery, Operations, and Verifier. **Inspect North receipt** opens the independent inbox and scheduler readback. The route runs scripted controls in fresh local stores. GitHub Pages reads the verified scenario snapshots. A clean macOS checkout with a new Python 3.14 environment passed the recorded replay and reached the simulated inbox in Chrome. The first-time human rehearsal and second-machine check remain open.
+Home opens the North controls directly and keeps Flint Pier as a separate story path. Respond shows the two Delivery source passages, the rename relationship, and the resolved job beside the control. Use the graph to inspect the relationship. Expand **Switch viewpoint (optional)** to explore roles independently. The route runs scripted controls in fresh local stores. GitHub Pages reads the verified scenario snapshots. A clean macOS checkout with a new Python 3.14 environment passed the recorded replay and reached the simulated inbox in Chrome. The first-time human rehearsal and second-machine check remain open.
+
+For a walkthrough check, start at Home in a fresh browser session. Toggle the rename link and confirm that `notify-8` disappears and returns. Follow **Try the North experiment**, then the primary buttons under **Trace the North decision**. Confirm that only one approval control appears. After **Inspect North receipt**, check that Verifier opens, focus lands on **North inbox receipt**, and `north-customer-inbox` received `notify-8` after 24 hours. In a second fresh session, select **Withhold approval** after Operations review. Check the active scenario, the independent empty-inbox readback, and zero receipts in **Decision impact**.
 
 ## Project Home metrics
 

@@ -16,7 +16,7 @@ function renderNorth() {
   verification.hidden = true;
   primaryState.textContent = "";
   for (const region of [verification, outcomeItems, readout]) region.replaceChildren();
-  for (const button of [renameButton, approveButton, northNext, resetButton, reloadButton]) button.hidden = true;
+  for (const button of [renameButton, resetButton, reloadButton]) button.hidden = true;
   experimentState.textContent = "";
   experimentNote.textContent = "";
   delete panel.dataset.state;
@@ -103,8 +103,6 @@ function renderNorth() {
         pending ? "Delivery traced the rename to this job. Only Operations can authorize the change." :
           "Delivery can still read both passages. Restore the rename link to resolve the scheduler job.";
     } else if (role === "operations" && pending) {
-      approveButton.textContent = "Approve " + target + " at " + windowValue + "h";
-      approveButton.hidden = false;
       experimentNote.textContent = experiment.approver + " has simulated Operations authority. " + (judgeSite.hosted
         ? "Open the verified result for this exact repair."
         : "Approval runs this exact repair in a fresh fixture.");
@@ -126,22 +124,18 @@ function renderNorth() {
   }
   if (target) readout.append(textElement("code", [target, revision].filter(Boolean).join(" / "), "decision-target"));
 
-  northNext.hidden = role === "verifier" && approved;
-  northNext.classList.toggle("decision-alternate", role === "operations" && pending);
-  if (role === "verifier") northNext.textContent = "Back to decision";
-  else if (approved) northNext.textContent = "Inspect North receipt";
-  else if (pending && role === "delivery") northNext.textContent = "Review as Operations";
-  else if (pending && role === "operations") northNext.textContent = "Withhold approval and inspect";
-  else northNext.textContent = "Inspect unchanged state";
-
   comparison.querySelector(`[data-scenario="${experiment.status}"]`)?.setAttribute("aria-current", "true");
   scenarioRename.hidden = renameButton.hidden;
   scenarioRename.textContent = renameButton.textContent;
   scenarioRename.classList.toggle("decision-alternate", experiment.rename_connected);
-  scenarioNext.hidden = northNext.hidden;
+  scenarioNext.hidden = role === "verifier" && approved;
   scenarioNext.classList.toggle("decision-alternate", !experiment.rename_connected && role === "delivery");
-  scenarioNext.textContent = approveButton.hidden ? northNext.textContent : approveButton.textContent;
-  scenarioWithhold.hidden = approveButton.hidden;
+  if (role === "verifier") scenarioNext.textContent = "Back to decision";
+  else if (approved) scenarioNext.textContent = "Inspect North receipt";
+  else if (!pending) scenarioNext.textContent = "Inspect unchanged state";
+  else if (role === "delivery") scenarioNext.textContent = "Review as Operations";
+  else scenarioNext.textContent = "Approve " + target + " at " + windowValue + "h";
+  scenarioWithhold.hidden = role !== "operations" || !pending;
   if (role === "operations") primaryState.textContent = experimentNote.textContent;
 }
 

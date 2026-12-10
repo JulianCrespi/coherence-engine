@@ -47,7 +47,7 @@ The [viewer design contract](viewer/DESIGN.md) documents the reference artwork, 
 
 ## Run the judge walkthrough
 
-[Open the GitHub Pages demo](https://juliancrespi.github.io/coherence-engine/). On Home, disconnect the rename link to see the scheduler job disappear. Restore the link to bring it back. Select **Try the North experiment** to compare the full scenarios and follow the approval. Choose **Inspect North receipt** after approval. The independent simulated inbox confirms North’s 24-hour notice, and the scheduler readback shows South and both monthly jobs at their original windows. GitHub Pages replays verified scenarios. To run the controls in fresh stores, use the local walkthrough.
+[Open the GitHub Pages demo](https://juliancrespi.github.io/coherence-engine/). On Home, disconnect the rename link to see the scheduler job disappear. Restore the link to bring it back. Select **Try the North experiment**, then follow the actions under **Trace the North decision**. **Inspect North receipt** opens Verifier and focuses the receipt heading. The simulated inbox confirms North’s 24-hour notice. The scheduler readback shows South and both monthly jobs at their original windows. GitHub Pages replays verified scenarios. To run the controls in fresh stores, use the local walkthrough.
 
 The header links directly to Home, North experiment, Flint Pier story, Workday archive, Neo4j Browser, and Research evidence. Open **Research evidence** for the paired study, Tideglass and Whitecap follow-ups, and the four-stage Tideglass walkthrough.
 
@@ -85,12 +85,12 @@ Choose **Neo4j Browser** in the header, select a starter query, and open the off
 
 ### Run the North notice test
 
-Choose **North experiment** in the header. The source passages and rename control appear together. The live graph and role views are beside the sources on desktop and directly after them on phones.
+Choose **North experiment** in the header. The source passages and rename control appear together. The Relate graph sits beside the sources on desktop and directly after them on phones. Use **Switch viewpoint (optional)** to explore roles independently.
 
 1. Read Ari’s handoff and the scheduler rename. Select **Disconnect rename**. Both records stay visible and the target becomes unresolved. **Inspect the Cypher** opens the traversal.
 2. Select **Restore rename**. Relate resolves `notify-8` and creates one pending proposal.
-3. Select **Review as Operations**, then **Withhold approval and inspect**. Check the unchanged scheduler and empty inbox.
-4. Select **Back to decision**, review as Operations again, and approve the 24-hour North repair for `notify-8`.
+3. Select **Review as Operations**, then **Withhold approval**. Check the unchanged scheduler and empty inbox.
+4. Select **Back to decision**, then **Review as Operations** and **Approve notify-8 at 24h**.
 5. Select **Inspect North receipt**. Check the 24-hour delivery, South’s 48-hour window, and both unchanged 720-hour monthly jobs.
 
 Choose **Workday archive** in the header to browse all logged events for each of the 20 simulated workdays. It opens on **November 24, Day 17**. Inspect an event or switch to **App records**. The timeline groups records by their original timestamp, including events recorded after the assigned date. App files can be dated on the selected day or referenced by its events. Historical Jira, Git, and Salesforce records carry a final-export label. The featured record still shows an employee-agent assignment read from the packaged Relate startup graph.

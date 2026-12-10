@@ -87,12 +87,12 @@ main { padding-bottom: 30px; }
 h1 { max-width: 30ch; font: 700 clamp(36px,4.05vw,59px)/1.04 var(--sans); letter-spacing: -.035em; text-wrap: balance; }
 .scene-header p { max-width: 73ch; margin-top: 10px; font-size: clamp(15px,1.12vw,17px); line-height: 1.5; color: var(--muted); }
 .viewbar { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-bottom: 15px; }
-.viewpoint, .roles { display: flex; align-items: center; gap: 4px; flex-wrap: wrap; }
-.viewpoint { gap: 12px; }
-.view-label,.site-name { font-size: 12px; color: var(--muted); }
-.site-name { display: flex; align-items: center; gap: 7px; }
+.viewpoint { min-width: 0; }
+.viewpoint summary { width: fit-content; padding-block: 8px; color: var(--muted); cursor: pointer; font-size: 12px; font-weight: 600; }
+.viewpoint summary:hover { color: var(--action); }
+.site-name { display: flex; align-items: center; gap: 7px; margin-inline-start: auto; font-size: 12px; color: var(--muted); }
 .site-name svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.4; stroke-linecap: round; stroke-linejoin: round; }
-.roles { padding: 3px; background: var(--frost); border: 1px solid var(--line); border-radius: 8px; }
+.roles { display: flex; align-items: center; gap: 4px; flex-wrap: wrap; padding: 3px; background: var(--frost); border: 1px solid var(--line); border-radius: 8px; }
 .role { min-height: 32px; padding: 4px 10px; border: 1px solid transparent; border-radius: 5px; background: none; color: var(--muted); font-size: 12px; font-weight: 620; }
 .role:hover:enabled,.role[aria-pressed="true"] { color: var(--action); background: #fff; border-color: var(--control); }
 .map-panel { min-width: 0; background: var(--paper); border-radius: 13px; overflow: hidden; border: 1px solid var(--line); }
@@ -143,13 +143,11 @@ h1 { max-width: 30ch; font: 700 clamp(36px,4.05vw,59px)/1.04 var(--sans); letter
   .scene-controls { align-items: flex-start; flex-wrap: wrap; }
   .map-head,.inspector { padding: 12px 14px; }
   .map-head h2 { font-size: 18px; }
-  .viewpoint { gap: 6px; }
   .role { padding-inline: 8px; }
   .graph-tools { padding-inline: 14px; }
 }
 @media (max-width: 365px) {
   main { padding-inline: 11px; }
-  .view-label { display: none; }
   .run-status { max-width: 95px; white-space: normal; line-height: 1.25; }
 }
 .edge-control {
