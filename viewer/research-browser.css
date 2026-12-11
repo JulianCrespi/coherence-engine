@@ -122,7 +122,7 @@
 }
 #relate-browser .relate-kicker { display: flex; align-items: center; gap: 8px; font-size: .97rem; font-weight: 680; color: var(--action); margin: 0 0 15px; }
 #relate-browser .relate-opening .relate-kicker { flex-wrap: wrap; }
-#relate-browser .relate-brand svg { width: 99px; height: 33px; stroke: none; }
+#relate-browser .relate-brand svg { width: 84px; height: 28px; stroke: none; }
 #relate-runtime:not(:empty) { border-left: 1px solid #aebad0; padding-left: 12px; margin-left: 4px; font-size: .86rem; color: var(--muted); font-weight: 530; }
 #relate-browser-title { font-size: clamp(2.49rem, 4.18vw, 3.82rem); line-height: 1.02; letter-spacing: -.052em; }
 #relate-browser h2 { max-width: 22ch; font-size: clamp(2rem, 3.12vw, 2.8rem); line-height: 1.07; letter-spacing: -.044em; text-wrap: balance; }
