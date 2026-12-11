@@ -111,7 +111,7 @@ Use Instrument Sans across the site. Give the wordmark and headings more weight 
 
 Give each route one job. Start with the decision a visitor can make, then show the evidence that supports it.
 
-- **Home** leads with how one team can reuse another team’s work. Pair the knowledge factory on Relate with Maya’s 24-hour deadline and the 48-hour schedule. Offer the captioned film and the North experiment together. Keep the archive, rename test and independent receipt visible on a short desktop.
+- **Home** leads with how one team can reuse another team’s work. Pair the knowledge factory on Relate with Maya’s 24-hour deadline and the 48-hour schedule. Offer the captioned film and the North experiment together. Give the external Devpost entry its own row. Keep the archive, rename test and independent receipt visible on a short desktop.
 - **North** keeps the current role, step and next action together. Let the visitor remove the rename or withhold approval before inspecting the independent receipt. Keep the two source passages reachable across the relationship test. Separate the detailed graph and monthly schedules from the decision.
 - **Flint Pier** follows Jules from a misleading temperature reading to an escalation owner. Use the two clocks to explain the timing problem. Each chapter leads with a dated record, its author, and who acts next. Visitors can open the remaining evidence and see how the graph grows under that chapter’s cutoff.
 - **Workday** opens with the source and agent assignment expanded. Keep adjacent dates within reach. Let visitors expand the calendar and full activity. Distinguish the simulated workday from the source timestamp.

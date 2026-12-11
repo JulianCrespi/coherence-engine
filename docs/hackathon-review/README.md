@@ -1,10 +1,6 @@
 # Coherence Engine hackathon judge review
 
-**Provisional verdict: 76/100, conditional on eligibility.** DutyPath, PaidOnce, and CueWeave would place ahead of Coherence Engine in the 12-entry sample. A target of **91/100** is credible if a first-time judge can make Maya’s decision, break its evidence, and verify the result. This is an independent assessment of the November 29 build. Neo4j determines eligibility and scores.
-
-1. **Give the judge the relationship control.** Keep both documents visible. Disconnect the scheduler rename in Relate. Show the proposal disappear. Restore it and recover one North proposal.
-2. **Finish one job for one user.** Maya takes over Delivery after her predecessor leaves. Let her trace one changed promise to one job, request approval, and close the handoff on the recipient’s receipt.
-3. **Make the entry easy to judge.** Put the key-free run, its expected result, and a short film first. Verify the path with an unfamiliar Delivery or Operations practitioner. Licensing is **on hold** at the project owner’s direction.
+**Historical assessment of the November 29 build.** For the December 11 submission, see the [application record](../APPLICATION.md#devpost-project-record), [submitted film](../DEMO.md#judge-walkthrough-and-film), and [current reproduction instructions](#reproduce-the-north-experiment).
 
 ## Reproduce the North experiment
 
@@ -27,14 +23,17 @@ In the local walkthrough, each control creates a fresh Relate and SQLite store. 
 Reset starts another run with approval withheld. Browser tabs on one server share the current experiment. A stale action requires the judge to reload its current state.
 
 Run `.venv/bin/python -B docs/hackathon-review/verify_north_decision.py` to reproduce the three scripted cases outside the browser.
-The experiment tests dependence on one relationship in this fixture. Comparative retrieval benefit and unaided first-time usability require separate evidence. Licensing remains on hold.
+The experiment tests dependence on one relationship in this fixture. Comparative retrieval benefit and unaided first-time usability require separate evidence.
 
-The local candidate passed the browser controls and recorded replay checks.
-An attended walkthrough also reached the independent receipt and the recorded
-Product view. The next release checks are the five-minute first-time-user
-walkthrough, second-machine setup, and final film. [Build evidence](../BUILD.md#north-judge-controls-mvp)
+The submitted 90-second film follows the archive and North cases. An unaided first-time walkthrough and second-machine setup remain open. [Build evidence](../BUILD.md#north-judge-controls-mvp) · [Current submission status](../APPLICATION.md#devpost-project-record)
 
-The following sections preserve the original build review, score, and proposed acceptance criteria.
+## Historical verdict and priorities
+
+**Provisional verdict: 76/100, conditional on eligibility.** DutyPath, PaidOnce, and CueWeave would place ahead of Coherence Engine in the 12-entry sample. A target of **91/100** is credible if a first-time judge can make Maya’s decision, break its evidence, and verify the result. This is an independent assessment of the November 29 build. Neo4j determines eligibility and scores.
+
+1. **Give the judge the relationship control.** Keep both documents visible. Disconnect the scheduler rename in Relate. Show the proposal disappear. Restore it and recover one North proposal.
+2. **Finish one job for one user.** Maya takes over Delivery after her predecessor leaves. Let her trace one changed promise to one job, request approval, and close the handoff on the recipient’s receipt.
+3. **Make the entry easy to judge.** Put the key-free run, its expected result, and a short film first. Verify the path with an unfamiliar Delivery or Operations practitioner. Licensing is **on hold** at the project owner’s direction.
 
 ## 1. Eligibility and judge access
 

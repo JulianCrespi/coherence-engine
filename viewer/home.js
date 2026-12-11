@@ -6,6 +6,10 @@ window.projectHome = (() => {
   const film = home.querySelector("#demo-film");
   const video = film.querySelector("video");
   const error = film.querySelector(".film-error");
+  const hackathon = home.querySelector(".home-hackathon a");
+  if (hackathon && Date.now() < Date.parse(hackathon.dataset.votingCloses)) {
+    hackathon.querySelector("span").textContent = "View and vote";
+  }
 
   function playFilm() {
     // A browser may require another gesture. Its own playback controls stay available.

@@ -138,7 +138,7 @@
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 6px 24px;
+  gap: 8px 12px;
   margin-top: 22px;
 }
 .home-hero-actions .begin-case {
@@ -153,12 +153,36 @@
   align-items: center;
   gap: 7px;
   min-height: 44px;
+  padding: 8px 12px;
+  border: 1px solid var(--control);
+  border-radius: 7px;
   color: var(--action);
   font-size: .9rem;
   font-weight: 650;
-  text-underline-offset: 4px;
+  text-decoration: none;
 }
-.home-hero-actions svg { width: 17px; height: 17px; flex: none; }
+.home-hero-secondary:hover { background: var(--frost); border-color: var(--action); }
+.home-hero-actions svg, .home-hackathon svg { width: 17px; height: 17px; flex: none; }
+.home-hackathon {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0 12px;
+  margin-top: 12px;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: .875rem;
+}
+.home-hackathon a {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  min-height: 44px;
+  color: var(--action);
+  font-weight: 650;
+  text-decoration: none;
+}
+.home-hackathon a:hover { text-decoration: underline; text-underline-offset: 3px; }
 
 .film-trigger span {
   padding-left: 10px;
@@ -406,11 +430,12 @@
 .home-disclosure summary svg { width: 16px; height: 16px; flex: none; }
 @media (min-width: 761px) and (max-height: 840px) {
   #project-home { padding-top: 22px; }
-  .home-hero-copy { padding: 22px clamp(24px, 3vw, 42px); }
+  .home-hero-copy { padding: 16px clamp(24px, 3vw, 42px); }
   .home-context { margin-bottom: 12px; }
   .home-hero h1 { font-size: clamp(2rem, 3.5vw, 3.12rem); }
   .home-hero-summary { margin-top: 14px; }
   .home-hero-actions { margin-top: 16px; }
+  .home-hackathon { margin-top: 7px; }
   .home-cards { margin-top: 18px; }
 }
 .home-experiment { padding-block: 0 24px; }

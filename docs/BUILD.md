@@ -256,7 +256,7 @@ For a walkthrough check, start at Home in a fresh browser session. Toggle the re
 
 Run the browser check against the full Pages export with the archive enabled. Use a server that returns HTTP 206 for single byte ranges. A server that ignores ranges can play the opening but fail to seek. Use Chrome with H.264 and AAC support.
 
-The check covers on-demand playback, seeking, resume, dismissal and focus on desktop and phone layouts. It also checks both North outcomes, the receipt viewport and the hosted Browser’s startup.
+The check covers on-demand playback, seeking, resume, dismissal and focus on desktop and phone layouts. It checks the explanations for an unresolved job and withheld approval, the approved receipt, and the hosted Browser’s startup.
 
 ```sh
 browser_tools=$(mktemp -d)
@@ -266,7 +266,7 @@ export WALKTHROUGH_URL="https://juliancrespi.github.io/coherence-engine/"
 NODE_PATH="$browser_tools/node_modules" node tests/browser/verify_judge_pages.cjs "$WALKTHROUGH_URL"
 ```
 
-For a local export, set `WALKTHROUGH_URL` to its server address. The Browser check holds the archive worker until it sees an inert editor, then releases it and runs the starter query.
+For a local export, set `WALKTHROUGH_URL` to its server address. Add `--north-only` after the URL to check the three North outcomes against the local judge server or the hosted site. The full Browser check holds the archive worker until it sees an inert editor, then releases it and runs the starter query.
 
 When a release changes the walkthrough markup or its dependent assets, update the version query on each changed script and stylesheet. Reload GitHub Pages in a browser that loaded the previous release. Confirm the walkthrough initializes and rerun the receipt path.
 

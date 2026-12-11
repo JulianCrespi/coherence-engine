@@ -14,6 +14,8 @@ The workday scene shows Slack threads, Jira tickets and emails. The closing figu
 
 Devpost confirmed submission on December 11, 2026. The entry embeds the film and links to the interactive walkthrough. Home and the README link back to the entry. [Submitted project](https://devpost.com/software/coherence-engine) · [Unlisted YouTube film](https://youtu.be/1EvjvhJgi6o)
 
+The [North verifier](https://juliancrespi.github.io/coherence-engine/#respond) explains why each path produces its outcome. The [November 29 assessment](docs/hackathon-review/README.md) links to the submitted build and keeps its historical score below the current instructions.
+
 The default branch contains the walkthrough source. The Pages builder, North graph builder, and optional Ask Both server live under `coherence_engine/`. Use the module commands in the README to rebuild either output. GitHub Pages serves the generated site from `gh-pages`. [Build and deployment](README.md#build-the-github-pages-export)
 
 The [repository layout](docs/README.md#repository-layout) maps the demo commands, application modules, tests, and research artifacts. Historical study runners use the root simulator. The [Relate storage probe](docs/history/relate_probe.py) sits beside its [recorded output](docs/history/relate_probe_result.txt).

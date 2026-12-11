@@ -203,7 +203,7 @@ The contest entry covers the North decision, its reproducible controls, and the 
 
 ## Research background and status
 
-See the [design contract](viewer/DESIGN.md), the [judge review](docs/hackathon-review/README.md), and the [project checkpoint](HANDOFF.md). The [research workspace](research/README.md) contains the paired evaluator, synthetic studies, and evidence. The [archive viewer](research/archive/README.md) runs locally from the bundled four-week simulation.
+See the [design contract](viewer/DESIGN.md), the [historical November 29 judge review](docs/hackathon-review/README.md), and the [project checkpoint](HANDOFF.md). The [research workspace](research/README.md) contains the paired evaluator, synthetic studies, and evidence. The [archive viewer](research/archive/README.md) runs locally from the bundled four-week simulation.
 
 The North receipt verifies one simulated delivery. It leaves open whether a shared graph improves decisions across a company.
 

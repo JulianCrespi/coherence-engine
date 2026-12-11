@@ -5,6 +5,9 @@ repository is the working home for the prototype and Aster Harbor research.
 
 ## 2026-12-11
 
+- Fixed the North verifier explanation when Operations withholds approval. The browser check distinguishes all three outcomes. The historical judge review now leads to the submitted build and current instructions.
+- Grouped the homepage demo actions and gave the external Devpost entry its own row. The voting label follows the contest schedule.
+
 - Added Neo4j’s official logo to Home and the Relate showcase. The logo and Relate label link to their websites. Home and the README link to the hackathon entry. The workday archive opens with its source and agent assignment visible.
 
 - Moved optional Ask Both to `python -m coherence_engine.north_ask` and archived the Relate storage probe beside its recorded output.

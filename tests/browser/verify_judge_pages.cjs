@@ -56,6 +56,23 @@ async function sectionNavigation(page) {
   assert.equal(await nav.locator('[aria-current="page"]').innerText(), "Research evidence");
 }
 
+async function homeActions(page, votingOpen) {
+  const time = Date.parse(votingOpen ? "2026-12-17T01:59:59Z" : "2026-12-17T02:00:00Z");
+  await page.addInitScript(now => { Date.now = () => now; }, time);
+  await page.goto(base.href);
+  const actions = page.locator(".home-hero-actions");
+  const north = actions.getByRole("link", {name: "Try the North experiment", exact: true});
+  await north.waitFor();
+  assert.equal(await north.getAttribute("href"), "#respond");
+  assert.equal(await actions.getByRole("link").count(), 2);
+  assert.equal(await north.evaluate(element => getComputedStyle(element).borderTopStyle), "solid");
+  const devpost = page.locator(".home-hackathon").getByRole("link", {
+    name: votingOpen ? "View and vote" : "View project", exact: true,
+  });
+  await devpost.waitFor();
+  assert.equal(await devpost.getAttribute("href"), "https://devpost.com/software/coherence-engine");
+}
+
 async function filmPlayback(page) {
   const requests = [];
   page.on("request", request => {
@@ -141,6 +158,8 @@ async function north(page, approve) {
   if (!approve) {
     await page.locator(main).click();
     await text(page, receipt + " .receipt-summary", "no receipt");
+    assert.match(await page.locator("#north-judge-state").innerText(),
+      /Without the rename link, Maya’s agent could not propose a repair/);
     await page.getByRole("button", {name: "Return to decision"}).click();
     await text(page, rename, "Restore rename");
   }
@@ -176,6 +195,8 @@ async function north(page, approve) {
   } else {
     await page.getByRole("button", {name: "Withhold approval", exact: true}).click();
     await text(page, receipt + " .receipt-summary", "no receipt");
+    assert.match(await page.locator("#north-judge-state").innerText(),
+      /Without Operations approval, the proposal stays pending/);
     await text(page, receipt + " tbody tr:first-child", /North.*48 h/s);
     await page.locator("#north-experiment > summary").click();
     for (const count of ["Effects", "Receipts"]) {
@@ -218,6 +239,12 @@ async function graph(page, context) {
   const browser = await chromium.launch(options);
   const desktop = {width: 1280, height: 720};
   try {
+    if (process.argv.includes("--north-only")) {
+      await newPage(browser, desktop, page => north(page, false));
+      await newPage(browser, desktop, page => north(page, true));
+      console.log("Passed missing rename, withheld approval and approved receipt.");
+      return;
+    }
     await newPage(browser, desktop, async page => {
       await page.goto(new URL("#research", base).href);
       await page.getByRole("heading", {name: "Research and evidence", exact: true}).waitFor();
@@ -231,6 +258,8 @@ async function graph(page, context) {
         assert.ok(await inFirstView(page, ".home-cards"), "All three Home panels must fit on a laptop.");
       });
     }
+    await newPage(browser, desktop, page => homeActions(page, true));
+    await newPage(browser, {width: 390, height: 844}, page => homeActions(page, false));
     for (const viewport of [desktop, {width: 390, height: 844}, {width: 844, height: 390}]) {
       await newPage(browser, viewport, filmPlayback);
     }
