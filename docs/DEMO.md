@@ -26,7 +26,7 @@ Select a time to jump to that part of the film.
 | [00:56.5](https://juliancrespi.github.io/coherence-engine/video/coherence-engine.mp4#t=56.5) | Operations reviews the restored proposal. Stan withholds approval. North stays at 48 hours and the simulated inbox stays empty. |
 | [01:07.6](https://juliancrespi.github.io/coherence-engine/video/coherence-engine.mp4#t=67.6) | Operations approves the exact repair. The verifier checks the recipient’s inbox separately. |
 | [01:12.1](https://juliancrespi.github.io/coherence-engine/video/coherence-engine.mp4#t=72.1) | The receipt confirms delivery to North after 24 hours. South’s schedule remains at 48 hours. |
-| [01:18.9](https://juliancrespi.github.io/coherence-engine/video/coherence-engine.mp4#t=78.9) | The closing line connects the verified handoff to the wider goal of reusing earlier work. |
+| [01:18.9](https://juliancrespi.github.io/coherence-engine/video/coherence-engine.mp4#t=78.9) | One team’s work becomes evidence for the next. The [20-workday archive](https://juliancrespi.github.io/coherence-engine/snapshots/project-summary.json) contains 40,369 nodes, 73,189 relationships and 8 communities. |
 
 ### Check the evidence yourself
 

@@ -10,6 +10,7 @@ the next study.
 [Watch the 90-second film](https://juliancrespi.github.io/coherence-engine/video/coherence-engine.mp4) or select **Watch the demo** on [Home](https://juliancrespi.github.io/coherence-engine/).
 The [film guide](docs/DEMO.md#judge-walkthrough-and-film) links each scene to the evidence and includes the [transcript](docs/DEMO.md#transcript).
 The film opens on North’s deadline, visits the separate Slack and Jira case, and returns to the independent North receipt.
+The closing figures describe the graph for the separate 20-workday archive.
 
 The default branch contains the walkthrough source and Pages exporter. GitHub Pages serves the generated site from `gh-pages`. [Build and deployment](README.md#build-the-github-pages-export)
 

@@ -5,6 +5,7 @@ repository is the working home for the prototype and Aster Harbor research.
 
 ## 2026-12-11
 
+- Added the 20-workday archive’s graph counts to the closing slide. The preceding receipt keeps the North and South deadlines visible.
 - Added the [90-second captioned film](https://juliancrespi.github.io/coherence-engine/video/coherence-engine.mp4) to Home. The [film guide](docs/DEMO.md#judge-walkthrough-and-film) includes scene links, a transcript, and steps to check both examples.
 - Aligned the website and README around how people and agents reuse earlier work. The archive explains the prior diagnosis. North separates the evidence, Operations approval, and independent receipt.
 
