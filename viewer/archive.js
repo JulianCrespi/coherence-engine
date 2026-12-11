@@ -122,7 +122,6 @@
     workdays.querySelector(".org-byline").textContent =
       record.author + " (" + (departments[record.department] || record.department) + ") · " + record.record;
     workdays.querySelector(".org-quote").textContent = "“" + record.quote + "”";
-    source.open = false;
     source.querySelector("code").textContent = "corpus/" + record.path + " · " + record.stamp;
     loadAssignment(index);
     for (const [i, button] of [...days.children].entries()) {

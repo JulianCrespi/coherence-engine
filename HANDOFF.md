@@ -12,7 +12,7 @@ The player uses the browser’s playback controls. The [film guide](docs/DEMO.md
 The film opens on North’s deadline, visits the separate Slack and Jira case, and returns to the independent North receipt.
 The workday scene shows Slack threads, Jira tickets and emails. The closing figures describe the graph for that same 20-workday archive.
 
-Devpost confirmed submission on December 11, 2026. The entry embeds the film and links to the interactive walkthrough. [Submitted project](https://devpost.com/software/coherence-engine) · [Unlisted YouTube film](https://youtu.be/1EvjvhJgi6o)
+Devpost confirmed submission on December 11, 2026. The entry embeds the film and links to the interactive walkthrough. Home and the README link back to the entry. [Submitted project](https://devpost.com/software/coherence-engine) · [Unlisted YouTube film](https://youtu.be/1EvjvhJgi6o)
 
 The default branch contains the walkthrough source. The Pages builder, North graph builder, and optional Ask Both server live under `coherence_engine/`. Use the module commands in the README to rebuild either output. GitHub Pages serves the generated site from `gh-pages`. [Build and deployment](README.md#build-the-github-pages-export)
 

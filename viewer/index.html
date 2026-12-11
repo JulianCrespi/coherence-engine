@@ -15,13 +15,13 @@
   <link rel="stylesheet" href="north-brief.css?v=judge-journey-1">
   <link rel="stylesheet" href="case.css?v=judge-journey-1">
   <link rel="stylesheet" href="arrival.css?v=judge-journey-1">
-  <link rel="stylesheet" href="home.css?v=film-2">
-  <link rel="stylesheet" href="research-browser.css?v=relate-rag-3">
+  <link rel="stylesheet" href="home.css?v=neo4j-brand-1">
+  <link rel="stylesheet" href="research-browser.css?v=neo4j-brand-1">
   <script src="site-api.js?v=judge-journey-1" defer></script>
   <script src="graph.js?v=judge-journey-1" defer></script>
   <script src="decision.js?v=film-1" defer></script>
   <script src="workday-activity.js?v=judge-journey-1" defer></script>
-  <script src="archive.js?v=judge-journey-1" defer></script>
+  <script src="archive.js?v=source-open-1" defer></script>
   <script src="north-brief.js?v=judge-journey-1" defer></script>
   <script src="arrival.js?v=judge-journey-1" defer></script>
   <script src="case.js?v=film-1" defer></script>
@@ -52,7 +52,10 @@
     <section id="project-home" aria-labelledby="project-title" hidden>
       <header class="home-hero">
         <div class="home-hero-copy">
-          <p class="home-context"><svg aria-hidden="true"><use href="story-icons.svg#graph"/></svg>A knowledge factory built on Neo4j Relate</p>
+          <p class="home-context">
+            <span>A knowledge factory built on</span>
+            <span class="relate-brand"><svg role="img" aria-label="Neo4j" width="99" height="33"><use href="story-icons.svg?v=neo4j-brand-1#neo4j"/></svg>Relate</span>
+          </p>
           <h1 id="project-title">One team’s work becomes <span>evidence for the next.</span></h1>
           <p class="home-hero-summary">Coherence Engine connects Slack messages, Jira tickets and Gmail threads in a shared graph. Can people and AI agents trace a decision after its author moves on?</p>
           <div class="home-hero-actions">
@@ -61,6 +64,7 @@
               Watch the demo <span>1:30</span>
             </a>
             <a class="home-hero-secondary" href="#respond">Try the North experiment <svg aria-hidden="true"><use href="story-icons.svg#arrow-right"/></svg></a>
+            <a class="home-hero-secondary" href="https://devpost.com/software/coherence-engine">Hackathon project on Devpost</a>
           </div>
         </div>
         <figure class="home-hero-photo">
@@ -384,7 +388,10 @@
     <section id="relate-browser" class="relate-browser" aria-labelledby="relate-browser-title" hidden>
       <header class="relate-hero">
         <div class="relate-opening">
-          <p class="relate-kicker"><svg aria-hidden="true"><use href="story-icons.svg#graph"/></svg>Neo4j Relate <span id="relate-runtime"></span></p>
+          <p class="relate-kicker">
+            <span class="relate-brand"><svg role="img" aria-label="Neo4j" width="99" height="33"><use href="story-icons.svg?v=neo4j-brand-1#neo4j"/></svg>Relate</span>
+            <span id="relate-runtime"></span>
+          </p>
           <h1 id="relate-browser-title">Two reports. <br>The same bug.</h1>
           <p>Imani, Aster Harbor’s telemetry lead, flagged stale readings twice in Slack, 16 days apart. Of <strong>1,771 passages</strong>, Relate ranks her second report as the closest match to the first.</p>
           <p>Jira links the incidents. The team can start with the <a href="#daybook/7">earlier diagnosis</a> and check which clock the console used.</p>
@@ -701,7 +708,7 @@
             <p class="org-byline"></p>
             <h3 class="org-day-title" id="featured-day-title"></h3>
             <blockquote class="org-quote"></blockquote>
-            <details class="org-source">
+            <details class="org-source" open>
               <summary>Source and agent assignment</summary>
               <button type="button" class="org-open-source org-return" disabled>Open full source</button>
               <p class="org-roster-status" role="status"></p>

@@ -6,7 +6,7 @@ Coherence Engine is a prototype **knowledge factory for people and AI agents**, 
 A decision might start in Gmail, change in Slack, and end up in Jira.
 Relate connects the records in a shared graph. The next team can see who decided what, when it changed, and which sources support the decision.
 
-**[Watch the demo · 1:30](https://juliancrespi.github.io/coherence-engine/video/coherence-engine.mp4)** · [Read the transcript](docs/DEMO.md#transcript) · [Try it in your browser](https://juliancrespi.github.io/coherence-engine/) · [Run locally](#run-the-judge-walkthrough)
+**[Watch the demo · 1:30](https://juliancrespi.github.io/coherence-engine/video/coherence-engine.mp4)** · [Read the transcript](docs/DEMO.md#transcript) · [Try it in your browser](https://juliancrespi.github.io/coherence-engine/) · [Run locally](#run-the-judge-walkthrough) · [Hackathon project on Devpost](https://devpost.com/software/coherence-engine)
 
 ## Use case
 

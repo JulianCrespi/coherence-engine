@@ -92,14 +92,20 @@
   display: flex;
   align-items: center;
   flex-wrap: wrap;
-  gap: 2px 8px;
+  gap: 2px 16px;
   margin-bottom: 17px;
   color: var(--action);
   font-size: .84rem;
   font-weight: 680;
   letter-spacing: .012em;
 }
-.home-context svg { width: 23px; height: 23px; }
+.relate-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  white-space: nowrap;
+}
+.relate-brand svg { flex: none; }
 .home-hero h1 {
   max-width: none;
   font-size: clamp(2rem, 3.5vw, 3.2rem);
@@ -699,9 +705,8 @@
 @media (max-width: 510px) {
   .home-hero-actions > a { width: 100%; justify-content: center; }
   .home-hero-copy { padding: 24px 20px 14px; }
-  .home-context { flex-wrap: nowrap; font-size: .81rem; margin-bottom: 13px; }
+  .home-context { font-size: .81rem; margin-bottom: 13px; }
   .home-hero-actions { margin-top: 16px; }
-  .home-context svg { flex: none; }
 }
 
 /* Shared navigation on all six surfaces. */

@@ -114,7 +114,7 @@ Give each route one job. Start with the decision a visitor can make, then show t
 - **Home** leads with how one team can reuse another team’s work. Pair the knowledge factory on Relate with Maya’s 24-hour deadline and the 48-hour schedule. Offer the captioned film and the North experiment together. Keep the archive, rename test and independent receipt visible on a short desktop.
 - **North** keeps the current role, step and next action together. Let the visitor remove the rename or withhold approval before inspecting the independent receipt. Keep the two source passages reachable across the relationship test. Separate the detailed graph and monthly schedules from the decision.
 - **Flint Pier** follows Jules from a misleading temperature reading to an escalation owner. Use the two clocks to explain the timing problem. Each chapter leads with a dated record, its author, and who acts next. Visitors can open the remaining evidence and see how the graph grows under that chapter’s cutoff.
-- **Workday** opens on an attributed source. Keep adjacent dates within reach. Let visitors expand the calendar, full activity and agent assignment. Distinguish the simulated workday from the source timestamp.
+- **Workday** opens with the source and agent assignment expanded. Keep adjacent dates within reach. Let visitors expand the calendar and full activity. Distinguish the simulated workday from the source timestamp.
 - **Neo4j Relate** opens with Imani’s two reports. Pair the stored passage vectors with the three directed links that establish the recurrence. Keep the source note, typed properties, evidence path, community sizes and Cypher visible as the visitor scrolls. Use the query selector for further investigation. Keep all twelve questions in **Favorites → Aster Harbor questions**.
 - **Research** reports the paired outcomes and unassessed cases first. Keep the graph model, employee workflow, four-stage Tideglass trace, and overnight examples available for deeper reading.
 
@@ -129,6 +129,8 @@ Use dark surfaces for graph relationships and white for the work being reviewed.
 Use two interlocking loops for the project mark. Use a cyan beacon for Aster Harbor and a violet pier crane for Flint Pier. Give company badges a white upper rim and a tinted base. Pair each fictional organization’s mark with its role when the page first introduces it. Use matching site badges for North and South. Give the canvas-fitting mark transparent outer space so it works in the header and favicon. Use restrained rounding for panels and tighter corners for document controls. Use directed connectors and clear node shapes in graphs. Keep node positions stable when a judge removes a link.
 
 ## Components
+
+Home and the Relate showcase use Neo4j’s transparent RGB logo on light surfaces. The viewer icon file contains the official artwork from the Neo4j Logo collection. Keep its original geometry, colors and clear space. [Logo guidelines](https://neo4j.design/40a8cff71/p/885563-logo) · [Asset collection](https://neo4j.bynder.com/share/9CCA5D86-122D-4D8F-8FF824C306847BC3/?viewType=grid)
 
 The header links all six sections and identifies the active one. On narrow screens, the Sections button reveals those links. Escape closes the list and returns focus to the button.
 
