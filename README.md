@@ -1,32 +1,54 @@
 # Coherence Engine
 
-**Can people and their AI agents keep a shared view of a company as work changes across tools and teams?**
+**One team’s work becomes evidence for the next.**
 
-Coherence Engine is a knowledge factory prototype built on Neo4j Relate. People and agents read and contribute across tools such as Gmail, Jira, and Slack. The goal is to connect dated, attributed records so teams can see what changed and find authorized evidence from another department or a former colleague.
+Coherence Engine is a prototype **knowledge factory for people and AI agents**, built on Neo4j Relate.
+A decision might start in Gmail, change in Slack, and end up in Jira.
+Relate connects the records in a shared graph. The next team can see who decided what, when it changed, and which sources support the decision.
 
-[Project site](https://juliancrespi.github.io/coherence-engine/) · [Explore 20 simulated workdays](https://juliancrespi.github.io/coherence-engine/#daybook) · [Try the North experiment](https://juliancrespi.github.io/coherence-engine/#respond) · [Run locally](#run-the-judge-walkthrough)
-
-Julián Crespi started Coherence Engine for the Relate by Neo4j Hackathon. It grew out of Daydreamer, his earlier work on personal AI memory. [Project direction and implementation](#project-direction-and-implementation)
-
-![Coherence Engine illustration showing how Neo4j Relate connects records for reuse across teams.](docs/assets/coherence-engine-hero.png)
+**[Watch the demo · 1:30](https://juliancrespi.github.io/coherence-engine/video/coherence-engine.mp4)** · [Read the transcript](docs/DEMO.md#transcript) · [Try it in your browser](https://juliancrespi.github.io/coherence-engine/) · [Run locally](#run-the-judge-walkthrough)
 
 ## Use case
 
-### Explore 20 simulated workdays
-
-OrgForge simulated 20 workdays at Aster Harbor Instruments, a fictional sensor maker. Fourteen employees and their agents generated records across ten simulated apps, including email, Jira, and Slack. In the archive, you can follow the work day by day. In the Relate showcase, follow two Slack reports to Jira tickets about the same recurring sensor problem. [Workday archive](https://juliancrespi.github.io/coherence-engine/#daybook) · [Relate showcase](https://juliancrespi.github.io/coherence-engine/#relate)
+A customer site called North needs a critical sensor notice within **24 hours**. The scheduler still allows **48**.
+Maya has taken over Delivery at Aster Harbor Instruments, a fictional sensor maker. She needs to change the right job without affecting another customer.
 
 ### Verify one decision at North
 
-In a separate controlled case, North is one of the company’s customer sites. A signed amendment cuts its deadline to send a critical notice from 48 to 24 hours. Maya, the incoming Delivery lead, combines an earlier handoff with a later scheduler rename to find the right job. Remove the rename link to see the proposal disappear. Withhold approval to see the simulated inbox stay empty. After Operations approves the repair, the independent inbox confirms delivery at 24 hours. South stays at 48 hours. [North experiment](https://juliancrespi.github.io/coherence-engine/#respond)
+[Try the North experiment](https://juliancrespi.github.io/coherence-engine/#respond). Ari’s handoff names the component that sends notices. A later Operations record links it to a renamed scheduler job.
+Follow the link between the two records, then disconnect it. Maya’s agent can still read both, but it can no longer identify the job.
+
+Restore the link and withhold approval. North’s simulated inbox stays empty.
+Approve the exact repair as Operations. A separate inbox check confirms delivery at 24 hours. South’s schedule stays at 48.
+[Reproduce all three outcomes](#run-the-north-notice-test)
+
+[![Watch the 90-second demo. The illustration shows how Relate connects records so people and agents can use them across teams.](docs/assets/coherence-engine-hero.png)](https://juliancrespi.github.io/coherence-engine/video/coherence-engine.mp4)
+
+### Explore 20 simulated workdays
+
+In a separate archive, old sensor readings look fresh again. Where did the team see this before?
+
+[Trace two Slack reports in Relate](https://juliancrespi.github.io/coherence-engine/#relate). Vector search finds a similar report.
+Jira explicitly links the later incident, `ENG-124`, to `ENG-110`.
+The team can start with [Imani’s earlier diagnosis](fixtures/relate-retrieval.json#L86-L96).
+The console measured age from the time a reading arrived. That made an old reading look new after a network outage.
+
+[Browse the workday archive](https://juliancrespi.github.io/coherence-engine/#daybook). OrgForge simulated 14 employees and their agents working across 10 apps at Aster Harbor.
+The people, records, and business systems in both examples are fictional.
 
 ## How it uses Relate
 
-- **Mode** · Single file.
-- **Why** · Judges can reopen the [packaged graph](data/north.rl) locally without a separate database server.
-- **Graph** · North's signed amendment establishes the deadline. The handoff identifies the `north-critical` component. A `REVISED_BY` edge connects the component to the scheduler record that names `notify-8`. Removing the edge keeps both source records visible and prevents the repair proposal.
+At North, a signed amendment sets the deadline. Maya’s agent has permission to read Ari’s handoff, which names `north-critical`.
+A Cypher query follows the `REVISED_BY` relationship to the scheduler change that names `notify-8`.
+That connection lets Maya’s agent propose a specific repair. Only Operations can authorize it.
 
-The hosted North demo opens verified snapshots. The local walkthrough reruns each case in fresh embedded Relate and SQLite stores. The hosted graph explorer runs read-only Cypher in a Relate WebAssembly worker against the separate workday archive.
+| What you open | What runs |
+| --- | --- |
+| [North experiment](https://juliancrespi.github.io/coherence-engine/#respond) | GitHub Pages displays verified scenario snapshots for each choice. |
+| [Local walkthrough](#run-the-judge-walkthrough) | Each choice reruns the case in fresh Relate and SQLite stores. A separate check reads the scheduler and recipient inbox. |
+| [Archive explorer](https://juliancrespi.github.io/coherence-engine/#relate) | Your browser runs live, read-only Cypher against the workday archive with Relate WebAssembly. |
+
+**Relate mode** · Single file. You can reopen the [packaged North graph](data/north.rl) locally without a database server. [Inspect the graph](#where-the-data-lives)
 
 ## Setup and run
 
@@ -47,13 +69,13 @@ Open the [local judge viewer](http://127.0.0.1:8765/#respond). If port 8765 is b
 ### Run the North notice test
 
 1. Select **Disconnect rename**. Both source records stay visible. The job becomes unresolved and the proposal disappears. **View the Cypher lookup** shows the traversal.
-2. Select **Restore rename**, then **Review as Operations**. Select **Withhold approval** to check the empty simulated inbox and North's unchanged 48-hour schedule.
+2. Select **Restore rename**, then **Review as Operations**. Check the proposed job and deadline. Select **Withhold approval**. The proposal remains, the inbox stays empty, and North’s schedule stays at 48 hours.
 3. Select **Return to decision**, then **Approve notify-8 at 24h**.
-4. Select **Inspect North receipt**. The independent simulated inbox confirms `notify-8` arrived at `north-customer-inbox` after 24 hours. South stays at 48 hours.
+4. Select **Inspect North receipt**. The independent receipt confirms that `north-customer-inbox` received the simulated notice from `notify-8` after 24 hours. South stays at 48 hours.
 
 **Restart experiment** restores the pending proposal and original schedule. The local approval run includes independent scheduler and inbox readback. The **Verifier** displays those results.
 
-**Remember** and **Discover** rerun the effects of the recorded model requests. **Respond** uses scripted tool calls for the North experiment. All people, records, and business systems in the demo are fictional.
+**Remember** and **Discover** rerun the effects of the recorded model requests. **Respond** uses scripted tool calls for the North experiment. The [film guide](docs/DEMO.md#judge-walkthrough-and-film) maps each scene to the evidence you can inspect.
 
 ## Where the data lives
 
@@ -67,11 +89,16 @@ Each chapter opens on the source and the person taking the next action. Expand *
 
 ### Open the full graph in Neo4j Browser
 
-Open the [Relate showcase](https://juliancrespi.github.io/coherence-engine/#relate), select **Trace it in Neo4j Browser**, then **Run**. Relate finds the closest passage to Imani’s November 9 report before checking whether Jira records a recurrence. Graph shows four nodes and three relationships. Table shows ENG-110, ENG-124 and the vector index score of 0.9867.
+1. Open the [Relate showcase](https://juliancrespi.github.io/coherence-engine/#relate). Select **Trace it in Neo4j Browser**, then **Run**.
+2. Select **Graph** to see four nodes and three relationships. Each Slack report points to a Jira ticket. ENG-124 points back to ENG-110.
+3. Select **Table** to see both ticket IDs and the vector index score of 0.9867. The query ranks passages before it checks the Jira link.
 
 Compare the two 256-dimensional vectors and follow Imani’s Slack message to its source. Inspect [node properties](https://juliancrespi.github.io/coherence-engine/#relate/properties), [relationships](https://juliancrespi.github.io/coherence-engine/#relate/incident), [Leiden communities](https://juliancrespi.github.io/coherence-engine/#relate/topics) or [vector search](https://juliancrespi.github.io/coherence-engine/#relate/neighbors) in Cypher.
 
-The [GraphRAG example](https://juliancrespi.github.io/coherence-engine/#relate/graphrag) compares vector, local and global search. See why 21 local text matches for ENG-124 become 20 grouped passages. Follow the [latest Jira comment](https://juliancrespi.github.io/coherence-engine/#relate/local) and [community matches](https://juliancrespi.github.io/coherence-engine/#relate/global) in Cypher. The worked answer is prewritten.
+The [GraphRAG example](https://juliancrespi.github.io/coherence-engine/#relate/graphrag) asks whether the team fixed the problem.
+The [last Jira comment](https://juliancrespi.github.io/coherence-engine/#relate/local) reports a passing local test. Deployment remains unconfirmed.
+The [community query](https://juliancrespi.github.io/coherence-engine/#relate/global) returns 20 of 21 matching passages. One Datadog alert has no group.
+The example uses a prepared answer. Run the queries to inspect the evidence.
 
 Open the star in the left sidebar and choose **Favorites → Aster Harbor questions** for all twelve queries. Select a question to load its Cypher in the editor. Drag a node to place it, double-click to expand its neighbors, or switch to Table to read individual records.
 
@@ -83,7 +110,7 @@ To query the archive over local Bolt, install Relate CLI 1.5.0 and use the Neo4j
 .venv/bin/python -B judge_replay.py --serve --relate-cli relate --browser-jar /path/to/neo4j-browser.jar
 ```
 
-Choose **Neo4j Browser** in the header, select a starter query, and open the official Browser. Select **Run** to draw the result. If prompted, choose **No authentication** with the prefilled Bolt address. The loopback Bolt listener serves the full synthetic archive in read-only mode. The Browser can also run other Cypher queries against that archive. It shuts down with the walkthrough server.
+Choose **Neo4j Relate** in the header, select a starter query, and open the official Browser. Select **Run** to draw the result. If prompted, choose **No authentication** with the prefilled Bolt address. The loopback Bolt listener serves the full synthetic archive in read-only mode. The Browser can also run other Cypher queries against that archive. It shuts down with the walkthrough server.
 
 ### Browse the workday archive
 
@@ -93,7 +120,9 @@ The timeline groups records by their original timestamp, including events record
 
 ### Build the GitHub Pages export
 
-After installing the local dependencies, run `.venv/bin/python -B build_pages.py /path/to/empty-directory` to export the walkthrough, app records, and replay snapshots. The source lives on `main`. GitHub Pages serves the generated files from the root of `gh-pages`.
+Run `.venv/bin/python -B build_pages.py /path/to/empty-directory` after installing the local dependencies.
+The exporter copies the walkthrough, app records, replay snapshots and captioned [demo film](viewer/video/coherence-engine.mp4) from `main`.
+GitHub Pages serves the export from the root of `gh-pages`. The player requests the film only when you select **Watch the demo**.
 
 To include the full Browser, prepare a directory containing these pinned upstream files.
 
@@ -144,7 +173,7 @@ See [AGENTS.md](AGENTS.md) for source boundaries, verification commands, and how
 
 ## Core capabilities
 
-The prototype and accompanying studies explore five ways to carry evidence from daily work into future decisions.
+The prototype and studies explore five parts of a [knowledge factory](research/RELATE-MEMORY.md#ontology-and-knowledge-factory).
 
 | Capability | Purpose |
 | --- | --- |
@@ -162,25 +191,25 @@ The prototype and accompanying studies explore five ways to carry evidence from 
 - **Python and SQLite** run the agent gateway, viewers, simulated scheduler, and independent inbox.
 - **Qwen3 1.7B** produced the recorded model requests used in the judge replay.
 - **OpenAI Codex** wrote code, tests, and documentation under Julián Crespi's direction. Maya’s Home illustration is AI-generated.
-- **ElevenLabs** generated the narration for the 85-second demo film.
+- **ElevenLabs** generated the narration for the [90-second film](docs/DEMO.md#judge-walkthrough-and-film). The music adapts Bach’s Prelude in C major, BWV 846.
 - **GPT-6.2 Sol Low** powers the optional live North comparison through the signed-in Codex CLI.
 
 ## Prior work
 
-The November 23 proposal and November 25 first public repository commit document the start of Coherence Engine during the contest. The entry covers the North decision, its reproducible controls, and the Relate archive walkthrough built during the contest. [Project proposal](docs/APPLICATION.md#original-proposal-and-rehearsal-plan) · [First commit](https://github.com/JulianCrespi/coherence-engine/commit/447de5f812534931e8354150d70a45a13b54f484)
+Julián Crespi started Coherence Engine for the Relate by Neo4j Hackathon. His earlier work on personal AI memory in Daydreamer inspired the project.
+The November 23 proposal and November 25 first public commit document the start of the build. [Project proposal](docs/APPLICATION.md#original-proposal-and-rehearsal-plan) · [First commit](https://github.com/JulianCrespi/coherence-engine/commit/447de5f812534931e8354150d70a45a13b54f484)
 
-Daydreamer informed the design of persistent memory, knowledge graphs, and human-agent collaboration. The supporting simulation adapts MIT-licensed OrgForge components. [OrgForge provenance](research/pilots/orgforge-native/README.md) · [OrgForge license](research/pilots/orgforge-native/LICENSE-ORGFORGE)
+The contest entry covers the North decision, its reproducible controls, and the Relate archive walkthrough. The simulation adapts MIT-licensed OrgForge components. [OrgForge provenance](research/pilots/orgforge-native/README.md) · [OrgForge license](research/pilots/orgforge-native/LICENSE-ORGFORGE)
 
 ## Research background and status
 
 See the [design contract](viewer/DESIGN.md), the [judge review](docs/hackathon-review/README.md), and the [project checkpoint](HANDOFF.md). The [research workspace](research/README.md) contains the paired evaluator, synthetic studies, and evidence. The [archive viewer](research/archive/README.md) runs locally from the bundled four-week simulation.
 
-The fictional demonstration establishes the behavior of the implemented scenarios. Comparative benefit across the company and organizational learning over time remain open research questions.
+The North receipt verifies one simulated delivery. It leaves open whether a shared graph improves decisions across a company.
 
-The Aster Harbor studies use the same fictional company in separate
-scenarios. The paired evaluator shows where a decision lost its evidence
-and preserves the original grades. See the
-[study results](research/README.md#observed-results).
+In a [separate paired study](research/RESULTS.md), record search verified 5 of 6 effects on time.
+Relate plus the Coherence Pass verified 4 of 6. Three outcomes across the two runs remain unassessed.
+The [research record](research/README.md#observed-results) preserves the original grades and describes the follow-up tests.
 
 ## Project direction and implementation
 

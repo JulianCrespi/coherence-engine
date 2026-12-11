@@ -2,6 +2,53 @@
 
 window.projectHome = (() => {
   const home = document.querySelector("#project-home");
+  const watch = home.querySelector(".film-trigger");
+  const film = home.querySelector("#demo-film");
+  const video = film.querySelector("video");
+  const error = film.querySelector(".film-error");
+  const chapters = [...film.querySelectorAll("[data-start]")];
+
+  function markChapter() {
+    const current = chapters.filter(button => Number(button.dataset.start) <= video.currentTime).pop();
+    for (const button of chapters) {
+      if (button === current) button.setAttribute("aria-current", "time");
+      else button.removeAttribute("aria-current");
+    }
+  }
+
+  function playFilm() {
+    // A browser may require another gesture. Its own playback controls stay available.
+    video.play().catch(() => {
+      if (film.open && video.error) error.hidden = false;
+    });
+  }
+
+  watch.addEventListener("click", event => {
+    if (!film.showModal || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    film.showModal();
+    error.hidden = true;
+    if (!video.hasAttribute("src") || video.error) video.src = watch.href;
+    if (video.ended) video.currentTime = 0;
+    markChapter();
+    playFilm();
+  });
+  video.addEventListener("timeupdate", markChapter);
+  video.addEventListener("error", () => { error.hidden = false; });
+  for (const button of chapters) {
+    button.addEventListener("click", () => {
+      video.currentTime = Number(button.dataset.start);
+      playFilm();
+    });
+  }
+  film.addEventListener("close", () => video.pause());
+  function leaveFilm() {
+    if (film.open) film.close();
+    video.pause();
+  }
+  window.addEventListener("hashchange", leaveFilm);
+  window.addEventListener("pagehide", leaveFilm);
+
   const metrics = Array.from(home.querySelectorAll("[data-metric]"));
   const status = home.querySelector("#project-metric-status");
   const statusText = status.querySelector("span");
@@ -62,7 +109,7 @@ window.projectHome = (() => {
   });
 
   function show(research = false) {
-    for (const section of home.querySelectorAll(":scope > .home-hero, :scope > .home-cards")) {
+    for (const section of home.querySelectorAll(":scope > .home-hero, :scope > .home-cards, :scope > .home-sources")) {
       section.hidden = research;
     }
     home.querySelector("#research-evidence").hidden = !research;

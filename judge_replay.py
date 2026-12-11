@@ -44,6 +44,7 @@ VIEWER_ASSETS = {
     "/viewer.css": ("viewer.css", "text/css; charset=utf-8"),
     "/home.css": ("home.css", "text/css; charset=utf-8"),
     "/home.js": ("home.js", "text/javascript; charset=utf-8"),
+    "/video/coherence-engine.mp4": ("video/coherence-engine.mp4", "video/mp4"),
     "/project-art.webp": ("../docs/assets/coherence-engine-header.webp", "image/webp"),
     "/site-api.js": ("site-api.js", "text/javascript; charset=utf-8"),
     "/viewer.js": ("viewer.js", "text/javascript; charset=utf-8"),
@@ -270,6 +271,13 @@ def create_server(views, port):
         return project_north_preview(run_north_scenario(PENDING), run_north_scenario(DISCONNECTED))
 
     class Handler(BaseHTTPRequestHandler):
+        def do_HEAD(self):
+            asset = VIEWER_ASSETS.get(urlsplit(self.path).path)
+            if asset and asset[1] == "video/mp4":
+                self.send_film(ROOT / "viewer" / asset[0])
+            else:
+                self.send_error(501, "Unsupported method ('HEAD')")
+
         def do_GET(self):
             url = urlsplit(self.path)
             if url.path == "/api/project-summary":
@@ -405,6 +413,9 @@ def create_server(views, port):
                 content_type = "application/json; charset=utf-8"
             elif url.path in VIEWER_ASSETS:
                 name, content_type = VIEWER_ASSETS[url.path]
+                if content_type == "video/mp4":
+                    self.send_film(ROOT / "viewer" / name)
+                    return
                 try:
                     payload = (ROOT / "viewer" / name).read_bytes()
                 except FileNotFoundError:
@@ -461,16 +472,69 @@ def create_server(views, port):
             self.send_payload(code, json.dumps(value, ensure_ascii=False).encode(),
                               "application/json; charset=utf-8")
 
-        def send_payload(self, code, payload, content_type, *,
-                         csp="default-src 'self'; object-src 'none'; frame-ancestors 'none'"):
+        def send_film(self, path):
+            """Serve the initial media probe and seeks without reading the whole film."""
+            try:
+                source = path.open("rb")
+            except FileNotFoundError:
+                self.send_error(404)
+                return
+            with source:
+                size = source.seek(0, 2)
+                if self.command == "HEAD":
+                    self.payload_headers(200, size, "video/mp4")
+                    return
+
+                # Ignore unsupported or multipart ranges and send the full representation.
+                match = re.fullmatch(r"bytes=([0-9]{0,20})-([0-9]{0,20})",
+                                     self.headers.get("Range", ""), re.IGNORECASE)
+                start, stop = 0, size
+                if match and any(match.groups()) and "If-Range" not in self.headers:
+                    first, last = match.groups()
+                    if first:
+                        start = int(first)
+                        if last:
+                            stop = min(size, int(last) + 1)
+                    else:
+                        start = max(0, size - int(last))
+                    if start >= stop:
+                        self.payload_headers(416, 0, "video/mp4", content_range=f"bytes */{size}")
+                        return
+                    self.payload_headers(206, stop - start, "video/mp4",
+                                         content_range=f"bytes {start}-{stop - 1}/{size}")
+                else:
+                    self.payload_headers(200, size, "video/mp4")
+
+                source.seek(start)
+                remaining = stop - start
+                try:
+                    while remaining:
+                        chunk = source.read(min(128 * 1024, remaining))
+                        if not chunk:
+                            break
+                        self.wfile.write(chunk)
+                        remaining -= len(chunk)
+                except (BrokenPipeError, ConnectionResetError):
+                    # Seeking and closing the lightbox cancel an in-flight request.
+                    return
+
+        def send_payload(self, code, payload, content_type, **options):
+            self.payload_headers(code, len(payload), content_type, **options)
+            self.wfile.write(payload)
+
+        def payload_headers(self, code, length, content_type, *, content_range=None,
+                            csp="default-src 'self'; object-src 'none'; frame-ancestors 'none'"):
             self.send_response(code)
             self.send_header("Content-Type", content_type)
-            self.send_header("Content-Length", str(len(payload)))
+            self.send_header("Content-Length", str(length))
+            if content_type == "video/mp4":
+                self.send_header("Accept-Ranges", "bytes")
+            if content_range:
+                self.send_header("Content-Range", content_range)
             self.send_header("Cache-Control", "no-store")
             self.send_header("X-Content-Type-Options", "nosniff")
             self.send_header("Content-Security-Policy", csp)
             self.end_headers()
-            self.wfile.write(payload)
 
     return JudgeServer(("127.0.0.1", port), Handler)
 

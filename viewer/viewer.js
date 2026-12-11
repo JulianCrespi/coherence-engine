@@ -279,7 +279,7 @@ function selectHash(event) {
       window.officialBrowser.show(graphRoute[1]);
     } else if (surface === "home") {
       const research = path === "research";
-      document.title = research ? "Research and evidence | Coherence Engine" : "Coherence Engine | Project overview";
+      document.title = research ? "Research and evidence | Coherence Engine" : "Coherence Engine | A knowledge factory on Neo4j Relate";
       window.projectHome.show(research);
     } else {
       document.title = "The Flint Pier escalation | Coherence Engine";

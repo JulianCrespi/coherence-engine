@@ -97,6 +97,10 @@ class NorthControlHTTPTest(unittest.TestCase):
 
     def request(self, path, payload=None, headers=None):
         method = "POST" if payload is not None else "GET"
+        code, _, data = self.raw_request(method, path, payload, headers)
+        return code, json.loads(data)
+
+    def raw_request(self, method, path, payload=None, headers=None):
         body = json.dumps(payload).encode() if payload is not None else b""
         fields = {"Host": "127.0.0.1:8765", **(headers or {})}
         if body:
@@ -110,7 +114,42 @@ class NorthControlHTTPTest(unittest.TestCase):
             self.handler(client, ("127.0.0.1", 0), SimpleNamespace(server_port=8765, roster=self.roster, story=self.story,
                                  activity=self.activity, project_summary=None))
         head, data = output.getvalue().split(b"\r\n\r\n", 1)
-        return int(head.split()[1]), json.loads(data)
+        return int(head.split()[1]), head.decode("iso-8859-1"), data
+
+    def test_film_supports_playback_probes_and_seeking(self):
+        route = "/video/coherence-engine.mp4"
+        film = (Path(__file__).resolve().parents[1] / "viewer" / route[1:]).read_bytes()
+        size = len(film)
+        self.assertEqual(film[4:8], b"ftyp")
+        code, head, body = self.raw_request("HEAD", route)
+        self.assertEqual((code, body), (200, b""))
+        self.assertIn(f"Content-Length: {size}", head)
+        self.assertIn("Accept-Ranges: bytes", head)
+        self.assertIn("Content-Type: video/mp4", head)
+        self.assertIn("Content-Security-Policy: default-src 'self'", head)
+        code, head, body = self.raw_request("GET", route)
+        self.assertEqual(code, 200)
+        self.assertNotIn("Content-Range:", head)
+        self.assertEqual(body, film)
+        for span, start, stop in [
+            ("0-1", 0, 2), ("927-140100", 927, 140101), ("-10", size - 10, size),
+            (f"{size - 20}-", size - 20, size), (f"{size - 5}-{size + 6}", size - 5, size),
+        ]:
+            with self.subTest(span=span):
+                code, head, body = self.raw_request("GET", route, headers={"Range": "bytes=" + span})
+                self.assertEqual(code, 206)
+                self.assertEqual(body, film[start:stop])
+                self.assertIn(f"Content-Range: bytes {start}-{stop - 1}/{size}", head)
+                self.assertIn(f"Content-Length: {stop - start}", head)
+        for span in ("-0", "10-9", f"{size}-"):
+            with self.subTest(span=span):
+                code, head, body = self.raw_request("GET", route, headers={"Range": "bytes=" + span})
+                self.assertEqual((code, body), (416, b""))
+                self.assertIn(f"Content-Range: bytes */{size}", head)
+        code, head, body = self.raw_request("GET", "/home.js", headers={"Range": "bytes=0-1"})
+        self.assertEqual(code, 200)
+        self.assertNotIn("Accept-Ranges:", head)
+        self.assertGreater(len(body), 2)
 
     def action(self, action, current, role="delivery", **fields):
         return self.request("/api/north-control", {

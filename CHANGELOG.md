@@ -3,6 +3,11 @@
 Dates mark completed work and verified research milestones. This
 repository is the working home for the prototype and Aster Harbor research.
 
+## 2026-12-11
+
+- Added the [90-second captioned film](https://juliancrespi.github.io/coherence-engine/video/coherence-engine.mp4) to Home. The [film guide](docs/DEMO.md#judge-walkthrough-and-film) includes scene links, a transcript, and steps to check both examples.
+- Aligned the website and README around how people and agents reuse earlier work. The archive explains the prior diagnosis. North separates the evidence, Operations approval, and independent receipt.
+
 ## 2026-12-10
 
 - Framed Home, the README, and the research guides around the knowledge factory hypothesis. Linked the 20-workday archive from Home and kept North as the controlled example. Updated the storyboard to match the 85-second film.

@@ -246,20 +246,27 @@ node tests/browser/verify_archive_databases.cjs "$WALKTHROUGH_URL"
 
 ## Judge-first Home
 
-Home introduces the knowledge factory hypothesis. Visitors can open the 20-workday archive or try the controlled North experiment. Respond shows the two Delivery source passages, the rename relationship, and the resolved job beside the control. Use the graph to inspect the relationship. Expand **Switch viewpoint (optional)** to explore roles independently. The route runs scripted controls in fresh local stores. GitHub Pages reads the verified scenario snapshots. A clean macOS checkout with a new Python 3.14 environment passed the recorded replay and reached the simulated inbox in Chrome. The first-time human rehearsal and second-machine check remain open.
+Home introduces the knowledge factory through a handoff. Select **Watch the demo** to open the [captioned film](DEMO.md#judge-walkthrough-and-film) without leaving Home. The viewer loads the MP4 on demand. Chapters jump to the deadline, diagnosis, handoff and receipt. Closing the player pauses the film. Reopening it resumes the same scene.
+
+Both the local server and Pages export use `viewer/video/coherence-engine.mp4`. Keep the public path `video/coherence-engine.mp4` stable when updating the film. Update chapter offsets, the transcript and the demo guide together. Verify the published file against the approved export.
+
+Visitors can also open the 20-workday archive or try the controlled North experiment. Respond shows the two Delivery source passages, the rename relationship, and the resolved job beside the control. Use the graph to inspect the relationship. Expand **Switch viewpoint (optional)** to explore roles independently. The route runs scripted controls in fresh local stores. GitHub Pages reads the verified scenario snapshots. A clean macOS checkout with a new Python 3.14 environment passed the recorded replay and reached the simulated inbox in Chrome. The first-time human rehearsal and second-machine check remain open.
 
 For a walkthrough check, start at Home in a fresh browser session. Toggle the rename link and confirm that `notify-8` disappears and returns. Follow **Try the North experiment**, then the primary buttons under **Trace the North decision**. Confirm that only one approval control appears. After **Inspect North receipt**, check that Verifier opens, focus lands on **North inbox receipt**, and `north-customer-inbox` received `notify-8` after 24 hours. In a second fresh session, select **Withhold approval** after Operations review. Check the active scenario, the independent empty-inbox readback, and zero receipts in **Decision impact**.
 
-Run the browser regression check against a built Pages site with the archive enabled. It checks both North outcomes, the receipt viewport, and the hosted Browser’s startup.
+Run the browser check against the full Pages export with the archive enabled. Use a server that returns HTTP 206 for single byte ranges. A server that ignores ranges can play the opening but fail a chapter jump. Use Chrome with H.264 and AAC support.
+
+The check covers on-demand playback, chapter jumps, dismissal and focus on desktop and phone layouts. It also checks both North outcomes, the receipt viewport and the hosted Browser’s startup.
 
 ```sh
 browser_tools=$(mktemp -d)
 npm install --prefix "$browser_tools" playwright-core
-"$browser_tools/node_modules/.bin/playwright-core" install chromium
-NODE_PATH="$browser_tools/node_modules" node tests/browser/verify_judge_pages.cjs http://127.0.0.1:8769/
+export CHROME_PATH="/path/to/chrome"
+export WALKTHROUGH_URL="https://juliancrespi.github.io/coherence-engine/"
+NODE_PATH="$browser_tools/node_modules" node tests/browser/verify_judge_pages.cjs "$WALKTHROUGH_URL"
 ```
 
-Set `CHROME_PATH` to an installed Chrome executable to reuse it. The Browser check holds the archive worker until it sees an inert editor, then releases it and runs the starter query.
+For a local export, set `WALKTHROUGH_URL` to its server address. The Browser check holds the archive worker until it sees an inert editor, then releases it and runs the starter query.
 
 When a release changes the walkthrough markup or its dependent assets, update the version query on each changed script and stylesheet. Reload GitHub Pages in a browser that loaded the previous release. Confirm the walkthrough initializes and rerun the receipt path.
 
@@ -269,4 +276,4 @@ The Home snapshot and local API derive the same counts. The workday reader count
 
 The research walkthrough opens on Connect and follows Tideglass through Capture, Connect, Reason, and Discover. Its graph shows two of the verified source-version links for the Night 12 review. Use the linked receipts to verify the original Jira input, overnight note, and Day 13 search and rejected reply.
 
-The Impact card leads with North’s verified simulated notice. Research reports the 35 of 37 overnight retrieval result with the two cases that had no later employee session. It also reports the separate replay of three selected historical declines and the six-effect comparison with its unassessed outcomes. The [Tideglass and Whitecap follow-up excerpts](../research/evidence/paired-development/aster-harbor-full-loop/LIVE08-FOLLOW-UP-EXCERPTS.md) show where retrieval and action diverged.
+North’s receipt card shows the verified simulated delivery. Research reports the 35 of 37 overnight retrieval result with the two cases that had no later employee session. It also reports the separate replay of three selected historical declines and the six-effect comparison with its unassessed outcomes. The [Tideglass and Whitecap follow-up excerpts](../research/evidence/paired-development/aster-harbor-full-loop/LIVE08-FOLLOW-UP-EXCERPTS.md) show where retrieval and action diverged.

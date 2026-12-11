@@ -7,6 +7,10 @@ the next study.
 
 ## What works
 
+[Watch the 90-second film](https://juliancrespi.github.io/coherence-engine/video/coherence-engine.mp4) or select **Watch the demo** on [Home](https://juliancrespi.github.io/coherence-engine/).
+The [film guide](docs/DEMO.md#judge-walkthrough-and-film) links each scene to the evidence and includes the [transcript](docs/DEMO.md#transcript).
+The film opens on North’s deadline, visits the separate Slack and Jira case, and returns to the independent North receipt.
+
 The default branch contains the walkthrough source and Pages exporter. GitHub Pages serves the generated site from `gh-pages`. [Build and deployment](README.md#build-the-github-pages-export)
 
 The [repository layout](docs/README.md#repository-layout) maps the demo commands, application modules, tests, and research artifacts. Historical study runners and their pinned evidence remain at their recorded paths.
@@ -18,14 +22,14 @@ with two customer sites, North and South. In the judge viewer, change the North
 rename link, withhold or grant simulated Operations approval, and inspect the
 independent scheduler and inbox readback. The recorded replay remains available.
 The optional North Ask Both view runs a live, read-only comparison at Maya's cutoff.
-The viewer passed 51 tests, the three North scenarios and strict replay of all 12 recorded calls. The Flint Pier walkthrough passed desktop and portrait browser checks.
+The viewer passed 52 tests, the three North scenarios and strict replay of all 12 recorded calls. The Flint Pier walkthrough passed desktop and portrait browser checks.
 An attended browser walkthrough also reached the Verifier receipt and
 Product’s recorded Discover view. [Demo setup](README.md) ·
 [Build evidence](docs/BUILD.md#north-judge-controls-mvp)
 
 The [Relate showcase](https://juliancrespi.github.io/coherence-engine/#relate) opens on two Slack reports and a Jira recurrence. Compare their passage vectors, trace an attributed source and inspect the eight stored communities. The [GraphRAG section](https://juliancrespi.github.io/coherence-engine/#relate/graphrag) compares three retrieval methods and shows why a later Jira comment changes the answer. **Favorites → Aster Harbor questions** opens twelve editable queries. Use Jules’s records to try dragging and expanding a crowded graph. [Graph verification](docs/BUILD.md#github-pages-graph-exploration)
 
-Home introduces the knowledge factory hypothesis and leads to the archive or the controlled North case. Its rename preview uses two verified scenario results and keeps the full experiment independent. North opens directly from the Devpost link and shows the current step. Delivery traces the renamed job. Operations reviews the exact change. Verifier checks the scheduler and inbox. The two source passages remain accessible across the rename test. Inspecting a verified receipt unlocks Product’s recorded follow-up.
+Home shows how one team’s work can become evidence for the next. It links to the archive and the controlled North case. Its rename preview uses two verified scenario results and keeps the full experiment independent. North opens directly from the Devpost link and shows the current step. Delivery traces the renamed job. Operations reviews the exact change. Verifier checks the scheduler and inbox. The two source passages remain accessible across the rename test. Inspecting a verified receipt unlocks Product’s recorded follow-up.
 
 The six sections share a compact header. Each Flint Pier chapter opens on an attributed record and the responsible person. Judges can inspect the source and add its relationships to the chapter graph. Workday opens on one dated record, with the full activity log available beneath it. The Browser opens the selected Cypher query in its editor. Research leads with the paired outcomes and links the OrgForge simulation, ontology, and agent workflow to their evidence.
 
@@ -55,7 +59,7 @@ Tideglass. Discovery breadth remains an open question.
 
 ## Next work
 
-The [85-second demo](docs/DEMO.md#judge-walkthrough-and-film) has a local export. Signed-out playback from Devpost remains open. The [application record](docs/APPLICATION.md#devpost-project-record) tracks the form and the license question. The official deadline is Friday, December 11 at 11 p.m. in Santiago. [Contest schedule](https://relate.devpost.com/details/dates)
+The captioned MP4 plays on GitHub Pages without signing in. Devpost playback remains unverified. The [application record](docs/APPLICATION.md#devpost-project-record) tracks the form and the license question. The official deadline is Friday, December 11 at 11 p.m. in Santiago. [Contest schedule](https://relate.devpost.com/details/dates)
 
 1. **Rehearse the North judge path with unfamiliar users.** Use the
    [judge walkthrough and expected outcomes](docs/hackathon-review/README.md#reproduce-the-north-experiment).

@@ -111,7 +111,7 @@ Use Instrument Sans across the site. Give the wordmark and headings more weight 
 
 Give each route one job. Start with the decision a visitor can make, then show the evidence that supports it.
 
-- **Home** leads with the hypothesis that people and agents can keep a shared view of company work across tools and teams. Pair that question with Maya’s photograph as the North example. Link to the workday archive and the North experiment. Keep the rename preview, simulation summary, and verified outcome visible on a short desktop.
+- **Home** leads with how one team can reuse another team’s work. Pair the knowledge factory on Relate with Maya’s 24-hour deadline and the 48-hour schedule. Offer the captioned film and the North experiment together. Keep the archive, rename test and independent receipt visible on a short desktop.
 - **North** keeps the current role, step and next action together. Let the visitor remove the rename or withhold approval before inspecting the independent receipt. Keep the two source passages reachable across the relationship test. Separate the detailed graph and monthly schedules from the decision.
 - **Flint Pier** follows Jules from a misleading temperature reading to an escalation owner. Use the two clocks to explain the timing problem. Each chapter leads with a dated record, its author, and who acts next. Visitors can open the remaining evidence and see how the graph grows under that chapter’s cutoff.
 - **Workday** opens on an attributed source. Keep adjacent dates within reach. Let visitors expand the calendar, full activity and agent assignment. Distinguish the simulated workday from the source timestamp.
@@ -131,6 +131,8 @@ Use two interlocking loops for the project mark. Use a cyan beacon for Aster Har
 ## Components
 
 The header links all six sections and identifies the active one. On narrow screens, the Sections button reveals those links. Escape closes the list and returns focus to the button.
+
+Load the film when the viewer selects **Watch the demo**. Use native media controls inside a labeled dialog. Keep the transcript, chapter links and Close control outside the picture. Closing the dialog stops playback and leaves the experiment untouched.
 
 Keep graph nodes stationary when a relationship changes. Put the state in text beside the changed edge. Indicate the active North step in text and visually. After receipt inspection, place keyboard focus on the receipt heading. Where a visitor can continue, describe the action with its object.
 

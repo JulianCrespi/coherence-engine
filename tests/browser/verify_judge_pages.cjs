@@ -56,6 +56,55 @@ async function sectionNavigation(page) {
   assert.equal(await nav.locator('[aria-current="page"]').innerText(), "Research evidence");
 }
 
+async function filmPlayback(page) {
+  const requests = [];
+  page.on("request", request => {
+    if (new URL(request.url()).pathname.endsWith("/video/coherence-engine.mp4")) requests.push(request.url());
+  });
+  await page.goto(base.href);
+  const trigger = page.getByRole("link", {name: /Watch the demo/});
+  const dialog = page.getByRole("dialog", {name: "Coherence Engine", exact: true});
+  const video = page.locator("#demo-film video");
+  await trigger.waitFor();
+  assert.equal(requests.length, 0, "The film must load on demand.");
+  assert.ok(await inFirstView(page, ".film-trigger"));
+  await trigger.focus();
+  await page.keyboard.press("Enter");
+  await dialog.waitFor();
+  await page.waitForFunction(() => {
+    const v = document.querySelector("#demo-film video");
+    return !v.paused && !v.muted && v.currentTime > .1 && v.videoWidth === 1920;
+  });
+  assert.ok(requests.length > 0);
+  assert.equal(await video.evaluate(v => v.duration), 90);
+  // Modal dialogs occupy the top layer, above the sticky header.
+  assert.ok(await dialog.evaluate(d => {
+    const r = d.getBoundingClientRect();
+    return r.top >= 0 && r.bottom <= innerHeight && r.left >= 0 && r.right <= innerWidth &&
+      d.scrollWidth <= d.clientWidth && d.scrollHeight <= d.clientHeight;
+  }), "The film and all controls must fit in the viewport.");
+  assert.match(await dialog.getByRole("link", {name: "Transcript", exact: true}).getAttribute("href"), /DEMO.md#transcript$/);
+  for (const [name, time] of [["The receipt", 72.1], ["Earlier diagnosis", 22.4], ["Maya’s handoff", 34.1]]) {
+    const button = dialog.getByRole("button", {name: new RegExp(name)});
+    await button.click();
+    await page.waitForFunction(start => {
+      const v = document.querySelector("#demo-film video");
+      return !v.seeking && v.currentTime >= start && v.currentTime < start + 3;
+    }, time);
+  }
+  await page.keyboard.press("Escape");
+  await dialog.waitFor({state: "hidden"});
+  await page.waitForFunction(() => document.querySelector("#demo-film video").paused);
+  assert.ok(await trigger.evaluate(link => document.activeElement === link));
+  await trigger.click();
+  await dialog.getByRole("button", {name: "Close video"}).click();
+  await page.waitForFunction(() => document.querySelector("#demo-film video").paused);
+  await trigger.click();
+  await page.goto(new URL("#research", base).href);
+  await dialog.waitFor({state: "hidden"});
+  assert.ok(await video.evaluate(v => v.paused));
+}
+
 async function north(page, approve) {
   await page.goto(base.href);
   await page.locator(".home-proof-toggle:enabled").waitFor();
@@ -175,12 +224,15 @@ async function graph(page, context) {
         assert.ok(await inFirstView(page, ".home-cards"), "All three Home panels must fit on a laptop.");
       });
     }
+    for (const viewport of [desktop, {width: 390, height: 844}]) {
+      await newPage(browser, viewport, filmPlayback);
+    }
     await newPage(browser, {width: 390, height: 844}, sectionNavigation);
     await newPage(browser, desktop, page => north(page, true));
     await newPage(browser, {width: 390, height: 844}, page => north(page, true));
     await newPage(browser, desktop, page => north(page, false));
     await newPage(browser, desktop, graph);
-    console.log("Passed North approval, withheld approval, rename proof, and hosted Browser startup.");
+    console.log("Passed desktop and phone film playback, seeking and dismissal, North controls, rename proof and hosted Browser startup.");
   } finally {
     await browser.close();
   }
