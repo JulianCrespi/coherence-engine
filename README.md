@@ -1,22 +1,24 @@
-![Coherence Engine connects organizational records in Neo4j Relate so agents can surface risks, opportunities, and insights.](docs/assets/coherence-engine-hero.png)
-
 # Coherence Engine
 
-**A knowledge factory prototype for people and their AI agents.**
+**Can people and their AI agents keep a shared view of a company as work changes across tools and teams?**
 
-Can a company keep a coherent view of its work as people and agents read and contribute across tools like Gmail, Jira, and Slack? Coherence Engine tests whether connecting work records in Relate can help teams see what changed and use each other’s past work in decisions.
+Coherence Engine is a knowledge factory prototype built on Neo4j Relate. People and agents read and contribute across tools such as Gmail, Jira, and Slack. The goal is to connect dated, attributed records so teams can see what changed and find authorized evidence from another department or a former colleague.
 
-[**Explore Coherence Engine**](https://juliancrespi.github.io/coherence-engine/) · [Run the North demo](https://juliancrespi.github.io/coherence-engine/#respond) · [Run locally](#run-the-judge-walkthrough)
+[Project site](https://juliancrespi.github.io/coherence-engine/) · [Explore 20 simulated workdays](https://juliancrespi.github.io/coherence-engine/#daybook) · [Try the North experiment](https://juliancrespi.github.io/coherence-engine/#respond) · [Run locally](#run-the-judge-walkthrough)
 
-Julián Crespi started Coherence Engine for the Relate by Neo4j Hackathon. It grew out of Daydreamer, his earlier work on personal AI memory. He vibe-coded the project with OpenAI Codex. [Project direction and implementation](#project-direction-and-implementation)
+Julián Crespi started Coherence Engine for the Relate by Neo4j Hackathon. It grew out of Daydreamer, his earlier work on personal AI memory. [Project direction and implementation](#project-direction-and-implementation)
+
+![Coherence Engine illustration showing how Neo4j Relate connects records for reuse across teams.](docs/assets/coherence-engine-hero.png)
 
 ## Use case
 
-When a team makes a decision, the evidence can be in another department’s tickets, messages, or records from a former colleague. The goal is to make that evidence available to authorized people and agents, with its source and date still visible.
+### Explore 20 simulated workdays
 
-To explore that question, OrgForge simulated 20 workdays at Aster Harbor Instruments, a fictional sensor maker. Fourteen employees and their agents generated records across ten simulated apps. Browse the [workday archive](https://juliancrespi.github.io/coherence-engine/#daybook) to see the work in sequence or [query the Relate archive](https://juliancrespi.github.io/coherence-engine/#relate) to follow connections across records.
+OrgForge simulated 20 workdays at Aster Harbor Instruments, a fictional sensor maker. Fourteen employees and their agents generated records across ten simulated apps, including email, Jira, and Slack. In the archive, you can follow the work day by day. In the Relate showcase, follow two Slack reports to Jira tickets about the same recurring sensor problem. [Workday archive](https://juliancrespi.github.io/coherence-engine/#daybook) · [Relate showcase](https://juliancrespi.github.io/coherence-engine/#relate)
 
-In a separate controlled case at the same company, a signed amendment changes the North customer site’s critical notice deadline from 48 to 24 hours. Maya uses an earlier handoff and a later scheduler rename to identify the right job. Operations approves the exact change, and a separate inbox verifies delivery. South stays at 48 hours.
+### Verify one decision at North
+
+In a separate controlled case, North is one of the company’s customer sites. A signed amendment cuts its deadline to send a critical notice from 48 to 24 hours. Maya, the incoming Delivery lead, combines an earlier handoff with a later scheduler rename to find the right job. Remove the rename link to see the proposal disappear. Withhold approval to see the simulated inbox stay empty. After Operations approves the repair, the independent inbox confirms delivery at 24 hours. South stays at 48 hours. [North experiment](https://juliancrespi.github.io/coherence-engine/#respond)
 
 ## How it uses Relate
 
@@ -142,15 +144,15 @@ See [AGENTS.md](AGENTS.md) for source boundaries, verification commands, and how
 
 ## Core capabilities
 
-The research explores five capabilities. The hackathon prototype illustrates continuity, coordination, and discovery in the fictional company.
+The prototype and accompanying studies explore five ways to carry evidence from daily work into future decisions.
 
 | Capability | Purpose |
 | --- | --- |
-| Capture | Preserve relevant organizational experience. |
-| Connect | Establish meaningful relationships across fragmented knowledge. |
-| Remember | Maintain context across agents, sessions, and time. |
-| Discover | Surface risks, contradictions, and opportunities. |
-| Learn | Carry a decision and its observed outcome into future work. |
+| Capture | Preserve work records with their source, author, and date. |
+| Connect | Link records to people, decisions, and later changes. |
+| Remember | Recover which evidence was available to a role at a point in time. |
+| Discover | Find related evidence across tools and teams. |
+| Learn | Use decisions and independently observed outcomes to inform later work. |
 
 ## Technology and AI use
 
@@ -173,7 +175,7 @@ Daydreamer informed the design of persistent memory, knowledge graphs, and human
 
 See the [design contract](viewer/DESIGN.md), the [judge review](docs/hackathon-review/README.md), and the [project checkpoint](HANDOFF.md). The [research workspace](research/README.md) contains the paired evaluator, synthetic studies, and evidence. The [archive viewer](research/archive/README.md) runs locally from the bundled four-week simulation.
 
-Coherence Engine is an experimental research prototype for the 2026 Relate by Neo4j Hackathon. The fictional demonstration establishes the behavior of the implemented scenarios. Longitudinal organizational learning remains an open research question.
+The fictional demonstration establishes the behavior of the implemented scenarios. Comparative benefit across the company and organizational learning over time remain open research questions.
 
 The Aster Harbor studies use the same fictional company in separate
 scenarios. The paired evaluator shows where a decision lost its evidence
