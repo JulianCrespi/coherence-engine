@@ -2,7 +2,7 @@
 
 **One team’s work becomes evidence for the next.**
 
-Coherence Engine is a prototype **knowledge factory for people and AI agents**, built on Neo4j Relate.
+Coherence Engine is a prototype **knowledge factory for people and AI agents**, built on [Relate](https://relatedb.ai/) by [Neo4j](https://neo4j.com/).
 A decision might start in Gmail, change in Slack, and end up in Jira.
 Relate connects the records in a shared graph. The next team can see who decided what, when it changed, and which sources support the decision.
 
