@@ -87,7 +87,7 @@ function renderNorth() {
     stageTitle.textContent = experiment.verification.receipt ? "North received its notice in 24 hours" : "North’s schedule stayed at 48 hours";
     primaryState.textContent = experiment.verification.receipt
       ? "An independent check confirms delivery to North’s simulated inbox. South’s schedule stayed at 48 hours."
-      : experiment.proposal
+      : experiment.status === "approval_pending"
         ? "Without Operations approval, the proposal stays pending. The simulated inbox is empty."
         : "Without the rename link, Maya’s agent could not propose a repair. The simulated inbox is empty.";
     renderVerification(experiment.verification);
