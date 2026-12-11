@@ -88,7 +88,7 @@
 .home-proof-toggle:is(:hover, :focus-visible):not(:disabled) { border-color: var(--signal); color: var(--paper); }
 .home-proof-toggle:focus-visible { outline-color: var(--signal); }
 .home-proof-toggle:is(:disabled, [aria-disabled="true"]) { cursor: wait; }
-.home-company {
+.home-context {
   display: flex;
   align-items: center;
   flex-wrap: wrap;
@@ -99,8 +99,7 @@
   font-weight: 680;
   letter-spacing: .012em;
 }
-.home-company svg { width: 23px; height: 23px; }
-.home-company-role { color: var(--muted); font-weight: 520; border-inline-start: 1px solid var(--line); padding-inline-start: 9px; }
+.home-context svg { width: 23px; height: 23px; }
 .home-hero h1 {
   max-width: 19ch;
   font-size: clamp(2.55rem, 4.55vw, 4.4rem);
@@ -132,7 +131,7 @@
   padding: 9px 15px;
   font-size: .92rem;
 }
-.home-hero-story {
+.home-hero-secondary {
   display: inline-flex;
   align-items: center;
   gap: 7px;
@@ -332,9 +331,12 @@
 .home-disclosure summary svg { width: 16px; height: 16px; flex: none; }
 @media (min-width: 761px) and (max-height: 840px) {
   #project-home { padding-top: 22px; }
-  .home-hero-copy { padding: 26px clamp(24px, 3vw, 42px); }
+  .home-hero-copy { padding: 22px clamp(24px, 3vw, 42px); }
+  .home-context { margin-bottom: 12px; }
   .home-hero h1 { font-size: clamp(2.55rem, 4vw, 3.4rem); }
-  .home-cards { margin-top: 22px; }
+  .home-hero-summary { margin-top: 14px; }
+  .home-hero-actions { margin-top: 16px; }
+  .home-cards { margin-top: 18px; }
 }
 .home-experiment { padding-block: 0 24px; }
 .home-experiment > header {

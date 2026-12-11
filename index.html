@@ -6,7 +6,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f6f8fd">
-  <title>Coherence Engine | Relate judge walkthrough</title>
+  <meta name="description" content="A knowledge factory prototype on Neo4j Relate. Explore a fictional company's workday archive and test how earlier work informs a later decision.">
+  <title>Coherence Engine | Organizational memory on Neo4j Relate</title>
   <link rel="icon" href="mark.svg" type="image/svg+xml">
   <link rel="preload" href="instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="viewer.css?v=judge-journey-1">
@@ -16,7 +17,7 @@
   <link rel="stylesheet" href="north-brief.css?v=judge-journey-1">
   <link rel="stylesheet" href="case.css?v=judge-journey-1">
   <link rel="stylesheet" href="arrival.css?v=judge-journey-1">
-  <link rel="stylesheet" href="home.css?v=judge-journey-1">
+  <link rel="stylesheet" href="home.css?v=knowledge-factory-1">
   <link rel="stylesheet" href="research-browser.css?v=relate-rag-3">
   <script src="site-api.js?v=judge-journey-1" defer></script>
   <script src="graph.js?v=judge-journey-1" defer></script>
@@ -52,23 +53,23 @@
     <section id="project-home" aria-labelledby="project-title" hidden>
       <header class="home-hero">
         <div class="home-hero-copy">
-          <p class="home-company"><svg aria-hidden="true"><use href="story-icons.svg#aster"/></svg>Aster Harbor Instruments <span class="home-company-role">Fictional sensor maker</span></p>
-          <h1 id="project-title">Can Maya meet North’s new deadline?</h1>
-          <p class="home-hero-summary">North’s critical notice deadline drops from <strong>48 to 24 hours</strong>. Maya’s agent must trace a renamed job in Relate, get Operations approval, and verify delivery.</p>
+          <p class="home-context"><svg aria-hidden="true"><use href="story-icons.svg#graph"/></svg>Organizational memory on Neo4j Relate</p>
+          <h1 id="project-title">Can a company keep a shared view of its work?</h1>
+          <p class="home-hero-summary">People and their agents read and contribute across email, Jira, and Slack. Coherence Engine tests whether a <strong>knowledge factory</strong> can connect that work so teams can see what changed and use earlier evidence.</p>
           <div class="home-hero-actions">
             <a class="begin-case" href="#respond">Try the North experiment <svg aria-hidden="true"><use href="story-icons.svg#arrow-right"/></svg></a>
-            <a class="home-hero-story" href="https://github.com/JulianCrespi/coherence-engine#run-the-judge-walkthrough">Run it locally</a>
+            <a class="home-hero-secondary" href="#daybook">Explore the workday archive</a>
           </div>
         </div>
         <figure class="home-hero-photo">
           <img src="scenes/maya-handoff.webp" alt="Maya reads a handoff note at her desk beside a temperature probe." width="1000" height="667" fetchpriority="high">
-          <figcaption><strong>Maya</strong><span>Incoming Delivery lead</span></figcaption>
+          <figcaption><strong>Maya</strong><span>Delivery lead in the North experiment</span></figcaption>
         </figure>
       </header>
 
       <div class="home-cards">
         <figure class="home-proof graph-stage" data-connected="true">
-          <figcaption><svg aria-hidden="true"><use href="story-icons.svg#graph"/></svg>Test the rename link</figcaption>
+          <figcaption><svg aria-hidden="true"><use href="story-icons.svg#graph"/></svg>Test North’s rename link</figcaption>
           <div class="home-proof-path" id="home-proof-path">
             <div class="home-proof-node" data-home-node="component"><strong>north-critical</strong><span>Notice component</span></div>
             <div class="home-proof-edge"><code>REVISED_BY</code><svg class="home-proof-wire" aria-hidden="true" viewBox="0 0 100 14" preserveAspectRatio="none">
@@ -85,13 +86,13 @@
         <article class="home-story-card" aria-labelledby="home-business">
           <h2 id="home-business"><svg aria-hidden="true"><use href="story-icons.svg#people"/></svg>Inside the simulation</h2>
           <p class="home-card-number"><strong data-metric="workdays">—</strong> workdays</p>
-          <p>OrgForge simulates <span data-metric="people">—</span> employees and their agents. Follow a cold-storage incident from a support call to an engineering handoff.</p>
+          <p>At Aster Harbor Instruments, <span data-metric="people">—</span> fictional employees and their agents leave records in ten simulated apps.</p>
           <a href="#story">Follow the Flint Pier case <svg aria-hidden="true"><use href="story-icons.svg#arrow-right"/></svg></a>
         </article>
         <article class="home-story-card" aria-labelledby="home-impact">
-          <h2 id="home-impact"><svg aria-hidden="true"><use href="story-icons.svg#inbox"/></svg>What the inbox verified</h2>
+          <h2 id="home-impact"><svg aria-hidden="true"><use href="story-icons.svg#inbox"/></svg>North’s customer notice</h2>
           <p class="home-card-number"><strong>24</strong> hours</p>
-          <p>After Operations approved the change, North received one simulated notice. South’s deadline stayed at 48 hours.</p>
+          <p>After a contract change, Operations approves the repair. The simulated inbox confirms delivery. South stays at 48 hours.</p>
           <a href="#research">Read the research evidence <svg aria-hidden="true"><use href="story-icons.svg#arrow-right"/></svg></a>
         </article>
       </div>
