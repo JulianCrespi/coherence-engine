@@ -5,6 +5,7 @@ repository is the working home for the prototype and Aster Harbor research.
 
 ## 2026-12-11
 
+- Submitted Coherence Engine to the Relate by Neo4j Hackathon. The entry embeds the unlisted 90-second film. [Devpost project](https://devpost.com/software/coherence-engine) · [YouTube demo](https://youtu.be/1EvjvhJgi6o)
 - Removed the chapter buttons below the 90-second film. The homepage player keeps the browser’s controls and a transcript link.
 - Added counts of Slack threads, Jira tickets and saved emails to the archive scene. The figures stay visible while the Cypher query runs.
 - Added the 20-workday archive’s graph counts to the closing slide. The preceding receipt keeps the North and South deadlines visible.

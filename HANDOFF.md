@@ -12,6 +12,8 @@ The player uses the browser’s playback controls. The [film guide](docs/DEMO.md
 The film opens on North’s deadline, visits the separate Slack and Jira case, and returns to the independent North receipt.
 The workday scene shows Slack threads, Jira tickets and emails. The closing figures describe the graph for that same 20-workday archive.
 
+Devpost confirmed submission on December 11, 2026. The entry embeds the film and links to the interactive walkthrough. [Submitted project](https://devpost.com/software/coherence-engine) · [Unlisted YouTube film](https://youtu.be/1EvjvhJgi6o)
+
 The default branch contains the walkthrough source and Pages exporter. GitHub Pages serves the generated site from `gh-pages`. [Build and deployment](README.md#build-the-github-pages-export)
 
 The [repository layout](docs/README.md#repository-layout) maps the demo commands, application modules, tests, and research artifacts. Historical study runners and their pinned evidence remain at their recorded paths.
@@ -60,7 +62,7 @@ Tideglass. Discovery breadth remains an open question.
 
 ## Next work
 
-The captioned MP4 plays on GitHub Pages without signing in. Devpost playback remains unverified. The [application record](docs/APPLICATION.md#devpost-project-record) tracks the form and the license question. The official deadline is Friday, December 11 at 11 p.m. in Santiago. [Contest schedule](https://relate.devpost.com/details/dates)
+The application record lists the submitted fields, signed-out access checks, and the project’s evaluation license. [Application record](docs/APPLICATION.md#devpost-project-record)
 
 1. **Rehearse the North judge path with unfamiliar users.** Use the
    [judge walkthrough and expected outcomes](docs/hackathon-review/README.md#reproduce-the-north-experiment).
@@ -69,7 +71,6 @@ The captioned MP4 plays on GitHub Pages without signing in. Devpost playback rem
    the repair, and what evidence closes the handoff.
    Run the [three-case check](docs/hackathon-review/verify_north_decision.py)
    from the repository root. Then verify setup on a separate machine.
-   Licensing is on hold by the owner's direction.
 2. **Test exact evidence delivery through the existing handoff.** Only one
    of four receivers opened the exact record in the clock smoke test.
    Neither labeled view was opened. Check the normal receiver path, then
