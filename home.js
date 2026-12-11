@@ -6,15 +6,6 @@ window.projectHome = (() => {
   const film = home.querySelector("#demo-film");
   const video = film.querySelector("video");
   const error = film.querySelector(".film-error");
-  const chapters = [...film.querySelectorAll("[data-start]")];
-
-  function markChapter() {
-    const current = chapters.filter(button => Number(button.dataset.start) <= video.currentTime).pop();
-    for (const button of chapters) {
-      if (button === current) button.setAttribute("aria-current", "time");
-      else button.removeAttribute("aria-current");
-    }
-  }
 
   function playFilm() {
     // A browser may require another gesture. Its own playback controls stay available.
@@ -30,17 +21,9 @@ window.projectHome = (() => {
     error.hidden = true;
     if (!video.hasAttribute("src") || video.error) video.src = watch.href;
     if (video.ended) video.currentTime = 0;
-    markChapter();
     playFilm();
   });
-  video.addEventListener("timeupdate", markChapter);
   video.addEventListener("error", () => { error.hidden = false; });
-  for (const button of chapters) {
-    button.addEventListener("click", () => {
-      video.currentTime = Number(button.dataset.start);
-      playFilm();
-    });
-  }
   film.addEventListener("close", () => video.pause());
   function leaveFilm() {
     if (film.open) film.close();
