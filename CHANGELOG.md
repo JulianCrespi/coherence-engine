@@ -5,6 +5,8 @@ repository is the working home for the prototype and Aster Harbor research.
 
 ## 2026-12-11
 
+- Moved optional Ask Both to `python -m coherence_engine.north_ask` and archived the Relate storage probe beside its recorded output.
+
 - Grouped the Pages exporter and North graph builder under `coherence_engine/`. The repository map lists their new module commands and the root judge entry points.
 
 - Submitted Coherence Engine to the Relate by Neo4j Hackathon. The entry embeds the unlisted 90-second film. [Devpost project](https://devpost.com/software/coherence-engine) · [YouTube demo](https://youtu.be/1EvjvhJgi6o)

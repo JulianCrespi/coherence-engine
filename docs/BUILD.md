@@ -97,7 +97,7 @@ In the original development copy, the server built a disposable Relate store and
 
 The browser verified 48 hours on Day 13 and 24 on Day 14. The signed amendment applies from Day 10. The scheduled observation and notification become visible on Day 14. For a Day 12 effective date, the tests return 48 or 24 hours depending on whether the knowledge cutoff is Day 13 or 14. [Observation and watch code](../coherence_engine/north_memory.py) · [North tests](../tests/test_north_ask.py)
 
-`north_ask.py` binds Maya outside the model. Both fresh Sol Low calls receive the same question, role, cutoff, and source packet. The connected call also receives the scoped rule, dependency path, observations, and watch activity. The interface displays the model's answer, citations, and token counts.
+`coherence_engine/north_ask.py` binds Maya outside the model. Both fresh Sol Low calls receive the same question, role, cutoff, and source packet. The connected call also receives the scoped rule, dependency path, observations, and watch activity. The interface displays the model's answer, citations, and token counts.
 
 | Day 14 browser run | Observed response | Input / output tokens | Elapsed |
 | --- | --- | ---: | ---: |
@@ -159,19 +159,19 @@ The [existing review](goldfish_review_report.md), current Relate documentation, 
 
 The [original probe receipt](history/relate_probe_result.txt) reproduced on November 24 with `relate-db` 1.2.0, Python 3.14.4, and macOS arm64. The existing local wheel matched the [published PyPI checksum](https://pypi.org/project/relate-db/1.2.0/). The run used that reviewed release in a disposable store.
 
-The seed contained two paths and returned only the permitted one. After a child exited before commit, reopen returned the 48-hour rule and no pending marker. After a committed exit, reopen returned the 24-hour rule, the historical 48-hour rule, and one pending marker. This checks one scoped query and two process-exit boundaries. Principal authentication, revocation, delivery, receiver deduplication, agent decisions, and power-loss behavior remain untested. [Probe source](../relate_probe.py)
+The seed contained two paths and returned only the permitted one. After a child exited before commit, reopen returned the 48-hour rule and no pending marker. After a committed exit, reopen returned the 24-hour rule, the historical 48-hour rule, and one pending marker. This checks one scoped query and two process-exit boundaries. Principal authentication, revocation, delivery, receiver deduplication, agent decisions, and power-loss behavior remain untested. [Probe source](history/relate_probe.py)
 
 The documented process model permits one writer process per persistent store. Relate documents authentication for serving interfaces and places application authorization outside the embedded engine. Prototype only the operations used in the storyboard against the pinned binding. [Process and query limitations](https://relatedb.ai/docs/reference/limitations/) · [Security model](https://relatedb.ai/docs/reference/security/) · [Python API](https://relatedb.ai/docs/reference/api/python/)
 
 ### Run the compatibility checks
 
-Run these commands from this directory. The project uses the embedded Python binding.
+Run these commands from the repository root. The project uses the embedded Python binding.
 
 ```sh
 python3 -m venv .venv
 .venv/bin/python -m pip install 'relate-db==1.2.0'
-.venv/bin/python -B -m unittest -v test_relate_compatibility.py
-.venv/bin/python -B relate_probe.py
+.venv/bin/python -B -m unittest -v tests.test_relate_compatibility
+.venv/bin/python -B docs/history/relate_probe.py
 ```
 
 All seven [compatibility tests](../tests/test_relate_compatibility.py) passed on macOS arm64 with Python 3.14.4. The installed binding also reproduced the historical recovery receipt byte for byte. The fresh download failed due to DNS in the sandbox. Installation used the previously downloaded PyPI wheel after checksum verification.

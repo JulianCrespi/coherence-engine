@@ -7,7 +7,7 @@ import unittest
 
 import relate
 
-from north_ask import prompt_for, run_pair
+from coherence_engine.north_ask import prompt_for, run_pair
 from coherence_engine.north_memory import DEFAULT_QUESTION, DEFAULT_STORE, create_north_store, read_snapshot, run_commercial_watch
 
 

@@ -23,7 +23,7 @@ from coherence_engine.north_memory import DEFAULT_QUESTION, DEFAULT_STORE, DEMO_
 MODEL = "gpt-6.2-sol"
 EFFORT = "low"
 CODEX = Path("/Applications/ChatGPT.app/Contents/Resources/codex-cli/bin/codex")
-VIEWER = Path(__file__).resolve().parent / "viewer"
+VIEWER = Path(__file__).resolve().parents[1] / "viewer"
 MAX_QUESTION = 500
 PORT = 8773
 ASSETS = {

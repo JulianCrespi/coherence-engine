@@ -6,6 +6,8 @@ original hashes. A public projection updates document links or removes
 machine-specific values. The archived study grades keep their original
 identity.
 
+The [Relate storage probe](../../docs/history/relate_probe.py) retains the bytes recorded under `relate_probe.py` in the manifest. Compare the [original import](https://github.com/JulianCrespi/coherence-engine/blob/3ae9af5a86eaa7849a3fa0bd64e803f99baa01c3/relate_probe.py) with the [recorded output](../../docs/history/relate_probe_result.txt).
+
 | Study | Evidence |
 | --- | --- |
 | 20-day six-effect pair | [Result and run bundles](../pilots/orgforge-paired/LIVE-SIX-EFFECTS-02.md) and [sealed runtime snapshots](six-effect-study/sealed-runtime-manifest.json) |

@@ -29,8 +29,8 @@ decisions and context.
 
 | Location | Contents |
 | --- | --- |
-| [Root](../) | Start the judge walkthrough with `judge_replay.py`, run the terminal demo with `demo.py`, or launch the optional comparison with `north_ask.py`. |
-| [coherence_engine](../coherence_engine/) | Application modules, archive readers, North controls, the [Pages exporter](../coherence_engine/build_pages.py), and the [North graph builder](../coherence_engine/north_memory.py) |
+| [Root](../) | Run the judge walkthrough with `judge_replay.py` or the terminal demo with `demo.py`. Both use the root simulator, `demo_store.py`. |
+| [coherence_engine](../coherence_engine/) | Application modules, archive readers, [Ask Both](../coherence_engine/north_ask.py), North controls, the [Pages exporter](../coherence_engine/build_pages.py), and the [North graph builder](../coherence_engine/north_memory.py) |
 | [viewer](../viewer/) | Judge and Ask Both interfaces, fonts, illustrations, and the design contract |
 | [tests](../tests/) | Demo regression tests, discovered by `python -m unittest` from the root |
 | [data](../data/) and [fixtures](../fixtures/) | Packaged North store, recorded tool calls, and Flint Pier story selections |
@@ -41,6 +41,6 @@ decisions and context.
 
 Run the maintenance commands from the repository root. Use `python -m coherence_engine.build_pages` for the former `build_pages.py` command and `python -m coherence_engine.north_memory` for `north_memory.py`. Both accept their original arguments. [Pages export](../README.md#build-the-github-pages-export) · [Rebuild North](../README.md#rebuild-the-north-graph)
 
-The root `demo_store.py` supplies the simulator used by the historical study runners. The root `relate_probe.py` is the probe referenced by the publication manifest.
+Launch the optional Ask Both server with `python -m coherence_engine.north_ask`. Historical study runners read and hash the root simulator. The [storage probe](history/relate_probe.py) and its [output](history/relate_probe_result.txt) share the history folder.
 
 The archive and study receipts account for most repository storage. Some pinned inputs and receipts have identical bytes. Their paths identify distinct roles in the archive and study manifests. Keep those paths stable for reproduction. Keep future demo test outputs outside the source tree.

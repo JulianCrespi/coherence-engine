@@ -57,7 +57,7 @@ In a disposable Python environment, install the pinned [relate-db 1.2.0 package]
 
 ```sh
 python3 -m pip install relate-db==1.2.0
-python3 relate_probe.py
+python3 history/relate_probe.py
 ```
 
 The test creates a temporary synthetic store and launches fresh writer processes. One path crosses a restricted intermediate node. Only the permitted path appears. An exit before commit restores the 48-hour rule and an empty outbox. An exit after commit restores the new 24-hour rule, the historical 48-hour rule, and one pending marker. The package, Python version, platform, and output are in the [test receipt](history/relate_probe_result.txt). Successful process recovery supplies no evidence about power-loss durability, user authentication, message delivery, or comparative performance.

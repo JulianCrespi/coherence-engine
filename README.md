@@ -144,14 +144,14 @@ To rebuild the North graph in a separate file, run the following commands.
 
 ```sh
 .venv/bin/python -B -m coherence_engine.north_memory data/north-rebuilt.rl
-.venv/bin/python -B north_ask.py --store data/north-rebuilt.rl
+.venv/bin/python -B -m coherence_engine.north_ask --store data/north-rebuilt.rl
 ```
 
 ## Try Ask Both as Maya
 
 Ask Both is a separate, optional research comparison. The contest entry uses the key-free North walkthrough and the hosted archive.
 
-Run `.venv/bin/python -B north_ask.py` and open the [North viewer](http://127.0.0.1:8773/). On Day 13, Maya sees the 48-hour rule. On Day 14, the simulated Commercial Ops watch surfaces the signed 24-hour amendment. Open the observation to see its Day 10 effective date and Day 14 recording date.
+Run `.venv/bin/python -B -m coherence_engine.north_ask` and open the [North viewer](http://127.0.0.1:8773/). On Day 13, Maya sees the 48-hour rule. On Day 14, the simulated Commercial Ops watch surfaces the signed 24-hour amendment. Open the observation to see its Day 10 effective date and Day 14 recording date.
 
 For live answers, install the Codex CLI and sign in to your own ChatGPT account with `codex login`. The comparison uses OpenAI GPT-6.2 Sol with low reasoning effort and takes no API key. Both calls receive the same role, question, cutoff, and permitted sources. The Relate answer also receives the applicable rule, evidence path, and watch activity. Each answer shows its citations and token use.
 
@@ -167,7 +167,7 @@ The tests check permissions, temporal cutoffs, watch retries, replay, and simula
 
 ## Maintain the prototype
 
-The root contains the demo commands. The implementation modules live in [coherence_engine](coherence_engine/), the browser assets in [viewer](viewer/), and the demo tests in [tests](tests/). The [documentation index](docs/README.md#repository-layout) maps the archive, research evidence, and historical records.
+Run the judge walkthrough and terminal demo from the root. Launch the optional Ask Both comparison with `python -m coherence_engine.north_ask`. The implementation modules live in [coherence_engine](coherence_engine/), the browser assets in [viewer](viewer/), and the demo tests in [tests](tests/). The [documentation index](docs/README.md#repository-layout) maps the archive, research evidence, and historical records.
 
 See [AGENTS.md](AGENTS.md) for source boundaries, verification commands, and how to record changes to the demo.
 

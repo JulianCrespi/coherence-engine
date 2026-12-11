@@ -14,9 +14,9 @@ The workday scene shows Slack threads, Jira tickets and emails. The closing figu
 
 Devpost confirmed submission on December 11, 2026. The entry embeds the film and links to the interactive walkthrough. [Submitted project](https://devpost.com/software/coherence-engine) · [Unlisted YouTube film](https://youtu.be/1EvjvhJgi6o)
 
-The default branch contains the walkthrough source. The Pages and North graph builders live under `coherence_engine/`. Use the module commands in the README to rebuild either output. GitHub Pages serves the generated site from `gh-pages`. [Build and deployment](README.md#build-the-github-pages-export)
+The default branch contains the walkthrough source. The Pages builder, North graph builder, and optional Ask Both server live under `coherence_engine/`. Use the module commands in the README to rebuild either output. GitHub Pages serves the generated site from `gh-pages`. [Build and deployment](README.md#build-the-github-pages-export)
 
-The [repository layout](docs/README.md#repository-layout) maps the demo commands, application modules, tests, and research artifacts. Historical study runners and their pinned evidence remain at their recorded paths.
+The [repository layout](docs/README.md#repository-layout) maps the demo commands, application modules, tests, and research artifacts. Historical study runners use the root simulator. The [Relate storage probe](docs/history/relate_probe.py) sits beside its [recorded output](docs/history/relate_probe_result.txt).
 
 The [GitHub Pages demo](https://juliancrespi.github.io/coherence-engine/) presents the Flint Pier case and 20 workdays from the synthetic archive. North controls open verified scenario snapshots. The [hosted Neo4j Browser](https://juliancrespi.github.io/coherence-engine/#relate) runs read-only Cypher against the complete Relate archive in a browser worker. The local walkthrough reruns the controls and can serve the archive over Bolt. [Build the Pages export](README.md#build-the-github-pages-export)
 

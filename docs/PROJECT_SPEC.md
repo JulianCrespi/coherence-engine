@@ -96,7 +96,7 @@ decision, and independently verified business effect separately.
 | [Elephant–Goldfish report](goldfish_review_report.md) | Preserve the temporal and access contracts, outcome separation, retry check, and isolated evaluator. Deliver one bounded dreaming scene after the response works. Reserve the larger discovery study and all comparative evaluation for the [validation roadmap](history/VALIDATION_ROADMAP.md). |
 | Daydreamer memory and architecture | Use durable person–agent separation, provenance, scoped propagation, and Ghost-style discovery as design precedents. Keep the private graph, history, employer data, and tools outside the contest runtime and public package. |
 
-The [Relate probe](../relate_probe.py) checks a scoped query and two process-exit cases. The terminal walkthrough exercises a verified simulated handoff and a retained Product proposal. The [judge walkthrough](../README.md#run-the-judge-walkthrough) exercises
+The [Relate probe](history/relate_probe.py) checks a scoped query and two process-exit cases. The terminal walkthrough exercises a verified simulated handoff and a retained Product proposal. The [judge walkthrough](../README.md#run-the-judge-walkthrough) exercises
 three North cases in disposable Relate and SQLite stores. The browser gates
 Discover on inspection of the current receipt. Discover projects the
 recorded Product replay and keeps the acknowledgment alert trial pending.
