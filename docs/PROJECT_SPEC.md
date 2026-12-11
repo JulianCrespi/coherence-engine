@@ -4,9 +4,9 @@
 
 ## Creative objective
 
-Build an organizational nervous system powered by Relate. Persistent human–agent partnerships remember their own work, respond to changes that affect each other, and discover opportunities across teams. Make those capabilities visible in one evolving company. The contract handoff gives the audience a concrete consequence to follow.
+Test whether people and their agents can keep a coherent view of a company as work changes across teams and tools. In a knowledge factory, normal work produces records that others can read and build on when they have access. Relate connects those records with their sources, dates, owners, and decisions.
 
-**Federate the data. Consolidate the knowledge. Distribute the intelligence. Govern the authority.**
+The prototype explores whether teams can use past work they did not witness, including work from people they cannot ask directly. The 20-workday OrgForge archive makes those records inspectable. The separate North case shows what happens to one decision when the relevant link or approval is missing.
 
 The [storyboard](DEMO.md) governs the demonstration experience. The [build plan](BUILD.md) owns implementation sequence, status, and decision gates. The [viewer design](DESIGN.md) describes both interfaces.
 

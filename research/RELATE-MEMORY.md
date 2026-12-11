@@ -7,6 +7,13 @@ defines the proposed path to Daydreamer capability parity.
 
 ## Ontology and knowledge factory
 
+The knowledge factory hypothesis is that people and their agents can keep a
+coherent view of company work as they read and contribute across several
+tools. A shared graph preserves each record’s origin and version so another
+team can inspect the evidence and use it in a later decision when authorized.
+The archive makes these links inspectable. North isolates the effect of one
+missing relationship and one withheld approval in a controlled case.
+
 | Layer | What it owns | Aster Harbor application |
 | --- | --- | --- |
 | Capture | Provider event, stable record identity, source revision, digest, and acquisition result. | Archive adapters read all verified file paths and their content. Event references without a resolving record remain available. |

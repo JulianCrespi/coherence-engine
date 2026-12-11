@@ -1,26 +1,27 @@
 # Coherence Engine
 
-## An organizational nervous system powered by Relate
+## A knowledge factory powered by Relate
 
-The story takes place at Aster Harbor Instruments. North and South are its customer sites. All people, records, and business systems are fictional. The judged walkthrough ends at the simulated North inbox receipt.
-The optional Product scene uses the recorded replay. [Run the public judge view](https://github.com/JulianCrespi/coherence-engine#run-the-judge-walkthrough)
+Can people and their agents keep a coherent view of a company as work changes across tools and teams? Relate connects dated records so a team can see what changed and inspect the earlier work behind a decision.
 
-What if a company could learn from its own experience? Every employee has a persistent AI partner. When a colleague leaves, their authorized contributions remain available to the people who need them. When a commitment changes, agents use Relate to find who is affected and coordinate a response. Over time, they can connect experiences across teams and surface an opportunity no participant had put together.
+Twenty simulated workdays at Aster Harbor Instruments supply the archive. The separate North experiment follows one changed customer deadline to a verified simulated inbox receipt. The scenario’s people, records, and systems are fictional. [Open Coherence Engine](https://juliancrespi.github.io/coherence-engine/)
 
 ## Judge walkthrough and film
 
-Record the [North experiment](https://juliancrespi.github.io/coherence-engine/#respond) with these four shots. Keep the **Verified scenario snapshots** label visible if you record the hosted walkthrough.
+The 85-second cut introduces the knowledge factory, then moves from the archive to the [North experiment](https://juliancrespi.github.io/coherence-engine/#respond). The narration uses ElevenLabs. The hosted walkthrough displays verified scenario snapshots.
 
 | Time | Show |
 | --- | --- |
-| 0–15 s | Explain the handoff. Maya inherits a signed amendment that cuts North’s critical notice deadline from 48 to 24 hours. |
-| 15–40 s | Show Ari’s handoff and the later scheduler rename. Select **Disconnect rename** to show the missing target and proposal. Select **Restore rename** to recover `notify-8`. |
-| 40–60 s | Select **Review as Operations**, then **Withhold approval**. Show North still at 48 hours and the empty simulated inbox. |
-| 60–85 s | Select **Return to decision**, **Approve notify-8 at 24h**, then **Inspect North receipt**. End on the independent simulated 24-hour receipt and the three unchanged schedules. |
+| 0–10.5 s | Introduce Julián Crespi, Daydreamer’s personal AI memory, and the start of Coherence Engine for the hackathon. |
+| 10.5–24 s | State the hypothesis. Show work from email, Jira, and Slack as evidence that people and agents can connect and reuse across teams. |
+| 24–37 s | Browse the four-week OrgForge archive. Show workdays from the simulation of fourteen employees, their agents, and ten apps. |
+| 37–47 s | Show how Relate connects two Slack reports to Jira tickets about a recurring sensor problem. Identify indexed passages, typed relationships, and Cypher. |
+| 47–57.6 s | Introduce North as a customer site in a separate case. Show the signed amendment changing its notice deadline from 48 to 24 hours. |
+| 57.6–66 s | Follow Ari’s handoff and the scheduler rename. Disconnect the rename to show the missing target and proposal. |
+| 66–73 s | Restore the rename and withhold Operations approval. Show the empty simulated inbox. |
+| 73–85 s | Show the approved replay and hold on the independent North receipt. North receives the notice at 24 hours. South stays at 48 hours. |
 
-Use your own recording, editing, and graphics. Verify that the video opens from Devpost without sign-in or payment. [Official rules §4](https://relate.devpost.com/rules) · [Devpost video instructions](https://help.devpost.com/article/85-uploading-a-demo-video)
-
-The final film and unaided rehearsal remain open. The original rehearsal is [archived with its receipt](../research/evidence/demo-rehearsal/rehearsal-receipt.md).
+The 85-second film has a local export. Signed-out Devpost playback and the unaided walkthrough rehearsal remain open. [Official rules §4](https://relate.devpost.com/rules) · [Devpost video instructions](https://help.devpost.com/article/85-uploading-a-demo-video) · [Original rehearsal receipt](../research/evidence/demo-rehearsal/rehearsal-receipt.md)
 
 ## Original two-minute storyboard
 
@@ -55,7 +56,7 @@ Select **Ask Both** to compare two live Sol Low answers for the same Maya questi
 - **Respond.** The old note identifies the component behind the obligation. A later record identifies the component’s current job. Take away either record and the acting agent must leave the job unresolved or escalate. The inbox shows the actual recipient and elapsed time. South and the routine schedules keep their prior settings.
 - **Discover.** One earlier Delivery observation becomes useful when joined with the later Customer Success observation and the Product capability. The Product agent can cite each source, explain what remains uncertain, and name the next owner. The card carries a proposal with review pending.
 
-Record the two-minute cut from an actual run. Label simulated systems and any recorded model decisions on screen. In a key-free replay, rerun the database and tool effects and show the recorded model step as a replay. If a decisive link is missing or an action is denied, show its actual disposition.
+The key-free local replay reruns database and tool effects with recorded model steps. The hosted walkthrough labels its verified scenario snapshots. When the rename is missing or Operations withholds approval, the controls display the resulting hold.
 
 ## Original cut order
 

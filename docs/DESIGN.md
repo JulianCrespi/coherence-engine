@@ -4,7 +4,7 @@
 
 The judge viewer pairs an interactive Neo4j Relate graph with the consequence of the selected decision. Switch between Delivery, simulated Operations, and Verifier. Inspect a node or the exact Delivery traversal. Removing the rename relationship keeps both source records visible.
 
-The viewer opens with the four-week Flint Pier case. Five chapters follow Jules through a freshness incident, a decision and the next shift. The timeline also opens daily records. Each day pairs an original work passage with the author’s assignment from the archived Relate startup graph. The North fixture and four-week archive are separate scenarios.
+The homepage introduces the knowledge factory and links to the 20-workday archive and the North experiment. In the four-week archive, five Flint Pier chapters follow Jules through a freshness incident, a decision, and the next shift. The workday timeline pairs an original passage with the author’s assignment from Relate. The North fixture and four-week archive are separate scenarios.
 
 The [viewer design contract](../viewer/DESIGN.md) defines the layout, type, colors, and interaction states.
 

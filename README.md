@@ -2,15 +2,21 @@
 
 # Coherence Engine
 
-**Trace a changed customer deadline from a team handoff to an approved scheduler repair and a verified simulated delivery.**
+**A knowledge factory prototype for people and their AI agents.**
 
-[**Run the North demo**](https://juliancrespi.github.io/coherence-engine/#respond) · [Run locally](#run-the-judge-walkthrough)
+Can a company keep a coherent view of its work as people and agents read and contribute across tools like Gmail, Jira, and Slack? Coherence Engine tests whether connecting work records in Relate can help teams see what changed and use each other’s past work in decisions.
+
+[**Explore Coherence Engine**](https://juliancrespi.github.io/coherence-engine/) · [Run the North demo](https://juliancrespi.github.io/coherence-engine/#respond) · [Run locally](#run-the-judge-walkthrough)
 
 Julián Crespi started Coherence Engine for the Relate by Neo4j Hackathon. It grew out of Daydreamer, his earlier work on personal AI memory. He vibe-coded the project with OpenAI Codex. [Project direction and implementation](#project-direction-and-implementation)
 
 ## Use case
 
-Delivery teams inherit commitments scattered across contracts, handoff notes, and scheduler records. In this simulation, a signed amendment changes North's critical notice deadline from 48 to 24 hours. The incoming lead needs to identify the right job, get Operations approval, and verify delivery. South's 48-hour schedule makes it possible to check whether the repair stayed within scope.
+When a team makes a decision, the evidence can be in another department’s tickets, messages, or records from a former colleague. The goal is to make that evidence available to authorized people and agents, with its source and date still visible.
+
+To explore that question, OrgForge simulated 20 workdays at Aster Harbor Instruments, a fictional sensor maker. Fourteen employees and their agents generated records across ten simulated apps. Browse the [workday archive](https://juliancrespi.github.io/coherence-engine/#daybook) to see the work in sequence or [query the Relate archive](https://juliancrespi.github.io/coherence-engine/#relate) to follow connections across records.
+
+In a separate controlled case at the same company, a signed amendment changes the North customer site’s critical notice deadline from 48 to 24 hours. Maya uses an earlier handoff and a later scheduler rename to identify the right job. Operations approves the exact change, and a separate inbox verifies delivery. South stays at 48 hours.
 
 ## How it uses Relate
 
@@ -154,6 +160,7 @@ The research explores five capabilities. The hackathon prototype illustrates con
 - **Python and SQLite** run the agent gateway, viewers, simulated scheduler, and independent inbox.
 - **Qwen3 1.7B** produced the recorded model requests used in the judge replay.
 - **OpenAI Codex** wrote code, tests, and documentation under Julián Crespi's direction. Maya’s Home illustration is AI-generated.
+- **ElevenLabs** generated the narration for the 85-second demo film.
 - **GPT-6.2 Sol Low** powers the optional live North comparison through the signed-in Codex CLI.
 
 ## Prior work

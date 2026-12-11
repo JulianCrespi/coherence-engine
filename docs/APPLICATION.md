@@ -1,8 +1,10 @@
 # Coherence Engine application record
 
-Coherence Engine follows Aster Harbor Instruments, a fictional company with
-two customer sites, North and South. A signed amendment changes North's
-notification deadline from 48 to 24 hours. South keeps its 48-hour deadline.
+Coherence Engine tests whether connected work records can give people and their
+agents a shared view of a company as work changes across tools and teams. The
+20-workday archive shows the records from Aster Harbor Instruments, a fictional
+company. The separate North experiment shows how earlier work informs one
+changed customer deadline.
 
 The demo reconstructs the handoff and traces the amendment to the renamed
 scheduler job. The judge can disconnect the rename, withhold or grant simulated
@@ -24,7 +26,7 @@ Julián started building Coherence Engine for the hackathon. The project grew ou
 | Mode rationale | Single-file mode lets judges reopen the packaged North graph without running a separate database server. It contains temporal observations, versioned evidence, and the Commercial Ops notification. |
 | Repository and runtime | The repository uses the `relate` topic. The interactive walkthrough uses disposable Relate and SQLite stores. The packaged North graph supports the separate read-only comparison. |
 
-On December 10, the draft saved the revised project story and links to the demo and repository. Its video field remained empty. Section 4 accepts a video up to two minutes or a working demo link. Devpost marks the video field required and repeats the one- to two-minute request on the finalization page. [Devpost draft](https://devpost.com/submit-to/32024-relate-by-neo4j-hackathon/manage/submissions/1320909-coherence-engine/project_details/edit) · [Recording plan](DEMO.md#judge-walkthrough-and-film) · [Official rules](https://relate.devpost.com/rules)
+On December 10, the draft saved the project story and links to the demo and repository. Its video field remained empty. The finished 85-second cut is available as a local export. Section 4 accepts a video up to two minutes or a working demo link. Devpost marks the video field required and repeats the one- to two-minute request on the finalization page. [Devpost draft](https://devpost.com/submit-to/32024-relate-by-neo4j-hackathon/manage/submissions/1320909-coherence-engine/project_details/edit) · [85-second cut](DEMO.md#judge-walkthrough-and-film) · [Official rules](https://relate.devpost.com/rules)
 
 The proprietary evaluation license gives organizers and judges permission to run the code for the competition. Section 3 encourages open-source licensing. Section 8 describes the code as governed by an open-source license. Organizer confirmation for this evaluation license remains open. [Project license](../LICENSE) · [Official rules §§3 and 8](https://relate.devpost.com/rules)
 
@@ -43,7 +45,7 @@ The public repository includes the recorded walkthrough, a runnable
 four-week simulation archive, and the evaluator we use to check where
 decision evidence breaks down. The walkthrough runs without a model
 account. Local browser acceptance passed. Unaided first-time use, setup
-on a second machine, and the final film are pending.
+on a second machine, and signed-out video playback remain open.
 [Build evidence](BUILD.md#north-judge-controls-mvp)
 [Public repository](https://github.com/JulianCrespi/coherence-engine)
 

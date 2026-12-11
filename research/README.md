@@ -1,9 +1,14 @@
 # Aster Harbor research
 
-Aster Harbor Instruments is the fictional company in Coherence Engine.
-The North and South demo illustrates a contract handoff. The paired
-research uses a separate scenario with 20 business days, six scored
-effects per arm, and four business layers.
+Coherence Engine asks whether a knowledge factory can help people and
+agents maintain a shared view of company work as it changes across tools
+and teams. The four-week OrgForge archive lets you trace contributions from
+people and agents across ten simulated apps, including email, Jira, and Slack.
+
+Aster Harbor Instruments is the fictional company across these scenarios.
+The North demo examines one dependency between earlier evidence, a decision,
+and its verified effect. The paired research uses a separate scenario with
+20 business days, six scored effects per arm, and four business layers.
 
 The evaluator reports the first unsupported dependency. It checks the
 admitted source and version, role and cutoff access, actual exposure,

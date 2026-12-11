@@ -111,7 +111,7 @@ Use Instrument Sans across the site. Give the wordmark and headings more weight 
 
 Give each route one job. Start with the decision a visitor can make, then show the evidence that supports it.
 
-- **Home** introduces Maya, Aster Harbor’s new Delivery lead, and the change from 48 to 24 hours. Pair her story with her handoff photograph. Place the independent rename preview, simulation, and verified outcome beneath the introduction. Keep those three panels visible on a short desktop.
+- **Home** leads with the hypothesis that people and agents can keep a shared view of company work across tools and teams. Pair that question with Maya’s photograph as the North example. Link to the workday archive and the North experiment. Keep the rename preview, simulation summary, and verified outcome visible on a short desktop.
 - **North** keeps the current role, step and next action together. Let the visitor remove the rename or withhold approval before inspecting the independent receipt. Keep the two source passages reachable across the relationship test. Separate the detailed graph and monthly schedules from the decision.
 - **Flint Pier** follows Jules from a misleading temperature reading to an escalation owner. Use the two clocks to explain the timing problem. Each chapter leads with a dated record, its author, and who acts next. Visitors can open the remaining evidence and see how the graph grows under that chapter’s cutoff.
 - **Workday** opens on an attributed source. Keep adjacent dates within reach. Let visitors expand the calendar, full activity and agent assignment. Distinguish the simulated workday from the source timestamp.

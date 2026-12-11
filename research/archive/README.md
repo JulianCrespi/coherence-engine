@@ -1,8 +1,11 @@
 # Aster Harbor Instruments archive
 
 This archive follows a separate four-week OrgForge simulation of Aster
-Harbor Instruments. The local viewer opens the published Relate graph,
-the day-by-day record, and the audited business view. Its data is synthetic.
+Harbor Instruments. Fourteen fictional employees and their agents generate
+records across ten simulated apps over 20 workdays. Use the archive to
+inspect what work changed and follow its sources across teams. The local
+viewer opens the published Relate graph, the day-by-day record, and the
+audited business view.
 
 ## Run the viewer
 

@@ -25,7 +25,7 @@ Product’s recorded Discover view. [Demo setup](README.md) ·
 
 The [Relate showcase](https://juliancrespi.github.io/coherence-engine/#relate) opens on two Slack reports and a Jira recurrence. Compare their passage vectors, trace an attributed source and inspect the eight stored communities. The [GraphRAG section](https://juliancrespi.github.io/coherence-engine/#relate/graphrag) compares three retrieval methods and shows why a later Jira comment changes the answer. **Favorites → Aster Harbor questions** opens twelve editable queries. Use Jules’s records to try dragging and expanding a crowded graph. [Graph verification](docs/BUILD.md#github-pages-graph-exploration)
 
-Home introduces Maya and the changed deadline. Its rename preview uses two verified scenario results and keeps the full experiment independent. North opens directly from the Devpost link and shows the current step. Delivery traces the renamed job. Operations reviews the exact change. Verifier checks the scheduler and inbox. The two source passages remain accessible across the rename test. Inspecting a verified receipt unlocks Product’s recorded follow-up.
+Home introduces the knowledge factory hypothesis and leads to the archive or the controlled North case. Its rename preview uses two verified scenario results and keeps the full experiment independent. North opens directly from the Devpost link and shows the current step. Delivery traces the renamed job. Operations reviews the exact change. Verifier checks the scheduler and inbox. The two source passages remain accessible across the rename test. Inspecting a verified receipt unlocks Product’s recorded follow-up.
 
 The six sections share a compact header. Each Flint Pier chapter opens on an attributed record and the responsible person. Judges can inspect the source and add its relationships to the chapter graph. Workday opens on one dated record, with the full activity log available beneath it. The Browser opens the selected Cypher query in its editor. Research leads with the paired outcomes and links the OrgForge simulation, ontology, and agent workflow to their evidence.
 
@@ -55,7 +55,7 @@ Tideglass. Discovery breadth remains an open question.
 
 ## Next work
 
-For submission, record the [85-second North walkthrough](docs/DEMO.md#judge-walkthrough-and-film) and verify signed-out playback from Devpost. The [application record](docs/APPLICATION.md#devpost-project-record) tracks the form and the license question. The official deadline is Friday, December 11 at 11 p.m. in Santiago. [Contest schedule](https://relate.devpost.com/details/dates)
+The [85-second demo](docs/DEMO.md#judge-walkthrough-and-film) has a local export. Signed-out playback from Devpost remains open. The [application record](docs/APPLICATION.md#devpost-project-record) tracks the form and the license question. The official deadline is Friday, December 11 at 11 p.m. in Santiago. [Contest schedule](https://relate.devpost.com/details/dates)
 
 1. **Rehearse the North judge path with unfamiliar users.** Use the
    [judge walkthrough and expected outcomes](docs/hackathon-review/README.md#reproduce-the-north-experiment).

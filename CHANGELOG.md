@@ -5,6 +5,8 @@ repository is the working home for the prototype and Aster Harbor research.
 
 ## 2026-12-10
 
+- Framed Home, the README, and the research guides around the knowledge factory hypothesis. Linked the 20-workday archive from Home and kept North as the controlled example. Updated the storyboard to match the 85-second film.
+
 - Matched the judge setup and disclosures to the Devpost entry. Added the current North recording steps and distinguished the key-free entry from the optional live research comparison.
 
 - Added the [GraphRAG case](https://juliancrespi.github.io/coherence-engine/#relate/graphrag), two saved Cypher questions and a reproducible ENG-124 evidence export. The case explains the ungrouped Datadog alert and distinguishes a local test report from deployment.
