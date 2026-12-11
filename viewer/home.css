@@ -105,7 +105,12 @@
   gap: 12px;
   white-space: nowrap;
 }
-.relate-brand svg { flex: none; }
+.relate-brand a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 28px;
+  text-underline-offset: 3px;
+}
 .home-hero h1 {
   max-width: none;
   font-size: clamp(2rem, 3.5vw, 3.2rem);

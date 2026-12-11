@@ -5,7 +5,7 @@ repository is the working home for the prototype and Aster Harbor research.
 
 ## 2026-12-11
 
-- Added Neo4j’s official logo to Home and the Relate showcase. Linked the hackathon entry and the Neo4j and Relate websites from Home and the README. The workday archive opens with its source and agent assignment visible.
+- Added Neo4j’s official logo to Home and the Relate showcase. The logo and Relate label link to their websites. Home and the README link to the hackathon entry. The workday archive opens with its source and agent assignment visible.
 
 - Moved optional Ask Both to `python -m coherence_engine.north_ask` and archived the Relate storage probe beside its recorded output.
 
