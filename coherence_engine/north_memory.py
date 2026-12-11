@@ -14,7 +14,7 @@ DEFAULT_QUESTION = "What changed for North, which job do we update, and who can 
 START = date(2026, 11, 1)
 DEMO_DAYS = (13, 14)
 WATCHER = "commercial-ops"
-DEFAULT_STORE = Path(__file__).resolve().parent / "data" / "north.rl"
+DEFAULT_STORE = Path(__file__).resolve().parents[1] / "data" / "north.rl"
 
 NORTH_SOURCES = {
     **SOURCES,

@@ -93,9 +93,9 @@ The judge replay reproduced 12 model tool requests against a fresh Relate store 
 
 In the original development copy, the server built a disposable Relate store and ran the watch on the two fixture days during startup. The public North server opens the packaged graph read-only. Use the [public setup](https://github.com/JulianCrespi/coherence-engine#try-ask-both-as-maya) for the standalone app.
 
-`north_memory.py` stores attributed observations with typed dates, day links, and versioned source locators. The watch records its routine, Commercial Ops agent, scheduled time, surfaced observation, and recipient. It keeps the 48-hour record and links the North replacement to it.
+`coherence_engine/north_memory.py` stores attributed observations with typed dates, day links, and versioned source locators. The watch records its routine, Commercial Ops agent, scheduled time, surfaced observation, and recipient. It keeps the 48-hour record and links the North replacement to it.
 
-The browser verified 48 hours on Day 13 and 24 on Day 14. The signed amendment applies from Day 10. The scheduled observation and notification become visible on Day 14. For a Day 12 effective date, the tests return 48 or 24 hours depending on whether the knowledge cutoff is Day 13 or 14. [Observation and watch code](../north_memory.py) · [North tests](../tests/test_north_ask.py)
+The browser verified 48 hours on Day 13 and 24 on Day 14. The signed amendment applies from Day 10. The scheduled observation and notification become visible on Day 14. For a Day 12 effective date, the tests return 48 or 24 hours depending on whether the knowledge cutoff is Day 13 or 14. [Observation and watch code](../coherence_engine/north_memory.py) · [North tests](../tests/test_north_ask.py)
 
 `north_ask.py` binds Maya outside the model. Both fresh Sol Low calls receive the same question, role, cutoff, and source packet. The connected call also receives the scoped rule, dependency path, observations, and watch activity. The interface displays the model's answer, citations, and token counts.
 

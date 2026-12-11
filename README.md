@@ -120,7 +120,7 @@ The timeline groups records by their original timestamp, including events record
 
 ### Build the GitHub Pages export
 
-Run `.venv/bin/python -B build_pages.py /path/to/empty-directory` after installing the local dependencies.
+Run `.venv/bin/python -B -m coherence_engine.build_pages /path/to/empty-directory` after installing the local dependencies.
 The exporter copies the walkthrough, app records, replay snapshots and captioned [demo film](viewer/video/coherence-engine.mp4) from `main`.
 GitHub Pages serves the export from the root of `gh-pages`. The player requests the film only when you select **Watch the demo**.
 
@@ -132,7 +132,7 @@ To include the full Browser, prepare a directory containing these pinned upstrea
 - `relate-license.txt` from the [Relate 1.5.0 license](https://raw.githubusercontent.com/relatedb/relate/v1.5.0/LICENSE).
 
 ```sh
-.venv/bin/python -B build_pages.py /path/to/empty-directory \
+.venv/bin/python -B -m coherence_engine.build_pages /path/to/empty-directory \
   --browser-assets /path/to/upstream-files --relate-cli /path/to/relate
 ```
 
@@ -143,7 +143,7 @@ The builder checks the upstream hashes and requires Relate CLI 1.5.0 to clone th
 To rebuild the North graph in a separate file, run the following commands.
 
 ```sh
-.venv/bin/python -B north_memory.py data/north-rebuilt.rl
+.venv/bin/python -B -m coherence_engine.north_memory data/north-rebuilt.rl
 .venv/bin/python -B north_ask.py --store data/north-rebuilt.rl
 ```
 
@@ -212,6 +212,8 @@ Relate plus the Coherence Pass verified 4 of 6. Three outcomes across the two ru
 The [research record](research/README.md#observed-results) preserves the original grades and describes the follow-up tests.
 
 ## Project direction and implementation
+
+Start in [the repository map](docs/README.md#repository-layout) to find application code, build commands, fixtures, and study evidence.
 
 **Julián Crespi** conceived and directed Coherence Engine. He set the research questions, made the product and design decisions, and reviewed the results.
 

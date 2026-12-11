@@ -14,7 +14,7 @@ The workday scene shows Slack threads, Jira tickets and emails. The closing figu
 
 Devpost confirmed submission on December 11, 2026. The entry embeds the film and links to the interactive walkthrough. [Submitted project](https://devpost.com/software/coherence-engine) · [Unlisted YouTube film](https://youtu.be/1EvjvhJgi6o)
 
-The default branch contains the walkthrough source and Pages exporter. GitHub Pages serves the generated site from `gh-pages`. [Build and deployment](README.md#build-the-github-pages-export)
+The default branch contains the walkthrough source. The Pages and North graph builders live under `coherence_engine/`. Use the module commands in the README to rebuild either output. GitHub Pages serves the generated site from `gh-pages`. [Build and deployment](README.md#build-the-github-pages-export)
 
 The [repository layout](docs/README.md#repository-layout) maps the demo commands, application modules, tests, and research artifacts. Historical study runners and their pinned evidence remain at their recorded paths.
 

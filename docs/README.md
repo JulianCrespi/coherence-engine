@@ -29,8 +29,8 @@ decisions and context.
 
 | Location | Contents |
 | --- | --- |
-| [Root](../) | Demo, replay, Ask Both, Pages export, and Relate probe commands, plus project setup and contributor instructions |
-| [coherence_engine](../coherence_engine/) | Archive readers, the Flint Pier projection, North controls, and graph views |
+| [Root](../) | Start the judge walkthrough with `judge_replay.py`, run the terminal demo with `demo.py`, or launch the optional comparison with `north_ask.py`. |
+| [coherence_engine](../coherence_engine/) | Application modules, archive readers, North controls, the [Pages exporter](../coherence_engine/build_pages.py), and the [North graph builder](../coherence_engine/north_memory.py) |
 | [viewer](../viewer/) | Judge and Ask Both interfaces, fonts, illustrations, and the design contract |
 | [tests](../tests/) | Demo regression tests, discovered by `python -m unittest` from the root |
 | [data](../data/) and [fixtures](../fixtures/) | Packaged North store, recorded tool calls, and Flint Pier story selections |
@@ -38,5 +38,9 @@ decisions and context.
 | [research/pilots](../research/pilots/) | Study-specific runners, protocols, tests, and locked inputs |
 | [research/evidence](../research/evidence/) | Study outputs, readbacks, and receipts |
 | [research/archive](../research/archive/) | Published archive package, reader, and research viewer |
+
+Run the maintenance commands from the repository root. Use `python -m coherence_engine.build_pages` for the former `build_pages.py` command and `python -m coherence_engine.north_memory` for `north_memory.py`. Both accept their original arguments. [Pages export](../README.md#build-the-github-pages-export) · [Rebuild North](../README.md#rebuild-the-north-graph)
+
+The root `demo_store.py` supplies the simulator used by the historical study runners. The root `relate_probe.py` is the probe referenced by the publication manifest.
 
 The archive and study receipts account for most repository storage. Some pinned inputs and receipts have identical bytes. Their paths identify distinct roles in the archive and study manifests. Keep those paths stable for reproduction. Keep future demo test outputs outside the source tree.

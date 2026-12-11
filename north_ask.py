@@ -17,7 +17,7 @@ from urllib.parse import parse_qs, urlsplit
 
 import relate
 
-from north_memory import DEFAULT_QUESTION, DEFAULT_STORE, DEMO_DAYS, read_snapshot
+from coherence_engine.north_memory import DEFAULT_QUESTION, DEFAULT_STORE, DEMO_DAYS, read_snapshot
 
 
 MODEL = "gpt-6.2-sol"
