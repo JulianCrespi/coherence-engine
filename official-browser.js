@@ -214,7 +214,7 @@
     const starter = starters[query.value];
     highlight(starter.statement);
     summary.textContent = starter.summary;
-    document.querySelector("#relate-runtime").textContent = embedded ? "In-browser WebAssembly" : bolt ? "Local Bolt" : "";
+    document.querySelector("#relate-runtime").textContent = embedded ? "Live read-only Cypher · WebAssembly" : bolt ? "Local Bolt" : "";
     if (bolt) launch.href = browserUrl(starter);
     for (const link of document.querySelectorAll("[data-open-query]")) {
       link.hidden = !bolt;
@@ -251,7 +251,7 @@
     ready.hidden = true;
     setup.hidden = true;
     if (embedded) {
-      status.textContent = "Neo4j Browser runs Cypher against Relate in the new tab through WebAssembly. The archive stays on your device.";
+      status.textContent = "Open Neo4j Browser in a new tab to run read-only Cypher. Relate queries the simulated archive on your device.";
       bolt = "bolt://archive.coherence.invalid:7687";
       updateQuery();
       ready.hidden = false;

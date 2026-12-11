@@ -5,8 +5,8 @@ function renderDelivery() {
   const connected = experiment.rename_connected;
   stageTitle.textContent = "Find the renamed job";
   primaryState.textContent = connected
-    ? "Ari’s handoff names a component. Disconnect its rename link in Relate to see whether Maya’s agent can still identify the job."
-    : "Both records are still available. Without their connection, Maya’s agent cannot identify which job to change.";
+    ? "Relate links Ari’s handoff to the scheduler rename. Disconnect the link and see what Maya’s agent can still find."
+    : "Both records remain visible. Without the link, Maya’s agent cannot identify the job or propose a repair.";
   document.getElementById("proof-component").textContent = title("component");
   document.getElementById("proof-change").textContent = title("change");
   document.getElementById("proof-edge-state").textContent = connected ? "Connected" : "Disconnected";
@@ -37,8 +37,8 @@ function renderOperations() {
   const approved = experiment.status === "verified";
   stageTitle.textContent = approved ? "Stan authorized the change" : "Authorize the repair";
   primaryState.textContent = approved
-    ? "Operations approved this exact repair. Check the scheduler and the simulated customer inbox to see what happened."
-    : proposal ? "Stan holds simulated Operations authority. He can approve this proposal for North or leave the existing schedule in place."
+    ? "Operations approved this repair for North. Check the simulated inbox to see whether the notice arrived on time."
+    : proposal ? "Maya’s agent found the job. Stan in Operations decides whether to approve this repair. Withhold approval to see what stays unchanged."
       : "Maya has no target for a repair. Operations has nothing to authorize.";
   if (!proposal) return;
   approval.querySelector("strong").textContent = approved ? "Approved repair" : "Proposed repair";
@@ -86,8 +86,10 @@ function renderNorth() {
   if (role === "verifier") {
     stageTitle.textContent = experiment.verification.receipt ? "North received its notice in 24 hours" : "North’s schedule stayed at 48 hours";
     primaryState.textContent = experiment.verification.receipt
-      ? "A separate reader checked the simulated customer inbox and the persisted scheduler."
-      : "A separate reader checked the scheduler and the simulated inbox for this run.";
+      ? "An independent check confirms delivery to North’s simulated inbox. South’s schedule stayed at 48 hours."
+      : experiment.proposal
+        ? "Without Operations approval, the proposal stays pending. The simulated inbox is empty."
+        : "Without the rename link, Maya’s agent could not propose a repair. The simulated inbox is empty.";
     renderVerification(experiment.verification);
     discoverAction.hidden = !canDiscover();
     if (!canDiscover()) {
@@ -113,7 +115,7 @@ function renderVerification({receipt, jobs}) {
   heading.tabIndex = -1;
   const summary = receipt ?
     receipt.recipient + " received " + receipt.job + " after " + receipt.elapsed + " hours." :
-    "The inbox read returned no receipt. The scheduler still holds these settings.";
+    "The independent check found no receipt. Both schedules stayed unchanged.";
   verification.append(heading, textElement("p", summary, "receipt-summary"),
     schedulerTable(jobs.filter(job => job.kind === "critical")));
   const monthly = jobs.filter(job => job.kind !== "critical");

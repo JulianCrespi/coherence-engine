@@ -6,16 +6,16 @@
   const svgNS = "http://www.w3.org/2000/svg";
   const beats = [
     {step: "Spot the risk", title: "Can Sales call the reading current?",
-      context: "Sales wants to reassure Flint Pier after a network outage. Jules needs the sensor timestamp and the customer’s contract before he can confirm freshness.",
-      action: "Check how old the reading can be under the customer’s contract before Sales calls it current.",
+      context: "Sales wants to reassure Flint Pier after an outage. Jules needs both timestamps to tell how long the reading took to arrive.",
+      action: "Compare the reading’s age with the limit in Flint Pier’s contract before Sales calls it current.",
       next: "See what failed"},
     {step: "Find the error", title: "The console used the wrong clock",
-      context: "Imani, Aster Harbor’s telemetry lead, found that the Tideglass sensor console used arrival time to estimate the reading’s age.",
+      context: "Imani, Aster Harbor’s telemetry lead, found that the Tideglass console measured age from arrival. A delayed reading could look brand new.",
       action: "Replay an old sample and compare its device time with its delivery time.",
       next: "Find who can respond"},
     {step: "Check coverage", title: "Imani checks the vendor’s coverage",
-      context: "HarborQueue forwards the buffered readings. Imani asks its contact, Elias, how the vendor and Aster Harbor will share coverage.",
-      action: "Confirm HarborQueue’s contact coverage while Aster Harbor assigns an owner.",
+      context: "HarborQueue forwards readings after an outage. Imani asks Elias, the vendor contact, who can help if the problem returns.",
+      action: "Confirm who takes the call at HarborQueue while Aster Harbor chooses its own contact.",
       next: "See who takes ownership"},
     {step: "Name the owner", title: "Jules takes the next escalation",
       context: "Jules takes ownership of reports from Flint Pier. Imani checks the timestamps and the customer’s contract.",
@@ -229,7 +229,7 @@
     const heading = el("h1", null, "Flint Pier has someone to call");
     heading.tabIndex = -1;
     chapter.append(heading, el("p", "outcome-context",
-      "Inez covers incoming calls and Jules owns escalations. Publishing the support route remains open."));
+      "Inez takes calls and Jules handles escalations. Product still needs to publish those instructions."));
 
     const summary = el("div", "outcome-summary");
     const change = el("section", "outcome-part outcome-changed");
@@ -255,7 +255,7 @@
       sources.append(item);
     }
     relate.append(el("h2", null, "Evidence of the handoff"),
-      el("p", null, "Relate links the Zoom decision, Slack coverage, and Jira task."),
+      el("p", null, "Relate connects the Zoom decision to the contact named in Slack and the publication task in Jira."),
       sources, el("p", "outcome-topic", "Escalation ownership"));
 
     const open = el("section", "outcome-part outcome-open");
@@ -263,8 +263,8 @@
     task.type = "button";
     task.addEventListener("click", event => openPublicationTask(event.detail > 0));
     open.append(el("h2", null, "What remains open"),
-      el("p", null, "Product lead Lian still needs to publish the support route."),
-      el("p", null, "Imani’s timestamp and contract checks and the handoff date are pending. Customer resolution remains unverified."),
+      el("p", null, "Product lead Lian owns publication. Imani still needs to check the timestamps and contract."),
+      el("p", null, "The handoff date and resolution for the customer remain unconfirmed."),
       task);
     summary.append(change, relate, open);
 
