@@ -246,17 +246,17 @@ node tests/browser/verify_archive_databases.cjs "$WALKTHROUGH_URL"
 
 ## Judge-first Home
 
-Home introduces the knowledge factory through a handoff. Select **Watch the demo** to open the [captioned film](DEMO.md#judge-walkthrough-and-film) without leaving Home. The viewer loads the MP4 on demand. Chapters jump to the deadline, diagnosis, handoff and receipt. Closing the player pauses the film. Reopening it resumes the same scene.
+Home introduces the knowledge factory through a handoff. Select **Watch the demo** to open the [captioned film](DEMO.md#judge-walkthrough-and-film) without leaving Home. The viewer loads the MP4 on demand. Use the browser’s playback controls to move through the film. Closing the player pauses the film. Reopening it resumes the same scene.
 
-Both the local server and Pages export use `viewer/video/coherence-engine.mp4`. Keep the public path `video/coherence-engine.mp4` stable when updating the film. Update chapter offsets, the transcript and the demo guide together. Verify the published file against the approved export.
+Both the local server and Pages export use `viewer/video/coherence-engine.mp4`. Keep the public path `video/coherence-engine.mp4` stable when updating the film. Keep the timestamps in the film guide and the transcript in sync with the video. Verify the published file against the approved export.
 
 Visitors can also open the 20-workday archive or try the controlled North experiment. Respond shows the two Delivery source passages, the rename relationship, and the resolved job beside the control. Use the graph to inspect the relationship. Expand **Switch viewpoint (optional)** to explore roles independently. The route runs scripted controls in fresh local stores. GitHub Pages reads the verified scenario snapshots. A clean macOS checkout with a new Python 3.14 environment passed the recorded replay and reached the simulated inbox in Chrome. The first-time human rehearsal and second-machine check remain open.
 
 For a walkthrough check, start at Home in a fresh browser session. Toggle the rename link and confirm that `notify-8` disappears and returns. Follow **Try the North experiment**, then the primary buttons under **Trace the North decision**. Confirm that only one approval control appears. After **Inspect North receipt**, check that Verifier opens, focus lands on **North inbox receipt**, and `north-customer-inbox` received `notify-8` after 24 hours. In a second fresh session, select **Withhold approval** after Operations review. Check the active scenario, the independent empty-inbox readback, and zero receipts in **Decision impact**.
 
-Run the browser check against the full Pages export with the archive enabled. Use a server that returns HTTP 206 for single byte ranges. A server that ignores ranges can play the opening but fail a chapter jump. Use Chrome with H.264 and AAC support.
+Run the browser check against the full Pages export with the archive enabled. Use a server that returns HTTP 206 for single byte ranges. A server that ignores ranges can play the opening but fail to seek. Use Chrome with H.264 and AAC support.
 
-The check covers on-demand playback, chapter jumps, dismissal and focus on desktop and phone layouts. It also checks both North outcomes, the receipt viewport and the hosted Browser’s startup.
+The check covers on-demand playback, seeking, resume, dismissal and focus on desktop and phone layouts. It also checks both North outcomes, the receipt viewport and the hosted Browser’s startup.
 
 ```sh
 browser_tools=$(mktemp -d)

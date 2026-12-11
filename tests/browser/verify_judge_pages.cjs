@@ -67,6 +67,8 @@ async function filmPlayback(page) {
   const video = page.locator("#demo-film video");
   await trigger.waitFor();
   assert.equal(requests.length, 0, "The film must load on demand.");
+  // In landscape on a phone, the introductory copy extends below the fold.
+  if (page.viewportSize().height < 520) await trigger.scrollIntoViewIfNeeded();
   assert.ok(await inFirstView(page, ".film-trigger"));
   await trigger.focus();
   await page.keyboard.press("Enter");
@@ -84,9 +86,10 @@ async function filmPlayback(page) {
       d.scrollWidth <= d.clientWidth && d.scrollHeight <= d.clientHeight;
   }), "The film and all controls must fit in the viewport.");
   assert.match(await dialog.getByRole("link", {name: "Transcript", exact: true}).getAttribute("href"), /DEMO.md#transcript$/);
-  for (const [name, time] of [["The receipt", 72.1], ["Earlier diagnosis", 22.4], ["Maya’s handoff", 34.1]]) {
-    const button = dialog.getByRole("button", {name: new RegExp(name)});
-    await button.click();
+  assert.equal(await dialog.locator("button").count(), 1, "Only the close button belongs outside the native controls.");
+  assert.ok(await video.evaluate(v => v.controls), "Keep the native playback controls available.");
+  for (const time of [64, 16]) {
+    await video.evaluate((v, start) => { v.currentTime = start; }, time);
     await page.waitForFunction(start => {
       const v = document.querySelector("#demo-film video");
       return !v.seeking && v.currentTime >= start && v.currentTime < start + 3;
@@ -97,6 +100,10 @@ async function filmPlayback(page) {
   await page.waitForFunction(() => document.querySelector("#demo-film video").paused);
   assert.ok(await trigger.evaluate(link => document.activeElement === link));
   await trigger.click();
+  await page.waitForFunction(() => {
+    const v = document.querySelector("#demo-film video");
+    return !v.paused && v.currentTime >= 16 && v.currentTime < 20;
+  });
   await dialog.getByRole("button", {name: "Close video"}).click();
   await page.waitForFunction(() => document.querySelector("#demo-film video").paused);
   await trigger.click();
@@ -224,7 +231,7 @@ async function graph(page, context) {
         assert.ok(await inFirstView(page, ".home-cards"), "All three Home panels must fit on a laptop.");
       });
     }
-    for (const viewport of [desktop, {width: 390, height: 844}]) {
+    for (const viewport of [desktop, {width: 390, height: 844}, {width: 844, height: 390}]) {
       await newPage(browser, viewport, filmPlayback);
     }
     await newPage(browser, {width: 390, height: 844}, sectionNavigation);
