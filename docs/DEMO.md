@@ -19,7 +19,7 @@ Select a time to jump to that part of the film.
 | --- | --- |
 | [00:00](https://juliancrespi.github.io/coherence-engine/video/coherence-engine.mp4#t=0) | North’s signed amendment sets a 24-hour deadline. The scheduler still allows 48. |
 | [00:12](https://juliancrespi.github.io/coherence-engine/video/coherence-engine.mp4#t=12) | The knowledge factory connects work across tools so people and agents can see what changed. |
-| [00:22.4](https://juliancrespi.github.io/coherence-engine/video/coherence-engine.mp4#t=22.4) | In the separate 20-workday archive, a read-only Cypher query finds a similar Slack report. |
+| [00:22.4](https://juliancrespi.github.io/coherence-engine/video/coherence-engine.mp4#t=22.4) | The 20-workday archive holds 246 Slack threads, 92 Jira tickets and 71 emails. A read-only Cypher query finds a similar Slack report. |
 | [00:28.5](https://juliancrespi.github.io/coherence-engine/video/coherence-engine.mp4#t=28.5) | Jira links ENG-124 back to ENG-110. The earlier diagnosis explains why delayed sensor readings looked fresh. |
 | [00:34.1](https://juliancrespi.github.io/coherence-engine/video/coherence-engine.mp4#t=34.1) | Ari’s handoff names `north-critical`. A later scheduler record links it to `notify-8`. |
 | [00:47](https://juliancrespi.github.io/coherence-engine/video/coherence-engine.mp4#t=47) | Remove the rename link. Both records remain visible, but the workflow finds no target and proposes no repair. |
@@ -36,6 +36,8 @@ Select a time to jump to that part of the film.
 2. [Open the North experiment](https://juliancrespi.github.io/coherence-engine/#respond). Select **Disconnect rename**. Check that the two passages remain visible while the proposed repair disappears.
 3. Select **Restore rename**, then **Review as Operations**. Select **Withhold approval** and inspect the empty inbox.
    Select **Return to decision**, **Approve notify-8 at 24h**, then **Inspect North receipt**. Compare North with South.
+
+The [OrgForge archive](../research/archive/README.md) contains 983 Slack messages across 246 distinct thread IDs. Each Jira ticket counts once across updates. The 71 saved emails include 35 inbound and 36 outbound messages.
 
 The archive runs live, read-only Cypher in Relate WebAssembly. The hosted North controls show verified scenario snapshots.
 [Run the walkthrough locally](../README.md#run-the-judge-walkthrough) to repeat the North checks in fresh stores without an API key.
