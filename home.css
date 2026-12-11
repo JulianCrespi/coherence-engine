@@ -111,6 +111,10 @@
   min-height: 28px;
   text-underline-offset: 3px;
 }
+.relate-brand-name {
+  color: inherit;
+  text-decoration: none;
+}
 .home-hero h1 {
   max-width: none;
   font-size: clamp(2rem, 3.5vw, 3.2rem);
