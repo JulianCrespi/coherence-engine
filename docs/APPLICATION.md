@@ -20,15 +20,15 @@ Julián started building Coherence Engine for the hackathon. The project grew ou
 | --- | --- |
 | Title | Coherence Engine |
 | Public GitHub repo | [Coherence Engine](https://github.com/JulianCrespi/coherence-engine) |
-| Working demo | [North experiment](https://juliancrespi.github.io/coherence-engine/#respond) |
+| Working demo | [Homepage with captioned film](https://juliancrespi.github.io/coherence-engine/) · [North experiment](https://juliancrespi.github.io/coherence-engine/#respond) |
 | Relate mode | Single file |
 | Persistent store | `data/north.rl` |
 | Mode rationale | Single-file mode lets judges reopen the packaged North graph without running a separate database server. It contains temporal observations, versioned evidence, and the Commercial Ops notification. |
 | Repository and runtime | The repository uses the `relate` topic. The interactive walkthrough uses disposable Relate and SQLite stores. The packaged North graph supports the separate read-only comparison. |
 
-On December 10, the draft saved the project story and links to the demo and repository. Its video field remained empty. On December 11, the [90-second captioned film](https://juliancrespi.github.io/coherence-engine/video/coherence-engine.mp4) became available on GitHub Pages. Playback from Devpost remains unverified.
+On December 11, the [Devpost project preview](https://devpost.com/software/coherence-engine) showed the revised pitch, simulation counts, and links to the demo and repository. The opening paragraph links directly to the [90-second captioned film](https://juliancrespi.github.io/coherence-engine/video/coherence-engine.mp4?v=47176e09).
 
-Section 4 accepts a video up to two minutes or a working demo link. Devpost marks the video field required and repeats the one- to two-minute request on the finalization page. [Devpost draft](https://devpost.com/submit-to/32024-relate-by-neo4j-hackathon/manage/submissions/1320909-coherence-engine/project_details/edit) · [Film guide and transcript](DEMO.md#judge-walkthrough-and-film) · [Official rules](https://relate.devpost.com/rules)
+Section 4 accepts a video up to two minutes or a working demo link. Devpost marks its separate video field required. Its [embedding guide](https://help.devpost.com/article/85-uploading-a-demo-video) supports YouTube, Vimeo and Youku. The finalization page requests a one- to two-minute demo. [Devpost draft](https://devpost.com/submit-to/32024-relate-by-neo4j-hackathon/manage/submissions/1320909-coherence-engine/project_details/edit) · [Film guide and transcript](DEMO.md#judge-walkthrough-and-film) · [Official rules](https://relate.devpost.com/rules)
 
 The proprietary evaluation license gives organizers and judges permission to run the code for the competition. Section 3 encourages open-source licensing. Section 8 describes the code as governed by an open-source license. Organizer confirmation for this evaluation license remains open. [Project license](../LICENSE) · [Official rules §§3 and 8](https://relate.devpost.com/rules)
 
